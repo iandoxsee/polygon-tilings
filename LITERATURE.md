@@ -136,3 +136,7 @@ The [nine-size count](explorations/nine.md) extends this fixed-ratio survey. The
 ## Heptagons with three lengths
 
 The [11 pattern exclusions](explorations/three.md) extend the four-length test under the same local assumptions. Keeping angle costs in the directed walk leaves only two words in the 3+2+2 case. This is a restricted step towards Mann’s conjecture. Its priority is unverified.
+
+## Equality in the 160-tile contact bound
+
+The [patch argument](explorations/patches.md) combines equality in the signed block counts with propagation across 7-edge rows. It uses the direction framework credited in [the original contact note](explorations/contacts.md). Priority for the patch count is unchecked. This is a conditional restriction, and leaves existence at 160 open.

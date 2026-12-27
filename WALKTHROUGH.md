@@ -2,7 +2,7 @@
 
 A tiling covers a region with pieces whose interiors never overlap. A dissection starts with the region and asks where to cut it. You can usually picture both with paper and scissors. The rules about the pieces are what make the puzzles different.
 
-[Download all 45 illustrations for offline viewing](https://github.com/iandoxsee/polygon-tilings/raw/refs/heads/main/guide/polygon-tilings-gallery.zip) (134 KB ZIP). Unzip it and open the HTML file.
+[Download all 46 illustrations for offline viewing](https://github.com/iandoxsee/polygon-tilings/raw/refs/heads/main/guide/polygon-tilings-gallery.zip) (135 KB ZIP). Unzip it and open the HTML file.
 
 **Three places to start** · [Count five domino arrangements](#2-aztec-pillows) · [Find the repeated piece](#8-equal-areas-in-a-regular-hexagon) · [Try a puzzle with no legal moves](#1-frozen-tilings)
 
@@ -261,7 +261,9 @@ Double the side of the 40-piece board from 40 to 80. Its area quadruples. The sa
 
 Trace the breaks at 5, 7, 13 and 14. Each is a *split contact*, where an endpoint on one side meets the middle of an edge on the other. The diagram shows the length arithmetic only. The proposed counting argument forces at least **58** split contacts in a hypothetical 160-piece tiling. Whether such a tiling exists is still unresolved here.
 
-[Read the bound](explorations/contacts.md)
+What if there are exactly 58 splits? Look at the row of three sevens above. In the [patch diagram](explorations/patches.svg), each gap between two bottom triangles fits one upside-down triangle. Their tips make a shorter row of two sevens. Repeat once more to get one seven. Counting all such patches accounts for at least 118 tiles. The challenge now is to fit those patches together, or show they cannot fit.
+
+[Read the bound](explorations/contacts.md) · [Why the patches are disjoint](explorations/patches.md)
 
 ---
 

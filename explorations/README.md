@@ -9,7 +9,7 @@ These six investigations extend the [main collection](../README.md). They are ea
 | [Triangular stones](stones.md) | A tree criterion and an anchored parity reduction | Eventual divisibility by four |
 | [Square sizes up to 8](survey.md) | 432 classes across 37 sets, [16 with nine sizes](nine.md), [sliding strips](cylinders.md) and [offset thresholds](offsets.md) | Variable ratios and more sizes |
 | [Benzels](benzels.md) | Count fixed by rotation at k = 5, giving the full residue modulo three | Independent computation at order five |
-| [160 triangles](contacts.md) | At least 58 split contacts required | Existence or exclusion |
+| [160 triangles](contacts.md) | At least 58 split contacts, with [forced patches at equality](patches.md) | Existence or exclusion |
 
 Run the short checks with Python 3.10 or later, with assertions enabled.
 

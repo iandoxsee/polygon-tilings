@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 410" width="840" height="410">
+<title>How three consecutive sevens force a patch of nine triangles</title>
+<rect width="840" height="410" rx="16" fill="#f4f7fa"/>
+<g font-family="DejaVu Sans,sans-serif" fill="#19364e">
+<text x="25" y="40" font-weight="bold" font-size="23">From three sevens to nine triangles</text>
+<polygon stroke="#163753" stroke-width="1.6" stroke-linejoin="round" fill="#8cd2c4" points="25.000,358.000 158.000,358.000 144.429,263.974"/>
+<polygon stroke="#163753" stroke-width="1.6" stroke-linejoin="round" fill="#f4b771" points="158.000,358.000 144.429,263.974 277.429,263.974"/>
+<polygon stroke="#163753" stroke-width="1.6" stroke-linejoin="round" fill="#8cd2c4" points="158.000,358.000 291.000,358.000 277.429,263.974"/>
+<polygon stroke="#163753" stroke-width="1.6" stroke-linejoin="round" fill="#f4b771" points="291.000,358.000 277.429,263.974 410.429,263.974"/>
+<polygon stroke="#163753" stroke-width="1.6" stroke-linejoin="round" fill="#8cd2c4" points="291.000,358.000 424.000,358.000 410.429,263.974"/>
+<polygon stroke="#163753" stroke-width="1.6" stroke-linejoin="round" fill="#8cd2c4" points="144.429,263.974 277.429,263.974 158.000,169.949"/>
+<polygon stroke="#163753" stroke-width="1.6" stroke-linejoin="round" fill="#f4b771" points="277.429,263.974 158.000,169.949 291.000,169.949"/>
+<polygon stroke="#163753" stroke-width="1.6" stroke-linejoin="round" fill="#8cd2c4" points="277.429,263.974 410.429,263.974 291.000,169.949"/>
+<polygon stroke="#163753" stroke-width="1.6" stroke-linejoin="round" fill="#caddf8" points="158.000,169.949 291.000,169.949 277.429,75.923"/>
+<text x="91.5" y="385" text-anchor="middle" font-size="19">7</text>
+<text x="224.5" y="385" text-anchor="middle" font-size="19">7</text>
+<text x="357.5" y="385" text-anchor="middle" font-size="19">7</text>
+<rect x="459" y="88" width="18" height="18" rx="2" fill="#8cd2c4" stroke="#19364e"/><text x="490" y="104" font-weight="bold" font-size="19">Start from the seam</text><text x="459" y="136" font-size="17">Three tiles sit on the three 7s.</text>
+<rect x="459" y="181" width="18" height="18" rx="2" fill="#f4b771" stroke="#19364e"/><text x="490" y="197" font-weight="bold" font-size="19">Fill each 60° gap</text><text x="459" y="229" font-size="17">The tips form a row of two 7s.</text>
+<rect x="459" y="274" width="18" height="18" rx="2" fill="#caddf8" stroke="#19364e"/><text x="490" y="290" font-weight="bold" font-size="19">Repeat to reach the top</text><text x="459" y="322" font-size="17">Only this last tile can be missing.</text>
+<text x="459" y="378" font-size="16">One choice of row orientations is shown.</text></g></svg>

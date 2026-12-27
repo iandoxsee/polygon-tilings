@@ -4,7 +4,7 @@ Can two tilings of the same board be trapped forever, with no way to move from o
 
 **[Start here · A beginner’s walkthrough of all 18 notes](WALKTHROUGH.md)**
 
-**Missing pictures or slow connection?** [Download all 45 illustrations in one offline gallery](https://github.com/iandoxsee/polygon-tilings/raw/refs/heads/main/guide/polygon-tilings-gallery.zip) (134 KB ZIP). Unzip it and open the HTML file in your browser. You can also [save the HTML file directly](guide/polygon-tilings-gallery.html) using GitHub’s **Download raw file** button.
+**Missing pictures or slow connection?** [Download all 46 illustrations in one offline gallery](https://github.com/iandoxsee/polygon-tilings/raw/refs/heads/main/guide/polygon-tilings-gallery.zip) (135 KB ZIP). Unzip it and open the HTML file in your browser. You can also [save the HTML file directly](guide/polygon-tilings-gallery.html) using GitHub’s **Download raw file** button.
 
 > **Heavy use of Astra.** Ian Doxsee used Astra extensively to explore conjectures, develop proposed proofs, write and run search and verification code, and draft these notes. This includes the mathematics as well as the exposition. [How to evaluate the evidence](WALKTHROUGH.md#reading-the-evidence)
 
@@ -164,7 +164,7 @@ Both small examples are unchanged by a 120° rotation. At order five the program
 
 <a href="guide/contacts.svg"><img src="guide/contacts.svg" width="680" alt="A length of 21 divided into three sevens above and a five and two eights below. Four dots mark split contacts."></a>
 
-A split contact occurs where one edge meets a break on the other side of a seam. The proposed bound requires at least 58 such contacts for 160 copies of the 5–7–8 triangle. Existence remains unresolved.
+A split contact occurs where one edge meets a break on the other side of a seam. The proposed bound requires at least 58 such contacts for 160 copies of the 5–7–8 triangle. At exactly 58, [at least 118 tiles](explorations/patches.md) would belong to [patches built up from rows of sevens](explorations/patches.svg). Existence remains unresolved.
 
 [Walkthrough](WALKTHROUGH.md#18-why-160-pieces-is-harder-than-40) · [Research note](explorations/contacts.md) · [Check the inequalities](explorations/contacts.py)
 
