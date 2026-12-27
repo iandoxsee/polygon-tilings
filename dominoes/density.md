@@ -1,5 +1,7 @@
 # Letting both primes grow
 
+**Update.** The [combined residue tests](combined.md) reduce the limiting upper bound on unresolved pairs below one in a trillion, still allowing all positive exponents.
+
 **Proposed result for Guo and Tao’s [Conjecture 10](https://arxiv.org/abs/2605.28195v1).** Write n for one more than the width. For more than **99.98% of pairs of primes** p and f, Stanley’s explicit denominator has simple roots for **every** n = pᵃ fᵇ with positive exponents. More precisely, among ordered distinct primes at most X the lower limiting proportion is at least
 
     1 − 2,403,393,888 / 19,568,944,742,400 = 0.99987718…
