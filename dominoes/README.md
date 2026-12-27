@@ -1,6 +1,6 @@
 # Simple roots at prime powers and two mixed families
 
-**Latest draft.** The [finite reduction](lift.md) and [two- and three-prime proof](three-primes.md) give the exact order for unrestricted powers of any three primes, and allow any additional primes above 1,000. [Review and replay](audit.md).
+**Latest draft.** The [four- and five-prime result](four-primes.md) extends the [earlier three-prime calculation](three-primes.md). [What was already known](priority.md) · [Review and replay](audit.md) · [Lean plan](lean-plan.md)
 
 **Further extension.** [Letting both primes grow](density.md) gives a lower density bound for widths one less than a product of two prime powers.
 

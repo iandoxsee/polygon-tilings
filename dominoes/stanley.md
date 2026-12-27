@@ -70,7 +70,7 @@ The same deterministic argument works for every set passing the finite criterion
 
 ## Further progress and limits
 
-A [separate algebraic argument](lift.md) proposes that the entire collision question depends only on gcd(n,B) for one explicit, very large B. It gives a direct route to simplicity for tuples of primes above 1,000. It does not by itself establish irreducibility. With [finite norm checks](three-primes.md) the exact order follows whenever at most three primes up to 1,000 divide n.
+A [separate algebraic argument](lift.md) proposes that the entire collision question depends only on gcd(n,B) for one explicit, very large B. It gives a direct route to simplicity for tuples of primes above 1,000. It does not by itself establish irreducibility. The [sharper computation](four-primes.md) gives the exact order whenever at most five distinct primes up to 97 divide n, with arbitrary other prime factors. Read the [priority review](priority.md) for earlier results including the width-13 cancellation.
 
 [Inheritance of repetitions](inheritance.md) shows why the unrestricted density question is stronger. Even a single unexpected repetition lowers the upper limiting fraction of simple widths below 90%.
 

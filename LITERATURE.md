@@ -54,6 +54,8 @@ Further specialist review is worthwhile for the domino and fixed-seven Mondrian 
 
 ## Domino denominators · 74
 
+**Updated assessment.** See the [focused comparison](dominoes/priority.md). Width 13 is explicit in Guo and Tao’s Remark 5. Their Conjecture 9 already predicts the primitive identities behind all four fractions. Two earlier GitHub drafts claim overlapping prime-power results and stabilization for each fixed finite prime set. The proposed difference is a single uniform bound and a proof of their classification for [specific infinite families](dominoes/four-primes.md). Treat the older novelty estimates below in light of this overlap.
+
 [Stanley’s fixed-width paper](https://doi.org/10.1016/0166-218X%2885%2990042-3) is the original source. [Guo and Tao, Lemma 3, Theorems 4 and 6, Conjecture 10](https://arxiv.org/abs/2605.28195v1) supply the collision criterion, both repeated-root families and the odd prime result attributed to Lagarias. They explicitly discuss the Sylvester–Pell connection and numerical work through width 50. The test for square primitive parts through 10,000 they cite is a different computation.
 
 **New proposed extension.** [The prime support test](dominoes/support.md) uses valuation parities in the smaller real fields and a modular test covering arbitrary exponents. This gives the full criterion for rad(n) ≤ 100,000 or prime divisors at most 29. It does not decide Robinson’s unrestricted square question.
@@ -156,7 +158,7 @@ The [mixed-order cutoff and its density consequence](dominoes/all-powers.md) ext
 
 ## Minimal domino recurrences
 
-The [product expansion](dominoes/stanley.md) uses the Kasteleyn and Temperley–Fisher formula with Stanley’s fixed-width interpretation. The two sources of repeated roots come from Guo and Tao. We make no priority claim for the positive-coefficient argument or for counting the resulting collisions. The [order calculation](dominoes/orders.md) proposes a sufficient norm hypothesis and a finite verification through width 999,999. The [prime-tuple corollary](dominoes/stanley.md#a-stronger-consequence-for-almost-every-prime-tuple) concerns irreducibility for most tuples, conditional on the arguments of the linked drafts. A direct comparison with the full literature on minimal recurrences remains to be done.
+The [product expansion](dominoes/stanley.md) uses the Kasteleyn and Temperley–Fisher formula with Stanley’s fixed-width interpretation. The two sources of repeated roots come from Guo and Tao. We make no priority claim for the positive-coefficient argument or for counting the resulting collisions. The [order calculation](dominoes/orders.md) proposes a sufficient norm hypothesis and a finite verification through width 999,999. The [prime-tuple corollary](dominoes/stanley.md#a-stronger-consequence-for-almost-every-prime-tuple) concerns irreducibility for most tuples, conditional on the arguments of the linked drafts. The [additional references](dominoes/priority.md) narrow the candidate contribution. A full priority search remains incomplete.
 
 ## Projection and strip extensions
 

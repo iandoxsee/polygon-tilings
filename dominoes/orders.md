@@ -1,6 +1,6 @@
 # How much does the recurrence order drop?
 
-**Extension.** The [finite reduction](lift.md) gives the [same order and multiplicity formulas](three-primes.md) whenever at most three distinct primes ≤ 1,000 divide n, with no restriction on larger primes.
+**Extension.** The [five-prime argument](four-primes.md) covers every n with at most five distinct primes ≤ 97 and no restriction on larger primes. The proposed factors follow from Guo and Tao’s primitive-identity conjecture. See [prior work](priority.md).
 
 **Proposed computer-assisted result.** For a positive width k, put n = k+1 and M = 2^ceil(k/2). Suppose **k ≤ 999,999 or every prime divisor of n is at most 19**. The shortest homogeneous constant-coefficient recurrence for the domino counts as the length varies has order
 

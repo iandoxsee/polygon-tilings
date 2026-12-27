@@ -38,3 +38,9 @@ During this review the JavaScript checks ran under V8. Use Node.js 18 or newer f
 The two finite-order programs share the mathematical criterion. Neither verifies the reduction to that criterion. In a separate exploratory check, the looser odd-prime and exponent bound 4,096 gave 683,113 mixed two-prime orders when powers of two through 32,768 were included. All passed. The published checker uses the smaller determinant bound. The combined coverage was cross-checked by factoring integers up to a million and evaluating the weights directly.
 
 This pass did not rebuild the older C++ period search or the entire repository test suite. It did not independently recheck priority against the full literature. The highest-value review now is the [coefficient count and lifting argument](lift.md#3-why-so-few-coefficients-can-occur).
+
+## Additional review of the smaller bounds
+
+The [317 proof](lift317.md) needs to account for nonunit slots when N is a prime power. The cycle argument separately handles 343. For [the bound of 97](lift97.md), the constant residue group, full-rank argument and path enumeration were checked in a second AI review. The direction test reproduced all three totals. Of 12,269,823 path assignments, 423 reached the short multiplier test and all were excluded.
+
+The [new replay instructions](four-primes.md#replay-and-coverage) include separate matrix-based checks for exactly four and exactly five primes. Their counts agreed with the primary checks, including the second-test counts and largest witness primes. Both coverage bounds were checked again by factoring candidate gcd values up to one million and summing the corresponding totient weights. The [width-13 comparison](priority.md) checked every term listed in OEIS A241908. These are internal checks. See also the [future Lean plan](lean-plan.md).
