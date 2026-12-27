@@ -9,7 +9,13 @@
 ## Follow-up investigations
 
 * [Five three-factor identities](three-factors.md) for rational squared weights, with a separate [finite rational-weight check](ratios.js).
-* [A criterion for irreducibility](irreducibility.md) using a norm test that allows ramification at primes in the board parameter.
+* [A criterion for irreducibility](irreducibility.md) using a norm test that allows ramification at primes in the board parameter. The [longer check](pell-sweep.js) verifies the required local arithmetic through ten million.
+* [Grid spanning trees and perfect mazes](grid-trees.md). At 15 rows the alternating signs leave 10,240 terms. The individual checks at 7 and 15 rows are independent of Theorem A. The proposed uniform formula uses it.
+* [Rooted forests and a general quadratic equation](curves.md). A separate argument gives a proposed periodicity theorem for fixed algebraic parameters. The exceptional parameters are dense, even though each fixed width has just finitely many. This uses the sparse coefficient argument of the weighted note, independently of Theorem A.
+* [Cylinders, Möbius strips, tori and Klein bottles](surfaces.md). General minimum orders for even lengths use Theorem A. The note gives a transfer argument, multiplicities, and [product checks](surface-products.js) at exceptional widths using only known identities.
+* [Straight trominoes](bars.md). Exact finite recurrence certificates through 12 rows. This calculation uses a separate transfer graph.
+
+These follow-ups are working notes developed with extensive use of Astra. They are outside the frozen manuscript snapshot below. We have not established priority for the extensions. Each companion JavaScript file runs directly under Node.js 18 or newer without installing packages.
 
 ## Initial research package
 

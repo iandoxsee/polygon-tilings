@@ -94,7 +94,7 @@ Multiply the two side lengths printed on each piece. The largest area exceeds th
 
 [Research package, reading order and reproducibility guide](dominoes/README.md#initial-research-package)
 
-**Two follow-ups.** A [short argument for three factors](dominoes/three-factors.md) leaves just five identities at rational squared weights. The [irreducibility draft](dominoes/irreducibility.md) asks a different question about the same polynomial.
+**Weights and factorization.** A [short argument for three factors](dominoes/three-factors.md) leaves just five identities at rational squared weights. The [irreducibility draft](dominoes/irreducibility.md) asks a different question about the same polynomial.
 
 ```text
 Squared weight               1/2       1       5       other positive rationals
@@ -102,6 +102,22 @@ Three-factor identities       1        3       1                  0
 
 Width 7     →    degree 16    →    two factors of degree 8
 Width 14    →    degree 128   →    proposed irreducible
+```
+
+**Where else does this happen?** The same question about the shortest counting rule leads to [perfect mazes](dominoes/grid-trees.md), [rooted forests](dominoes/curves.md), [four ways to glue a strip](dominoes/surfaces.md) and [straight trominoes](dominoes/bars.md). The [research guide](dominoes/README.md#follow-up-investigations) separates finite checks from general drafts.
+
+```text
+Minimum number of earlier counts used by a linear recurrence
+
+Perfect mazes, 15 rows    16,384 terms → 12,288 bases → 10,240 survive
+Rooted forests, 3 rows         8 terms → 6 survive at a special weight
+
+Dominoes, 6 rows           straight join    reversed join
+  open top and bottom        19 cylinder       7 Möbius
+  top joined to bottom       13 torus          6 Klein
+  (even lengths only)
+
+Straight bars, all lengths      11 rows → 786      12 rows → 783
 ```
 
 <a href="dominoes/widths.svg"><img src="dominoes/widths.svg" width="680" alt="Four example widths with prime factors and tests for repeated roots."></a>
