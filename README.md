@@ -130,7 +130,7 @@ The two sectors must balance around the original red corners. The proposed exten
 
 <a href="explorations/second.svg"><img src="explorations/second.svg" width="680" alt="The two-ring test reduces 615 records to six, then rules out all six by projection."></a>
 
-How many distinct side lengths can a strictly convex heptagon have? With one complete edge-to-edge ring, at most four. The proposed proof for **two rings** lowers this to **three**. The final obstruction for four lengths is that the directed edges cannot add to zero. With three lengths used at least twice each, [only two patterns remain](explorations/three.md). [Compare the patterns](explorations/three.svg).
+How many distinct side lengths can a strictly convex heptagon have? With one complete edge-to-edge ring, at most four. The proposed proof for **two rings** lowers this to **three**. The final obstruction for four lengths is that the directed edges cannot add to zero. With three lengths used at least twice each, [only two patterns remain](explorations/three.md) and [both require an angle below 15°](explorations/acute.md). [Compare the patterns](explorations/three.svg).
 
 [Walkthrough](WALKTHROUGH.md#14-one-and-two-rings-of-heptagons) · [Research note](explorations/second.md) · [First-ring angle bounds](explorations/heptagon.md) · [Integer verifier](explorations/second.py)
 
