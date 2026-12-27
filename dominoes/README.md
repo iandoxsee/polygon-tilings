@@ -85,7 +85,7 @@ For $n=p^b$ all indices are now isolated except possibly those with $m=7$. In th
 
 ## 3. The factors at powers of two
 
-For $m=2^s\ge4$ one has $L_m=2X_{m/2}$. At $m=4$ the odd part is 3. For $m\ge8$ the odd part is $4P_{m/4}^2+1$, a nonsquare by comparison with $(2P_{m/4}+1)^2$. Moreover $X_4=17$ is 2 modulo both 3 and 5. Doubling the index applies $x\mapsto 2x^2-1$, which preserves these residues. Thus all such conductors pass the isolation test for both mixed families, except possibly $m=4$ when $3\mid n$.
+For $m=2^s\ge4$ one has $L_m=2X_{m/2}$. At $m=4$ the odd part is 3. For $m\ge8$ the odd part is $4P_{m/4}^2+1$, a nonsquare by comparison with $(2P_{m/4}+1)^2$. Moreover $X_4=17$ is 2 modulo both 3 and 5. Doubling the index applies $x\mapsto 2x^2-1$, which sends the residue 2 to 1 modulo 3 and fixes 1 thereafter. It fixes 2 modulo 5. Both residues stay nonzero. Thus all such conductors pass the isolation test for both mixed families, except possibly $m=4$ when $3\mid n$.
 
 ## 4. The mixed conductors
 
@@ -96,7 +96,7 @@ Let $m=2^s p^b$, $s,b\ge1$, $p=3$ or $5$. Put $v=m/(2p)$, $\epsilon=(-1)^v$ and 
 | 3 | $4x^2-3\epsilon$ | $2x-1$ | $2x$ |
 | 5 | $16x^4-20\epsilon x^2+5$ | $4x^2-3$ | $4x^2+2$ |
 
-Squaring each bound and its successor gives strict inequalities, using $x\ge3$ for even $v$. Frobenius gives $x\equiv X_{2^{s-1}}\pmod p$. This sequence begins $1,3,17$ and then stays 2 modulo 3 and 5. For $p=5$ the factor is therefore prime to 5. For $p=3$ the only issue is $s=2$, where $3\mid x$ and $\epsilon=1$. Here
+Squaring each bound and its successor gives strict inequalities, using $x\ge3$ for even $v$. Frobenius gives $x\equiv X_{2^{s-1}}\pmod p$. This sequence begins $1,3,17,577$. From 577 onward it stays 1 modulo 3 and 2 modulo 5. For $p=5$ the factor is therefore prime to 5. For $p=3$ the only issue is $s=2$, where $3\mid x$ and $\epsilon=1$. Here
 
 $$
 L_m=3\big(12(x/3)^2-1\big).

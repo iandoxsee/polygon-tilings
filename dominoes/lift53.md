@@ -61,7 +61,7 @@ The constant group gives S=36 for c=4 and S≤38 for c=3, by [the constant term 
 
 Count unordered representations of a given nonzero slot by two occupied slots. The counts agree for opposite signs. A direction represented once must be a target, since its contribution is a nonzero square or twice a nonzero product. Try every pair of distinct main directions among those occupied, or a single occupied main direction with the other label zero. The latter case is possible even with unoccupied center.
 
-If any multiplier modulo p puts all the directions strictly between −p/4 and p/4 in centered coordinates, those coordinates preserve every equality of two sums of two slots. In fact their differences have magnitude less than p. The [Laurent polynomial contradiction](lift.md#5-a-square-identity-that-cannot-hold) applies, since at least one of the sum and difference of the main coordinates is nonzero. This eliminates the entire set. Only r=5,6 remain in the computation.
+If any nonzero multiplier modulo p puts all the directions strictly between −p/4 and p/4 in centered coordinates, those coordinates preserve every equality of two sums of two slots. In fact their differences have magnitude less than p. The [Laurent polynomial contradiction](lift.md#5-a-square-identity-that-cannot-hold) applies, since at least one of the sum and difference of the main coordinates is nonzero. This eliminates the entire set. Only r=5,6 remain in the computation.
 
 ### Five directions
 

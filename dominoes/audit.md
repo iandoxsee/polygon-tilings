@@ -1,5 +1,39 @@
 # Review of the domino drafts
 
+## Adversarial review of the all-width argument
+
+The target was [revision a524908](https://github.com/iandoxsee/polygon-tilings/tree/a5249084aa0ff72f1b150beb8784f236e973afec/dominoes). We looked for counterexamples, missing cases and places where a weakened implementation could accept an invalid proof. These checks were carried out with Astra using a JavaScript V8 runtime. They are internal checks of a proposed proof. Independent mathematical review is still needed.
+
+### Corrections
+
+* In [the short lift](lift53.md#general-tests), the multiplier has to be **nonzero**. Zero fits any interval but destroys the Laurent polynomial contradiction. The original program already tested only positive representatives from 1 to (p−1)/2. We corrected the text.
+* In the older [prime-power note](README.md#3-the-factors-at-powers-of-two), doubling X₄=17 gives X₈=577. The residue modulo 3 changes from 2 to 1. The proof needs only nonvanishing, which survives. This error also affected a later sentence on mixed conductors. Both are corrected. The all-width proof tests prime powers independently and does not invoke this auxiliary congruence.
+
+### Potential points of failure
+
+1. **Cancellation between square classes.** Average logarithms of absolute values of the conjugate relations. The trivial character needs no special exclusion. We checked the positive products, signed bases and parity against the Guo–Tao v1 source. See [prior work](priority.md) for the earlier character argument.
+2. **Ramification.** An odd valuation can become even after extending the field. The proof compares different parities in a smaller field first. It uses commutativity of the cyclotomic Galois group. In the lift, reduction modulo two does not assume a reduced quotient ring. A diagonal term with nonzero half coefficient modulo two could still vanish on squaring. The new replay freely permits this for the discrepancy test.
+3. **Small determinant and nonunits.** At 2 the order of the proposed nonzero weight modulo N is tested through the residue 2hᵢ. Its additive order N/2 exceeds 4⁷ when N>32,768. For odd N the determinant is even in rank six with the center omitted. The only composite odd prime powers between 318 and 500 are 343 and 361. For 343 a cycle of length 3 or 6 contributes at most one factor 7 and the residual minor has magnitude below 49. No modular inversion of a possibly nonunit direction is needed at this step.
+4. **Tight bounds.** The 97 argument in case 3 at p=101 has a margin of just four, with lower and upper values 3,828 and 3,824. The 53 argument uses the sharper bound 37p−11 when exactly one of the two sum or difference indices is inactive. We checked that the replacement of a passive partner needs no support assumption on its replacement.
+5. **Twists and coincident targets.** Including the root-of-unity slot factors in each term handles carries in the basis case. A singleton cross cannot coincide with a main diagonal, since that diagonal is already a second representation. The six-direction test adds contributions when targets coincide.
+6. **Finite witnesses.** Both implementations passed 247,726,076 divisors and 6,093 extra tests again, with largest witnesses 733 and 1,447 respectively. The totals by support size agree with a separate multiplication of the divisor-count polynomial. The additional prime multiplier is required for mixed orders only in the stated divisibility cases, never for five or more primes. The subset checker also excluded 39,374 nonzero residual exponent vectors.
+
+### Different implementations of the slot searches
+
+```sh
+node dominoes/audit-paths.js
+node dominoes/audit-ambiguity.js
+node dominoes/audit-separate.js
+```
+
+* [Paths](audit-paths.js) uses maximal runs of the permutation x ↦ ±3x on directions. At these primes no cycle fits in six vertices. Each long independent row gives a different directed edge. With r vertices and e edges there are r−e maximal runs. Scale the start of a longest run to 1, then choose the other starts in ascending order and allow every length up to that of the first run. Runs cannot overlap or touch. The Hadamard bound limits the number of runs. The replay retained 9,183,486 rooted supports and made 2,269 multiplier tests. Even allowing any four singleton directions, every candidate admitted a short lift.
+* [Common discrepancy](audit-ambiguity.js) enumerates signed sums, retaining both b and its inverse. It drops the diagonal rejection and only rejects a unique hit for a multiple-of-eight discrepancy when the hit pairs an extra with a nonzero main slot. Indeed W ≥ (k−x)S + dx by comparing the off-main zeros to all occupied slots and separately comparing the d occupied nonzero main slots to the x extras. If any halved extra were even, then S ≥ 4x+d+12. In the cases reaching enumeration this would exceed the allowed W after substitution by at least 24. Of 37,032,255 configurations none survived. The original check used 19,746,494.
+* [Separate coefficients](audit-separate.js) precomputes the nonzero multipliers that work at each direction. It then forms all unordered pairs of actual signed slots, including the center when present. At five directions the singleton-cross test need only use a nonempty center or a singleton diagonal. The case of two singleton crosses can be allowed through this test. There were 5,556,305 sets of directions and 2,504 labelings requiring the final tests, with no survivors.
+
+The replays vary the enumeration and weaken several rejection conditions. They still share the underlying number theory. The [new manuscript](manuscript.md) adds integer exponents, powers of counts and cylinders. Its [small-board checks](moments.js) compute ranks from the boards directly. These extensions should be reviewed separately.
+
+## Earlier reviews
+
 **Subsequent checks.** The [all-width draft](all-widths.md#reproduce-the-computation) adds two slot searches and two implementations of the divisor checks. Inspect the [active-partner replacement, discrepancy and five-direction tests](lift53.md), then check the local norm criterion separately from its implementations. The checks below describe earlier stages.
 
 **Internal review, 27 December 2026.** This review and second implementation involved substantial AI assistance. The results still need external peer review. No formal proof is claimed.

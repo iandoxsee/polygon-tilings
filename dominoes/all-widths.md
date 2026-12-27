@@ -1,5 +1,7 @@
 # A proposed minimum recurrence order for every width
 
+**Further work.** Read the [working manuscript](manuscript.md) for the proposed full integer relation lattice and its applications to powers and cylinders. The [adversarial review](audit.md) includes three additional implementations of the slot tests.
+
 **Computer-assisted research draft for independent review.** Fix the width k≥1 of a rectangle. Count domino tilings as the length runs through **all** nonnegative integers. Put n=k+1 and M=2^ceil(k/2). We propose the following minimum order of a homogeneous linear recurrence with constant coefficients.
 
 | What divides n? | Order | Classes in one period of 210 widths |

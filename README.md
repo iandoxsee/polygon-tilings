@@ -96,7 +96,18 @@ Multiply the two side lengths printed on each piece. The largest area exceeds th
 
 **How many earlier counts do we need?** At width 13 the [classical expansion](dominoes/stanley.md) gives 128 terms. Guo and Tao’s [Remark 5](dominoes/priority.md) already gives the cancellation leaving 112. Our [earlier recurrence calculation](dominoes/orders.md) covers every width through **999,999** and [arbitrarily large widths](dominoes/orders.md#6-an-infinite-family-with-both-sources-of-repetitions) when the width plus one has no prime factor above 19. Start at 2^ceil(width/2). Multiply by 7/8 if 14 divides the width plus one and by 3/4 if 30 does. [Run the checker](dominoes/orders.js) or [verify three examples directly](dominoes/orders.md#an-independent-check-at-three-widths).
 
-**Could this work for every width?** Our [proposed computer-assisted proof](dominoes/all-widths.md) reduces all widths to one finite calculation. Two implementations found witnesses for all **247,726,076** required divisors. The draft would establish Guo and Tao’s Conjectures 9 and 10, including a density of 90% for widths with simple roots. The algebra and searches need external review. [Manuscript outline](dominoes/manuscript-outline.md)
+**Could this work for every width?** Our [proposed computer-assisted proof](dominoes/all-widths.md) reduces all widths to one finite calculation. Two implementations found witnesses for all **247,726,076** required divisors. The draft would establish Guo and Tao’s Conjectures 9 and 10, including a density of 90% for widths with simple roots. The algebra and searches need external review.
+
+**What changes if we count pairs of tilings?** The [working manuscript](dominoes/manuscript.md) proposes recurrence orders for any number of ordered tilings of the same board, and for cylinders with odd circumference. [Read the adversarial review](dominoes/audit.md) · [Run the board checks](dominoes/moments.js)
+
+```text
+Board                         Choices before merging     Distinct bases
+Rectangle, width 6, one tiling         2³ =   8    →          8
+Rectangle, width 6, ordered pair       3³ =  27    →         26
+Cylinder, circumference 15             2⁷ = 128    →        120
+```
+
+The cylinder row uses even lengths. [Perepechko reported 120 in 2015](dominoes/priority.md). The manuscript explains this example using the same identities as the rectangles.
 
 ```text
 Width + 1        2²⁰ × 3⁸ × 5 × 7 × 11 × 101 × 1009

@@ -1,5 +1,7 @@
 # Manuscript outline · The minimum recurrence order for rectangular domino tilings
 
+**Update.** The [first manuscript draft](manuscript.md) also treats integer exponents, pointwise powers and odd cylinders. This page records the earlier outline.
+
 **Working title and structure for a research paper.** The main result is a proposed computer-assisted proof. The [proof guide](all-widths.md) links the current arguments and programs. Before circulation, consolidate them into a single document and have independent readers check the reductions and the software.
 
 ### Abstract draft
