@@ -109,6 +109,18 @@ Cylinder, circumference 15             2⁷ = 128    →        120
 
 The cylinder row uses even lengths. [Perepechko reported 120 in 2015](dominoes/priority.md). The manuscript explains this example using the same identities as the rectangles.
 
+**What if a vertical domino counts more?** Giving each vertical domino weight x means that a tiling with v vertical dominoes contributes xᵛ. Our [weighted draft](dominoes/weights.md) proposes a periodicity theorem for every fixed positive weight. Its proof is separate from the large arithmetic sweep. The [transfer matrix draft](dominoes/spectrum.md) also asks for one recurrence that works for every choice of boundary states and treats even cylinders.
+
+```text
+Minimum recurrence order        Weight 1     Weight √5     Weight 2
+Width 11, ordinary ends             64           56          64
+Width 6, all boundary states        32           46          46
+
+Even cylinder, circumference 14       upper bound 54  →  order 52
+```
+
+[Direct board and matrix checks](dominoes/extensions.js) verify the displayed numbers. [Perepechko’s upper bound](https://oeis.org/A028487) and a [52-term example](https://github.com/archmageirvine/joeis/blob/ff37c7d5ffe0e381fee394e5c6cc874cf42b21b2/src/irvine/oeis/a028/A028485.java) predate this work.
+
 ```text
 Width + 1        2²⁰ × 3⁸ × 5 × 7 × 11 × 101 × 1009
                   ↓     ↓    ↓   ↓    ↓    ↓      ↓
