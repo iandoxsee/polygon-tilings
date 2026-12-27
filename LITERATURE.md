@@ -116,3 +116,11 @@ The [seven-size extension](explorations/squares.md#adding-side-length-7) fixes s
 [Džuklevski](https://arxiv.org/abs/2612.06357v1) discusses Mann’s broader conjecture. The [pattern exclusions and angle bounds](explorations/heptagon.md) concern a complete first ring with full contacts at the central vertices. The proposed refinement for four lengths is a strict upper bound of 60° on the smallest angle, with stronger bounds for individual patterns. The unrestricted case, including partial contacts, remains outside this result. Priority for these restrictions has not been established.
 
 The [two-ring argument](explorations/second.md) addresses the restricted form of Mann’s conjecture for strictly convex heptagons with at least four distinct lengths and edge-to-edge contacts. It combines reciprocal neighbor choices, walks through indexed corners and vector closure. The evidence for novelty is provisional. The cited survey of the problem does not establish priority for this restriction.
+
+## Two unbounded prime factors
+
+[Guo and Tao](https://arxiv.org/abs/2605.28195v1) pose the unrestricted denominator problem. The [prime pair bounds](dominoes/density.md) combine the earlier square-class reduction with counts of congruence classes. The prime number theorem for arithmetic progressions and the Chinese remainder theorem are standard inputs. No optimality or priority is claimed.
+
+## Number of sliding parameters
+
+[Wang and Sun](https://arxiv.org/abs/2612.08705v1) motivate a structural study of sliding. The [parameter bounds](explorations/dimensions.md) use an electrical network on levels, an adaptation of the classical squared-rectangle method of Brooks, Smith, Stone and Tutte. Individual perfect dissections, including the Moroń example, are prior material. The candidate contribution is the relation between the number of independently movable strips and disjoint sets of normalized sizes. Previous work on cylinder dissections deserves a separate priority check.

@@ -50,6 +50,7 @@ def main():
         python("explorations", study + ".py")
     python("explorations", "heptagon.py", "--four")
     python("explorations", "second.py", "--four")
+    python("explorations", "dimensions.py")
     python("explorations/six-squares", "verify.py", *(["--search"] if full else []))
     if not full:
         python("explorations/six-squares", "verify.py", "--seven")

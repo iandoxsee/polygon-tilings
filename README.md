@@ -4,7 +4,7 @@ Can two tilings of the same board be trapped forever, with no way to move from o
 
 **[Start here · A beginner’s walkthrough of all 18 notes](WALKTHROUGH.md)**
 
-**Missing pictures or slow connection?** [Download all 36 illustrations in one offline gallery](https://github.com/iandoxsee/polygon-tilings/raw/refs/heads/main/guide/polygon-tilings-gallery.zip) (86 KB ZIP). Unzip it and open the HTML file in your browser. You can also [save the HTML file directly](guide/polygon-tilings-gallery.html) using GitHub’s **Download raw file** button.
+**Missing pictures or slow connection?** [Download all 38 illustrations in one offline gallery](https://github.com/iandoxsee/polygon-tilings/raw/refs/heads/main/guide/polygon-tilings-gallery.zip) (88 KB ZIP). Unzip it and open the HTML file in your browser. You can also [save the HTML file directly](guide/polygon-tilings-gallery.html) using GitHub’s **Download raw file** button.
 
 > **Heavy use of Astra.** Ian Doxsee used Astra extensively to explore conjectures, develop proposed proofs, write and run search and verification code, and draft these notes. This includes the mathematics as well as the exposition. [How to evaluate the evidence](WALKTHROUGH.md#reading-the-evidence)
 
@@ -94,9 +94,9 @@ Multiply the two side lengths printed on each piece. The largest area exceeds th
 
 <a href="dominoes/widths.svg"><img src="dominoes/widths.svg" width="680" alt="Four example widths with prime factors and tests for repeated roots."></a>
 
-Let n be the width plus one. When the product of its distinct prime factors is at most 100,000, or they are all at most 29, the proposed test is exact. Stanley’s explicit denominator has a repeated root precisely when 14 or 30 divides n.
+Let n be the width plus one. When the product of its distinct prime factors is at most 100,000, or they are all at most 29, the proposed test is exact. In this range, Stanley’s explicit denominator has a repeated root precisely when 14 or 30 divides n. With two variable primes the proposed simplicity bound covers **over 99.98% of prime pairs** in the limit for all positive exponents.
 
-[Walkthrough](WALKTHROUGH.md#10-repetitions-in-domino-formulas) · [Research note](dominoes/support.md) · [Prime powers](dominoes/README.md) · [Tests through width 2,999](dominoes/finite.md)
+[Walkthrough](WALKTHROUGH.md#10-repetitions-in-domino-formulas) · [Research note](dominoes/support.md) · [Prime pair densities](dominoes/density.md) · [Prime powers](dominoes/README.md) · [Tests through width 2,999](dominoes/finite.md)
 
 ### 11. Polygonal Spectres
 
@@ -148,7 +148,7 @@ A matching between two colors determines the third if it passes a tree test. Ref
 
 Forbid a shared full side of both squares and require symmetry between any two squares of the same size. The proposed classification gives **31 tilings** for sizes 1 through 6 and **34 tilings** for sizes 1 through 7, counting reflections and rigid motions as equivalent.
 
-[Walkthrough](WALKTHROUGH.md#16-can-strips-of-squares-slide) · [Research note](explorations/squares.md) · [Six-size atlas](explorations/six-squares/atlas.svg) · [Seven-size atlas](explorations/six-squares/seven.svg) · [When can strips slide?](explorations/sliding.md)
+[Walkthrough](WALKTHROUGH.md#16-can-strips-of-squares-slide) · [Research note](explorations/squares.md) · [Six-size atlas](explorations/six-squares/atlas.svg) · [Seven-size atlas](explorations/six-squares/seven.svg) · [When can strips slide?](explorations/sliding.md) · [Independent offsets](explorations/dimensions.md)
 
 ### 17. Rotation-fixed benzels
 

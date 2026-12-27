@@ -2,7 +2,7 @@
 
 A tiling covers a region with pieces whose interiors never overlap. A dissection starts with the region and asks where to cut it. You can usually picture both with paper and scissors. The rules about the pieces are what make the puzzles different.
 
-[Download all 36 illustrations for offline viewing](https://github.com/iandoxsee/polygon-tilings/raw/refs/heads/main/guide/polygon-tilings-gallery.zip) (86 KB ZIP). Unzip it and open the HTML file.
+[Download all 38 illustrations for offline viewing](https://github.com/iandoxsee/polygon-tilings/raw/refs/heads/main/guide/polygon-tilings-gallery.zip) (88 KB ZIP). Unzip it and open the HTML file.
 
 **Three places to start** · [Count five domino arrangements](#2-aztec-pillows) · [Find the repeated piece](#8-equal-areas-in-a-regular-hexagon) · [Try a puzzle with no legal moves](#1-frozen-tilings)
 
@@ -147,7 +147,9 @@ This project studies Stanley’s explicit denominator before cancelling factors.
 
 The proposed rule works whenever that product is at most 100,000 or every prime is at most 29. A multiple of 14 or 30 gives repetitions. All other numbers in range give simple roots. This covers every width through 99,999 and allows arbitrarily high powers of the primes. The unrestricted conjecture remains open here.
 
-[Read the prime factor argument](dominoes/support.md) · [Prime powers](dominoes/README.md) · [See the finite test](dominoes/finite.md)
+What happens when both primes can grow? Pick two different primes up to a large cutoff. Ask whether the test can certify **all** widths obtained by raising them to any positive powers, multiplying and subtracting one. The proposed lower bound exceeds 99.98% of prime pairs as the cutoff tends to infinity. Each pair counts once, regardless of the number of widths it generates.
+
+[See how two tests combine](dominoes/density.md) · [Read the prime factor argument](dominoes/support.md) · [Prime powers](dominoes/README.md) · [See the finite test](dominoes/finite.md)
 
 ## 11. Making a polygonal Spectre
 
@@ -226,6 +228,8 @@ Imagine sliding one horizontal strip slightly to the right. To preserve the symm
 This leaves only a half-unit grid to check. In fact every surviving pattern fits on a unit grid. The search finds **31 different tilings** after removing rotated, reflected and shifted copies. In the picture each color stands for one size. The period area counts the unit cells needed to repeat the pattern across the plane.
 
 What changes if we require size 7 as well? The same method finds **34 tilings**. The two rows above use different sets of sizes. The starting point for the general argument is that a tiling with integer sizes that cannot fit on any half-unit grid must have room for strips to move.
+
+How many strips can move at once? In [this nine-size example](explorations/dimensions.md) you can move the upper and lower strips separately while the middle one stays put. One offset no longer predicts the other. Nine is the proposed minimum for this freedom, and the construction extends to fourteen independent offsets.
 
 [Six-size atlas](explorations/six-squares/atlas.svg) · [Seven-size atlas](explorations/six-squares/seven.svg) · [See a sliding example](explorations/sliding.md) · [See the search](explorations/squares.md)
 

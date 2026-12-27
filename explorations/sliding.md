@@ -50,3 +50,5 @@ In the cyclic case there is at least one freely movable strip and one offset. In
 Both contradict condition 2. Hence we can vary along a line where two strips have different horizontal velocities. The distance between chosen tile centers in those two strips is nonconstant on every open parameter interval. A fixed congruence class has only countably many pairwise center distances. Thus even a countable union of classes cannot contain the whole deformation, proving 3.
 
 This criterion concerns existence at fixed lengths. It gives no classification of incommensurable sets and does not count how many sliding families intersect at one tiling.
+
+[How many independent offsets can a sliding family have?](dimensions.md) The follow-up uses a network of horizontal levels to prove proposed sharp bounds for two through fourteen offsets.
