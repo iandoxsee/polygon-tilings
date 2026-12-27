@@ -35,6 +35,16 @@ The explicit denominator is the product of the M factors 1−λz. The generating
 
 In particular the order equals M precisely when the explicit denominator has simple roots. This argument is included as background, with no claim of originality.
 
+## Reciprocity and the numerator
+
+The same expansion explains why the denominator matters even if one starts with a question about the numerator. Let F(l) denote the exponential sum above for **all integer** lengths. This is a formal extension for negative lengths. We have
+
+    F(−1) = 0,     F(−2) = 1,     F(−2−l) = (−1)^(hl) F(l).
+
+Indeed replacing l by −2−l in a single factor multiplies it by (−1)^l. The odd-width parity filter is unchanged. At −1 each factor vanishes, with the filter alone giving zero for width one.
+
+Write the reduced generating function as P(z)/D(z), D(0)=1. Expanding the partial fractions at infinity gives the coefficient of z^(−r) as −F(−r) for r ≥ 1. Thus the first nonzero term is −1/z² and **deg P = deg D − 2**. The same degree gap holds in the unreduced expression. For example at width 13 our proposed degrees after reduction are 110 and 112, compared with 126 and 128 before reduction. This is a direct consequence of the classical formula. The arithmetic work enters in deciding the amount of reduction.
+
 ## What our calculations would imply
 
 [Guo and Tao, Theorem 4 and Conjecture 10](https://arxiv.org/abs/2605.28195v1) give the two known sources of repetitions and ask whether there are any others. In terms of recurrence order the proposed rule is
