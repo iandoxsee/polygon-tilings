@@ -102,3 +102,7 @@ Use [Roldán's preprint](https://arxiv.org/abs/2612.12915v1) together with [the 
 The [query ledger](searches.tsv) records 141 successful query responses across arXiv, Crossref, MathOverflow and public GitHub repositories. Counts include duplicates, irrelevant results and zero-hit queries. The arXiv screens used the first 50 results per query, Crossref 12 or 18, MathOverflow 35 and GitHub 20. Additional work included following paper references, checking source files, comparing versioned repository notes, checking an OpenCitations response for Richter and checking OEIS. Full-text comparisons focused on the papers and project sections cited above. A search hit alone is bibliographic evidence only.
 
 Coverage is weakest for unpublished archives, non-English sources, paywalled literature, and projects not indexed by title or README. OpenAlex quota limits and unavailable Semantic Scholar results prevented a systematic forward-citation census. No comprehensive MathSciNet or zbMATH check was made. Corrections and earlier sources are welcome.
+
+## Six prescribed square sizes
+
+[Wang and Sun, conclusion](https://arxiv.org/abs/2612.08705v1) classify five sizes and discuss continuous sliding as a direction for further research. The [31 proposed classes](explorations/squares.md) concern the fixed ratio 1 to 2 to 3 to 4 to 5 to 6. General six-size ratios remain outside this calculation. Priority for the particular ratio is unverified.

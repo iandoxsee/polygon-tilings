@@ -2,7 +2,7 @@
 
 A tiling covers a region with pieces whose interiors never overlap. A dissection starts with the region and asks where to cut it. You can usually picture both with paper and scissors. The rules about the pieces are what make the puzzles different.
 
-[Download all 27 illustrations for offline viewing](https://github.com/iandoxsee/polygon-tilings/raw/refs/heads/main/guide/polygon-tilings-gallery.zip) (48 KB ZIP). Unzip it and open the HTML file.
+[Download all 29 illustrations for offline viewing](https://github.com/iandoxsee/polygon-tilings/raw/refs/heads/main/guide/polygon-tilings-gallery.zip) (65 KB ZIP). Unzip it and open the HTML file.
 
 **Three places to start** · [Count five domino arrangements](#2-aztec-pillows) · [Find the repeated piece](#8-equal-areas-in-a-regular-hexagon) · [Try a puzzle with no legal moves](#1-frozen-tilings)
 
@@ -209,15 +209,15 @@ For nine rows there are two solutions, related by reflection. Picking just the l
 
 ### 16. Can strips of squares slide?
 
-![Candidate strip size sets share 1, 3 and 4. Only one contains 2 and only the other contains 6.](guide/squares.svg)
+![Three different periodic tilings, each using all six sizes of squares.](explorations/six-squares/sample.svg)
 
 Use squares of all six side lengths from 1 through 6. Two neighbors cannot share a complete side of both squares. In addition, any two squares of the same size must be interchangeable by a symmetry of the whole tiling.
 
 Imagine sliding one horizontal strip slightly to the right. To preserve the symmetries while allowing arbitrary offsets, separate families of strips would need disjoint sets of sizes. The two candidate sets left by the calculation overlap in 1, 3 and 4. Only the first contains 2 and only the second contains 6. They cannot split the six sizes between them.
 
-The proposed result puts the corners on a grid with half-unit spacing after moving the whole tiling into place. This reduces classification to finitely many possibilities. It does not list them.
+This leaves only a half-unit grid to check. In fact every surviving pattern fits on a unit grid. The search finds **31 different tilings** after removing rotated, reflected and shifted copies. In the picture each color stands for one size. The period area counts the unit cells needed to repeat the pattern across the plane.
 
-[See the strip enumeration](explorations/squares.md)
+[Compare all 31 tilings](explorations/six-squares/atlas.svg) · [See the strip argument and search](explorations/squares.md)
 
 ### 17. Counting by rotation
 

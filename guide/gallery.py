@@ -19,7 +19,7 @@ main{max-width:900px;margin:0 auto;padding:12px}
 h1{font: bold 36px Georgia,serif;letter-spacing:-1px;margin-bottom:8px}
 h2{font-size:21px}
 section{background:white;border-radius:14px;margin:20px 0;padding:12px 18px 20px}
-img{display:block;width:100%;max-height:600px;object-fit:contain}
+img{display:block;width:100%;object-fit:contain}
 a{color:#08675d}
 small{display:block;font-size:13px;margin-top:13px;color:#3f6173}
 @media(max-width:580px){section{padding:4px 10px 14px}

@@ -1,6 +1,10 @@
-# Six square sizes force a discrete set of tilings
+# A proposed classification for squares of sides 1 through 6
 
-**Proposed result.** For side lengths exactly 1, 2, 3, 4, 5, 6, every unilateral equitransitive plane tiling lies on a half-integer grid after rigid motion. There are only finitely many up to congruence. In particular there is no continuous sliding family. This leaves the finite classification open.
+**Computer-assisted result for review.** There are exactly **31** unilateral equitransitive tilings of the plane with these six sizes up to isometry, including reflection. Every one lies on a unit grid after a rigid motion.
+
+![Three repeating square patterns with one color per size](six-squares/sample.svg)
+
+[View the complete atlas](six-squares/atlas.svg). The first step below rules out continuous sliding and leaves a half-unit grid. The second enumerates the discrete possibilities.
 
 We use the definitions of [Wang and Sun, §2](https://arxiv.org/abs/2612.08705v1). No two squares share a complete side of both, and global isometries of the tiling act transitively on the squares of each fixed size.
 
@@ -32,3 +36,56 @@ Run `python3 strip.py`. It tries all nonempty multiplicity vectors in {0,1,2}⁶
 The search can overcount, for example by allowing a further fault in the strip. Even these candidate sets cannot partition the six sizes. Both are needed to cover 2 and 6, yet they overlap. This proves the half-grid assertion.
 
 Finally each size occurs at most eight times modulo the translations, so their fundamental area is at most 8(1²+⋯+6²) = 728. After doubling coordinates this gives a sublattice of the integer grid of index at most 2,912. There are finitely many such sublattices by Hermite normal form and finitely many square placements modulo each. This proves finiteness.
+
+## Enumerating the tilings
+
+[Compare all 31 patterns](six-squares/atlas.svg) · [Exact representatives](six-squares/tiles.json) · [Search](six-squares/enumerate.cpp) · [Checker](six-squares/verify.py)
+
+Take the full translation lattice Λ. The quotient of the symmetry group by Λ is a subgroup G of the eight linear symmetries of a square. Each size forms a single orbit on the quotient plane, so its multiplicity divides the order of G. We allow every such multiplicity independently, retaining the possible sums of areas for each initial segment of sizes.
+
+Run two searches.
+
+* For an integral grid take horizontal scale q = 1. Up to conjugacy the possibilities for G are the eight rows below.
+* For a possibly nonintegral grid, orient the sole fault direction horizontally. The strip argument ensures a vertical mirror. All symmetries preserve the fault direction. Thus G is generated either by a vertical reflection, or by that reflection and a half-turn. Take q = 2 by doubling just x. The least horizontal period in these units is even. We allow both parities for the horizontal component of a slanting period.
+
+Write the lattice basis as (W,0), (B,H) with 0 ≤ B < W, W,H positive. This is unique by taking the least horizontal period and the smallest positive vertical component. Its index WH is q times the area sum. Try all such bases, requiring W > 6q and W divisible by q. Reject a translate of the largest tile overlapping itself or sharing a full side. For each positive height jH ≤ 6 it suffices to check the least absolute residue of jB modulo W. The same test covers smaller self-translates since a forbidden vector for a smaller size would overlap the largest. Each generator must also preserve Λ, checked on both basis vectors.
+
+Translate a lower left corner of a size 6 square to zero. For a symmetry with linear part g let t(g) be the lower left corner of its image, modulo Λ. On size 6 corners the action is x ↦ gx + t(g), so
+
+    t(gh) = t(g) + g t(h)  modulo Λ.
+
+There is only one shift per linear part because Λ is the full translation lattice. Try every residue for each generator, checking its order, the composition rule on the generated group, and compatibility of each size 6 image with the anchor. On size s corners the shift changes by
+
+    (s − 6) (g(q,1) − (q,1)) / 2
+
+as is seen by applying the isometry to the center. This includes glide reflections.
+
+Place one orbit per size in decreasing order. For each size below 6 try every residue and retain only the least representative of each orbit. Against a size t ≥ s square, the difference of lower left corners (smaller minus larger) is forbidden in the open rectangle (−qs, qt) × (−s, t). For equal sizes also forbid (±qs,0) and (0,±s). Reduce all these integer differences modulo Λ. Test within and between orbits, ignoring duplicate images within one orbit. Recurse only when the remaining area is attainable. Disjoint interiors and the area equality give coverage. This enumerates every possible tiling, allowing duplicate descriptions.
+
+| Linear parts | Integral records | Doubled x records |
+|---|---:|---:|
+| Identity | 0 | — |
+| Half-turn group | 104 | — |
+| One axial reflection group | 4 | 4 |
+| One diagonal reflection group | 0 | — |
+| Quarter-turn group | 16 | — |
+| Both axial reflections and their products | 32 | 32 |
+| Both diagonal reflections and their products | 8 | — |
+| Full square group | 0 | — |
+
+All 36 records in the second run have even horizontal coordinates and even B, and all reduce to cases in the first run. In particular a unit grid suffices. The 164 records in the first run give **31 congruence classes**. Nineteen have point group order two and twelve have order four.
+
+## Checking the answer
+
+Each JSON entry consists of [W,B,H] and a list of [side,x,y] triples. Repeat by the two lattice vectors above. The atlas shows 28 by 28 windows, with tiles trimmed at the frame. The period area is WH. The entry number is its position in the file, starting at one.
+
+From this directory run the following commands.
+
+```sh
+python3 strip.py
+python3 six-squares/verify.py
+python3 six-squares/verify.py --search
+python3 -B six-squares/draw.py
+```
+
+The second command independently checks the lower bound. It counts covered unit cells on each quotient, checks contacts across seams, and tries all eight linear maps with all shifts taking one chosen square to another of its size. This checks transitivity and rules out extra translations. To compare two tilings, transform each by every grid symmetry, restore the unique lattice basis, anchor each possible largest square, sort the tiles and take the least description. Any congruence must occur among these choices because square edges determine the axes. The third command compiles the C++17 search with g++, rechecks its output and compares the resulting set to the saved list. The last command redraws both figures from the list.

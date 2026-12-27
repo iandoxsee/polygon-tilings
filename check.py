@@ -48,6 +48,7 @@ def main():
     python("triangles", "small.py")
     for study in ("stars60", "heptagon", "stone_tree", "strip", "contacts"):
         python("explorations", study + ".py")
+    python("explorations/six-squares", "verify.py", *(["--search"] if full else []))
     if full:
         run("scalene", "bash", "run.sh", "check")
         python("triangles", "effective.py")

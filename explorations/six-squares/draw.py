@@ -1,0 +1,47 @@
+"""Draw actual patches of the periodic square tilings."""
+
+from verify import ROOT, library, reduce_grid
+
+colors = ["#153655", "#cb633c", "#ecc253", "#f8ebcb", "#89c9bd", "#327b85"]
+patterns = library()
+
+
+def page(name, title, columns, indices):
+    width = columns * 300 + 12
+    height = 50 + 325 * ((len(indices) + columns - 1) // columns)
+    svg = [
+        f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}"><title>{title}</title>',
+        '<rect width="100%" height="100%" fill="#f8faf9"/>',
+        '<g font-family="DejaVu Sans,sans-serif" font-size="19" fill="#153655">',
+        f'<text x="18" y="31" font-weight="bold">{title}</text>',
+    ]
+    for s, c in enumerate(colors, 1):
+        x = width - 340 + 50 * s
+        svg.append(
+            f'<rect x="{x}" y="15" width="17" height="17" fill="{c}" stroke="#153655"/><text x="{x+22}" y="31">{s}</text>'
+        )
+    for index, key in enumerate(indices):
+        L, T = patterns[key - 1]
+        x = 18 + 300 * (index % columns)
+        y = 52 + 325 * (index // columns)
+        svg.append(
+            f'<svg x="{x}" y="{y}" width="276" height="276" viewBox="0 0 28 28" overflow="hidden"><g stroke="#153655" stroke-width=".11">'
+        )
+        for s, c in enumerate(colors, 1):
+            pos = {(i, j) for m, i, j in T if s == m}
+            cmds = [
+                f"M{max(0,i)} {min(28,28-j)}H{min(28,i+s)}V{max(0,28-j-s)}H{max(0,i)}Z"
+                for i in range(1 - s, 28)
+                for j in range(1 - s, 28)
+                if reduce_grid(*L, i - 10, j - 10) in pos
+            ]
+            svg.append(f'<path fill="{c}" d="{"".join(cmds)}"/>')
+        w, b, h = L
+        svg.append(
+            f'</g></svg><rect x="{x}" y="{y}" width="276" height="276" stroke="#153655" fill="none" stroke-width="1.5"/><text x="{x}" y="{y+26+276}" font-weight="bold">#{key:02}</text><text x="{x+276}" text-anchor="end" y="{y+26+276}">period area {w*h}</text>'
+        )
+    (ROOT / name).write_text("\n".join(svg + ["</g></svg>", ""]))
+
+
+page("sample.svg", "Six sizes  /  Three of the 31 tilings", 3, [1, 17, 31])
+page("atlas.svg", "Six square sizes  /  31 tilings up to congruence", 4, range(1, 32))

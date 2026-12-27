@@ -7,7 +7,7 @@ These six investigations extend the [main collection](../README.md). They are ea
 | [Polygonal Spectres](spectre.md) | A sufficient condition covering all single turns strictly between 0° and 90° on simple oriented replacements | Independent review of the exceptional 60° case |
 | [Heptagon](heptagon.md) | At most four distinct lengths for a full edge-to-edge first corona | Four-length patterns and partial contacts |
 | [Triangular stones](stones.md) | A tree criterion and an anchored parity reduction | Eventual divisibility by four |
-| [Square sizes 1–6](squares.md) | Finite classification space and no continuous sliding family | Enumerate the discrete tilings |
+| [Square sizes 1–6](squares.md) | 31 congruence classes with exact representatives | Other sets of six lengths |
 | [Benzels](benzels.md) | Count fixed by rotation at k = 5, giving the full residue modulo three | Independent computation at order five |
 | [160 triangles](contacts.md) | At least 58 split contacts required | Existence or exclusion |
 
@@ -18,6 +18,7 @@ python3 stars60.py
 python3 heptagon.py
 python3 stone_tree.py
 python3 strip.py
+python3 six-squares/verify.py
 python3 contacts.py
 ```
 
