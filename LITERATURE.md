@@ -114,3 +114,5 @@ The [seven-size extension](explorations/squares.md#adding-side-length-7) fixes s
 ## Edge-to-edge heptagon coronas
 
 [Džuklevski](https://arxiv.org/abs/2612.06357v1) discusses Mann’s broader conjecture. The [pattern exclusions and angle bounds](explorations/heptagon.md) concern a complete first ring with full contacts at the central vertices. The proposed refinement for four lengths is a strict upper bound of 60° on the smallest angle, with stronger bounds for individual patterns. The unrestricted case, including partial contacts, remains outside this result. Priority for these restrictions has not been established.
+
+The [two-ring argument](explorations/second.md) addresses the restricted form of Mann’s conjecture for strictly convex heptagons with at least four distinct lengths and edge-to-edge contacts. It combines reciprocal neighbor choices, walks through indexed corners and vector closure. The evidence for novelty is provisional. The cited survey of the problem does not establish priority for this restriction.

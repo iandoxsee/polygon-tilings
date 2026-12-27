@@ -1,6 +1,6 @@
 # A restriction on the first corona of a convex heptagon
 
-**Proposed computer-assisted result.** A convex heptagon with all interior angles strictly below π and a complete edge-to-edge first corona of congruent copies has at most **four distinct side lengths**. Reflections are allowed. It suffices that at each vertex of the central copy the incident tiles fill a whole neighborhood and their edges along each ray match in full. In particular, the same restriction applies to a second corona with these hypotheses.
+**Proposed computer-assisted result.** A convex heptagon with all interior angles strictly below π and a complete edge-to-edge first corona of congruent copies has at most **four distinct side lengths**. Reflections are allowed. It suffices that at each vertex of the central copy the incident tiles fill a whole neighborhood and their edges along each ray match in full. For [two complete edge-to-edge rings](second.md) the proposed bound improves to three lengths.
 
 [Mann's conjecture, discussed by Džuklevski](https://arxiv.org/abs/2612.06357v1), concerns all convex tiles with seven or more sides. Even proving the analogous statement for all edge-to-edge heptagons would require dealing with further patterns. No conclusion here covers partial contacts.
 

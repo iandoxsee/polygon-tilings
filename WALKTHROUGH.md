@@ -2,7 +2,7 @@
 
 A tiling covers a region with pieces whose interiors never overlap. A dissection starts with the region and asks where to cut it. You can usually picture both with paper and scissors. The rules about the pieces are what make the puzzles different.
 
-[Download all 35 illustrations for offline viewing](https://github.com/iandoxsee/polygon-tilings/raw/refs/heads/main/guide/polygon-tilings-gallery.zip) (84 KB ZIP). Unzip it and open the HTML file.
+[Download all 36 illustrations for offline viewing](https://github.com/iandoxsee/polygon-tilings/raw/refs/heads/main/guide/polygon-tilings-gallery.zip) (86 KB ZIP). Unzip it and open the HTML file.
 
 **Three places to start** · [Count five domino arrangements](#2-aztec-pillows) · [Find the repeated piece](#8-equal-areas-in-a-regular-hexagon) · [Try a puzzle with no legal moves](#1-frozen-tilings)
 
@@ -187,17 +187,21 @@ The follow-up proposes that every single bend strictly between 0° and 90° work
 
 [Inspect the first-bend test](explorations/spectre.md)
 
-### 14. Heptagons with four or five lengths
+### 14. One and two rings of heptagons
 
-![All 33 patterns of four lengths, with ten ruled out by angle sums and one by a gap.](explorations/four.svg)
+![The two-ring test reduces 615 records to six, then rules out all six by projection.](explorations/second.svg)
 
 Seven sides with exactly five lengths can have one length used three times, or two lengths each used twice. Place those labels around the boundary. After allowing turns, reflections and relabeling, there are 16 different patterns.
 
 The search tries the neighbors across each side and checks whether the corner angles can add up. Each rejected combination comes with integer arithmetic showing why the angles cannot fit. The proposed bound is **at most four distinct side lengths** for a complete edge-to-edge first ring. With four lengths there are 33 patterns. Ten fail the same test.
 
-In the picture, AABCABD has a different problem. One corner still has a gap. Matching the side lengths requires at least two more angles, and even two copies of the smallest available angle would take up too much room. That rules out an eleventh pattern. The numbers beside the other 22 patterns bound the smallest angle. Every one needs an angle strictly below 60°. Two of them need a corner of 10° or less. We still have no construction for any of them.
+In the [first-ring chart](explorations/four.svg), AABCABD has a different problem. One corner still has a gap. Matching the side lengths requires at least two more angles, and even two copies of the smallest available angle would take up too much room. That rules out an eleventh pattern. The numbers beside the other 22 patterns bound the smallest angle. Every one needs an angle strictly below 60°. Two of them need a corner of 10° or less. We still have no construction for any of them.
 
-[See the proof and certificates](explorations/heptagon.md)
+Now surround the first ring with a second one. Every tile touching the center needs its own full ring. Read a shared edge from the other tile and check that it can give the same match. Doing this for all seven edges and checking the angles leaves just one four-length word, AABACCD.
+
+The last six candidates fail a simple walking test. Walk around the heptagon, adding up your progress in the direction of the B side. The B side takes you forward. The A sides together take you forward too, as does D. Even the two C sides together cannot take you back. You cannot finish where you started. This is why two rings would require **at most three distinct lengths**.
+
+[Two rings and the projection proof](explorations/second.md) · [First-ring certificates](explorations/heptagon.md)
 
 ### 15. Triangular boards and stones
 
