@@ -2,7 +2,7 @@
 
 A tiling covers a region with pieces whose interiors never overlap. A dissection starts with the region and asks where to cut it. You can usually picture both with paper and scissors. The rules about the pieces are what make the puzzles different.
 
-[Download all 30 illustrations for offline viewing](https://github.com/iandoxsee/polygon-tilings/raw/refs/heads/main/guide/polygon-tilings-gallery.zip) (67 KB ZIP). Unzip it and open the HTML file.
+[Download all 31 illustrations for offline viewing](https://github.com/iandoxsee/polygon-tilings/raw/refs/heads/main/guide/polygon-tilings-gallery.zip) (67 KB ZIP). Unzip it and open the HTML file.
 
 **Three places to start** · [Count five domino arrangements](#2-aztec-pillows) · [Find the repeated piece](#8-equal-areas-in-a-regular-hexagon) · [Try a puzzle with no legal moves](#1-frozen-tilings)
 
@@ -139,13 +139,15 @@ As both board dimensions grow, how low can the best score repeatedly get? The pr
 
 **How many ways can you tile a long rectangle?** For a board two cells high, consider the left edge. Either a vertical domino fills it or two horizontal dominoes fill the first two columns. Removing them leaves a shorter board. Adding the counts for the two shorter lengths gives the next one.
 
-![The two ways to begin a two-row domino board](guide/dominoes.svg)
+![Four example widths with prime factors and tests for repeated roots.](dominoes/widths.svg)
 
 For widths above two the counting rules get complicated. One way to package them uses a fraction made from polynomials. A *root* is a number that makes a polynomial zero. The denominator can contain the same root twice, just as $(x-2)^2$ does.
 
-This project studies Stanley’s explicit denominator before cancelling factors. Add one to the width. If the result is a power of a prime, or has only the prime factors 2 and 3 or only 2 and 5, the proposed proof rules out repeated roots. Width 11 qualifies because 12 is $2^2 × 3$. The full conjecture for arbitrary widths remains open here.
+This project studies Stanley’s explicit denominator before cancelling factors. Add one to the width. Multiply together the distinct primes in that number, using each once. For width 55, adding one gives 56. Removing repeated factors gives 2 × 7 = 14, which signals a repeated root. For width 11 we get 12, then 2 × 3 = 6, which gives simple roots.
 
-[Read the number-theory argument](dominoes/README.md) · [See the finite test](dominoes/finite.md)
+The proposed rule works whenever that product is at most 100,000 or every prime is at most 29. A multiple of 14 or 30 gives repetitions. All other numbers in range give simple roots. This covers every width through 99,999 and allows arbitrarily high powers of the primes. The unrestricted conjecture remains open here.
+
+[Read the prime factor argument](dominoes/support.md) · [Prime powers](dominoes/README.md) · [See the finite test](dominoes/finite.md)
 
 ## 11. Making a polygonal Spectre
 

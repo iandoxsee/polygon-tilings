@@ -51,6 +51,11 @@ def main():
     python("explorations", "heptagon.py", "--four")
     python("explorations/six-squares", "verify.py", *(["--search"] if full else []))
     if full:
+        import tempfile
+        with tempfile.TemporaryDirectory() as tmp:
+            exe = str(Path(tmp) / "support")
+            run("dominoes", "g++", "-O3", "-std=c++17", "support.cpp", "-o", exe)
+            run("dominoes", exe)
         run("scalene", "bash", "run.sh", "check")
         python("triangles", "effective.py")
         python("triangles/cubic", "reduce.py")

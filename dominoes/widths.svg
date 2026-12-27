@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="322" viewBox="0 0 840 322">
+<title>How to test the width of a domino board</title>
+<rect width="840" height="322" fill="#f5f8f8"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#183450">
+<text x="24" y="37" font-size="24" font-weight="bold">Which widths give repeated roots?</text>
+<text x="24" y="70" font-size="19">Add one to the width. Keep each prime factor just once.</text>
+<g font-size="17" font-weight="bold">
+<text x="25" y="112">Width</text><text x="165" y="112">Add one</text>
+<text x="391" y="112">Distinct primes</text><text x="640" y="112">Root test</text>
+</g>
+<path d="M22 124H818 M22 171H818 M22 218H818 M22 265H818" stroke="#c7d6da" stroke-width="1.5"/>
+<g font-size="20">
+<text x="25" y="156">11</text><text x="165" y="156">12 = 2² × 3</text><text x="391" y="156">2 × 3 = 6</text>
+<text x="25" y="203">55</text><text x="165" y="203">56 = 2³ × 7</text><text x="391" y="203">2 × 7 = 14</text>
+<text x="25" y="250">89</text><text x="165" y="250">90 = 2 × 3² × 5</text><text x="391" y="250">2 × 3 × 5 = 30</text>
+<text x="25" y="299">531,440</text><text x="165" y="299">531,441 = 3¹²</text><text x="391" y="299">3</text>
+<g font-weight="bold">
+<text x="640" y="156" fill="#126a60">Simple</text>
+<text x="640" y="203" fill="#a53d25">14 divides</text>
+<text x="640" y="250" fill="#a53d25">30 divides</text>
+<text x="640" y="299" fill="#126a60">Simple</text>
+</g></g></g></svg>

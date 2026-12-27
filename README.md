@@ -4,7 +4,7 @@ Can two tilings of the same board be trapped forever, with no way to move from o
 
 **[Start here · A beginner’s walkthrough of all 18 notes](WALKTHROUGH.md)**
 
-**Missing pictures or slow connection?** [Download all 30 illustrations in one offline gallery](https://github.com/iandoxsee/polygon-tilings/raw/refs/heads/main/guide/polygon-tilings-gallery.zip) (67 KB ZIP). Unzip it and open the HTML file in your browser. You can also [save the HTML file directly](guide/polygon-tilings-gallery.html) using GitHub’s **Download raw file** button.
+**Missing pictures or slow connection?** [Download all 31 illustrations in one offline gallery](https://github.com/iandoxsee/polygon-tilings/raw/refs/heads/main/guide/polygon-tilings-gallery.zip) (67 KB ZIP). Unzip it and open the HTML file in your browser. You can also [save the HTML file directly](guide/polygon-tilings-gallery.html) using GitHub’s **Download raw file** button.
 
 > **Heavy use of Astra.** Ian Doxsee used Astra extensively to explore conjectures, develop proposed proofs, write and run search and verification code, and draft these notes. This includes the mathematics as well as the exposition. [How to evaluate the evidence](WALKTHROUGH.md#reading-the-evidence)
 
@@ -92,11 +92,11 @@ Multiply the two side lengths printed on each piece. The largest area exceeds th
 
 ### 10. Domino counting formulas
 
-<a href="guide/dominoes.svg"><img src="guide/dominoes.svg" width="680" alt="A two-row board begins with one vertical domino or two horizontal ones, giving two shorter boards."></a>
+<a href="dominoes/widths.svg"><img src="dominoes/widths.svg" width="680" alt="Four example widths with prime factors and tests for repeated roots."></a>
 
-The two choices explain a simple counting rule. For larger widths the question is when a root repeats in Stanley’s explicit denominator. The proposed proof excludes repetitions when width plus one is a prime power, $2^a3^b$ or $2^a5^b$.
+Let n be the width plus one. When the product of its distinct prime factors is at most 100,000, or they are all at most 29, the proposed test is exact. Stanley’s explicit denominator has a repeated root precisely when 14 or 30 divides n.
 
-[Walkthrough](WALKTHROUGH.md#10-repetitions-in-domino-formulas) · [Research note](dominoes/README.md) · [Tests through width 2,999](dominoes/finite.md)
+[Walkthrough](WALKTHROUGH.md#10-repetitions-in-domino-formulas) · [Research note](dominoes/support.md) · [Prime powers](dominoes/README.md) · [Tests through width 2,999](dominoes/finite.md)
 
 ### 11. Polygonal Spectres
 

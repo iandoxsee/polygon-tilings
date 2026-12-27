@@ -1,5 +1,7 @@
 # Simple roots at prime powers and two mixed families
 
+**Update.** The [prime support argument](support.md) extends the repeated-root criterion through width 99,999 and to unbounded exponents on many sets of primes. It uses the estimates below.
+
 Write $n=k+1$ for domino tilings of rectangles of width $k$. Use Stanley's **explicit** polynomial $Q_k$, before cancellation. [Guo and Tao, Lemma 3 and Theorems 4 and 6](https://arxiv.org/abs/2605.28195v1) give the root criterion, exhibit repeated roots for $14\mid n$ or $30\mid n$, and give a proof of Lagarias's irreducibility result for odd primes other than seven. Their Conjecture 10 predicts these are the only two divisibility conditions giving repetitions.
 
 **Proposed theorem.** For $n\ge2$, $Q_{n-1}$ has simple roots in each of the following cases.
