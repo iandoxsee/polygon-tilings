@@ -1,14 +1,42 @@
+# Domino tilings of rectangles and cylinders
+
+**Research drafts for independent review.** How many earlier counts determine the next one? For width 13 the classical formula has 128 terms. Combining terms with the same rate of growth leaves 112. Guo and Tao already gave this example. The central question is whether their four proposed primitive identities account for every coincidence.
+
+![The tests for repeated terms at four sample widths](widths.svg)
+
+[Beginner’s guide](../WALKTHROUGH.md) · [Working manuscript](manuscript.md) · [Prior work](priority.md) · [Adversarial review](audit.md)
+
+## Initial research package
+
+[Browse the frozen version](https://github.com/iandoxsee/polygon-tilings/tree/14723c248d4bf6a1ed19af87a0afdd4997a4190f/dominoes) or [download its repository ZIP](https://github.com/iandoxsee/polygon-tilings/archive/14723c248d4bf6a1ed19af87a0afdd4997a4190f.zip). This version includes the corrections from the internal audit. Ian Doxsee used Astra extensively for the mathematical arguments, program design, experiments, review and writing. No external verification, formal proof or priority claim is implied.
+
+| Question | Start here | Dependency |
+|---|---|---|
+| Why does each distinct base contribute one to the order? | [Rectangle formula](stanley.md) | Classical enumeration and positive coefficients |
+| Which identities are possible? | [Theorem A](manuscript.md) and [proof guide](all-widths.md) | Finite reduction and two large arithmetic checks |
+| Why are these checks exhaustive? | [Lift](lift.md) → [317](lift317.md) → [97](lift97.md) → [53](lift53.md) | Integral coefficients, bounds and finite searches |
+| What about powers and odd cylinders? | [Theorems B and C](manuscript.md) | Theorem A |
+| What about all boundary states and even cylinders? | [Transfer matrix](spectrum.md) | General unweighted formulas use Theorem A |
+| Which results stand separately? | [Weighted dominoes](weights.md) | A different bound without the large finite sweeps |
+
+### Reproduce the checks
+
+From the repository root, use Node.js 18 or newer with no packages. Start with direct board counts and finite-field ranks. At width 6 the ordinary order is 8 and the order for ordered pairs of tilings is 26. At width 11 the weights 1 and √5 give orders 64 and 56.
+
+```sh
+node dominoes/moments.js
+node dominoes/extensions.js
+```
+
+Then follow [the full proof checklist](all-widths.md#reproduce-the-computation) and [alternative slot implementations](audit.md#different-implementations-of-the-slot-searches). The two divisor programs each need to certify 247,726,076 orders and 6,093 extra multipliers. Their witness primes can differ. Agreement tests the arithmetic. The key human review task is the reduction from an arbitrary identity to this finite list. The [earlier six-prime result](all-widths.md#a-separate-six-prime-result) uses a weaker bound and remains separately testable.
+
+### Earlier work
+
+The [density notes](density.md), [fixed prime counts](four-primes.md) and [future formalization plan](lean-plan.md) document intermediate questions. The original prime-power note below is retained for its norm calculation and for links to its individual sections.
+
+---
+
 # Simple roots at prime powers and two mixed families
-
-**Extensions.** [Weight-dependent recurrences](weights.md) · [Full transfer matrix and even cylinders](spectrum.md) · [Direct checks](extensions.js)
-
-**Later work.** The [all-width draft](all-widths.md) proposes a proof of the complete subset classification and minimum order. This page records an earlier step.
-
-**Earlier draft.** The [four- and five-prime result](four-primes.md) extends the [earlier three-prime calculation](three-primes.md). [What was already known](priority.md) · [Review and replay](audit.md) · [Lean plan](lean-plan.md)
-
-**Further extension.** [Letting both primes grow](density.md) gives a lower density bound for widths one less than a product of two prime powers.
-
-**Update.** The [prime support argument](support.md) extends the repeated-root criterion through width 99,999 and to unbounded exponents on many sets of primes. It uses the estimates below.
 
 Write $n=k+1$ for domino tilings of rectangles of width $k$. Use Stanley's **explicit** polynomial $Q_k$, before cancellation. [Guo and Tao, Lemma 3 and Theorems 4 and 6](https://arxiv.org/abs/2605.28195v1) give the root criterion, exhibit repeated roots for $14\mid n$ or $30\mid n$, and give a proof of Lagarias's irreducibility result for odd primes other than seven. Their Conjecture 10 predicts these are the only two divisibility conditions giving repetitions.
 
