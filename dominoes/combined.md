@@ -1,5 +1,7 @@
 # Fewer than one unresolved prime pair in a trillion in the limit
 
+**Further result.** A [separate analytic argument](all-powers.md) gives density one with all exponents for any fixed number of primes. The finite tests here provide a different, modular route to a numerical bound.
+
 **Proposed computer-assisted bound.** Choose two distinct primes p and f up to X, in order. The upper limiting fraction for which we cannot certify simplicity of Stanley’s explicit domino denominator at **every** width pᵃfᵇ − 1, a,b ≥ 1, is at most
 
     4,003,375,577,436,160 / 7,795,049,038,141,659,807,744,000,000

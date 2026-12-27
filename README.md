@@ -94,9 +94,9 @@ Multiply the two side lengths printed on each piece. The largest area exceeds th
 
 <a href="dominoes/widths.svg"><img src="dominoes/widths.svg" width="680" alt="Four example widths with prime factors and tests for repeated roots."></a>
 
-Let n be the width plus one. When the product of its distinct prime factors is at most 100,000, or they are all at most 29, the proposed test is exact. In this range, Stanley’s explicit denominator has a repeated root precisely when 14 or 30 divides n. With two variable primes the [combined tests](dominoes/combined.md) leave **fewer than one pair in a trillion** unresolved in the limit, allowing all positive exponents simultaneously. Counting n up to a cutoff instead, the [proposed density-one theorem](dominoes/one.md) gives simple roots for almost all n with any fixed number of distinct prime factors. [See the successive tests](dominoes/one.svg).
+Let n be the width plus one. When the product of its distinct prime factors is at most 100,000, or they are all at most 29, the proposed test is exact. In this range, Stanley’s explicit denominator has a repeated root precisely when 14 or 30 divides n. For any fixed number of distinct primes sampled up to a growing cutoff, the [proposed all-powers theorem](dominoes/all-powers.md) gives simple roots for **almost every tuple, simultaneously for all exponents**. [See the three tests for 317 and 331](dominoes/all-powers.md#the-key-example). Counting n up to a cutoff instead, the [proposed density-one theorem](dominoes/one.md) gives simple roots for almost all n with any fixed number of distinct prime factors. [See the successive tests](dominoes/one.svg).
 
-[Walkthrough](WALKTHROUGH.md#10-repetitions-in-domino-formulas) · [Research note](dominoes/support.md) · [Prime pair densities](dominoes/density.md) · [Prime powers](dominoes/README.md) · [Tests through width 2,999](dominoes/finite.md)
+[Walkthrough](WALKTHROUGH.md#10-repetitions-in-domino-formulas) · [Research note](dominoes/support.md) · [Combined prime pair tests](dominoes/combined.md) · [Prime powers](dominoes/README.md) · [Tests through width 2,999](dominoes/finite.md)
 
 ### 11. Polygonal Spectres
 

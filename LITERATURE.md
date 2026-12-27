@@ -149,3 +149,7 @@ The [patch argument](explorations/patches.md) combines equality in the signed bl
 * The [59-split analysis](explorations/fifty-nine.md) builds on the signed block method and the preceding 58-split argument. Existence remains open here.
 
 No further priority search has been completed for these refinements.
+
+## Unbounded exponents on almost every prime tuple
+
+The [mixed-order cutoff and its density consequence](dominoes/all-powers.md) extend the prime-power trace approximation to squarefree radicals with at least two odd primes and no factor of two. The proposed contribution is the explicit cutoff in terms of the totient and its use in removing the exponent restriction. This deserves comparison with prior work on perfect powers in cyclotomic factors of Lucas sequences. No priority or independent verification is claimed.

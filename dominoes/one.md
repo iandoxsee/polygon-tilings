@@ -1,5 +1,7 @@
 # Simple domino denominators for almost all products of k primes
 
+**Extension.** The [mixed-order cutoff](all-powers.md) now gives the prime-tuple conclusion for all positive powers simultaneously. It uses the fixed-exponent norm estimate proved below.
+
 **Proposed theorem for review.** Write n for the width plus one. Fix any positive integer k. Among n ≤ X with **exactly k distinct prime factors**, the proportion for which Stanley's explicit denominator Qₙ₋₁ has only simple roots tends to one as X tends to infinity. The same holds counting prime factors with multiplicity.
 
 There is a second version in which powers matter. Choose an ordered tuple of k distinct primes uniformly from the primes up to X. Fix any positive integer A in advance. With probability tending to one we get simple roots **simultaneously** for all
