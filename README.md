@@ -4,6 +4,8 @@ Can two tilings of the same board be trapped forever, with no way to move from o
 
 **[Start here · A beginner’s walkthrough of all 18 notes](WALKTHROUGH.md)**
 
+**Missing pictures or slow connection?** [Download all 27 illustrations in one offline gallery](https://github.com/iandoxsee/polygon-tilings/raw/refs/heads/main/guide/polygon-tilings-gallery.zip) (48 KB ZIP). Unzip it and open the HTML file in your browser. You can also [save the HTML file directly](guide/polygon-tilings-gallery.html) using GitHub’s **Download raw file** button.
+
 > **Heavy use of Astra.** Ian Doxsee used Astra extensively to explore conjectures, develop proposed proofs, write and run search and verification code, and draft these notes. This includes the mathematics as well as the exposition. [How to evaluate the evidence](WALKTHROUGH.md#reading-the-evidence)
 
 [**Literature review and priorities**](LITERATURE.md) · [Search log](searches.tsv) · [Verification commands](README.md#reproduce-the-checks)
@@ -178,6 +180,6 @@ For the ten proof trees and the longer recurrence calculations, use a little-end
 python3 check.py --full
 ```
 
-The full command includes the quick checks. The [large order-five benzel computation](explorations/benzels.md) runs separately. Three additional computations have separate instructions. The [map exclusions](triangles/exclusions.md) require upstream plantri 5.5. The [all-width calculation](dominoes/finite.md) needs SymPy. The optional [hexagon classification rebuild](hexagons/README.md#two-different-checks) uses SymPy 1.14.0 and runs separately with `bash hexagons/check.sh`. A manual GitHub Actions workflow runs the full command and checks that `python3 figures.py` regenerates the dart, ribbon, layer and Mondrian diagrams. Run `python3 -B guide/draw.py` to regenerate the additional walkthrough figures. The other SVGs are illustrations. Use the exact coordinates and formulas in the notes for measurements.
+The full command includes the quick checks. The [large order-five benzel computation](explorations/benzels.md) runs separately. Three additional computations have separate instructions. The [map exclusions](triangles/exclusions.md) require upstream plantri 5.5. The [all-width calculation](dominoes/finite.md) needs SymPy. The optional [hexagon classification rebuild](hexagons/README.md#two-different-checks) uses SymPy 1.14.0 and runs separately with `bash hexagons/check.sh`. A manual GitHub Actions workflow runs the full command and checks that `python3 figures.py` regenerates the dart, ribbon, layer and Mondrian diagrams. Run `python3 -B guide/draw.py` to regenerate the additional walkthrough figures. After updating the illustrations, run `python3 -B guide/gallery.py` in the Git checkout to rebuild the offline HTML and ZIP. The other SVGs are illustrations. Use the exact coordinates and formulas in the notes for measurements.
 
 Each folder can be read independently. The arithmetic checks detect errors in the stated finite tests. The reductions to those tests and the extensions to infinitely many cases require mathematical review.
