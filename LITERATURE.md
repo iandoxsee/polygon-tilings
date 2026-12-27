@@ -153,3 +153,7 @@ No further priority search has been completed for these refinements.
 ## Unbounded exponents on almost every prime tuple
 
 The [mixed-order cutoff and its density consequence](dominoes/all-powers.md) extend the prime-power trace approximation to squarefree radicals with at least two odd primes and no factor of two. The proposed contribution is the explicit cutoff in terms of the totient and its use in removing the exponent restriction. This deserves comparison with prior work on perfect powers in cyclotomic factors of Lucas sequences. No priority or independent verification is claimed.
+
+## Minimal domino recurrences
+
+The [product expansion](dominoes/stanley.md) uses the Kasteleyn and Temperley–Fisher formula with Stanley’s fixed-width interpretation. The two sources of repeated roots come from Guo and Tao. We make no priority claim for the positive-coefficient argument or for counting the resulting collisions. The [order calculation](dominoes/orders.md) proposes a sufficient norm hypothesis and a finite verification through width 999,999. The [prime-tuple corollary](dominoes/stanley.md#a-stronger-consequence-for-almost-every-prime-tuple) concerns irreducibility for most tuples, conditional on the arguments of the linked drafts. A direct comparison with the full literature on minimal recurrences remains to be done.

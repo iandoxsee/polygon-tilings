@@ -1,0 +1,82 @@
+# How much does the recurrence order drop?
+
+**Proposed computer-assisted result.** For each width 1 ≤ k ≤ 999,999, put n = k+1 and M = 2^ceil(k/2). The shortest homogeneous constant-coefficient recurrence for the domino counts as the length varies has order
+
+    M × (7/8)^[14 divides n] × (3/4)^[30 divides n].
+
+A bracket is one if true and zero otherwise. Both discounts apply once when 210 divides n. The formula also holds without a size bound under the norm hypothesis below.
+
+| Width | Entries in the product expansion | Distinct bases = recurrence order |
+|---:|---:|---:|
+| 6 | 8 | 8 |
+| 13 | 128 | 112 |
+| 29 | 32,768 | 24,576 |
+| 209 | 2^105 | 21 × 2^100 |
+
+![Four sample divisibility tests](widths.svg)
+
+[The rectangle product](stanley.md) explains why distinct bases count the order. In particular the proposed formula implies the criterion in [Guo and Tao, Conjecture 10](https://arxiv.org/abs/2605.28195v1) in the stated range. Their Theorem 4 supplies the sources of collisions. We ask how many different bases remain after *all* identifications. The proof uses the [prime support argument](support.md), including its prime-power inputs. The finite check below does not verify those theoretical arguments. Independent review is needed.
+
+## 1. A sufficient hypothesis on n
+
+For each m dividing n with φ(m)/2 ≥ 3, **except 7 and 30**, require the norm Lₘ of 6+2cos(2π/m) in the real cyclotomic field of order m to have an odd prime factor outside m occurring to odd exponent. Call such an order good.
+
+Put c(t) = cos(πt) + √(1+cos²(πt)) for 0 < t < 1/2. The available t are j/n in this interval. Each occurs once and has reduced denominator m dividing n. Use a bit to record the choice between c(t) and −1/c(t), with 1 selecting c(t). Two products have equal absolute value just when
+
+    ∏ c(t)^e(t) = 1,
+
+where e is the difference of bit vectors. Indeed their absolute ratio is the square of the displayed product. For odd k we can select either overall sign. For even k the two products must also have the same parity of the number of zero bits to be equal.
+
+By [Sections 1–2 of the support argument](support.md#1-separating-the-factors), each square class of d(t) = 6+2cos(2πt) in ℚ(ζ₂ₙ) satisfies a separate relation. For good orders these classes have orbits of size φ(m)/2 and are distinct within and across good orders. We must still separate them from the exceptions, including when 14 and 30 divide n.
+
+## 2. The exceptional orders
+
+We use the identities underlying the two collision families of Guo and Tao.
+
+    c(1/7)  = c(2/7) c(3/7)
+    c(1/30) = c(11/30) c(1/3)
+    c(7/30) = c(13/30) c(1/3)
+
+For clarity the last two can be checked together. Put (a,b) equal to (1,11) or (7,13) times π/30 and set x = cos a, y = cos b. The pair cos(a+b), cos(a−b) is respectively ((√5−1)/4,1/2) or (−1/2,(√5+1)/4). Using the sum and product gives
+
+    4(x²+y²) − 4√5 xy = 1.
+
+Thus 2x−√5 y = √(1+y²), with positive sign since in both cases x > 1/√2 and y < 1/2. This says arsinh x = arsinh y + arsinh(1/2), as required.
+
+In each three-term identity all three square classes must coincide. Otherwise some class gives a singleton relation, impossible since c(t)>1. Hence all seventh classes form a single fixed class, and all thirtieth classes equal the fixed class of 1/3. These and the rational d values at orders 3, 4 and 6 cannot meet a good class by orbit size.
+
+The other small orders 5, 8, 10, 12 have orbits of size at most two, again too small to meet a good class. Their norms are 29, 34, 41, 33. As in [Section 3 there](support.md#3-small-orders-and-seven), use respectively the primes 29, 17, 41, 11. Each occurs once in its norm, divides none of the other exceptional norms (including 5, 6, 7, 169, 961 for orders 3, 4, 6, 7, 30), and divides no exceptional order. In the compositum of two exceptional real fields under comparison the valuation stays odd at a prime belonging to the chosen value. It is zero at a conjugate prime belonging to the other value of the same small order. A value of a different exceptional order has valuation zero at both. The abelian field observation of Section 1 there therefore separates the classes across these orders.
+
+Consequently good indices occur alone, and each of 5, 8, 10, 12 contributes classes of size at most two. These indices have e = 0 since the c values are distinct and greater than one. Only orders 3, 4, 6, 7, 30 remain.
+
+## 3. No further identifications
+
+Substitute the three displayed identities in the remaining relation, using zero bits for absent orders in both choices. The remaining powers have the following absolute bounds.
+
+| Argument | 1/4 | 1/6 | 1/3 | 2/7 | 3/7 | 11/30 | 13/30 |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Bound | 1 | 1 | 3 | 2 | 2 | 2 | 2 |
+
+[The checker](orders.js) excludes all 39,374 nonzero vectors in this box. For each m used, the monic polynomial Uₘ₋₁(T/2) has the m−1 roots 2cos(jπ/m) in decreasing order. The checker certifies that many disjoint intervals with opposite endpoint signs using the integer recurrence for U. For each required root A it brackets the positive root of T²−AT−1, which is c(j/m). It multiplies intervals for the positive and negative powers on opposite sides of the equality and checks they are disjoint. All endpoint calculations use integers. Floating point only suggests intervals.
+
+Thus two absolute products coincide exactly when their bit sums agree after substitution.
+
+## 4. Count the images
+
+* Sevenths contribute three bits a,b,c, in order of numerator. Substitution gives (a+b,a+c), with seven different outputs. Only 100 and 011 agree. They have opposite sign in the original expansion. If n is odd, thirtieths are absent and no other bits can differ, so all eight entries remain distinct. If n is even, the independent overall sign makes both signs available for each absolute value, giving the factor 7/8 when 14 divides n.
+* Thirtieths, when present, come with thirds and the overall sign. In order of numerators 1,7,11,13,10 over 30 the five bits a,b,c,d,e give (a+c,b+d,a+b+e). These have 24 different images, by enumerating the 32 inputs as in the checker. This gives 24/32 = 3/4.
+
+The two maps use disjoint bits and separate output coordinates, so their factors multiply. The overall sign, when available, is counted only once.
+
+## 5. Check the norm hypothesis
+
+Run `node dominoes/orders.js` from the repository root. Expected output follows.
+
+```text
+Nonzero exponent vectors excluded 39374
+1000000 921264 173
+```
+
+Prime powers use the [earlier estimates](README.md). For every mixed m ≤ 1,000,000 except 30, the program uses the [Pell character test](support.md#4-certifying-all-exponents-at-once) directly at m. With r the product of the distinct primes of m, v = m/r and p the largest prime of r, Lₘ is odd. The only possible common prime with m is p, and only if r/p divides p−1 or p+1. The checker certifies that Lₘ and, when needed, p Lₘ are nonsquares. It finds a negative quadratic character by multiplying the characters of Pell numbers P(vd) over d dividing r, including the multiplier when needed. A zero term disqualifies that test prime. This is valid by the Möbius formula because inversion preserves nonzero signs. The program computes each period by returning to the initial Pell pair. These modular calculations use exact integers well below 2^53.
+
+The last line reports the cutoff, the number of mixed orders checked and the largest witness prime used. The cutoff applies to n, one more than the width. No claim of priority or proof for all n is made.
