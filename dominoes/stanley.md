@@ -70,4 +70,6 @@ The same deterministic argument works for every set passing the finite criterion
 
 ## Limits
 
+[Inheritance of repetitions](inheritance.md) shows why the unrestricted density question is stronger. Even a single unexpected repetition lowers the upper limiting fraction of simple widths below 90%.
+
 This is a density statement about tuples of primes with a fixed number of entries. It does not imply a density-one claim among unrestricted widths, and it does not decide Conjecture 10 for every width. It also does not settle the general Sylvester–Pell square problem. The analytic and algebraic inputs in the linked drafts require independent review.

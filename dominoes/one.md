@@ -70,7 +70,7 @@ as ℓ grows, uniformly in the conditioning. In particular the probability of th
 
 Choose a vector a in B parallel to no other nonzero vector in B. If all eᵢ = 1 take the all-ones vector. Otherwise choose j with eⱼ ≥ 2, take aⱼ = eⱼ−1 and put every other coordinate at its maximum eᵢ. Scaling down violates the minimum at j and scaling up violates a maximum elsewhere.
 
-For each of the h other nonzero vectors b choose a fixed integer vector v_b with b·v_b = 0 and a·v_b > 0. For example, use (b·b)a − (a·b)b. Fix K ≥ 2. Take h+1 blocks of K positive integers each, successive entries in increasing order separated by a ratio greater than 2^(h+1). Keep the list fixed as ℓ grows and take R larger than all the entries.
+For each of the h other nonzero vectors b choose a fixed integer vector v_b with b·v_b = 0 and a·v_b > 0. For example, use (b·b)a − (a·b)b. Fix K ≥ 2. Take h+1 blocks of K positive integers each, successive entries in increasing order separated by a ratio greater than 2^(h+1). Keep the list fixed as ℓ grows and take R larger than all the entries and all the integer multiplier products defined below. These are bounded independently of ℓ.
 
 Remove the other vectors one by one. At each stage the integrand is a product of functions of x^u for the remaining vectors u, each bounded by one. To remove b, average the integrand over the substitutions
 
@@ -96,7 +96,7 @@ As z runs over G, ζ^z runs over the order R subgroup of the field of ℓ elemen
 
     ∏_m (c_a y^(sm) + c_a⁻¹ y^(−sm)) / (2√2)^(number of factors).
 
-Multiply by the square y^(2s Σm) to get a polynomial of degree O(s) for fixed blocks and exponents. The binomial c_a y^(2sm*) + c_a⁻¹ has 2sm* distinct nonzero roots over the algebraic closure for sufficiently large ℓ, since 2sm* < ℓ. The other binomials together have fewer roots. A simple root survives, so the polynomial is not a constant times a square. The Weil bound for a quadratic character sum of a degree D polynomial with this property is at most (D−1)√ℓ in absolute value over the field. This gives a normalized bound O(s/√ℓ + 1/R) tending to zero, uniformly in c_a.
+Multiply by the square y^(2s Σm) to get a polynomial proportional to y^(s Σm) ∏_m (c_a y^(2sm) + c_a⁻¹), of degree 3s Σm = O(s) for fixed blocks and exponents. The binomial c_a y^(2sm*) + c_a⁻¹ has 2sm* distinct nonzero roots over the algebraic closure for sufficiently large ℓ, since 2sm* < ℓ. The other binomials together have fewer roots. A simple root survives, so the polynomial is not a constant times a square. The Weil bound for a quadratic character sum of a degree D polynomial with this property is at most (D−1)√ℓ in absolute value over the field. This gives a normalized bound O(s/√ℓ + 1/R) tending to zero, uniformly in c_a.
 
 First take the upper limit as ℓ grows for the fixed finite blocks. The final squared mean has upper limit at most g/K. Iterate the preceding squared-mean inequalities back through the fixed h stages, then let K grow. This proves the key estimate.
 
@@ -118,7 +118,7 @@ Here is why the required joint distribution follows without needing a uniform ve
 
     (1−o(1)) X / (u φ(D) log X)
 
-uniformly, by the fixed progression theorem since X/u ≥ X^(1−(k−1)δ) and the lower cutoff is negligible. In each small position the sum of reciprocals is asymptotic to (log log X)/φ(D) by partial summation. Requiring distinct small primes does not affect the leading term, since the sum of reciprocal squares converges. There are k choices of the large position.
+uniformly, by the fixed progression theorem since X/u ≥ X^(1−(k−1)δ) and the lower cutoff has relative cost O(X^(kδ−1)) for fixed δ and D. In each small position the sum of reciprocals is asymptotic to (log log X)/φ(D) by partial summation. Requiring distinct small primes does not affect the leading term, since the sum of reciprocal squares converges. There are k choices of the large position.
 
 Divide by k! times Landau's count, corresponding to giving each squarefree integer a random ordering of its factors and discarding the remaining integers. This gives lower limiting mass at least 1/φ(D)^k for each prescribed tuple. These lower bounds sum to one, proving both equidistribution and negligibility of the discarded integers in either population. For k = 1 the same conclusion is immediate.
 

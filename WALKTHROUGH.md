@@ -153,6 +153,8 @@ What happens when both primes can grow? Pick two different primes up to a large 
 
 The [all-powers argument](dominoes/all-powers.md) takes this further. In the limit the exceptional fraction goes to zero. The trick is that large exponents make a square root so close to a particular noninteger fraction that it cannot be an integer. For 317 and 331 only [three mixed cases](dominoes/all-powers.md#the-key-example) need individual checks. The same strategy works for almost every tuple of any fixed number of primes.
 
+What if we sample **all widths**? The known repetitions cover 21 out of every 210 widths. Any extra repetition would persist on a whole arithmetic progression outside those 21 classes. So [proving that 90% have simple roots](dominoes/inheritance.md) would settle the entire question.
+
 Try a different experiment. List the integers up to a cutoff that have exactly three distinct prime factors. For each integer, subtract one to get a board width. Our proposed theorem says the fraction with simple roots tends to 100% as the cutoff grows. Three can be replaced by any fixed positive count. The trick is to test whether a certain number could be a square. Each new test cuts away at least a third of the remaining residue choices. A genuine square has to pass every test.
 
 [See the diagram](dominoes/one.svg) · [Read the density-one argument](dominoes/one.md) · [See how two tests combine](dominoes/density.md) · [Read the prime factor argument](dominoes/support.md) · [Prime powers](dominoes/README.md) · [See the finite test](dominoes/finite.md)
