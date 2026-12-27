@@ -1,5 +1,7 @@
 # Simple roots at prime powers and two mixed families
 
+**Latest draft.** The [finite reduction](lift.md) and [two- and three-prime proof](three-primes.md) give the exact order for unrestricted powers of any three primes, and allow any additional primes above 1,000. [Review and replay](audit.md).
+
 **Further extension.** [Letting both primes grow](density.md) gives a lower density bound for widths one less than a product of two prime powers.
 
 **Update.** The [prime support argument](support.md) extends the repeated-root criterion through width 99,999 and to unbounded exponents on many sets of primes. It uses the estimates below.

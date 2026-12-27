@@ -165,3 +165,7 @@ The [three-length projection argument](explorations/balanced.md) addresses the t
 ## Split contacts through 61
 
 The [exceptional line test](explorations/seams.md) uses the direction and parity method credited in the earlier work and the blocked-segment method of the triangle search. The proposed extension limits where the contact rules can fail, allowing a finite search for a lower bound. This addresses a necessary condition for a particular board and tile, leaving the existence question open. Independent replication and comparison with other searches are needed.
+
+## A finite reduction for domino repetitions
+
+[Inheritance of repetitions](dominoes/inheritance.md) follows directly from the product representation. The [finite reduction](dominoes/lift.md) uses mean squares of cyclotomic integers and a map preserving equalities of two-term sums. The application to bounded denominators and the [two- and three-prime result](dominoes/three-primes.md) are candidates for specialist review. Comparison with earlier results on small cyclotomic integers, sparse polynomial squares and additive relations among roots of unity remains necessary. The [internal review](dominoes/audit.md) records verification scope. No priority claim is made.

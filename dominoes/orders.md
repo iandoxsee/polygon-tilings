@@ -1,5 +1,7 @@
 # How much does the recurrence order drop?
 
+**Extension.** The [finite reduction](lift.md) gives the [same order and multiplicity formulas](three-primes.md) whenever at most three distinct primes ≤ 1,000 divide n, with no restriction on larger primes.
+
 **Proposed computer-assisted result.** For a positive width k, put n = k+1 and M = 2^ceil(k/2). Suppose **k ≤ 999,999 or every prime divisor of n is at most 19**. The shortest homogeneous constant-coefficient recurrence for the domino counts as the length varies has order
 
     M × (7/8)^[14 divides n] × (3/4)^[30 divides n].

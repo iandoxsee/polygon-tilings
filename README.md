@@ -96,9 +96,19 @@ Multiply the two side lengths printed on each piece. The largest area exceeds th
 
 **How many earlier counts do we need?** At width 13 the [classical expansion](dominoes/stanley.md) gives 128 terms, yet just 112 distinct bases remain. Our [proposed exact recurrence order](dominoes/orders.md) covers every width through **999,999** and [arbitrarily large widths](dominoes/orders.md#6-an-infinite-family-with-both-sources-of-repetitions) when the width plus one has no prime factor above 19. Start at 2^ceil(width/2). Multiply by 7/8 if 14 divides the width plus one and by 3/4 if 30 does. [Run the checker](dominoes/orders.js) or [verify three examples directly](dominoes/orders.md#an-independent-check-at-three-widths).
 
+**New direct argument.** Put n = width + 1. The [finite reduction](dominoes/lift.md) restricts possible coincidences to fractions with bounded denominators. Our [proposed theorem for two and three primes](dominoes/three-primes.md) allows arbitrary powers and any number of extra primes above 1,000. Combining the checks covers at least **92.9070%** of all widths for the exact order and **94.5381%** for the repetition test. [Review and replay](dominoes/audit.md)
+
+```text
+Width + 1        2²⁰  ×  3⁸  ×  5  ×  1009  ×  1013
+                  ↓       ↓     ↓        ↓        ↓
+Test only        2¹⁵  ×  3⁷  ×  5  ×    1   ×    1
+                                    30 divides, 14 does not
+                                    3/4 of the original order
+```
+
 [Why 90% would settle every width](dominoes/inheritance.md) · A single unexpected repetition would recur on a positive fraction of all boards.
 
-Let n be the width plus one. When the product of its distinct prime factors is at most 100,000, or they are all at most 29, the proposed test is exact. In this range, Stanley’s explicit denominator has a repeated root precisely when 14 or 30 divides n. For any fixed number of distinct primes sampled up to a growing cutoff, the [proposed all-powers theorem](dominoes/all-powers.md) gives simple roots for **almost every tuple, simultaneously for all exponents**. [See the three tests for 317 and 331](dominoes/all-powers.md#the-key-example). Counting n up to a cutoff instead, the [proposed density-one theorem](dominoes/one.md) gives simple roots for almost all n with any fixed number of distinct prime factors. [See the successive tests](dominoes/one.svg).
+When the product of the distinct prime factors of n is at most 100,000, or they are all at most 29, the proposed test is exact. In this range, Stanley’s explicit denominator has a repeated root precisely when 14 or 30 divides n. For any fixed number of distinct primes sampled up to a growing cutoff, the [proposed all-powers theorem](dominoes/all-powers.md) gives simple roots for **almost every tuple, simultaneously for all exponents**. [See the three tests for 317 and 331](dominoes/all-powers.md#the-key-example). Counting n up to a cutoff instead, the [proposed density-one theorem](dominoes/one.md) gives simple roots for almost all n with any fixed number of distinct prime factors. [See the successive tests](dominoes/one.svg).
 
 [Walkthrough](WALKTHROUGH.md#10-repetitions-in-domino-formulas) · [Research note](dominoes/support.md) · [Combined prime pair tests](dominoes/combined.md) · [Prime powers](dominoes/README.md) · [Tests through width 2,999](dominoes/finite.md)
 

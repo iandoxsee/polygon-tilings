@@ -1,0 +1,40 @@
+# Review of the domino drafts
+
+**Internal review, 27 December 2026.** This review and second implementation involved substantial AI assistance. The results still need external peer review. No formal proof is claimed.
+
+## What depends on what
+
+```text
+rectangle product → positive weights → recurrence order = distinct bases
+                    known identities → upper bound and density equivalence
+square classes → direct finite reduction → replace n by gcd(n,B)
+Pell norms + exceptional identities + modular checks → count bases at that gcd
+```
+
+The [new finite reduction](lift.md) has no dependency on estimates for the frequency of squares. The [three-prime application](three-primes.md) does depend on the earlier norm and exceptional-order arguments. A failure of the analytic density proof would not invalidate either calculation.
+
+## Mathematical checks
+
+* [Stanley connection](stanley.md). Re-expanded the rectangle factors. The contribution from the negative reciprocal has positive weight. For odd widths the parity filter gives two signs with half weights. Thus distinct bases are precisely the surviving poles after taking reciprocals. The negative-length extension gives the stated two-degree gap.
+* [Square classes and norms](support.md). Checked the character averaging after squaring, the use of abelianity before extending fields, and the prime support restriction. An odd valuation in the smaller field need not remain odd in the full cyclotomic field. The argument that separates classes uses the parity **difference** at two conjugate primes in the smaller field.
+* [Orders](orders.md). Reviewed the exceptional seventh and thirtieth groups, their signs and the remaining small orders. The distinct-base count needs the half-range of fractions and the extra global sign exactly when n is even. Ignoring parity when applying the discounts would give a wrong result at width 6.
+* [Density](one.md) and [all exponents](all-powers.md). Reviewed the auxiliary-prime count, conditioning on residues, successive Cauchy–Schwarz steps, final character bound, sampling argument and large-exponent estimate. The modulus for the new independent factor must be chosen after fixing the shift blocks. The small primes in the Landau count use a cutoff exponent δ < 1/k. Clarifications of both limiting steps and the polynomial degree were added. No substantive gap was identified in this pass. These arguments still merit specialist review, particularly the distribution estimates and character-sum step.
+* [Inheritance](inheritance.md). Checked both parity cases for embedding the smaller list and counted all 210 possible remainders. There are 189 simple candidates, the sum of the upper bounds in units of 1/32 is 6,605, and at least 105 of 210 multiplier residues preserve the two divisibility statuses for every starting residue.
+* [Finite reduction](lift.md). Reviewed the divisibility by 2 in ramified fields, the normalization when the power basis has one relation, the cost of conjugate pairs, the extra self-opposite slot at 2, and the passage to integer exponents. The main residues are included even when coefficients cancel. This is needed to carry the right side of the square identity through the lift.
+
+## Replay scope
+
+During this review the JavaScript checks ran under V8. Use Node.js 18 or newer from the repository root to repeat them.
+
+| Command | Check reproduced |
+|---|---|
+| `node dominoes/examples.js` | Distinct counts 8, 112, 24,576 at widths 6, 13, 29 |
+| `node dominoes/orders.js` | 39,374 interval exclusions and 921,264 mixed orders through n = 1,000,000 |
+| `node dominoes/repeat-support.js` | All 80 residual supports through prime 19 reached zero unresolved |
+| `node dominoes/three-primes.js` | 364 prime powers, 66,475 pair orders and 7,989,001 triple orders |
+| `node dominoes/replay.js` | Same totals and second-test counts using different enumeration, Pell and character routines |
+| `node dominoes/coverage.js` | Exact integer counts for the coverage bounds |
+
+The two finite-order programs share the mathematical criterion. Neither verifies the reduction to that criterion. In a separate exploratory check, the looser odd-prime and exponent bound 4,096 gave 683,113 mixed two-prime orders when powers of two through 32,768 were included. All passed. The published checker uses the smaller determinant bound. The combined coverage was cross-checked by factoring integers up to a million and evaluating the weights directly.
+
+This pass did not rebuild the older C++ period search or the entire repository test suite. It did not independently recheck priority against the full literature. The highest-value review now is the [coefficient count and lifting argument](lift.md#3-why-so-few-coefficients-can-occur).
