@@ -2,7 +2,7 @@
 
 A tiling covers a region with pieces whose interiors never overlap. A dissection starts with the region and asks where to cut it. You can usually picture both with paper and scissors. The rules about the pieces are what make the puzzles different.
 
-[Download all 40 illustrations for offline viewing](https://github.com/iandoxsee/polygon-tilings/raw/refs/heads/main/guide/polygon-tilings-gallery.zip) (100 KB ZIP). Unzip it and open the HTML file.
+[Download all 41 illustrations for offline viewing](https://github.com/iandoxsee/polygon-tilings/raw/refs/heads/main/guide/polygon-tilings-gallery.zip) (101 KB ZIP). Unzip it and open the HTML file.
 
 **Three places to start** · [Count five domino arrangements](#2-aztec-pillows) · [Find the repeated piece](#8-equal-areas-in-a-regular-hexagon) · [Try a puzzle with no legal moves](#1-frozen-tilings)
 
@@ -149,7 +149,9 @@ The proposed rule works whenever that product is at most 100,000 or every prime 
 
 What happens when both primes can grow? Pick two different primes up to a large cutoff. Ask whether the test can certify **all** widths obtained by raising them to any positive powers, multiplying and subtracting one. The proposed lower bound exceeds 99.98% of prime pairs as the cutoff tends to infinity. Each pair counts once, regardless of the number of widths it generates.
 
-[See how two tests combine](dominoes/density.md) · [Read the prime factor argument](dominoes/support.md) · [Prime powers](dominoes/README.md) · [See the finite test](dominoes/finite.md)
+Try a different experiment. List the integers up to a cutoff that have exactly three distinct prime factors. For each integer, subtract one to get a board width. Our proposed theorem says the fraction with simple roots tends to 100% as the cutoff grows. Three can be replaced by any fixed positive count. The trick is to test whether a certain number could be a square. Each new test cuts away at least a third of the remaining residue choices. A genuine square has to pass every test.
+
+[See the diagram](dominoes/one.svg) · [Read the density-one argument](dominoes/one.md) · [See how two tests combine](dominoes/density.md) · [Read the prime factor argument](dominoes/support.md) · [Prime powers](dominoes/README.md) · [See the finite test](dominoes/finite.md)
 
 ## 11. Making a polygonal Spectre
 

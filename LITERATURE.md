@@ -121,6 +121,8 @@ The [two-ring argument](explorations/second.md) addresses the restricted form of
 
 [Guo and Tao](https://arxiv.org/abs/2605.28195v1) pose the unrestricted denominator problem. The [prime pair bounds](dominoes/density.md) combine the earlier square-class reduction with counts of congruence classes. The prime number theorem for arithmetic progressions and the Chinese remainder theorem are standard inputs. No optimality or priority is claimed.
 
+The [density-one draft](dominoes/one.md) treats fixed numbers of prime factors. Its main additional step is cancellation across the exponent vectors in a Sylvester–Pell factor, using a large prime divisor of the period and repeated Cauchy–Schwarz. It draws on classical distribution and character-sum theorems. A literature comparison with general results on squares in Lucas sequences and their cyclotomic factors is still needed. This draft has no independent review.
+
 ## Number of sliding parameters
 
 [Wang and Sun](https://arxiv.org/abs/2612.08705v1) motivate a structural study of sliding. The [parameter bounds](explorations/dimensions.md) use an electrical network on levels, an adaptation of the classical squared-rectangle method of Brooks, Smith, Stone and Tutte. Individual perfect dissections, including the Moroń example, are prior material. The candidate contribution is the relation between the number of independently movable strips and disjoint sets of normalized sizes. Previous work on cylinder dissections deserves a separate priority check.

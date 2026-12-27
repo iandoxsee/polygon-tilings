@@ -4,7 +4,7 @@ Can two tilings of the same board be trapped forever, with no way to move from o
 
 **[Start here · A beginner’s walkthrough of all 18 notes](WALKTHROUGH.md)**
 
-**Missing pictures or slow connection?** [Download all 40 illustrations in one offline gallery](https://github.com/iandoxsee/polygon-tilings/raw/refs/heads/main/guide/polygon-tilings-gallery.zip) (100 KB ZIP). Unzip it and open the HTML file in your browser. You can also [save the HTML file directly](guide/polygon-tilings-gallery.html) using GitHub’s **Download raw file** button.
+**Missing pictures or slow connection?** [Download all 41 illustrations in one offline gallery](https://github.com/iandoxsee/polygon-tilings/raw/refs/heads/main/guide/polygon-tilings-gallery.zip) (101 KB ZIP). Unzip it and open the HTML file in your browser. You can also [save the HTML file directly](guide/polygon-tilings-gallery.html) using GitHub’s **Download raw file** button.
 
 > **Heavy use of Astra.** Ian Doxsee used Astra extensively to explore conjectures, develop proposed proofs, write and run search and verification code, and draft these notes. This includes the mathematics as well as the exposition. [How to evaluate the evidence](WALKTHROUGH.md#reading-the-evidence)
 
@@ -94,7 +94,7 @@ Multiply the two side lengths printed on each piece. The largest area exceeds th
 
 <a href="dominoes/widths.svg"><img src="dominoes/widths.svg" width="680" alt="Four example widths with prime factors and tests for repeated roots."></a>
 
-Let n be the width plus one. When the product of its distinct prime factors is at most 100,000, or they are all at most 29, the proposed test is exact. In this range, Stanley’s explicit denominator has a repeated root precisely when 14 or 30 divides n. With two variable primes the proposed simplicity bound covers **over 99.98% of prime pairs** in the limit for all positive exponents.
+Let n be the width plus one. When the product of its distinct prime factors is at most 100,000, or they are all at most 29, the proposed test is exact. In this range, Stanley’s explicit denominator has a repeated root precisely when 14 or 30 divides n. With two variable primes the proposed simplicity bound covers **over 99.98% of prime pairs** in the limit for all positive exponents. Counting n up to a cutoff instead, the [proposed density-one theorem](dominoes/one.md) gives simple roots for almost all n with any fixed number of distinct prime factors. [See the successive tests](dominoes/one.svg).
 
 [Walkthrough](WALKTHROUGH.md#10-repetitions-in-domino-formulas) · [Research note](dominoes/support.md) · [Prime pair densities](dominoes/density.md) · [Prime powers](dominoes/README.md) · [Tests through width 2,999](dominoes/finite.md)
 
