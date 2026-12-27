@@ -1,5 +1,7 @@
 # Review of the domino drafts
 
+**Subsequent checks.** The [all-width draft](all-widths.md#reproduce-the-computation) adds two slot searches and two implementations of the divisor checks. Inspect the [active-partner replacement, discrepancy and five-direction tests](lift53.md), then check the local norm criterion separately from its implementations. The checks below describe earlier stages.
+
 **Internal review, 27 December 2026.** This review and second implementation involved substantial AI assistance. The results still need external peer review. No formal proof is claimed.
 
 ## What depends on what

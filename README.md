@@ -94,9 +94,9 @@ Multiply the two side lengths printed on each piece. The largest area exceeds th
 
 <a href="dominoes/widths.svg"><img src="dominoes/widths.svg" width="680" alt="Four example widths with prime factors and tests for repeated roots."></a>
 
-**How many earlier counts do we need?** At width 13 the [classical expansion](dominoes/stanley.md) gives 128 terms. Guo and Tao’s [Remark 5](dominoes/priority.md) already gives the cancellation leaving 112. Our [proposed exact recurrence order](dominoes/orders.md) covers every width through **999,999** and [arbitrarily large widths](dominoes/orders.md#6-an-infinite-family-with-both-sources-of-repetitions) when the width plus one has no prime factor above 19. Start at 2^ceil(width/2). Multiply by 7/8 if 14 divides the width plus one and by 3/4 if 30 does. [Run the checker](dominoes/orders.js) or [verify three examples directly](dominoes/orders.md#an-independent-check-at-three-widths).
+**How many earlier counts do we need?** At width 13 the [classical expansion](dominoes/stanley.md) gives 128 terms. Guo and Tao’s [Remark 5](dominoes/priority.md) already gives the cancellation leaving 112. Our [earlier recurrence calculation](dominoes/orders.md) covers every width through **999,999** and [arbitrarily large widths](dominoes/orders.md#6-an-infinite-family-with-both-sources-of-repetitions) when the width plus one has no prime factor above 19. Start at 2^ceil(width/2). Multiply by 7/8 if 14 divides the width plus one and by 3/4 if 30 does. [Run the checker](dominoes/orders.js) or [verify three examples directly](dominoes/orders.md#an-independent-check-at-three-widths).
 
-**How far does the rule hold?** Put n = width + 1. The [latest proposed proof](dominoes/four-primes.md) covers every n with at most five different prime factors ≤ 97, allowing arbitrary powers and any additional larger primes. Together with the earlier sweep this covers at least **99.7647%** of all widths for the exact order and **99.9158%** for the yes/no repetition test. The unrestricted conjectures remain open.
+**Could this work for every width?** Our [proposed computer-assisted proof](dominoes/all-widths.md) reduces all widths to one finite calculation. Two implementations found witnesses for all **247,726,076** required divisors. The draft would establish Guo and Tao’s Conjectures 9 and 10, including a density of 90% for widths with simple roots. The algebra and searches need external review. [Manuscript outline](dominoes/manuscript-outline.md)
 
 ```text
 Width + 1        2²⁰ × 3⁸ × 5 × 7 × 11 × 101 × 1009
@@ -106,7 +106,7 @@ Test only        2¹⁵ × 3⁶ × 5 × 7 × 11 ×  1  ×   1
                     21/32 of the original order remains.
 ```
 
-[What was already known](dominoes/priority.md) · [Direct reduction](dominoes/lift.md) · [Bound 317](dominoes/lift317.md) · [Bound 97](dominoes/lift97.md) · [Review and replay](dominoes/audit.md) · [Lean plan](dominoes/lean-plan.md)
+[What was already known](dominoes/priority.md) · [Direct reduction](dominoes/lift.md) · [Bound 317](dominoes/lift317.md) · [Bound 97](dominoes/lift97.md) · [Bound 53](dominoes/lift53.md) · [Review and replay](dominoes/audit.md) · [Lean plan](dominoes/lean-plan.md)
 
 [Why 90% would settle every width](dominoes/inheritance.md) · A single unexpected repetition would recur on a positive fraction of all boards.
 

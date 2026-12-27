@@ -1,5 +1,7 @@
 # Four and five primes, including the primitive identities
 
+**Later work.** The [all-width draft](all-widths.md) proposes a proof of the complete subset classification and minimum order. This page records an earlier step.
+
 **Proposed computer-assisted result.** For a rectangular domino board let k be the width and n=k+1. Either of the following hypotheses suffices, with no bound on exponents.
 
 1. At most four distinct primes ≤ 317 divide n.

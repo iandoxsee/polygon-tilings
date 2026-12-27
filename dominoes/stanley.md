@@ -1,5 +1,7 @@
 # What the prime tests say about Stanley’s domino recurrence
 
+**Later work.** The [all-width draft](all-widths.md) proposes a proof of the complete subset classification and minimum order. This page records an earlier step.
+
 Let aₖ(l) count domino tilings of a k by l rectangle, including the empty rectangle at length zero. Keep the width k fixed and put n = k+1. There are three different questions.
 
 * What is the shortest constant-coefficient linear recurrence in the length?

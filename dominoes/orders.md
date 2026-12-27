@@ -1,5 +1,7 @@
 # How much does the recurrence order drop?
 
+**Later work.** The [all-width draft](all-widths.md) proposes a proof of the complete subset classification and minimum order. This page records an earlier step.
+
 **Extension.** The [five-prime argument](four-primes.md) covers every n with at most five distinct primes ≤ 97 and no restriction on larger primes. The proposed factors follow from Guo and Tao’s primitive-identity conjecture. See [prior work](priority.md).
 
 **Proposed computer-assisted result.** For a positive width k, put n = k+1 and M = 2^ceil(k/2). Suppose **k ≤ 999,999 or every prime divisor of n is at most 19**. The shortest homogeneous constant-coefficient recurrence for the domino counts as the length varies has order

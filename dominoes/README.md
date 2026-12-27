@@ -1,6 +1,8 @@
 # Simple roots at prime powers and two mixed families
 
-**Latest draft.** The [four- and five-prime result](four-primes.md) extends the [earlier three-prime calculation](three-primes.md). [What was already known](priority.md) · [Review and replay](audit.md) · [Lean plan](lean-plan.md)
+**Later work.** The [all-width draft](all-widths.md) proposes a proof of the complete subset classification and minimum order. This page records an earlier step.
+
+**Earlier draft.** The [four- and five-prime result](four-primes.md) extends the [earlier three-prime calculation](three-primes.md). [What was already known](priority.md) · [Review and replay](audit.md) · [Lean plan](lean-plan.md)
 
 **Further extension.** [Letting both primes grow](density.md) gives a lower density bound for widths one less than a product of two prime powers.
 

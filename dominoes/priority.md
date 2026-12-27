@@ -1,5 +1,7 @@
 # Which domino results were already known?
 
+**New draft.** The [reduction to 53](lift53.md) and [complete divisor calculation](all-widths.md) now propose the full classification for all widths. This extends the claims to review. The literature limitations below still apply.
+
 **Priority review, 27 December 2026.** A reduction to 7/8 of the usual order means a 12.5% saving in recurrence order. It leaves every tiling count unchanged. Throughout, k is the width and n=k+1.
 
 ## What to credit
