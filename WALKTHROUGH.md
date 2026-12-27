@@ -2,7 +2,7 @@
 
 A tiling covers a region with pieces whose interiors never overlap. A dissection starts with the region and asks where to cut it. You can usually picture both with paper and scissors. The rules about the pieces are what make the puzzles different.
 
-[Download all 41 illustrations for offline viewing](https://github.com/iandoxsee/polygon-tilings/raw/refs/heads/main/guide/polygon-tilings-gallery.zip) (101 KB ZIP). Unzip it and open the HTML file.
+[Download all 44 illustrations for offline viewing](https://github.com/iandoxsee/polygon-tilings/raw/refs/heads/main/guide/polygon-tilings-gallery.zip) (132 KB ZIP). Unzip it and open the HTML file.
 
 **Three places to start** · [Count five domino arrangements](#2-aztec-pillows) · [Find the repeated piece](#8-equal-areas-in-a-regular-hexagon) · [Try a puzzle with no legal moves](#1-frozen-tilings)
 
@@ -231,7 +231,13 @@ This leaves only a half-unit grid to check. In fact every surviving pattern fits
 
 What changes if we require size 7 as well? The same method finds **34 tilings**. Adding 8 gives **40 tilings**. Try reading the chart above by leaving out two lengths. Omit 1 and 2 and the only sizes left are 3 through 8. Exactly one tiling remains. The starting point for the general argument is that a tiling with integer sizes that cannot fit on any half-unit grid must have room for strips to move.
 
+Now require **all nine sizes** from 1 through 9. The count falls to [16 tilings](explorations/nine.md). In the [nine-size atlas](explorations/six-squares/nine.svg), try drawing a horizontal or vertical line that avoids every square interior forever. Every route is blocked.
+
+Which sizes allow sliding? Imagine rolling one strip into a cylinder by joining its repeating ends. With sides up to 11 there are [21 possible strip patterns](explorations/six-squares/cylinders.svg) that give continuous motion. They use [13 different sets of sides](explorations/cylinders.md). The sheet shows the repeating patterns flat.
+
 How many strips can move at once? In [this nine-size example](explorations/dimensions.md) you can move the upper and lower strips separately while the middle one stays put. One offset no longer predicts the other. Nine is the proposed minimum for this freedom, and the construction extends to fourteen independent offsets.
+
+There is also a [minimum largest square](explorations/offsets.md) for two independent offsets. Keep one strip fixed and slide its two neighbors separately. For this to work the central strip can use each size only once in a period. Look at [eight such strips](explorations/six-squares/levels.svg). Even the smallest needs a square of side **18**. In some examples there is no straight cut where you could unroll the cylinder without slicing a square.
 
 [All 37 size sets](explorations/survey.md) · [Eight-size atlas](explorations/six-squares/eight.svg) · [Seven-size atlas](explorations/six-squares/seven.svg) · [See a sliding example](explorations/sliding.md) · [See the search](explorations/squares.md)
 

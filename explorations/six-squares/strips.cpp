@@ -4,8 +4,11 @@
 #include <map>
 #include <vector>
 using namespace std;
-constexpr int n = 8;
-int W, H, mult[n + 1], lefts[n + 1], X[n + 1][2], Y[n + 1][2], sky[2 * 204 + 1];
+constexpr int limit = 11;
+constexpr int total = limit * (limit + 1) * (2 * limit + 1) / 6;
+int n = 8;
+int W, H, mult[limit + 1], lefts[limit + 1], sky[2 * total + 1];
+int X[limit + 1][2], Y[limit + 1][2];
 map<vector<int>, int> countBySet;
 bool paired;
 // The vertical coordinate test is done during insertion.
@@ -66,6 +69,8 @@ void rec(int depth, int area) {
       // A singleton must sit at mid-height if any pair needs swapping.
       if (paired && mult[s] == 1 && 2 * h + s != H)
         continue;
+      if (paired && !i && 2 * h + s > H)
+        continue;
       if (i) {
         if (h + Y[s][0] + s != H)
           continue;
@@ -86,6 +91,23 @@ void rec(int depth, int area) {
     }
   }
 }
+// In a strip with the height-reversing symmetry, all singletons have
+// the same parity as H. Width W must be the sum of bottom tile widths.
+// Two copies of a size can both touch the bottom only if they span H.
+bool feasible() {
+  if (!paired)
+    return true;
+  int width = 0;
+  for (int s = 1; s <= n; s++)
+    if (mult[s] == 1) {
+      if ((s + H) % 2)
+        return false;
+      if (s == H)
+        width += s;
+    } else if (mult[s] == 2)
+      width += (s == H ? 2 : 1) * s;
+  return width >= W;
+}
 void choose(int s, int area, int largest, bool pairs) {
   if (s <= n) {
     for (int i = 0; i <= 2; i++) {
@@ -97,11 +119,16 @@ void choose(int s, int area, int largest, bool pairs) {
     for (W = largest + 1; W * largest <= area; W++)
       if (area % W == 0) {
         H = area / W;
-        rec(0, area);
+        if (feasible())
+          rec(0, area);
       }
   }
 }
-int main() {
+int main(int argc, char **argv) {
+  if (argc == 2)
+    n = atoi(argv[1]);
+  if (argc > 2 || n < 1 || n > limit)
+    return 1;
   choose(1, 0, 0, false);
   for (auto [S, c] : countBySet) {
     for (int s : S)

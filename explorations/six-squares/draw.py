@@ -5,17 +5,26 @@ from verify import TOP, ROOT, library, reduce_grid
 colors = ["#153655", "#cb633c", "#ecc253", "#f8ebcb", "#89c9bd", "#327b85"]
 import sys
 
-if "--eight" in sys.argv:
+if "--nine" in sys.argv:
+    from nine import records
+
+    TOP = 9
+    colors.extend(["#675487", "#a75368", "#99b4dc"])
+    patterns = records()
+elif "--eight" in sys.argv:
     from survey import records
 
     TOP = 8
     colors.extend(["#675487", "#a75368"])
 elif TOP == 7:
     colors.append("#675487")
-patterns = records()["12345678"] if TOP == 8 else library()
+if TOP != 9:
+    patterns = records()["12345678"] if TOP == 8 else library()
 
 
 def page(name, title, columns, indices):
+    side = 36 if TOP == 9 else 28
+    anchor = 14 if TOP == 9 else 10
     width = columns * 300 + 12
     height = 50 + 325 * ((len(indices) + columns - 1) // columns)
     svg = [
@@ -34,15 +43,15 @@ def page(name, title, columns, indices):
         x = 18 + 300 * (index % columns)
         y = 52 + 325 * (index // columns)
         svg.append(
-            f'<svg x="{x}" y="{y}" width="276" height="276" viewBox="0 0 28 28" overflow="hidden"><g stroke="#153655" stroke-width=".11">'
+            f'<svg x="{x}" y="{y}" width="276" height="276" viewBox="0 0 {side} {side}" overflow="hidden"><g stroke="#153655" stroke-width=".11">'
         )
         for s, c in enumerate(colors, 1):
             pos = {(i, j) for m, i, j in T if s == m}
             cmds = [
-                f"M{max(0,i)} {min(28,28-j)}H{min(28,i+s)}V{max(0,28-j-s)}H{max(0,i)}Z"
-                for i in range(1 - s, 28)
-                for j in range(1 - s, 28)
-                if reduce_grid(*L, i - 10, j - 10) in pos
+                f"M{max(0,i)} {min(side,side-j)}H{min(side,i+s)}V{max(0,side-j-s)}H{max(0,i)}Z"
+                for i in range(1 - s, side)
+                for j in range(1 - s, side)
+                if reduce_grid(*L, i - anchor, j - anchor) in pos
             ]
             svg.append(f'<path fill="{c}" d="{"".join(cmds)}"/>')
         w, b, h = L
@@ -52,7 +61,11 @@ def page(name, title, columns, indices):
     (ROOT / name).write_text("\n".join(svg + ["</g></svg>", ""]))
 
 
-if TOP == 8:
+if TOP == 9:
+    page(
+        "nine.svg", "Nine square sizes  /  16 tilings up to congruence", 4, range(1, 17)
+    )
+elif TOP == 8:
     page(
         "eight.svg",
         "Eight square sizes  /  40 tilings up to congruence",

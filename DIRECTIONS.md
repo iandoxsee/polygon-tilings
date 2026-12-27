@@ -14,17 +14,17 @@ A convex heptagon cannot tile the whole plane. Yet some can be surrounded by cop
 
 The [two-ring test](explorations/second.md) now leaves at most three lengths with full edge matching. With fewer lengths many more edges can match. An attractive next experiment is to keep the entire cyclic order of tiles at each vertex and require neighboring vertices to agree on their shared copies. That may prevent a combinatorial match from surviving long enough to require delicate angle estimates.
 
-## 3. What does adding an eighth square size change?
+## 3. Why does the count drop at nine square sizes?
 
 Forbid two tiles from sharing a whole side of both. Require any two squares of the same size to be related by a symmetry of the entire tiling. Adding another size can help fill a gap, but every copy of that size now has to obey the same global symmetry rule. There is no obvious monotonicity.
 
-The [counts of 31, 34 and 40](explorations/survey.md) for six, seven and eight consecutive sizes are a starting point. The first structural question is whether the consecutive sets ever support a continuously adjustable offset. The general construction with nine carefully chosen sizes does not settle that question for 1 through 9.
+The [counts of 31, 34 and 40](explorations/survey.md) for six, seven and eight consecutive sizes are a starting point. Requiring all sizes from 1 to 9 leaves [just 16 tilings](explorations/nine.md). The [strip table](explorations/cylinders.md) rules out sliding with every consecutive list from 1 through k for 5 ≤ k ≤ 11. Does another consecutive list ever allow sliding?
 
 ## 4. How much motion can global symmetry allow?
 
 A single sliding seam can force all the others to move in step. Two independent offsets mean that fixing one separation still leaves a genuine choice for another. A designer can see this in a picture. A proof needs to count which pieces of the motion the symmetry group determines.
 
-The [proposed thresholds](explorations/dimensions.md) lead to a different problem about packing lists of fractions. Each additional freely positioned strip needs a tiling of a cylinder by distinct squares. Normalize the circumference to one. How many such strips can be chosen with disjoint side-length sets for a given budget of sizes? This is a way to use work on perfect squared rectangles to study flexibility in the plane.
+The [proposed thresholds](explorations/dimensions.md) lead to a different problem about packing lists of fractions. Each additional freely positioned strip needs a tiling of a cylinder by distinct squares. Normalize the circumference to one. How many such strips can be chosen with disjoint side-length sets for a given budget of sizes? A [search through side 23](explorations/offsets.md) finds only four possible sets and they all overlap. How large must a square be to permit three independent offsets?
 
 ## 5. Can changing just one size force uniqueness?
 

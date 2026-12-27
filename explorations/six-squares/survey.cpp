@@ -4,12 +4,13 @@
 #include <cassert>
 #include <cstring>
 #include <iostream>
+#include <numeric>
 #include <string>
 #include <vector>
 using namespace std;
-const int N = 1700;
+const int N = 2300;
 int top, area, scale;
-bool take[9];
+bool take[10];
 struct P {
   int x, y;
   P operator+(P q) const { return {x + q.x, y + q.y}; }
@@ -40,18 +41,18 @@ int id(P p) {
 int plusT[N][N], diffT[N][N];
 using Bits = unsigned long long;
 constexpr int chunk = (N + 63) / 64;
-Bits can[9][9][N][chunk];
-int generation[9][9][N], epoch;
+Bits can[10][10][N][chunk];
+int generation[10][10][N], epoch;
 P pt(int i) { return {i % W, i / W}; }
-int linT[8][N], offT[9][9];
-bool clash[9][9][N];
-int gs[9], ng, sh[8];
+int linT[8][N], offT[10][10];
+bool clash[10][10][N];
+int gs[10], ng, sh[8];
 struct Orb {
   int n, p[8];
 };
-Orb current[9];
-bool possible[9][N][9]; // remaining side, remaining area, count on side
-bool rem[9][N];
+Orb current[10];
+bool possible[10][N][10]; // remaining side, remaining area, count on side
+bool rem[10][N];
 void fillit(int s, int left) {
   if (s && !take[s]) {
     current[s].n = 0;
@@ -260,6 +261,12 @@ void run(int factor) {
           if (A % W == 0) {
             H = A / W;
             for (B = 0; B < W; B++) {
+              // For nine sizes and the half-turn group, exchanging axes
+              // changes the vertical step from H to gcd(W,B). Retain a
+              // larger step and use x reflection to put B in [0,W/2].
+              if (top == 9 && choice == 1 &&
+                  (B > W - B || gcd(W, B) > H))
+                continue;
               bool ok = true;
               for (int j = 1; j * H <= top; j++) {
                 int x = B * j % W;
@@ -282,7 +289,7 @@ int main(int argc, char **argv) {
     return 1;
   for (char digit : string(argv[1])) {
     int s = digit - '0';
-    if (s <= top || s > 8)
+    if (s <= top || s > 9)
       return 1;
     take[s] = true;
     top = s;
