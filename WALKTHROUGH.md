@@ -2,7 +2,7 @@
 
 A tiling covers a region with pieces whose interiors never overlap. A dissection starts with the region and asks where to cut it. You can usually picture both with paper and scissors. The rules about the pieces are what make the puzzles different.
 
-[Download all 44 illustrations for offline viewing](https://github.com/iandoxsee/polygon-tilings/raw/refs/heads/main/guide/polygon-tilings-gallery.zip) (132 KB ZIP). Unzip it and open the HTML file.
+[Download all 45 illustrations for offline viewing](https://github.com/iandoxsee/polygon-tilings/raw/refs/heads/main/guide/polygon-tilings-gallery.zip) (134 KB ZIP). Unzip it and open the HTML file.
 
 **Three places to start** · [Count five domino arrangements](#2-aztec-pillows) · [Find the repeated piece](#8-equal-areas-in-a-regular-hexagon) · [Try a puzzle with no legal moves](#1-frozen-tilings)
 
@@ -205,7 +205,9 @@ Now surround the first ring with a second one. Every tile touching the center ne
 
 The last six candidates fail a simple walking test. Walk around the heptagon, adding up your progress in the direction of the B side. The B side takes you forward. The A sides together take you forward too, as does D. Even the two C sides together cannot take you back. You cannot finish where you started. This is why two rings would require **at most three distinct lengths**.
 
-[Two rings and the projection proof](explorations/second.md) · [First-ring certificates](explorations/heptagon.md)
+Now try three lengths and use each at least twice. There must be three sides of one length and two each of the others. The [pattern sheet](explorations/three.svg) gives twelve ways to arrange them around the rim. When you add a corner to fill a gap, it has to fit in the remaining angle. Its own tile also needs neighbors. Checking these two demands together leaves **AABACCB** and **AABBACC**. We still need to find out whether either can actually be drawn with two rings.
+
+[Three-length test](explorations/three.md) · [Two rings and the projection proof](explorations/second.md) · [First-ring certificates](explorations/heptagon.md)
 
 ### 15. Triangular boards and stones
 

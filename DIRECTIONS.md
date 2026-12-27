@@ -12,7 +12,7 @@ Counting domino tilings of a rectangle with fixed width gives a sequence as the 
 
 A convex heptagon cannot tile the whole plane. Yet some can be surrounded by copies once. The [Heesch number question](https://arxiv.org/abs/2612.06357v1) asks how many complete rings fit before the contradiction appears. Finding a two-ring example would refute Mann’s conjecture. Ruling out two rings would identify a local reason for failure.
 
-The [two-ring test](explorations/second.md) now leaves at most three lengths with full edge matching. With fewer lengths many more edges can match. An attractive next experiment is to keep the entire cyclic order of tiles at each vertex and require neighboring vertices to agree on their shared copies. That may prevent a combinatorial match from surviving long enough to require delicate angle estimates.
+The [two-ring test](explorations/second.md) now leaves at most three lengths with full edge matching. With fewer lengths many more edges can match. The [walk and angle test](explorations/three.md) eliminates 11 of 31 three-length patterns. Only AABACCB and AABBACC remain when each length occurs at least twice. Can a single set of angles and neighboring copies work at all seven vertices simultaneously?
 
 ## 3. Why does the count drop at nine square sizes?
 

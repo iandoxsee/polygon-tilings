@@ -132,3 +132,7 @@ The [density-one draft](dominoes/one.md) treats fixed numbers of prime factors. 
 The [37-set classification](explorations/survey.md) applies to a finite selection of six-, seven- and eight-size ratios. It includes the two earlier consecutive lists. A classification with variable lengths comparable in scope to [Wang and Sun’s five-size study](https://arxiv.org/abs/2612.08705v1) remains a distinct problem. No priority claim is made for these particular counts.
 
 The [nine-size count](explorations/nine.md) extends this fixed-ratio survey. The [strip catalog](explorations/cylinders.md) addresses all integer subsets through side 11. The [side-18 threshold](explorations/offsets.md) asks a different optimization question from minimizing the number of sizes. The upper bound uses a known rectangle. The proposed lower bound also covers cylinders with no vertical cut. Priority for these classifications and bounds remains unchecked.
+
+## Heptagons with three lengths
+
+The [11 pattern exclusions](explorations/three.md) extend the four-length test under the same local assumptions. Keeping angle costs in the directed walk leaves only two words in the 3+2+2 case. This is a restricted step towards Mann’s conjecture. Its priority is unverified.
