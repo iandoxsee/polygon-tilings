@@ -6,6 +6,11 @@
 
 [Beginner’s guide](../WALKTHROUGH.md) · [Working manuscript](manuscript.md) · [Prior work](priority.md) · [Adversarial review](audit.md)
 
+## Follow-up investigations
+
+* [Five three-factor identities](three-factors.md) for rational squared weights, with a separate [finite rational-weight check](ratios.js).
+* [A criterion for irreducibility](irreducibility.md) using a norm test that allows ramification at primes in the board parameter.
+
 ## Initial research package
 
 [Browse the frozen version](https://github.com/iandoxsee/polygon-tilings/tree/14723c248d4bf6a1ed19af87a0afdd4997a4190f/dominoes) or [download its repository ZIP](https://github.com/iandoxsee/polygon-tilings/archive/14723c248d4bf6a1ed19af87a0afdd4997a4190f.zip). This version includes the corrections from the internal audit. Ian Doxsee used Astra extensively for the mathematical arguments, program design, experiments, review and writing. No external verification, formal proof or priority claim is implied.

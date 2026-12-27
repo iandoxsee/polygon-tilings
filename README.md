@@ -94,6 +94,16 @@ Multiply the two side lengths printed on each piece. The largest area exceeds th
 
 [Research package, reading order and reproducibility guide](dominoes/README.md#initial-research-package)
 
+**Two follow-ups.** A [short argument for three factors](dominoes/three-factors.md) leaves just five identities at rational squared weights. The [irreducibility draft](dominoes/irreducibility.md) asks a different question about the same polynomial.
+
+```text
+Squared weight               1/2       1       5       other positive rationals
+Three-factor identities       1        3       1                  0
+
+Width 7     →    degree 16    →    two factors of degree 8
+Width 14    →    degree 128   →    proposed irreducible
+```
+
 <a href="dominoes/widths.svg"><img src="dominoes/widths.svg" width="680" alt="Four example widths with prime factors and tests for repeated roots."></a>
 
 **How many earlier counts do we need?** At width 13 the [classical expansion](dominoes/stanley.md) gives 128 terms. Guo and Tao’s [Remark 5](dominoes/priority.md) already gives the cancellation leaving 112. Our [earlier recurrence calculation](dominoes/orders.md) covers every width through **999,999** and [arbitrarily large widths](dominoes/orders.md#6-an-infinite-family-with-both-sources-of-repetitions) when the width plus one has no prime factor above 19. Start at 2^ceil(width/2). Multiply by 7/8 if 14 divides the width plus one and by 3/4 if 30 does. [Run the checker](dominoes/orders.js) or [verify three examples directly](dominoes/orders.md#an-independent-check-at-three-widths).
