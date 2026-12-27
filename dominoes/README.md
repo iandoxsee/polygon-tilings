@@ -1,0 +1,103 @@
+# Simple roots at prime powers and two mixed families
+
+Write $n=k+1$ for domino tilings of rectangles of width $k$. Use Stanley's **explicit** polynomial $Q_k$, before cancellation. [Guo and Tao, Lemma 3 and Theorems 4 and 6](https://arxiv.org/abs/2605.28195v1) give the root criterion, exhibit repeated roots for $14\mid n$ or $30\mid n$, and give a proof of Lagarias's irreducibility result for odd primes other than seven. Their Conjecture 10 predicts these are the only two divisibility conditions giving repetitions.
+
+**Proposed theorem.** For $n\ge2$, $Q_{n-1}$ has simple roots in each of the following cases.
+
+* $n$ is any prime power.
+* $n=2^a3^b$ or $2^a5^b$ for nonnegative integers $a,b$.
+
+For an odd prime power $n=p^b$ with $p\ne7$, the same argument gives irreducibility over the rationals. The main extra estimate below concerns the Sylvester–Pell factors at higher odd prime powers.
+
+## 1. A way to remove indices
+
+For $1\le j<n/2$ set
+
+$$
+c_j=\cos(j\pi/n)+\sqrt{1+\cos^2(j\pi/n)},\qquad
+d_j=6+\zeta_n^j+\zeta_n^{-j},
+$$
+
+where $\zeta_m=\exp(2\pi i/m)$. A repeated root requires $\prod c_j^{e_j}=1$ with a nonzero vector of exponents in $\{-1,0,1\}$. When $n$ is odd the number of nonzero entries must also be even, by Lemma 3 of the cited paper.
+
+Put $K=\mathbb Q(\zeta_{2n})$. Call $j$ isolated if some prime ideal of $K$ has odd valuation on $d_j$ and zero valuation on every other $d_i$. Then the square class of $d_j$ lies outside the span of the others. By elementary multiquadratic theory we may change just the sign of $\sqrt{d_j}$ over $K$ while fixing all other radicals. Indeed adjoining independent square classes gives independent sign choices, and one can take a basis of the other classes first. Since $c_j=\cos(j\pi/n)+\sqrt{d_j}/2$, this replaces $c_j$ by $-1/c_j$. Comparing the absolute values in the two identities forces $e_j=0$ since $c_j>1$.
+
+Write $m=n/\gcd(n,j)>2$. Define
+
+$$
+\alpha=1+\sqrt2,\quad \beta=1-\sqrt2,\quad
+X_v=(\alpha^v+\beta^v)/2,\quad P_v=(\alpha^v-\beta^v)/(2\sqrt2).
+$$
+
+These are integers with $X_v^2-2P_v^2=(-1)^v$. The norm of $d_j$ from the real cyclotomic field of order $m$ is
+
+$$
+L_m=\prod_{r\mid m} P_r^{\mu(m/r)}.
+$$
+
+Indeed pair primitive roots $z,z^{-1}$ in the product of $\alpha-\beta z$. A pair contributes $6+z+z^{-1}$. The product over all $m$th roots except 1 gives $P_m$, so Möbius inversion gives the formula, with $L_2=2$.
+
+**Isolation test.** It suffices that $L_m$ have a prime factor $\ell\nmid 2n$ to an odd power. The norm gives a prime ideal of odd valuation in the real field. Extension to $K$ preserves this valuation by cyclotomic unramifiedness. Modulo such a prime, $\zeta_n$ still has exact order $n$ since $x^n-1$ has distinct roots in the residue field. Equality of $z+z^{-1}$ and $w+w^{-1}$ implies $w=z$ or $z^{-1}$. Thus two distinct indices in the indicated half-range cannot both vanish there.
+
+## 2. A nonsquare estimate for every higher odd prime power
+
+Let $m=p^b$ with $p$ odd prime. Here $L_m=P_m/P_{m/p}$ is odd and prime to $p$. Odd-index Pell numbers are odd, and reducing the defining formula modulo $p$ gives $P_{p^b}\equiv 8^{(p^b-1)/2}\pmod p$ by Frobenius. For $b=1$, the only square is $P_7=169$, by Ljunggren's theorem on $x^2+1=2y^4$ as used in Guo–Tao, Theorem 6.
+
+Suppose $b\ge2$, put $v=p^{b-1}$ and $x=X_v$. For $p=3$ we get $L_m=4x^2+1$, strictly between consecutive squares. For $p=7$ we get
+
+$$
+L_m=(8x^3+5x)^2-x^2+1.
+$$
+
+Since $x>1$, this too lies strictly between consecutive squares. Both formulas follow by dividing the difference of powers, using $\alpha^v\beta^v=-1$.
+
+For all remaining $p\ge5$ put $t=\alpha^v$, $h=(p-1)/2$, $J=\lfloor h/2\rfloor$, and $b_i=(-1)^i\binom{2i}{i}/4^i$. Then
+
+$$
+\sqrt{L_m}=t^h(1+t^{-2p})^{1/2}(1+t^{-2})^{-1/2}.
+$$
+
+Truncate the binomial series at $J$ and complete each positive power to its integral trace. That is, replace $t^r$ by $T_r=t^r+(-1)^rt^{-r}=2X_{vr}$ for $r>0$, and use $T_0=1$. Set
+
+$$
+A=\sum_{i=0}^J b_i T_{h-2i}.
+$$
+
+The error from dropping the numerator factor is at most $t^{h-2p}/2$. The alternating series remainder is at most $t^{h-2J-2}\le 1/t$. The added conjugates have total absolute value at most $t^{-1}/(1-t^{-2})$. Thus
+
+$$
+|\sqrt{L_m}-A|<4/t<4^{-J}.
+$$
+
+For the last inequality use $4\cdot 4^J\le4\cdot 2^{(p-1)/2}< (1+\sqrt2)^p\le t$ for $p\ge5$.
+
+Now $A$ is a **nonintegral** multiple of $4^{-J}$. To see this, write $\nu_2$ for the exponent of 2. The adjacent coefficient ratio gives $\nu_2(b_i)-\nu_2(b_{i-1})=-1-\nu_2(i)$. Every positive trace has valuation one because all $X_r$ are odd. Thus the last summand has uniquely lowest valuation. For even $h$, it is negative since $J\ge1$ and the constant has trace convention $T_0=1$. For odd $h$, we have $J\ge2$ because the cases 3 and 7 were handled separately, so the valuation remains negative even after adding one. This proves the assertion about $A$. Its distance to any integer is at least $4^{-J}$, ruling out a square.
+
+For $n=p^b$ all indices are now isolated except possibly those with $m=7$. In that case only $j=n/7,2n/7,3n/7$ remain. Even support would require exactly two. Their $c_j$ values are distinct and greater than one, so this is impossible. For $p\ne7$ all the square classes are independent, and the sign changes act transitively on the distinct roots as in Guo–Tao, Theorem 6. This yields the stated irreducibility.
+
+## 3. The factors at powers of two
+
+For $m=2^s\ge4$ one has $L_m=2X_{m/2}$. At $m=4$ the odd part is 3. For $m\ge8$ the odd part is $4P_{m/4}^2+1$, a nonsquare by comparison with $(2P_{m/4}+1)^2$. Moreover $X_4=17$ is 2 modulo both 3 and 5. Doubling the index applies $x\mapsto 2x^2-1$, which preserves these residues. Thus all such conductors pass the isolation test for both mixed families, except possibly $m=4$ when $3\mid n$.
+
+## 4. The mixed conductors
+
+Let $m=2^s p^b$, $s,b\ge1$, $p=3$ or $5$. Put $v=m/(2p)$, $\epsilon=(-1)^v$ and $x=X_v$. Cancelling in the norm formula gives $L_m=X_{pv}/X_v$. These odd numbers are as follows.
+
+| $p$ | $L_m$ | Integer immediately below its square root for $\epsilon=1$ | For $\epsilon=-1$ |
+|---|---|---|---|
+| 3 | $4x^2-3\epsilon$ | $2x-1$ | $2x$ |
+| 5 | $16x^4-20\epsilon x^2+5$ | $4x^2-3$ | $4x^2+2$ |
+
+Squaring each bound and its successor gives strict inequalities, using $x\ge3$ for even $v$. Frobenius gives $x\equiv X_{2^{s-1}}\pmod p$. This sequence begins $1,3,17$ and then stays 2 modulo 3 and 5. For $p=5$ the factor is therefore prime to 5. For $p=3$ the only issue is $s=2$, where $3\mid x$ and $\epsilon=1$. Here
+
+$$
+L_m=3\big(12(x/3)^2-1\big).
+$$
+
+The second factor is odd, prime to 3 and a nonsquare since it is 2 modulo 3. Hence every mixed conductor passes the test. The pure odd conductors were handled in Section 2. At most the one index $j=n/4$ remains, which cannot give a relation by itself. This completes the proof.
+
+## What the program checks
+
+Run `python3 check.py` here. It computes primitive factors by integer division from the Pell recurrence and checks the isolation test and exceptional indices for the stated families through $n=3000$. For this test one simply strips all prime factors of $2n$ and asks if the remaining cofactor is a square. The universal estimates and field argument above are separate mathematical steps.
+
+For all widths k ≤ 2,999 see the [separate square-class calculation](finite.md). This optional test needs SymPy. It uses every conductor in range, including those outside the infinite families.

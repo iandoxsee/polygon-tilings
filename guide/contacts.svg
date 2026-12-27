@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 218"
+ font-family="DejaVu Sans,sans-serif" font-weight="bold" text-anchor="middle" fill="#193752">
+<title>Four mismatched breaks on a seam of length 21</title>
+<rect width="900" height="218" rx="14" fill="#f7fafc"/>
+<polygon points="72.00,34.00 324.00,34.00 324.00,92.00 72.00,92.00" fill="#83d4c2" stroke="#193752" stroke-width="2" stroke-linejoin="round"/>
+<text x="198.00" y="71.00" font-size="23">7</text>
+<polygon points="324.00,34.00 576.00,34.00 576.00,92.00 324.00,92.00" fill="#ffd18a" stroke="#193752" stroke-width="2" stroke-linejoin="round"/>
+<text x="450.00" y="71.00" font-size="23">7</text>
+<polygon points="576.00,34.00 828.00,34.00 828.00,92.00 576.00,92.00" fill="#b8cdf9" stroke="#193752" stroke-width="2" stroke-linejoin="round"/>
+<text x="702.00" y="71.00" font-size="23">7</text>
+<polygon points="72.00,92.00 252.00,92.00 252.00,150.00 72.00,150.00" fill="#b8cdf9" stroke="#193752" stroke-width="2" stroke-linejoin="round"/>
+<text x="162.00" y="129.00" font-size="23">5</text>
+<polygon points="252.00,92.00 540.00,92.00 540.00,150.00 252.00,150.00" fill="#f3a5a0" stroke="#193752" stroke-width="2" stroke-linejoin="round"/>
+<text x="396.00" y="129.00" font-size="23">8</text>
+<polygon points="540.00,92.00 828.00,92.00 828.00,150.00 540.00,150.00" fill="#83d4c2" stroke="#193752" stroke-width="2" stroke-linejoin="round"/>
+<text x="684.00" y="129.00" font-size="23">8</text>
+<circle cx="252.00" cy="92.00" r="6" fill="#bc393e" stroke="#ffffff" stroke-width="2"/>
+<circle cx="324.00" cy="92.00" r="6" fill="#bc393e" stroke="#ffffff" stroke-width="2"/>
+<circle cx="540.00" cy="92.00" r="6" fill="#bc393e" stroke="#ffffff" stroke-width="2"/>
+<circle cx="576.00" cy="92.00" r="6" fill="#bc393e" stroke="#ffffff" stroke-width="2"/>
+<text x="450.00" y="192.00" font-size="21">21 units on each side   ·   4 split contacts</text>
+</svg>

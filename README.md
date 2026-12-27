@@ -1,0 +1,183 @@
+# Polygon tilings
+
+Can two tilings of the same board be trapped forever, with no way to move from one to the other? Can you cut a regular hexagon into six pieces with the same area and six different shapes? Explore these questions in twelve research notes and [six follow-up investigations](explorations/README.md).
+
+**[Start here · A beginner’s walkthrough of all 18 notes](WALKTHROUGH.md)**
+
+> **Heavy use of Astra.** Ian Doxsee used Astra extensively to explore conjectures, develop proposed proofs, write and run search and verification code, and draft these notes. This includes the mathematics as well as the exposition. [How to evaluate the evidence](WALKTHROUGH.md#reading-the-evidence)
+
+[**Literature review and priorities**](LITERATURE.md) · [Search log](searches.tsv) · [Verification commands](README.md#reproduce-the-checks)
+
+**Drafts for independent review.** We make no claim of priority. Each note identifies the source problem and what the computation checks. The mathematical arguments have not been peer reviewed or formally verified.
+
+[Main results](#main-results) · [Six explorations](#six-explorations) · [Run the checks](#reproduce-the-checks)
+
+## Main results
+
+[Flips](#1-frozen-tilings) · [Pillows](#2-aztec-pillow-polynomials) · [Ribbons](#3-staircase-ribbons) · [Darts](#4-equal-areas-in-a-dart) · [Forty](#5-forty-congruent-scalene-triangles) · [Other counts](#6-other-triangle-counts) · [Lengths](#7-many-different-side-lengths) · [Hexagons](#8-equal-areas-in-a-regular-hexagon) · [Mondrian](#9-seven-piece-mondrian-partitions) · [Dominoes](#10-domino-counting-formulas) · [Spectres](#11-polygonal-spectres) · [Rings](#12-a-first-ring-of-neighbors)
+
+### 1. Frozen tilings
+
+<a href="flips/frozen.svg"><img src="flips/frozen.svg" width="680" alt="Two different fillings of the same twelve-sided region with triangles and thin rhombi."></a>
+
+Neither arrangement has a legal first move. Allowing thin rhombi at both endpoints, a twelve-sided board can have any prescribed number of isolated tilings from two upwards.
+
+[Walkthrough](WALKTHROUGH.md#1-frozen-tilings) · [Research note](flips/README.md) · [Count the layers](flips/layers.md) · [A connected example](flips/detours.md)
+
+### 2. Aztec pillow polynomials
+
+<a href="guide/pillows.svg"><img src="guide/pillows.svg" width="680" alt="Five domino tilings. One has no vertical dominoes, three have two and one has four."></a>
+
+The five pictures give $1+3t^2+t^4$ when each vertical domino contributes a factor of $t$. The proposed gcd formulas describe all common factors for two orders, assuming Ihle’s product formula.
+
+[Walkthrough](WALKTHROUGH.md#2-aztec-pillows) · [Research note](pillows/README.md) · [Gcd theorem](pillows/gcd.md) · [1,683 comparisons](pillows/gcd_check.py)
+
+### 3. Staircase ribbons
+
+<a href="ribbons/contact.svg"><img src="ribbons/contact.svg" width="680" alt="A bent ribbon next to two bottom contacts with a red square marking their overlap."></a>
+
+A ribbon made of right and up steps with at least two turns can cover the plane. The forced overlap above a finite bottom row rules out rectangles, half-strips and integer enlargements of the ribbon itself.
+
+[Walkthrough](WALKTHROUGH.md#3-staircase-ribbons) · [Research note](ribbons/README.md) · [The quadrant case](ribbons/quadrant.md)
+
+### 4. Equal areas in a dart
+
+<a href="darts/seven.svg"><img src="darts/seven.svg" width="680" alt="A concave dart divided into seven equal areas in groups of one, two and four."></a>
+
+Seven equal-area triangles fill the dart with parameter 41/26. The proposed largest reduced numerator in this particular cutting scheme is $N^2-8$ for odd $N$ from five upwards.
+
+[Walkthrough](WALKTHROUGH.md#4-seven-triangles-in-a-dart) · [Research note](darts/README.md) · [Nested cuts](darts/growth.md)
+
+### 5. Forty congruent scalene triangles
+
+<a href="forty/forty-B.svg"><img src="forty/forty-B.svg" width="580" alt="A corner patch with two highlighted edges of length seven forming a straight line."></a>
+
+The only candidate has sides 5, 7 and 8. In one of two forced boundary patterns the red seam must be filled by 7 + 7. The corner angles forbid that first 7. A second blocked seam eliminates the other pattern.
+
+[Walkthrough](WALKTHROUGH.md#5-forty-copies-of-one-triangle) · [Research note](forty/README.md) · [Check the arithmetic](forty/verify40.py)
+
+### 6. Other triangle counts
+
+<a href="guide/counts.svg"><img src="guide/counts.svg" width="680" alt="Four equilateral triangles divided in two or six make eight or twenty-four congruent pieces."></a>
+
+A grid of $m^2$ equilateral triangles produces $2m^2$ or $6m^2$ congruent scalene pieces. The proposed classification through 134 gives only these counts. Extending it through 159 uses an external exclusion at 135.
+
+[Walkthrough](WALKTHROUGH.md#6-which-other-triangle-counts-work) · [Research note](scalene/argument.md) · [Replay ten searches](scalene/README.md)
+
+### 7. Many different side lengths
+
+<a href="triangles/examples/hexagon20.svg"><img src="triangles/examples/hexagon20.svg" width="465" alt="Twenty triangles with sixteen sizes. The repeated side lengths are 17, 21, 25 and 102."></a>
+
+This hexagon contains 20 equilateral triangles with 16 sizes. Equal-size pairs point in opposite directions. The coordinates give a direct check independent of the broader classification.
+
+[Walkthrough](WALKTHROUGH.md#7-how-many-different-sizes-fit) · [Research note](triangles/README.md) · [Coordinates](triangles/examples/hexagon20.json) · [More boards](triangles/README.md)
+
+### 8. Equal areas in a regular hexagon
+
+<a href="guide/hexagons.svg"><img src="guide/hexagons.svg" width="680" alt="Six equal-area pieces in each board. Repeated letters mark pieces with the same shape."></a>
+
+The right-hand board nearly works, but the two A pieces still match. On a triangular grid the proposed catalogue has five convex layouts with five pieces and eighteen with six. All repeat a shape.
+
+[Walkthrough](WALKTHROUGH.md#8-equal-areas-in-a-regular-hexagon) · [Research note](hexagons/README.md) · [Five pieces](hexagons/five-piece-argument.md) · [Six pieces](hexagons/six-piece-argument.md)
+
+### 9. Seven-piece Mondrian partitions
+
+<a href="mondrian/seven.svg"><img src="mondrian/seven.svg" width="680" alt="A 1638 by 585 rectangle cut into seven distinct integer rectangles whose areas differ by at most eight."></a>
+
+Multiply the two side lengths printed on each piece. The largest area exceeds the smallest by just eight. With exactly seven pieces the proposed limiting best gaps are 8 for nonsquare rectangles and 280 for squares.
+
+[Walkthrough](WALKTHROUGH.md#9-seven-rectangles-with-almost-equal-areas) · [Research note](mondrian/README.md) · [Check the bounds](mondrian/check.py)
+
+### 10. Domino counting formulas
+
+<a href="guide/dominoes.svg"><img src="guide/dominoes.svg" width="680" alt="A two-row board begins with one vertical domino or two horizontal ones, giving two shorter boards."></a>
+
+The two choices explain a simple counting rule. For larger widths the question is when a root repeats in Stanley’s explicit denominator. The proposed proof excludes repetitions when width plus one is a prime power, $2^a3^b$ or $2^a5^b$.
+
+[Walkthrough](WALKTHROUGH.md#10-repetitions-in-domino-formulas) · [Research note](dominoes/README.md) · [Tests through width 2,999](dominoes/finite.md)
+
+### 11. Polygonal Spectres
+
+<a href="guide/edge.svg"><img src="guide/edge.svg" width="680" alt="A unit edge becomes a bent path connecting red to blue, then two tiles fit along that path."></a>
+
+The same bent path decorates every marked unit edge. Under restrictions on the angles and a simple oriented boundary, matching the first bend forces the entire path to agree.
+
+[Walkthrough](WALKTHROUGH.md#11-making-a-polygonal-spectre) · [Research note](plane/spectre.md) · [Follow-up on bend angles](explorations/spectre.md)
+
+### 12. A first ring of neighbors
+
+<a href="guide/corona.svg"><img src="guide/corona.svg" width="680" alt="Two corners of a regular heptagon leave a gap smaller than a third corner."></a>
+
+The angle gap explains why regular heptagons fail. The proposed proof also rules out an edge-to-edge first ring for any strictly convex polygon with at least seven sides and at most one repeated pair of lengths.
+
+[Walkthrough](WALKTHROUGH.md#12-a-ring-around-a-polygon) · [Research note](plane/corona.md) · [The heptagon extension](explorations/heptagon.md)
+
+## Six explorations
+
+These [working notes](explorations/README.md) are earlier-stage investigations. Each entry identifies the remaining question or check.
+
+### 13. The first bend
+
+<a href="guide/bends.svg"><img src="guide/bends.svg" width="680" alt="A convex sector and a concave sector meet at a bend and together fill a full turn."></a>
+
+The two sectors must balance around the original red corners. The proposed extension covers single bends strictly between 0° and 90° under the stated boundary conditions. One 60° case uses a finite check.
+
+[Walkthrough](WALKTHROUGH.md#13-the-first-bend) · [Research note](explorations/spectre.md) · [Check the exceptional ratio](explorations/stars60.py)
+
+### 14. Five edge lengths on a heptagon
+
+<a href="guide/patterns.svg"><img src="guide/patterns.svg" width="680" alt="Schematic edge labels with one triple or two repeated pairs. The lengths are not drawn to scale."></a>
+
+Exactly five lengths give 16 cyclic patterns. The elimination certificates would force every convex heptagon admitting a complete edge-to-edge first ring to have at most four distinct side lengths.
+
+[Walkthrough](WALKTHROUGH.md#14-five-edge-lengths-on-a-heptagon) · [Research note](explorations/heptagon.md) · [Integer verifier](explorations/heptagon.py)
+
+### 15. Triangular boards and stones
+
+<a href="guide/stones.svg"><img src="guide/stones.svg" width="680" alt="The two nine-row solutions are reflections. The highlighted stone touches the left or right end of row three."></a>
+
+A matching between two colors determines the third if it passes a tree test. Reflection halves the count. Eventual divisibility by four remains open here.
+
+[Walkthrough](WALKTHROUGH.md#15-triangular-boards-and-stones) · [Research note](explorations/stones.md) · [Check the small boards](explorations/stone_tree.py)
+
+### 16. Sliding strips of squares
+
+<a href="guide/squares.svg"><img src="guide/squares.svg" width="680" alt="Candidate strip size sets share 1, 3 and 4. Only one contains 2 and only the other contains 6."></a>
+
+The two candidate size sets overlap. With the stated symmetry and contact rules this forces a half-unit grid for squares of sizes 1 through 6 and rules out a continuous sliding family.
+
+[Walkthrough](WALKTHROUGH.md#16-can-strips-of-squares-slide) · [Research note](explorations/squares.md) · [Strip search](explorations/strip.py)
+
+### 17. Rotation-fixed benzels
+
+<a href="guide/benzels.svg"><img src="guide/benzels.svg" width="680" alt="Two order-two solutions. A dark line joins each straight group of three hexagonal cells."></a>
+
+Both small examples are unchanged by a 120° rotation. At order five the program counts 196,711,737,996,092,119 fixed tilings. The full count must leave remainder one on division by three. The large computation merits independent reproduction.
+
+[Walkthrough](WALKTHROUGH.md#17-counting-by-rotation) · [Research note](explorations/benzels.md) · [Counting program](explorations/bfast.cpp)
+
+### 18. The 160-piece triangle
+
+<a href="guide/contacts.svg"><img src="guide/contacts.svg" width="680" alt="A length of 21 divided into three sevens above and a five and two eights below. Four dots mark split contacts."></a>
+
+A split contact occurs where one edge meets a break on the other side of a seam. The proposed bound requires at least 58 such contacts for 160 copies of the 5–7–8 triangle. Existence remains unresolved.
+
+[Walkthrough](WALKTHROUGH.md#18-why-160-pieces-is-harder-than-40) · [Research note](explorations/contacts.md) · [Check the inequalities](explorations/contacts.py)
+
+## Reproduce the checks
+
+Use Python 3.10 or later with assertions enabled. The quick checks use only the standard library. From the repository root run
+
+```sh
+python3 check.py
+```
+
+For the ten proof trees and the longer recurrence calculations, use a little-endian Linux system with Bash, gzip, g++ with C++17 and UBSan support, and at least 150 MB of free temporary storage.
+
+```sh
+python3 check.py --full
+```
+
+The full command includes the quick checks. The [large order-five benzel computation](explorations/benzels.md) runs separately. Three additional computations have separate instructions. The [map exclusions](triangles/exclusions.md) require upstream plantri 5.5. The [all-width calculation](dominoes/finite.md) needs SymPy. The optional [hexagon classification rebuild](hexagons/README.md#two-different-checks) uses SymPy 1.14.0 and runs separately with `bash hexagons/check.sh`. A manual GitHub Actions workflow runs the full command and checks that `python3 figures.py` regenerates the dart, ribbon, layer and Mondrian diagrams. Run `python3 -B guide/draw.py` to regenerate the additional walkthrough figures. The other SVGs are illustrations. Use the exact coordinates and formulas in the notes for measurements.
+
+Each folder can be read independently. The arithmetic checks detect errors in the stated finite tests. The reductions to those tests and the extensions to infinitely many cases require mathematical review.

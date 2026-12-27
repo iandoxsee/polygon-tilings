@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Six equal areas · A catalogue of lattice hexagons</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f4ee;color:#142e39;font:16px/1.5 system-ui,sans-serif}
+main{max-width:1140px;margin:auto;padding:32px 28px 54px}header{border-bottom:1px solid #b9c5c1;padding-bottom:20px;margin-bottom:20px}
+h1,h2{font-family:Georgia,serif;font-weight:normal;line-height:1.12;margin:0 0 8px}h1{font-size:clamp(36px,5vw,60px);letter-spacing:-1.8px}h2{font-size:30px}
+p{margin:4px 0 12px}small,.tiny{font-size:13px;color:#446065}.over{font-size:12px;font-weight:700;color:#087266;letter-spacing:2px;text-transform:uppercase;margin-bottom:10px}
+section{display:grid;grid-template-columns:1.07fr 1fr;gap:36px;align-items:center}
+.figure{background:#fffcf6;border:1px solid #c7cdc8;border-radius:14px;padding:16px;display:flex;flex-direction:column;align-items:center}
+#plot{width:100%;max-width:476px}svg{width:100%;display:block;overflow:visible}
+.controls,.row{display:flex;align-items:center;gap:14px;flex-wrap:wrap}.row{justify-content:space-between;margin-top:30px}
+input,select,button{font:inherit;color:inherit;accent-color:#087266}input[type=number],select{background:#fffefb;padding:5px 8px;border:1px solid #a0afaa;border-radius:6px}button{cursor:pointer;background:transparent;border:1px solid #c7cdc8;border-radius:10px;padding:8px}button:hover,button:focus-visible{border-color:#00695c;background:#fff}
+#gallery{display:grid;grid-template-columns:repeat(6,1fr);gap:12px;margin:12px 0 20px}
+#gallery button{display:flex;flex-direction:column;gap:5px;font-size:13px}#gallery button[aria-pressed=true]{background:#e2f0e8;border:2px solid #087266;padding:7px}
+.title{display:flex;justify-content:space-between;align-items:center;width:100%}#gallery svg{padding:2px 7px}
+table{border-collapse:collapse;width:100%;font-size:14px;margin:16px 0 10px}td,th{border-bottom:1px solid #ced3cc;padding:6px 4px;text-align:left}td:nth-child(2){font-variant-numeric:tabular-nums}
+.dot{display:inline-block;width:12px;height:12px;margin-right:7px;border-radius:50%;border:1px solid #25434e66}
+#points{font-size:13px;white-space:pre-wrap}summary{cursor:pointer;font-size:14px;color:#09685d}
+@media(max-width:800px){section{grid-template-columns:1fr;gap:18px}main{padding:22px 16px}#gallery{grid-template-columns:repeat(3,1fr);gap:8px}.figure{padding:8px}.controls{gap:8px}#plot{max-width:380px}}
+</style>
+<main>
+<header><div class="over">Triangular lattice &nbsp; / &nbsp; Proposed classification</div>
+<h1>Six equal areas</h1>
+<p>Of the 18 layouts found up to rotation and reflection, two have five distinct shapes. Both first occur at side 24. In each, the repeated pieces are parallelograms with sides 24 and 12.</p>
+<div class="controls"><label>Board side <i>n</i> &nbsp;<input id="n" type="number" min="1" max="100000" step="1" value="24"></label>
+<span id="count"></span><label><input type="checkbox" id="grid" checked> Show unit grid</label></div></header>
+<section><div class="figure"><div id="plot"></div><small>Matching letters and colors mark congruent pieces.</small></div>
+<div><div id="slug" class="over"></div><h2 id="heading"></h2><p id="desc"></p>
+<table><thead><tr><th>Piece</th><th>Side lengths in order</th><th>Area</th></tr></thead><tbody id="pieces"></tbody></table>
+<p class="tiny">Area counts unit triangles. Congruence includes reflection.</p>
+<details><summary>Show exact lattice coordinates</summary><p class="tiny">The two unit axes meet at 60°. The origin is the board center.</p><pre id="points"></pre></details>
+</div></section>
+<div class="row"><h2>Available layouts</h2><span class="tiny">Select any diagram to inspect the pieces.</span></div>
+<div id="gallery"></div>
+<small>Computed from exact rational equations for convex polyiamonds. This is a proposed computer-assisted classification awaiting independent review. A layout appears at every multiple of its minimum side length.</small>
+</main>
+<script>
+const data=[{"side": 1, "shapes": "AAAAAA", "source": "chord", "polygons": [[[-1, 1], [-1, 0], [0, 0]], [[0, 1], [0, 0], [1, 0]], [[0, 1], [-1, 1], [0, 0]], [[1, -1], [1, 0], [0, 0]], [[0, -1], [0, 0], [-1, 0]], [[0, -1], [1, -1], [0, 0]]]}, {"side": 2, "shapes": "AAAAAA", "source": 13, "polygons": [[[0, -2], [0, 0], [-1, 1], [-1, -1]], [[2, 0], [1, 0], [1, -2], [2, -2]], [[1, -2], [1, 0], [0, 0], [0, -2]], [[1, 1], [-1, 1], [0, 0], [2, 0]], [[-2, 2], [-1, 1], [1, 1], [0, 2]], [[-1, -1], [-1, 1], [-2, 2], [-2, 0]]]}, {"side": 2, "shapes": "AAAAAA", "source": 117, "polygons": [[[2, 0], [0, 0], [0, -1], [2, -1]], [[-1, 2], [1, 0], [2, 0], [0, 2]], [[-2, 2], [0, 0], [1, 0], [-1, 2]], [[-1, -1], [-1, 1], [-2, 2], [-2, 0]], [[2, -1], [0, -1], [0, -2], [2, -2]], [[0, -2], [0, 0], [-1, 1], [-1, -1]]]}, {"side": 2, "shapes": "AAAAAA", "source": 168, "polygons": [[[-1, -1], [-1, 1], [-2, 2], [-2, 0]], [[1, 1], [1, -1], [2, -2], [2, 0]], [[-1, 1], [-1, 0], [1, 0], [1, 1]], [[-2, 2], [-1, 1], [1, 1], [0, 2]], [[1, -1], [1, 0], [-1, 0], [-1, -1]], [[2, -2], [1, -1], [-1, -1], [0, -2]]]}, {"side": 2, "shapes": "ABBABB", "source": "chord", "polygons": [[[-2, 2], [-2, 0], [0, 0]], [[1, 1], [-1, 1], [0, 0], [2, 0]], [[0, 2], [-2, 2], [-1, 1], [1, 1]], [[2, -2], [2, 0], [0, 0]], [[-1, -1], [1, -1], [0, 0], [-2, 0]], [[0, -2], [2, -2], [1, -1], [-1, -1]]]}, {"side": 2, "shapes": "ABBABB", "source": "chord", "polygons": [[[-2, 2], [-2, 0], [0, 0]], [[0, 2], [-1, 2], [1, 0], [2, 0]], [[-1, 2], [-2, 2], [0, 0], [1, 0]], [[0, 0], [-2, 0], [0, -2]], [[2, 0], [1, 0], [1, -2], [2, -2]], [[1, 0], [0, 0], [0, -2], [1, -2]]]}, {"side": 2, "shapes": "ABBABB", "source": "chord", "polygons": [[[-2, 2], [-2, 0], [0, 0]], [[1, 1], [-1, 1], [0, 0], [2, 0]], [[0, 2], [-2, 2], [-1, 1], [1, 1]], [[2, -2], [2, 0], [0, 0]], [[0, -2], [1, -2], [-1, 0], [-2, 0]], [[1, -2], [2, -2], [0, 0], [-1, 0]]]}, {"side": 2, "shapes": "ABBABB", "source": "chord", "polygons": [[[-2, 2], [-2, 0], [0, 0]], [[1, 1], [-1, 1], [0, 0], [2, 0]], [[0, 2], [-2, 2], [-1, 1], [1, 1]], [[0, 0], [-2, 0], [0, -2]], [[2, 0], [1, 0], [1, -2], [2, -2]], [[1, 0], [0, 0], [0, -2], [1, -2]]]}, {"side": 2, "shapes": "AAAABB", "source": "chord", "polygons": [[[-2, 2], [-2, 0], [0, 0]], [[0, 2], [0, 0], [2, 0]], [[0, 2], [-2, 2], [0, 0]], [[2, -2], [2, 0], [0, 0]], [[-1, -1], [1, -1], [0, 0], [-2, 0]], [[0, -2], [2, -2], [1, -1], [-1, -1]]]}, {"side": 2, "shapes": "ABABAA", "source": "chord", "polygons": [[[0, 2], [-1, 2], [1, 0], [2, 0]], [[-1, 0], [1, 0], [-1, 2]], [[-2, 0], [-1, 0], [-1, 2], [-2, 2]], [[2, -2], [2, 0], [0, 0]], [[0, -2], [1, -2], [-1, 0], [-2, 0]], [[1, -2], [2, -2], [0, 0], [-1, 0]]]}, {"side": 2, "shapes": "ABBABB", "source": "chord", "polygons": [[[-2, 2], [-2, 0], [0, 0]], [[1, 1], [-1, 1], [0, 0], [2, 0]], [[0, 2], [-2, 2], [-1, 1], [1, 1]], [[0, 0], [-2, 0], [0, -2]], [[2, 0], [0, 0], [0, -1], [2, -1]], [[2, -1], [0, -1], [0, -2], [2, -2]]]}, {"side": 2, "shapes": "ABABAA", "source": "chord", "polygons": [[[0, 2], [-1, 2], [1, 0], [2, 0]], [[-1, 0], [1, 0], [-1, 2]], [[-2, 0], [-1, 0], [-1, 2], [-2, 2]], [[2, -2], [2, 0], [0, 0]], [[-1, -1], [1, -1], [0, 0], [-2, 0]], [[0, -2], [2, -2], [1, -1], [-1, -1]]]}, {"side": 2, "shapes": "ABABBB", "source": "chord", "polygons": [[[0, 2], [-1, 2], [1, 0], [2, 0]], [[-1, 0], [1, 0], [-1, 2]], [[-2, 0], [-1, 0], [-1, 2], [-2, 2]], [[2, -2], [2, 0], [0, 0]], [[0, -2], [0, 0], [-2, 0]], [[0, -2], [2, -2], [0, 0]]]}, {"side": 2, "shapes": "ABAABA", "source": "chord", "polygons": [[[0, 2], [-1, 2], [1, 0], [2, 0]], [[-1, 0], [1, 0], [-1, 2]], [[-2, 0], [-1, 0], [-1, 2], [-2, 2]], [[0, -2], [1, -2], [-1, 0], [-2, 0]], [[1, 0], [-1, 0], [1, -2]], [[2, 0], [1, 0], [1, -2], [2, -2]]]}, {"side": 12, "shapes": "ABACBC", "source": 919, "polygons": [[[12, -6], [9, -3], [-1, -3], [8, -12], [12, -12]], [[-12, 6], [0, 6], [0, 12], [-12, 12]], [[-9, -3], [1, -3], [-8, 6], [-12, 6], [-12, 0]], [[8, -12], [-1, -3], [-9, -3], [0, -12]], [[0, 12], [0, 6], [12, -6], [12, 0]], [[1, -3], [9, -3], [0, 6], [-8, 6]]]}, {"side": 24, "shapes": "ABCACB", "source": 1029, "polygons": [[[-18, -6], [-7, -6], [-7, 12], [-24, 12], [-24, 0]], [[7, -24], [7, -6], [-18, -6], [0, -24]], [[-24, 12], [0, 12], [0, 24], [-24, 24]], [[24, -12], [18, -6], [7, -6], [7, -24], [24, -24]], [[0, 24], [0, 12], [24, -12], [24, 0]], [[-7, -6], [18, -6], [0, 12], [-7, 12]]]}, {"side": 24, "shapes": "ABACDE", "source": 1018, "polygons": [[[-12, -12], [-12, 12], [-24, 24], [-24, 0]], [[17, -24], [-1, -6], [-12, -6], [-12, -12], [0, -24]], [[-24, 24], [-12, 12], [12, 12], [0, 24]], [[24, -6], [-1, -6], [17, -24], [24, -24]], [[12, 12], [4, 12], [4, -6], [24, -6], [24, 0]], [[-12, -6], [4, -6], [4, 12], [-12, 12]]]}, {"side": 24, "shapes": "ABCDCE", "source": 1034, "polygons": [[[-18, -6], [-7, -6], [-7, 12], [-24, 12], [-24, 0]], [[16, -24], [-2, -6], [-18, -6], [0, -24]], [[-24, 12], [0, 12], [0, 24], [-24, 24]], [[24, -12], [18, -6], [-2, -6], [16, -24], [24, -24]], [[0, 24], [0, 12], [24, -12], [24, 0]], [[-7, -6], [18, -6], [0, 12], [-7, 12]]]}], $=s=>document.getElementById(s), colors=['#67c6b5','#fac875','#a5b7ee','#f79883','#d3baea','#b9d58c'];
+let id=16,n=24;
+const color=l=>colors[l.charCodeAt(0)-65], shapes=a=>new Set(a.shapes).size;
+const map=([x,y],d)=>[200*(x+y/2)/d,-100*Math.sqrt(3)*y/d];
+function figure(a,large){
+let str='<svg viewBox="-212 -184 424 368" role="img" aria-label="Regular hexagon with six equal pieces, '+shapes(a)+' shapes">',text='',out='';
+a.polygons.forEach((p,i)=>{
+ let q=p.map(v=>map(v,a.side)),c=[0,1].map(k=>q.reduce((v,w)=>v+w[k],0)/p.length),l=a.shapes[i];
+ let path='<polygon points="'+q.join(' ')+'" ';
+ str+=path+'fill="'+color(l)+'"/>';out+=path+'fill="none" stroke="#142e39" stroke-width="'+(large?1.7:4)+'" stroke-linejoin="round"/>';
+ if(large)text+='<text x="'+c[0]+'" y="'+(c[1]+6)+'" text-anchor="middle" font-size="17" font-weight="700" fill="#102d39">'+l+'<tspan font-size="11" dy="3">'+(i+1)+'</tspan></text>';
+});
+if(large&&$('grid').checked&&n<=80){
+ let g='';for(let i=1-n;i<n;i++){let p=map([Math.max(-n,-n-i),i],n),q=map([Math.min(n,n-i),i],n);g+='M'+p+'L'+q;}
+ for(let r of [0,60,120])str+='<path d="'+g+'" transform="rotate('+r+')" stroke="#102d39" stroke-opacity=".2" stroke-width=".65"/>';
+}
+return str+out+text+'</svg>';
+}
+function render(){
+ const available=data.map((a,i)=>i).filter(i=>n%data[i].side===0).reverse();
+ if(!available.includes(id))id=available[0];
+ $('grid').disabled=n>80;
+ $('count').textContent=available.length+' layout'+(available.length===1?'':'s')+' · up to '+shapes(data[available[0]])+' distinct shape'+(available.length===1?'':'s')+(n>80?' · grid hidden above 80':'');
+ const a=data[id],m=n/a.side;
+ $('plot').innerHTML=figure(a,true);
+ $('slug').textContent='Layout '+(id+1)+' / 18   ·   Minimum side '+a.side;
+ $('heading').textContent=shapes(a)+' distinct shape'+(shapes(a)===1?'':'s');
+ $('desc').textContent=(a.source==='chord'?'A complete straight cut crosses the center.':'There is no complete straight cut.')+' Each piece covers one sixth of the board.';
+ let pts='';
+ $('pieces').innerHTML=a.polygons.map((p,i)=>{
+ let l=a.shapes[i],v=p.map(([x,y])=>[x*m,y*m]);pts+=l+(i+1)+'   '+v.map(t=>'('+t+')').join(' ')+'\n';
+ let sides=v.map(([x,y],j)=>{let [u,w]=v[(j+1)%v.length];return Math.max(Math.abs(x-u),Math.abs(y-w),Math.abs(x+y-u-w))});
+ return '<tr><td><span class="dot" style="background:'+color(l)+'"></span>'+l+'<sub>'+(i+1)+'</sub></td><td>'+sides.join(' · ')+'</td><td>'+n*n+'</td></tr>';
+ }).join('');$('points').textContent=pts;
+ $('gallery').innerHTML=available.map(i=>'<button data-i="'+i+'" aria-pressed="'+(i===id)+'"><span class="title"><b>#'+(i+1)+'</b><span>n ≥ '+data[i].side+'</span></span>'+figure(data[i],false)+'<span>'+shapes(data[i])+' shape'+(shapes(data[i])===1?'':'s')+'</span></button>').join('').replaceAll('n ≥ ','min ');
+}
+$('gallery').onclick=e=>{const b=e.target.closest('button');if(!b)return;id=+b.dataset.i;render();document.querySelector('section').scrollIntoView({behavior:'smooth',block:'center'})};
+$('n').oninput=e=>{let v=+e.target.value;if(Number.isInteger(v)&&v>0&&v<=100000){n=v;render()}};
+$('n').onchange=()=>{$('n').value=n};$('grid').onchange=render;render();
+</script></html>

@@ -1,0 +1,54 @@
+<svg width="1000" height="1000" viewBox="0 0 1000 1000" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="t d">
+<title id="t">Hexagon · 20 triangles · 16 sizes</title>
+<desc id="d">Each triangle is labelled with its side length. Matching colors mark repeated sizes. Every repeated pair has opposite orientations.</desc>
+<rect width="1000" height="1000" fill="#FCFCFA"/>
+<g font-family="DejaVu Sans, Arial, sans-serif" fill="#122D46">
+<text x="48" y="48" font-size="15" letter-spacing="3" font-weight="700" fill="#407080">T-PERFECT  /  EQUILATERAL TILES</text>
+<text x="46" y="96" font-size="36" letter-spacing="-0.6" font-weight="600">Hexagon · 20 triangles · 16 sizes</text>
+<polygon points="894.74122896,516.38983051 466.79746672,516.38983051 680.76934784,887.00000000" stroke="#213851" stroke-width="1.6000" fill="#EBF0F4" stroke-linejoin="round"><title>Signed length -145</title></polygon>
+<text x="680.769348" y="649.646554" font-size="27.000000" text-anchor="middle" font-weight="600">145</text>
+<polygon points="452.04078527,516.38983051 894.74122896,516.38983051 673.39100711,133.00000000" stroke="#213851" stroke-width="1.6000" fill="#DCE6ED" stroke-linejoin="round"><title>Signed length 150</title></polygon>
+<text x="673.391007" y="398.313220" font-size="27.000000" text-anchor="middle" font-weight="600">150</text>
+<polygon points="530.25119699,626.29491525 229.21489527,626.29491525 379.73304613,887.00000000" stroke="#213851" stroke-width="1.6000" fill="#FF9780" stroke-linejoin="round"><title>Signed length -102</title></polygon>
+<text x="379.733046" y="722.916610" font-size="27.000000" text-anchor="middle" font-weight="600">102</text>
+<polygon points="673.39100711,133.00000000 266.10659891,133.00000000 469.74880301,485.71864407" stroke="#213851" stroke-width="1.6000" fill="#EBF0F4" stroke-linejoin="round"><title>Signed length -138</title></polygon>
+<text x="469.748803" y="260.292881" font-size="27.000000" text-anchor="middle" font-weight="600">138</text>
+<polygon points="403.34373646,626.29491525 530.25119699,626.29491525 466.79746672,516.38983051" stroke="#213851" stroke-width="1.6000" fill="#DCE6ED" stroke-linejoin="round"><title>Signed length 43</title></polygon>
+<text x="466.797467" y="598.477417" font-size="24.493140" text-anchor="middle" font-weight="600">43</text>
+<polygon points="105.25877104,411.59661017 426.95442679,411.59661017 266.10659891,133.00000000" stroke="#213851" stroke-width="1.6000" fill="#DCE6ED" stroke-linejoin="round"><title>Signed length 109</title></polygon>
+<text x="266.106599" y="328.451073" font-size="27.000000" text-anchor="middle" font-weight="600">109</text>
+<polygon points="466.79746672,516.38983051 452.04078527,516.38983051 459.41912599,529.16949153" stroke="#213851" stroke-width="0.3394" fill="#EBF0F4" stroke-linejoin="round"><title>Signed length -5</title></polygon>
+<text x="459.419126" y="521.951257" font-size="3.615387" text-anchor="middle" font-weight="600">5</text>
+<polygon points="353.17101951,411.59661017 105.25877104,411.59661017 229.21489527,626.29491525" stroke="#213851" stroke-width="1.6000" fill="#EBF0F4" stroke-linejoin="round"><title>Signed length -84</title></polygon>
+<text x="229.214895" y="492.882712" font-size="27.000000" text-anchor="middle" font-weight="600">84</text>
+<polygon points="469.74880301,485.71864407 434.33276752,485.71864407 452.04078527,516.38983051" stroke="#213851" stroke-width="0.8146" fill="#EBF0F4" stroke-linejoin="round"><title>Signed length -12</title></polygon>
+<text x="452.040785" y="498.403079" font-size="6.835295" text-anchor="middle" font-weight="600">12</text>
+<polygon points="229.21489527,626.29491525 403.34373646,626.29491525 316.27931587,475.49491525" stroke="#213851" stroke-width="1.6000" fill="#DCE6ED" stroke-linejoin="round"><title>Signed length 59</title></polygon>
+<text x="316.279316" y="585.748249" font-size="27.000000" text-anchor="middle" font-weight="600">59</text>
+<polygon points="384.16005057,485.71864407 469.74880301,485.71864407 426.95442679,411.59661017" stroke="#213851" stroke-width="1.6000" fill="#DCE6ED" stroke-linejoin="round"><title>Signed length 29</title></polygon>
+<text x="426.954427" y="466.958006" font-size="16.518629" text-anchor="middle" font-weight="600">29</text>
+<polygon points="459.41912599,529.16949153 347.26834692,529.16949153 403.34373646,626.29491525" stroke="#213851" stroke-width="1.6000" fill="#EBF0F4" stroke-linejoin="round"><title>Signed length -38</title></polygon>
+<text x="403.343736" y="569.336869" font-size="21.645100" text-anchor="middle" font-weight="600">38</text>
+<polygon points="426.95442679,411.59661017 353.17101951,411.59661017 390.06272315,475.49491525" stroke="#213851" stroke-width="1.6000" fill="#C2ABFA" stroke-linejoin="round"><title>Signed length -25</title></polygon>
+<text x="390.062723" y="438.022516" font-size="14.240198" text-anchor="middle" font-weight="600">25</text>
+<polygon points="409.24640904,529.16949153 459.41912599,529.16949153 434.33276752,485.71864407" stroke="#213851" stroke-width="1.1540" fill="#FFC65A" stroke-linejoin="round"><title>Signed length 17</title></polygon>
+<text x="434.332768" y="518.171876" font-size="9.683334" text-anchor="middle" font-weight="600">17</text>
+<polygon points="316.27931587,475.49491525 390.06272315,475.49491525 353.17101951,411.59661017" stroke="#213851" stroke-width="1.6000" fill="#C2ABFA" stroke-linejoin="round"><title>Signed length 25</title></polygon>
+<text x="353.171020" y="459.321951" font-size="14.240198" text-anchor="middle" font-weight="600">25</text>
+<polygon points="434.33276752,485.71864407 384.16005057,485.71864407 409.24640904,529.16949153" stroke="#213851" stroke-width="1.1540" fill="#FFC65A" stroke-linejoin="round"><title>Signed length -17</title></polygon>
+<text x="409.246409" y="503.688260" font-size="9.683334" text-anchor="middle" font-weight="600">17</text>
+<polygon points="378.25737798,475.49491525 316.27931587,475.49491525 347.26834692,529.16949153" stroke="#213851" stroke-width="1.4255" fill="#53D6C4" stroke-linejoin="round"><title>Signed length -21</title></polygon>
+<text x="347.268347" y="497.692676" font-size="11.961766" text-anchor="middle" font-weight="600">21</text>
+<polygon points="379.73304613,887.00000000 680.76934784,887.00000000 530.25119699,626.29491525" stroke="#213851" stroke-width="1.6000" fill="#FF9780" stroke-linejoin="round"><title>Signed length 102</title></polygon>
+<text x="530.251197" y="809.818305" font-size="27.000000" text-anchor="middle" font-weight="600">102</text>
+<polygon points="347.26834692,529.16949153 409.24640904,529.16949153 378.25737798,475.49491525" stroke="#213851" stroke-width="1.4255" fill="#53D6C4" stroke-linejoin="round"><title>Signed length 21</title></polygon>
+<text x="378.257378" y="515.584202" font-size="11.961766" text-anchor="middle" font-weight="600">21</text>
+<polygon points="390.06272315,475.49491525 378.25737798,475.49491525 384.16005057,485.71864407" stroke="#213851" stroke-width="0.2715" fill="#EBF0F4" stroke-linejoin="round"><title>Signed length -4</title></polygon>
+<text x="384.160051" y="479.944056" font-size="2.892310" text-anchor="middle" font-weight="600">4</text>
+<path d="M48 922H952" stroke="#C5D0DA"/>
+<text x="48" y="964" font-size="20" font-weight="500">Repeated side lengths</text>
+<rect x="346" y="945" width="23" height="23" rx="4" fill="#FFC65A"/><text x="378" y="964" font-size="21" font-weight="600">17</text>
+<rect x="468" y="945" width="23" height="23" rx="4" fill="#53D6C4"/><text x="500" y="964" font-size="21" font-weight="600">21</text>
+<rect x="590" y="945" width="23" height="23" rx="4" fill="#C2ABFA"/><text x="622" y="964" font-size="21" font-weight="600">25</text>
+<rect x="712" y="945" width="23" height="23" rx="4" fill="#FF9780"/><text x="744" y="964" font-size="21" font-weight="600">102</text>
+</g></svg>

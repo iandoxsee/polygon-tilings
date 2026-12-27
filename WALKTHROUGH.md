@@ -1,0 +1,242 @@
+# A beginner’s tour of polygon tilings
+
+A tiling covers a region with pieces whose interiors never overlap. A dissection starts with the region and asks where to cut it. You can usually picture both with paper and scissors. The rules about the pieces are what make the puzzles different.
+
+**Three places to start** · [Count five domino arrangements](#2-aztec-pillows) · [Find the repeated piece](#8-equal-areas-in-a-regular-hexagon) · [Try a puzzle with no legal moves](#1-frozen-tilings)
+
+[Main notes](README.md) · [Six explorations](#six-explorations) · [Reading the evidence](#reading-the-evidence)
+
+## Reading the evidence
+
+Ian Doxsee made heavy use of **Astra** throughout these investigations, including mathematical reasoning, proof drafts, programming, experiments and explanations. The notes invite independent review. Here are three different questions worth asking as you read.
+
+1. **Does this example work?** A list of coordinates lets you check whether the pieces fit and have the advertised sizes.
+2. **Are there other possibilities?** Even a program that checks every entry in a list needs an argument explaining why the list includes every possible case.
+3. **Does the argument work at every size?** A pattern can hold for thousands of tests and fail later. Look for the step that handles an arbitrary size. An earlier paper may supply that step. The [literature notes](LITERATURE.md) explain which results we use.
+
+Two pieces are *congruent* if you can line them up exactly by moving, turning or flipping one. A *translation* means sliding alone. In an *edge-to-edge* tiling, where two tiles share a positive length, they share a whole edge of each. Some notes allow a corner to land partway along another edge. That distinction changes which tilings are possible.
+
+## 1. Frozen tilings
+
+**Can you change one arrangement into another without lifting the entire puzzle?** The local move swaps a triangle and a square for a shifted triangle and two thin diamonds, or reverses that swap.
+
+![The same outline filled in two different ways with triangles and thin diamonds](flips/frozen.svg)
+
+Try to make the first move. Neither drawing has a square, so the forward move is impossible. Look for a triangle with two diamonds in exactly the arrangement needed to reverse the move. Neither drawing has that arrangement either. We call such a tiling *frozen*.
+
+The proposed construction gives a twelve-sided board with any requested number of frozen tilings, starting at two. The rule allows thin diamonds in both starting and ending arrangements. Requiring only squares and triangles there leaves a different question open.
+
+[Inspect the two arrangements](flips/README.md) · [Count the layers](flips/layers.md)
+
+## 2. Aztec pillows
+
+**How much information do we lose by counting only the total number of tilings?** Take four dominoes and a 2 by 4 board. That board is the order-two Aztec 3-pillow. Larger pillows have stepped ends.
+
+![All five ways to tile a two by four board, with zero, two, two, two and four vertical dominoes](guide/pillows.svg)
+
+Read the pictures left to right. Give a tiling one factor of *t* for each vertical domino. The five pictures together contribute
+
+$$1+t^2+t^2+t^2+t^4=1+3t^2+t^4.$$
+
+The coefficient 3 tells you that three tilings have two vertical dominoes. Substituting 1 for *t* gives the total, five. The order-three pillow has 20 tilings. Five divides 20, yet the order-two polynomial does not divide the order-three polynomial exactly.
+
+The project asks what the two polynomials have in common. Think of the greatest common divisor of 12 and 18, which is 6. Polynomials also have a largest common factor, normalized here to start with 1. To use the proposed formula, add three to each order. Even when those shifted numbers have no common divisor above one, there is a surprise. Shifted orders 7 and 12, meaning actual orders 4 and 9, share the factor $(1+2t^2)^2$.
+
+The proof assumes David Ihle’s product formula. A separate program counts from the boards and checks 1,683 comparisons across the full polynomial and its two parts through shifted order 36.
+
+[Start with divisibility](pillows/README.md) · [See all the exceptions](pillows/gcd.md)
+
+## 3. Staircase ribbons
+
+**Can a piece cover an infinite floor yet fail to cover every finite rectangle?** Start in one square of graph paper. Step right, up, then right, shading every square you visit. You now have a four-square ribbon with two turns.
+
+![A bent ribbon and the overlap forced above a pair of bottom contacts](ribbons/contact.svg)
+
+To cover the plane, label every square by the remainder of its column number plus its row number on division by four. Your ribbon hits all four labels exactly once. Slide copies so that their starting cells occupy all squares with the same label. Each cell gets covered once.
+
+Now put a wall at each end of a bottom row. A tile touching that row must stick out to one side higher up. The leftmost one has to reach right and the rightmost one has to reach left. Somewhere two neighbors reach toward each other. Their columns force them to overlap. The argument extends to every ribbon made by stepping right and up with at least two turns, even if copies can be rotated or reflected.
+
+[Follow the collision proof](ribbons/README.md) · [What if only one corner is closed?](ribbons/quadrant.md)
+
+## 4. Seven triangles in a dart
+
+**How do you cut a shape with an inward corner into equal areas?** The dart’s long tip sits at coordinates $(a,a)$. In this example the parameter is $a=41/26$.
+
+![Seven equal areas in a dart, grouped into one, two and four triangles](darts/seven.svg)
+
+First make three large triangles whose areas are in the ratio 1 to 2 to 4. Leave the smallest alone. Split the next base in two and the largest base in four. Join each division point to the opposite vertex. Triangles with equal bases and the same height have equal area, so you have seven equal shares.
+
+Why 41? Within this particular cutting method, the largest possible numerator of the reduced fraction for an odd number $N$ of pieces is proposed to be $N^2-8$. At seven that gives 49 minus 8. Other cutting methods have more freedom.
+
+[Reproduce the cut](darts/README.md) · [See what changes with nested cuts](darts/growth.md)
+
+## 5. Forty copies of one triangle
+
+**Can forty identical triangles with three unequal sides fill one equilateral triangle?** Earlier results leave just one candidate shape, with sides 5, 7 and 8, on a board of side 40. You may flip pieces, and corners can land inside other edges.
+
+The corners force just two ways to read the edge lengths along a board side, starting at its 8 end. Both rows add up to 40.
+
+```text
+A    8  5  7  7  8  5
+B    8  8  7  7  5  5
+```
+
+![In the second arrangement two edges of length seven make a straight segment blocked at both ends](forty/forty-B.svg)
+
+In the second row, a length of 14 gets trapped between two endpoints. Nothing on the other side can extend past either end. Try making 14 by adding 5s, 7s and 8s. Only 7 + 7 works. But the required corner angle cannot touch an edge of length 7 on this tile. The first row runs into a similar obstruction at length 7. The argument uses identical pieces throughout.
+
+[See both diagrams and the corner argument](forty/README.md)
+
+## 6. Which other triangle counts work?
+
+![Four equilateral triangles divided in two or six make eight or twenty-four congruent pieces.](guide/counts.svg)
+
+**Try drawing 24 pieces.** Join the midpoints of an equilateral triangle to get four smaller equilateral triangles. In each one draw the three lines from a corner to the midpoint of the opposite side. Each small triangle splits into six identical right triangles, giving 24 in total.
+
+Dividing each board side into $m$ equal parts gives a grid of $m^2$ small equilateral triangles. Cut each into two or six to get $2m^2$ or $6m^2$ copies. Taking $m=4$ in the second recipe gives 96.
+
+The difficult claim is that these recipes account for every possible count through 134. The project narrows the candidate shapes and supplies ten saved searches with a separate program for checking the rejected branches. The extension through 159 uses an external result at 135.
+
+[Read the classification](scalene/argument.md) · [Replay the exclusions](scalene/README.md)
+
+## 7. How many different sizes fit?
+
+**Fill a hexagon with 20 equilateral triangles and try to use as many distinct side lengths as possible.** Two pieces may have the same size if they point in opposite directions. Pieces that match by sliding alone are forbidden.
+
+![An irregular hexagon made from twenty equilateral triangles of sixteen sizes](triangles/examples/hexagon20.svg)
+
+The example has 16 sizes. In the [coordinate list](triangles/examples/hexagon20.json), look at the last number of each triple. The sign tells you the orientation. Both 25 and −25 occur, so those two pieces count as one size. The same happens with 102, 17 and 21. Those four repetitions explain why 20 tiles give 16 sizes. This hexagon may have unequal sides.
+
+[Inspect four constructions and their upper bounds](triangles/README.md)
+
+## 8. Equal areas in a regular hexagon
+
+**Can six pieces have equal areas and six different shapes?** Cut along the lines of triangular graph paper. Every piece must be convex, meaning that the segment joining any two of its points stays inside it.
+
+![Three six-piece layouts. Letters mark congruent pieces within each board. The right board contains A twice and four other shapes](guide/hexagons.svg)
+
+First join the center to all six corners. That gives one shape used six times. In the middle drawing each of three shapes occurs twice. The last drawing gets closer. The two A pieces still match after turning or flipping.
+
+The proposed catalogue has five layouts for five pieces and eighteen for six, after ignoring scale, labels and symmetries of the board. Every layout repeats a shape. The direct check verifies the 23 drawings. A separate argument is needed to show the catalogue is complete. Other researchers also report exclusions at these counts.
+
+[Inspect the layouts and the two kinds of verification](hexagons/README.md)
+
+## 9. Seven rectangles with almost equal areas
+
+**Cut a large rectangle into exactly seven smaller rectangles.** Every side length must be a positive integer. A 2 by 3 piece and a 3 by 2 piece would be duplicates, which are forbidden. Score the result by subtracting the smallest area from the largest. This score is the *defect*.
+
+![A seven-piece cut of a 1638 by 585 rectangle with the dimensions of each piece](mondrian/seven.svg)
+
+Try two of the products. The long top piece has area $1329 × 103 = 136887$. The central piece of size 655 by 209 has area 136895. All seven areas lie between these extremes. The defect is just eight.
+
+As both board dimensions grow, how low can the best score repeatedly get? The proposed answer for seven pieces is 8 for nonsquare boards and 280 for squares. Some board sizes can be much harder. Fixing the piece count matters.
+
+[See how the families of boards are constructed](mondrian/README.md)
+
+## 10. Repetitions in domino formulas
+
+**How many ways can you tile a long rectangle?** For a board two cells high, consider the left edge. Either a vertical domino fills it or two horizontal dominoes fill the first two columns. Removing them leaves a shorter board. Adding the counts for the two shorter lengths gives the next one.
+
+![The two ways to begin a two-row domino board](guide/dominoes.svg)
+
+For widths above two the counting rules get complicated. One way to package them uses a fraction made from polynomials. A *root* is a number that makes a polynomial zero. The denominator can contain the same root twice, just as $(x-2)^2$ does.
+
+This project studies Stanley’s explicit denominator before cancelling factors. Add one to the width. If the result is a power of a prime, or has only the prime factors 2 and 3 or only 2 and 5, the proposed proof rules out repeated roots. Width 11 qualifies because 12 is $2^2 × 3$. The full conjecture for arbitrary widths remains open here.
+
+[Read the number-theory argument](dominoes/README.md) · [See the finite test](dominoes/finite.md)
+
+## 11. Making a polygonal Spectre
+
+**Can the shape of a puzzle edge force matching?** Start with the polygon called Tile(1,1). Color its marked corners alternately red and blue. Give every edge the same small bend, always reading from red to blue.
+
+![A straight edge replaced by a bent path and another copy fitted against it](guide/edge.svg)
+
+If the red endpoints and the first segments match, both tiles arrive at their first bend together. When they turn together too, the entire paths must agree. This can force all pieces to have the same handedness, like using only left gloves. The proof also needs to show that straightening all the paths gives a valid tiling. It builds on the original authors’ aperiodicity theorem.
+
+The initial note treats a restricted set of bend angles. [Exploration 13](#13-the-first-bend) addresses some of the exceptions.
+
+[Read the sufficient condition and its assumptions](plane/spectre.md)
+
+## 12. A ring around a polygon
+
+**How far can you get if you try to tile the plane with a shape that eventually fails?** Surround one tile with copies. A complete first ring, called a *corona*, covers a neighborhood of the central tile on every side and at every corner.
+
+![Two regular heptagon corners leave too little space for a third](guide/corona.svg)
+
+A regular heptagon has angles of about 128.6°. Two leave about 102.9° to reach a full turn. A third will not fit. An irregular heptagon could use a smaller angle there, but the side lengths have to match as well.
+
+Under whole-edge matching at the central corners, the proposed argument rules out even one ring for convex polygons with at least seven sides and at most one repeated pair of lengths. It keeps track of which lengths can meet at a corner and how much angle is still available.
+
+[Read the ring argument](plane/corona.md)
+
+## Six explorations
+
+These are follow-up questions. Each has a concrete result to check and a limit on what it establishes.
+
+### 13. The first bend
+
+![A convex sector and a concave sector meet at a bend and together fill a full turn.](guide/bends.svg)
+
+At a junction of three red corners there are three rays between neighboring tiles. Each tile contributes one inward and one outward bend. Two inward bends would need more than a full turn, so they cannot be paired together. Three inward bends and three pairs force exactly one inward bend per pair. This counting idea handles a 45° turn that the first argument left out.
+
+The follow-up proposes that every single bend strictly between 0° and 90° works for the specified simple, consistently oriented decoration. One special 60° case needs a finite check. More complicated paths still have restrictions.
+
+[Inspect the first-bend test](explorations/spectre.md)
+
+### 14. Five edge lengths on a heptagon
+
+![Schematic edge labels with one triple or two repeated pairs. The lengths are not drawn to scale.](guide/patterns.svg)
+
+Seven sides with exactly five lengths can have one length used three times, or two lengths each used twice. Place those labels around the boundary. After allowing turns, reflections and relabeling, there are 16 different patterns.
+
+The search tries the neighbors across each side and checks whether the corner angles can add up. Each rejected combination comes with integer arithmetic showing why the angles cannot fit. The proposed bound is **at most four distinct side lengths** for a complete edge-to-edge first ring. It leaves open whether a four-length example works.
+
+[See the proof and certificates](explorations/heptagon.md)
+
+### 15. Triangular boards and stones
+
+![The two nine-row solutions are reflections. The highlighted stone touches the left or right end of row three.](guide/stones.svg)
+
+Picture a triangular stack of dots. A stone covers the three nearest dots forming a tiny triangle, either pointing up or pointing down. Color the board so each stone covers one dot of each of three colors.
+
+Pair the first two colors according to each stone. Locally there may be a choice of two dots of the third color. The proposed test joins those alternatives by a line, merging all outside choices into a single exit. If the lines form a connected network without a loop, follow each line toward the exit. Choosing the starting point of each arrow completes the tiling uniquely.
+
+For nine rows there are two solutions, related by reflection. Picking just the left-hand version lets us study half the count. The longer-term question asks whether sufficiently large counts are divisible by every fixed power of two.
+
+[Follow the tree argument](explorations/stones.md)
+
+### 16. Can strips of squares slide?
+
+![Candidate strip size sets share 1, 3 and 4. Only one contains 2 and only the other contains 6.](guide/squares.svg)
+
+Use squares of all six side lengths from 1 through 6. Two neighbors cannot share a complete side of both squares. In addition, any two squares of the same size must be interchangeable by a symmetry of the whole tiling.
+
+Imagine sliding one horizontal strip slightly to the right. To preserve the symmetries while allowing arbitrary offsets, separate families of strips would need disjoint sets of sizes. The two candidate sets left by the calculation overlap in 1, 3 and 4. Only the first contains 2 and only the second contains 6. They cannot split the six sizes between them.
+
+The proposed result puts the corners on a grid with half-unit spacing after moving the whole tiling into place. This reduces classification to finitely many possibilities. It does not list them.
+
+[See the strip enumeration](explorations/squares.md)
+
+### 17. Counting by rotation
+
+![Two order-two solutions. A dark line joins each straight group of three hexagonal cells.](guide/benzels.svg)
+
+A *benzel* here is a board of hexagonal cells. Each tile is a straight row of three cells. Rotate a solution by 120° and then by another 120°. Either you have produced three different solutions or the first rotation already returned the original one.
+
+All groups of three disappear when you take the remainder after division by three. So it is enough to count solutions fixed by rotation to find that remainder. At order five the program counted **196,711,737,996,092,119** fixed tilings. The remainder is one, so the full count must also leave one. The full count itself remains unknown here.
+
+[See the smaller counts and reproduction instructions](explorations/benzels.md)
+
+### 18. Why 160 pieces is harder than 40
+
+Double the side of the 40-piece board from 40 to 80. Its area quadruples. The same 5–7–8 triangle would now have to fit 160 times. There is more room for seams on opposite sides of a line to break at different places.
+
+![A seam of length 21 divided into three sevens above and a five and two eights below](guide/contacts.svg)
+
+Trace the breaks at 5, 7, 13 and 14. Each is a *split contact*, where an endpoint on one side meets the middle of an edge on the other. The diagram shows the length arithmetic only. The proposed counting argument forces at least **58** split contacts in a hypothetical 160-piece tiling. Whether such a tiling exists is still unresolved here.
+
+[Read the bound](explorations/contacts.md)
+
+---
+
+[Back to the illustrated index](README.md) · [Run the checks](README.md#reproduce-the-checks) · [Read the literature notes](LITERATURE.md)

@@ -1,0 +1,3 @@
+3 8 7 48 no nodes 13402948 maxdepth 81 blocked 0 stuck 3606656 angle 173276
+5 21 19 105 no nodes 25439261 maxdepth 85 blocked 0 stuck 6102084 angle 212827
+7 15 13 105 no nodes 22114149 maxdepth 90 blocked 0 stuck 7772136 angle 78931

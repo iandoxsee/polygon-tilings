@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 140"
+ font-family="DejaVu Sans,sans-serif" font-weight="bold" text-anchor="middle" fill="#193752">
+<title>Five domino tilings of a two by four rectangle</title>
+<rect width="900" height="140" rx="14" fill="#f7fafc"/>
+<rect x="19" y="21" width="70" height="34" rx="5" fill="#83d4c2" stroke="#193752" stroke-width="2"/>
+<rect x="19" y="57" width="70" height="34" rx="5" fill="#83d4c2" stroke="#193752" stroke-width="2"/>
+<rect x="91" y="21" width="70" height="34" rx="5" fill="#83d4c2" stroke="#193752" stroke-width="2"/>
+<rect x="91" y="57" width="70" height="34" rx="5" fill="#83d4c2" stroke="#193752" stroke-width="2"/>
+<text x="90.00" y="119.00" font-size="16">0 vertical</text>
+<rect x="199" y="21" width="70" height="34" rx="5" fill="#83d4c2" stroke="#193752" stroke-width="2"/>
+<rect x="199" y="57" width="70" height="34" rx="5" fill="#83d4c2" stroke="#193752" stroke-width="2"/>
+<rect x="271" y="21" width="34" height="70" rx="5" fill="#ffd18a" stroke="#193752" stroke-width="2"/>
+<rect x="307" y="21" width="34" height="70" rx="5" fill="#ffd18a" stroke="#193752" stroke-width="2"/>
+<text x="270.00" y="119.00" font-size="16">2 vertical</text>
+<rect x="379" y="21" width="34" height="70" rx="5" fill="#ffd18a" stroke="#193752" stroke-width="2"/>
+<rect x="415" y="21" width="70" height="34" rx="5" fill="#83d4c2" stroke="#193752" stroke-width="2"/>
+<rect x="415" y="57" width="70" height="34" rx="5" fill="#83d4c2" stroke="#193752" stroke-width="2"/>
+<rect x="487" y="21" width="34" height="70" rx="5" fill="#ffd18a" stroke="#193752" stroke-width="2"/>
+<text x="450.00" y="119.00" font-size="16">2 vertical</text>
+<rect x="559" y="21" width="34" height="70" rx="5" fill="#ffd18a" stroke="#193752" stroke-width="2"/>
+<rect x="595" y="21" width="34" height="70" rx="5" fill="#ffd18a" stroke="#193752" stroke-width="2"/>
+<rect x="631" y="21" width="70" height="34" rx="5" fill="#83d4c2" stroke="#193752" stroke-width="2"/>
+<rect x="631" y="57" width="70" height="34" rx="5" fill="#83d4c2" stroke="#193752" stroke-width="2"/>
+<text x="630.00" y="119.00" font-size="16">2 vertical</text>
+<rect x="739" y="21" width="34" height="70" rx="5" fill="#ffd18a" stroke="#193752" stroke-width="2"/>
+<rect x="775" y="21" width="34" height="70" rx="5" fill="#ffd18a" stroke="#193752" stroke-width="2"/>
+<rect x="811" y="21" width="34" height="70" rx="5" fill="#ffd18a" stroke="#193752" stroke-width="2"/>
+<rect x="847" y="21" width="34" height="70" rx="5" fill="#ffd18a" stroke="#193752" stroke-width="2"/>
+<text x="810.00" y="119.00" font-size="16">4 vertical</text>
+</svg>

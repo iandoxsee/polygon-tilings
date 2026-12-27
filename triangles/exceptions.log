@@ -1,0 +1,30 @@
+Vertices 17, remove 3, t-perfect target 6
+maps 466 systems 858 roots 1895 nonzero 1135 target 0
+Vertices 18, remove 3, t-perfect target 7
+maps 1543 systems 2818 roots 6978 nonzero 4043 target 0
+Vertices 19, remove 3, t-perfect target 10
+candidate 19 bcdefg,aghijc,abjd,acjkle,adlmnf,aenopg,afpqhb,bgqi,bhqprj,birkdc,djrsml,dkme,elkson,emof,fnmsrp,foriqg,gpih,iposkj,krom 0 2 7 sizes 10
+candidate 19 bcdefg,aghijc,abjd,acjkle,adlmnf,aenopg,afpqhb,bgqi,bhqprj,birkdc,djrsml,dkme,elkson,emof,fnmsrp,foriqg,gpih,iposkj,krom 1 4 7 sizes 10
+candidate 19 bcdefg,aghijc,abjkld,acle,adlmnf,aeng,afnohb,bgopqi,bhqrkj,bikc,cjirsl,cksqpmed,elpn,empogf,gnph,honmlq,hplsri,iqsk,krql 0 5 7 sizes 10
+maps 4583 systems 8835 roots 23505 nonzero 12924 target 3
+Vertices 21, remove 3, t-perfect target 12
+maps 50116 systems 98492 roots 311954 nonzero 159634 target 0
+Vertices 22, remove 3, t-perfect target 13
+candidate 22 bcdefg,aghijc,abjkld,aclmne,adnopf,aepqrg,afrshb,bgsi,bhstuj,biuvkc,cjvnml,ckmd,dlkn,dmkvoe,envp,eovuqf,fputsr,fqsg,grqtih,isqu,itqpvj,juponk 0 7 7 sizes 13
+candidate 22 bcdefg,aghijc,abjkld,aclmne,adnopf,aepqrg,afrshb,bgsi,bhstuj,biuvkc,cjvnml,ckmd,dlkn,dmkvoe,envp,eovuqf,fputsr,fqsg,grqtih,isqu,itqpvj,juponk 1 15 7 sizes 13
+candidate 22 bcdefg,aghijc,abjd,acjkle,adlf,aelmhg,afhb,bgfmni,bhnopqrj,birkdc,djrstl,dktmfe,fltonh,hmoi,inmtup,iousvq,ipvr,iqvskj,krvput,ksuoml,otsp,psrq 1 10 7 sizes 13
+maps 171168 systems 337102 roots 1157077 nonzero 570953 target 3
+Vertices 16, remove 1, t-perfect target 9
+maps 185 systems 370 roots 5180 nonzero 3141 target 0
+Vertices 18, remove 1, t-perfect target 11
+maps 1543 systems 3086 roots 49376 nonzero 26441 target 0
+Vertices 17, remove 2, t-perfect target 9
+maps 466 systems 932 roots 12085 nonzero 6514 target 0
+Vertices 18, remove 2, t-perfect target 10
+maps 1543 systems 3086 roots 42398 nonzero 22398 target 0
+Vertices 20, remove 2, t-perfect target 12
+maps 15374 systems 30748 roots 466592 nonzero 222955 target 0
+Vertices 21, remove 2, t-perfect target 13
+maps 50116 systems 100232 roots 1592454 nonzero 724026 target 0
+Vertices 24, remove 2, t-perfect target 16
+maps 2024119 systems 4048238 roots 73149640 nonzero 30029968 target 0

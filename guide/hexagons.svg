@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 306"
+ font-family="DejaVu Sans,sans-serif" font-weight="bold" text-anchor="middle" fill="#193752">
+<title>Six equal areas with one, three and five distinct shapes</title>
+<rect width="900" height="306" rx="14" fill="#f7fafc"/>
+<polygon points="85.500,24.283 21.000,136.000 150.000,136.000" fill="#83d4c2" stroke="#193752" stroke-width="2" stroke-linejoin="round"/>
+<text x="85.50" y="103.76" font-size="16">A</text>
+<polygon points="214.500,24.283 150.000,136.000 279.000,136.000" fill="#83d4c2" stroke="#193752" stroke-width="2" stroke-linejoin="round"/>
+<text x="214.50" y="103.76" font-size="16">A</text>
+<polygon points="214.500,24.283 85.500,24.283 150.000,136.000" fill="#83d4c2" stroke="#193752" stroke-width="2" stroke-linejoin="round"/>
+<text x="150.00" y="66.52" font-size="16">A</text>
+<polygon points="214.500,247.717 279.000,136.000 150.000,136.000" fill="#83d4c2" stroke="#193752" stroke-width="2" stroke-linejoin="round"/>
+<text x="214.50" y="178.24" font-size="16">A</text>
+<polygon points="85.500,247.717 150.000,136.000 21.000,136.000" fill="#83d4c2" stroke="#193752" stroke-width="2" stroke-linejoin="round"/>
+<text x="85.50" y="178.24" font-size="16">A</text>
+<polygon points="85.500,247.717 214.500,247.717 150.000,136.000" fill="#83d4c2" stroke="#193752" stroke-width="2" stroke-linejoin="round"/>
+<text x="150.00" y="215.48" font-size="16">A</text>
+<text x="150.00" y="284.00" font-size="16">1 shape</text>
+<polygon points="546.750,191.859 530.625,163.929 423.125,163.929 471.500,247.717 514.500,247.717" fill="#83d4c2" stroke="#193752" stroke-width="2" stroke-linejoin="round"/>
+<text x="497.30" y="208.03" font-size="16">A</text>
+<polygon points="353.250,80.141 482.250,80.141 514.500,24.283 385.500,24.283" fill="#ffd18a" stroke="#193752" stroke-width="2" stroke-linejoin="round"/>
+<text x="433.88" y="57.21" font-size="16">B</text>
+<polygon points="337.125,163.929 444.625,163.929 396.250,80.141 353.250,80.141 321.000,136.000" fill="#83d4c2" stroke="#193752" stroke-width="2" stroke-linejoin="round"/>
+<text x="370.45" y="129.83" font-size="16">A</text>
+<polygon points="471.500,247.717 423.125,163.929 337.125,163.929 385.500,247.717" fill="#b8cdf9" stroke="#193752" stroke-width="2" stroke-linejoin="round"/>
+<text x="404.31" y="210.82" font-size="16">C</text>
+<polygon points="514.500,24.283 482.250,80.141 546.750,191.859 579.000,136.000" fill="#ffd18a" stroke="#193752" stroke-width="2" stroke-linejoin="round"/>
+<text x="530.62" y="113.07" font-size="16">B</text>
+<polygon points="444.625,163.929 530.625,163.929 482.250,80.141 396.250,80.141" fill="#b8cdf9" stroke="#193752" stroke-width="2" stroke-linejoin="round"/>
+<text x="463.44" y="127.04" font-size="16">C</text>
+<text x="450.00" y="284.00" font-size="16">3 shapes</text>
+<polygon points="653.250,191.859 717.750,80.141 685.500,24.283 621.000,136.000" fill="#83d4c2" stroke="#193752" stroke-width="2" stroke-linejoin="round"/>
+<text x="669.38" y="113.07" font-size="16">A</text>
+<polygon points="776.875,247.717 728.500,163.929 669.375,163.929 653.250,191.859 685.500,247.717" fill="#ffd18a" stroke="#193752" stroke-width="2" stroke-linejoin="round"/>
+<text x="702.70" y="208.03" font-size="16">B</text>
+<polygon points="685.500,24.283 717.750,80.141 846.750,80.141 814.500,24.283" fill="#83d4c2" stroke="#193752" stroke-width="2" stroke-linejoin="round"/>
+<text x="766.12" y="57.21" font-size="16">A</text>
+<polygon points="862.875,163.929 728.500,163.929 776.875,247.717 814.500,247.717" fill="#b8cdf9" stroke="#193752" stroke-width="2" stroke-linejoin="round"/>
+<text x="795.69" y="210.82" font-size="16">C</text>
+<polygon points="846.750,80.141 803.750,80.141 755.375,163.929 862.875,163.929 879.000,136.000" fill="#f3a5a0" stroke="#193752" stroke-width="2" stroke-linejoin="round"/>
+<text x="829.55" y="129.83" font-size="16">D</text>
+<polygon points="669.375,163.929 755.375,163.929 803.750,80.141 717.750,80.141" fill="#cfb6e9" stroke="#193752" stroke-width="2" stroke-linejoin="round"/>
+<text x="736.56" y="127.04" font-size="16">E</text>
+<text x="750.00" y="284.00" font-size="16">5 shapes</text>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 770 295" font-family="DejaVu Sans,sans-serif" fill="#16354b" text-anchor="middle">
+<title>Two bottom contacts pointing inward</title>
+<rect width="100%" height="100%" fill="#fff"/>
+<text x="180" y="39" font-size="20" font-weight="700" fill="#16354b">A two-bend ribbon</text>
+<text x="550" y="39" font-size="20" font-weight="700" fill="#16354b">The forced collision</text>
+<polygon points="54.000,170.000 96.000,170.000 96.000,212.000 54.000,212.000" fill="#90d7c6" stroke="#16354b" stroke-width="1.8" stroke-linejoin="round"/>
+<polygon points="96.000,170.000 138.000,170.000 138.000,212.000 96.000,212.000" fill="#90d7c6" stroke="#16354b" stroke-width="1.8" stroke-linejoin="round"/>
+<polygon points="138.000,170.000 180.000,170.000 180.000,212.000 138.000,212.000" fill="#90d7c6" stroke="#16354b" stroke-width="1.8" stroke-linejoin="round"/>
+<polygon points="180.000,170.000 222.000,170.000 222.000,212.000 180.000,212.000" fill="#90d7c6" stroke="#16354b" stroke-width="1.8" stroke-linejoin="round"/>
+<polygon points="180.000,128.000 222.000,128.000 222.000,170.000 180.000,170.000" fill="#90d7c6" stroke="#16354b" stroke-width="1.8" stroke-linejoin="round"/>
+<polygon points="180.000,86.000 222.000,86.000 222.000,128.000 180.000,128.000" fill="#90d7c6" stroke="#16354b" stroke-width="1.8" stroke-linejoin="round"/>
+<polygon points="222.000,86.000 264.000,86.000 264.000,128.000 222.000,128.000" fill="#90d7c6" stroke="#16354b" stroke-width="1.8" stroke-linejoin="round"/>
+<polygon points="264.000,86.000 306.000,86.000 306.000,128.000 264.000,128.000" fill="#90d7c6" stroke="#16354b" stroke-width="1.8" stroke-linejoin="round"/>
+<text x="180" y="261" font-size="16" font-weight="500" fill="#16354b">Three right, two up, two right</text>
+<polygon points="442.000,176.000 478.000,176.000 478.000,212.000 442.000,212.000" fill="#90d7c6" stroke="#16354b" stroke-width="1.8" stroke-linejoin="round"/>
+<polygon points="478.000,176.000 514.000,176.000 514.000,212.000 478.000,212.000" fill="#90d7c6" stroke="#16354b" stroke-width="1.8" stroke-linejoin="round"/>
+<polygon points="514.000,176.000 550.000,176.000 550.000,212.000 514.000,212.000" fill="#90d7c6" stroke="#16354b" stroke-width="1.8" stroke-linejoin="round"/>
+<polygon points="514.000,140.000 550.000,140.000 550.000,176.000 514.000,176.000" fill="#90d7c6" stroke="#16354b" stroke-width="1.8" stroke-linejoin="round"/>
+<polygon points="514.000,104.000 550.000,104.000 550.000,140.000 514.000,140.000" fill="#90d7c6" stroke="#16354b" stroke-width="1.8" stroke-linejoin="round"/>
+<polygon points="514.000,68.000 550.000,68.000 550.000,104.000 514.000,104.000" fill="#90d7c6" stroke="#16354b" stroke-width="1.8" stroke-linejoin="round"/>
+<polygon points="550.000,68.000 586.000,68.000 586.000,104.000 550.000,104.000" fill="#90d7c6" stroke="#16354b" stroke-width="1.8" stroke-linejoin="round"/>
+<polygon points="550.000,176.000 586.000,176.000 586.000,212.000 550.000,212.000" fill="#ffd389" stroke="#16354b" stroke-width="1.8" stroke-linejoin="round"/>
+<polygon points="586.000,176.000 622.000,176.000 622.000,212.000 586.000,212.000" fill="#ffd389" stroke="#16354b" stroke-width="1.8" stroke-linejoin="round"/>
+<polygon points="622.000,176.000 658.000,176.000 658.000,212.000 622.000,212.000" fill="#ffd389" stroke="#16354b" stroke-width="1.8" stroke-linejoin="round"/>
+<polygon points="550.000,140.000 586.000,140.000 586.000,176.000 550.000,176.000" fill="#ffd389" stroke="#16354b" stroke-width="1.8" stroke-linejoin="round"/>
+<polygon points="550.000,104.000 586.000,104.000 586.000,140.000 550.000,140.000" fill="#ffd389" stroke="#16354b" stroke-width="1.8" stroke-linejoin="round"/>
+<polygon points="514.000,104.000 550.000,104.000 550.000,140.000 514.000,140.000" fill="#bb3531" stroke="#16354b" stroke-width="1.8" stroke-linejoin="round"/>
+<text x="532" y="131" font-size="26" font-weight="700" fill="white">×</text>
+<text x="496" y="202" font-size="29" font-weight="500" fill="#16354b">⟶</text>
+<text x="604" y="202" font-size="29" font-weight="500" fill="#16354b">⟵</text>
+<text x="550" y="261" font-size="16" font-weight="500" fill="#16354b">The lower arm hits the filled column</text>
+</svg>

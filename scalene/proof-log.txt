@@ -1,0 +1,30 @@
+directions 26
+3 5 7 15 no nodes 77 maxdepth 7 blocked 3 stuck 23 angle 0
+Checked 77 nodes for 3,5,7 in side 15
+directions 20
+3 8 7 24 no nodes 19 maxdepth 10 blocked 0 stuck 2 angle 1
+Checked 19 nodes for 3,8,7 in side 24
+directions 14
+5 8 7 40 no nodes 173 maxdepth 19 blocked 28 stuck 9 angle 10
+Checked 173 nodes for 5,8,7 in side 40
+directions 24
+7 8 13 56 no nodes 120153 maxdepth 42 blocked 22682 stuck 15828 angle 0
+Checked 120153 nodes for 7,8,13 in side 56
+directions 26
+3 5 7 30 no nodes 1518568 maxdepth 49 blocked 211306 stuck 254326 angle 2434
+Checked 1518568 nodes for 3,5,7 in side 30
+directions 35
+5 16 19 80 no nodes 523320 maxdepth 55 blocked 74188 stuck 53757 angle 95
+Checked 523320 nodes for 5,16,19 in side 80
+directions 20
+3 8 7 48 no nodes 2100834 maxdepth 80 blocked 235181 stuck 177501 angle 72725
+Checked 2100834 nodes for 3,8,7 in side 48
+directions 31
+5 21 19 105 no nodes 21384 maxdepth 71 blocked 2446 stuck 1796 angle 490
+Checked 21384 nodes for 5,21,19 in side 105
+directions 17
+7 15 13 105 no nodes 47473 maxdepth 78 blocked 8622 stuck 4387 angle 272
+Checked 47473 nodes for 7,15,13 in side 105
+directions 15
+8 15 13 120 no nodes 1064507 maxdepth 97 blocked 201978 stuck 37641 angle 44219
+Checked 1064507 nodes for 8,15,13 in side 120

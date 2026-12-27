@@ -1,0 +1,17 @@
+name: Verify tiling examples and certificates
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - run: python3 check.py --full
+      - run: python3 figures.py && python3 -B guide/draw.py && git diff --exit-code -- '*.svg'

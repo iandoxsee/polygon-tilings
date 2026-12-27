@@ -1,0 +1,142 @@
+Index	Search terms	Rows returned
+arXiv	"square-triangle" AND "tilings"	26
+arXiv	"square-triangle" AND "flips"	1
+arXiv	"tilings" AND "dodecagon"	33
+arXiv	"quadrant" AND "polyominoes"	5
+arXiv	"polyomino" AND "Golomb"	2
+arXiv	"tiling" AND "equilateral triangle"	43
+arXiv	"congruent triangles"	20
+arXiv	"equidissections"	10
+arXiv	"equidissection"	10
+arXiv	"polyiamonds" AND "convex"	4
+arXiv	"Mondrian" AND "rectangles"	10
+arXiv	"equilateral triangles" AND "different sizes"	2
+arXiv	"equilateral triangle dissections"	1
+arXiv	"Stanley" AND "dimer coverings"	2
+arXiv	"Stanley" AND "domino" AND "recurrence"	1
+arXiv	"Pell" AND "primitive parts"	1
+arXiv	"Pell" AND "square classes"	0
+arXiv	"Aztec pillow"	2
+arXiv	"Heesch number"	8
+arXiv	"trapezoids" AND "rep-tiles"	0
+arXiv	"benzels"	5
+arXiv	"Spectre" AND "aperiodic"	9
+arXiv	"similar triangles" AND "regular polygon"	1
+arXiv	"dissecting" AND "square" AND "congruent"	9
+arXiv	"square" AND "congruent" AND "trapezoid"	2
+arXiv	"rep-tile" AND "trapezoid"	0
+arXiv	"rectangular order" AND "polyomino"	0
+arXiv	"tilings" AND "half-strip"	2
+arXiv	"isohedral" AND "polyomino"	2
+arXiv	"unilateral" AND "squares"	35
+arXiv	"heptagon" AND "corona"	0
+arXiv	"Heesch" AND "convex"	3
+arXiv	"wall" AND "polyform"	1
+arXiv	"spectre" AND "monotile"	11
+arXiv	"aperiodic" AND "polyominoes"	2
+arXiv	"undecidable" AND "polygon" AND "tiling"	4
+arXiv	"periodic" AND "monotile"	27
+arXiv	"pentagonal number" AND "tribone"	1
+arXiv	"stone" AND "benzel"	2
+arXiv	"halved hexagons" AND "lozenge"	5
+arXiv	"Pell" AND "square" AND "Lucas sequences"	2
+arXiv	"perfect" AND "Mondrian"	7
+arXiv	"triangle" AND "congruent" AND "equilateral"	23
+Crossref title	square triangle tilings flips	18
+Crossref title	square triangle tilings dodecagon	18
+Crossref title	polyomino tiling quadrant	18
+Crossref title	polyomino tiling bent strips	18
+Crossref title	ribbon polyomino rectangle tiling	18
+Crossref title	Tiling an equilateral triangle congruent scalene triangles	18
+Crossref title	Tiling triangles with 120 angles	18
+Crossref title	Equidissections of kite shaped quadrilaterals	18
+Crossref title	Equidissections of darts	18
+Crossref title	odd equidissections quadrilaterals	18
+Crossref title	Sophie Taeuber-Arp problem polyiamonds	18
+Crossref title	Mondrian art problem defect	17
+Crossref title	Tilings of convex polygons by equilateral triangles of many different sizes	18
+Crossref title	perfect dissections equilateral triangles sizes	18
+Crossref title	Stanley conjecture dimer coverings	18
+Crossref title	primitive Pell numbers square factors	18
+Crossref title	square terms Lucas sequences same square class	18
+Crossref title	Aztec pillows divisibility	18
+Crossref title	convex polygons Heesch coronas	18
+Crossref title	rep tile trapezoids	18
+Crossref title	tilings triangular grid benzels	18
+Crossref title	spectre monotiles matching	18
+Crossref bibliography	polyomino rectangle Klarner Golomb bent strips ribbon rep tile	12
+Crossref bibliography	quadrant polyomino tileability infinite strip rectangle Heesch Marshall	12
+Crossref bibliography	Deng Praton Equidissections darts	12
+Crossref bibliography	odd spectra equidissections quadrilaterals Monsky Kasimatis Stein	12
+Crossref bibliography	square triangle tilings flips zipper Fernique Sizova	12
+Crossref bibliography	square triangle rhombus tilings simpleton flip	12
+Crossref bibliography	Mondrian art problem defect integer rectangles Dalfó	12
+Crossref bibliography	simple roots dimer coverings Stanley dominoes recurrence Lagarias	12
+Crossref bibliography	Pell numbers square classes McDaniel Ribenboim	12
+Crossref bibliography	square classes Lucas sequences even parameters Pell squares	12
+Crossref bibliography	tiling equilateral triangle Beeson Laczkovich Zhang	12
+Crossref bibliography	Richter t-perfect tilings convex polygons equilateral triangles	12
+Crossref bibliography	Aztec pillows tilings Yang Propp recurrence	12
+Crossref bibliography	Taeuber Arp partitioning hexagons Roldan noncongruent convex polyiamonds	12
+Crossref bibliography	Diophantine equations Pell numbers ratio squares	12
+MathOverflow	Aztec pillow	0
+MathOverflow	equidissections	7
+MathOverflow	square-triangle tilings	35
+MathOverflow	polyomino quadrant	0
+MathOverflow	Taeuber Arp	0
+MathOverflow	Mondrian art	1
+MathOverflow	equilateral triangle congruent triangles	35
+MathOverflow	Stanley dimer	1
+MathOverflow	Pell numbers square classes	1
+MathOverflow	tilings benzels	0
+MathOverflow	equilateral triangles different sizes	4
+GitHub repositories	"1812.07014" in:readme	3
+GitHub repositories	"1903.10431" in:readme	0
+GitHub repositories	"2308.06423" in:readme	0
+GitHub repositories	"2406.16402" in:readme	0
+GitHub repositories	"2605.28195" in:readme	0
+GitHub repositories	"2609.13641" in:readme	0
+GitHub repositories	"2610.19193" in:readme	5
+GitHub repositories	"Aztec pillows" in:readme	1
+GitHub repositories	Aztec pillows	0
+GitHub repositories	Golomb polyominoes	0
+GitHub repositories	Heesch coronas	2
+GitHub repositories	Heesch in:readme "heptagon"	1
+GitHub repositories	Mondrian defect	2
+GitHub repositories	Mondrian in:readme 280 Slaughter	4
+GitHub repositories	Richter t-perfect	0
+GitHub repositories	Stanley dimer coverings	0
+GitHub repositories	Taeuber Arp hexagon	4
+GitHub repositories	Tiling equilateral Beeson	1
+GitHub repositories	benzels tilings in:readme	5
+GitHub repositories	dimer coverings	3
+GitHub repositories	dimer in:readme Guo Stanley	11
+GitHub repositories	domino Stanley conjecture	0
+GitHub repositories	equidissections	3
+GitHub repositories	equidissections darts	0
+GitHub repositories	halved hexagons lozenge	0
+GitHub repositories	isohedral polyomino	0
+GitHub repositories	mondrian art problem	6
+GitHub repositories	polyomino aperiodic	1
+GitHub repositories	polyomino in:readme "bent strip"	0
+GitHub repositories	polyomino in:readme "half-strip"	2
+GitHub repositories	polyomino in:readme "order five"	1
+GitHub repositories	polyomino quadrant	0
+GitHub repositories	polyomino rectangular order	1
+GitHub repositories	sophie taeuber arp	9
+GitHub repositories	spectre tiling polygon	0
+GitHub repositories	square triangle flip tiling	1
+GitHub repositories	square-triangle tilings	5
+GitHub repositories	square-triangle tilings in:readme Fernique	0
+GitHub repositories	taeuber polyiamonds	1
+GitHub repositories	tiling congruent square odd	0
+GitHub repositories	tiling equilateral triangle	14
+GitHub repositories	tiling unilateral squares	0
+GitHub repositories	tilings Erdos 634	7
+GitHub repositories	tilings Richter	0
+GitHub repositories	tilings in:readme "Propp" benzel	4
+GitHub repositories	tilings in:readme Richter t-perfect	0
+GitHub repositories	tilings ribbon quadrant	0
+GitHub repositories	tilings trimer Propp	0
+GitHub repositories	trapezoid rep-tile	0
+GitHub repositories	triangle-tiling scalene	0

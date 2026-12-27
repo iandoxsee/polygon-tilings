@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 332"
+ font-family="DejaVu Sans,sans-serif" font-weight="bold" text-anchor="middle" fill="#193752">
+<title>Ways seven sides can have five distinct length labels</title>
+<rect width="900" height="332" rx="14" fill="#f7fafc"/>
+<path d="M142.91,75.53 L225.00,36.00" stroke="#087968" stroke-width="8"/>
+<text x="172.87" y="39.75" font-size="22">A</text>
+<path d="M225.00,36.00 L307.09,75.53" stroke="#087968" stroke-width="8"/>
+<text x="277.13" y="39.75" font-size="22">A</text>
+<path d="M307.09,75.53 L327.37,164.36" stroke="#087968" stroke-width="8"/>
+<text x="342.13" y="121.27" font-size="22">A</text>
+<path d="M327.37,164.36 L270.56,235.60" stroke="#b35b00" stroke-width="8"/>
+<text x="318.93" y="222.91" font-size="22">B</text>
+<path d="M270.56,235.60 L179.44,235.60" stroke="#365caf" stroke-width="8"/>
+<text x="225.00" y="268.14" font-size="22">C</text>
+<path d="M179.44,235.60 L122.63,164.36" stroke="#a23346" stroke-width="8"/>
+<text x="131.07" y="222.91" font-size="22">D</text>
+<path d="M122.63,164.36 L142.91,75.53" stroke="#7a489f" stroke-width="8"/>
+<text x="107.87" y="121.27" font-size="22">E</text>
+<text x="225.00" y="148.00" font-size="20">One triple</text>
+<path d="M592.91,75.53 L675.00,36.00" stroke="#087968" stroke-width="8"/>
+<text x="622.87" y="39.75" font-size="22">A</text>
+<path d="M675.00,36.00 L757.09,75.53" stroke="#087968" stroke-width="8"/>
+<text x="727.13" y="39.75" font-size="22">A</text>
+<path d="M757.09,75.53 L777.37,164.36" stroke="#b35b00" stroke-width="8"/>
+<text x="792.13" y="121.27" font-size="22">B</text>
+<path d="M777.37,164.36 L720.56,235.60" stroke="#b35b00" stroke-width="8"/>
+<text x="768.93" y="222.91" font-size="22">B</text>
+<path d="M720.56,235.60 L629.44,235.60" stroke="#365caf" stroke-width="8"/>
+<text x="675.00" y="268.14" font-size="22">C</text>
+<path d="M629.44,235.60 L572.63,164.36" stroke="#a23346" stroke-width="8"/>
+<text x="581.07" y="222.91" font-size="22">D</text>
+<path d="M572.63,164.36 L592.91,75.53" stroke="#7a489f" stroke-width="8"/>
+<text x="557.87" y="121.27" font-size="22">E</text>
+<text x="675.00" y="148.00" font-size="20">Two pairs</text>
+<text x="450.00" y="308.00" font-size="18">Edge labels only   ·   lengths not to scale</text>
+</svg>

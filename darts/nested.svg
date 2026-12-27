@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 378" font-family="DejaVu Sans,sans-serif" fill="#16354b" text-anchor="middle">
+<title>Two extensions of the same five-triangle dart</title>
+<rect width="100%" height="100%" fill="#fff"/>
+<polygon points="194.143,170.857 194.143,324.000 240.086,216.800" fill="#90d7c6" stroke="#16354b" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="194.143,170.857 148.200,124.914 41.000,170.857" fill="#ffd389" stroke="#16354b" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="240.086,216.800 309.000,56.000 255.400,78.971" fill="#aac8ef" stroke="#16354b" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="240.086,216.800 255.400,78.971 201.800,101.943" fill="#dce9f8" stroke="#16354b" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="240.086,216.800 201.800,101.943 148.200,124.914" fill="#aac8ef" stroke="#16354b" stroke-width="1.6" stroke-linejoin="round"/>
+<text x="175" y="35" font-size="22" font-weight="700" fill="#16354b">Seed</text>
+<text x="175" y="357" font-size="18" font-weight="500" fill="#16354b">5 triangles   ·   a = 7/4</text>
+<polygon points="516.732,193.268 516.732,324.000 555.951,232.488" fill="#90d7c6" stroke="#16354b" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="516.732,193.268 477.512,154.049 386.000,193.268" fill="#ffd389" stroke="#16354b" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="555.951,232.488 614.780,95.220 569.024,114.829" fill="#aac8ef" stroke="#16354b" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="555.951,232.488 569.024,114.829 523.268,134.439" fill="#dce9f8" stroke="#16354b" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="555.951,232.488 523.268,134.439 477.512,154.049" fill="#aac8ef" stroke="#16354b" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="386.000,193.268 614.780,95.220 654.000,56.000" fill="#ea917a" stroke="#16354b" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="516.732,324.000 654.000,56.000 614.780,95.220" fill="#ea917a" stroke="#16354b" stroke-width="1.6" stroke-linejoin="round"/>
+<text x="520" y="35" font-size="22" font-weight="700" fill="#16354b">Extend the tip</text>
+<text x="520" y="357" font-size="18" font-weight="500" fill="#16354b">7 triangles   ·   a = 41/20</text>
+<polygon points="925.909,129.091 946.792,247.429 967.675,170.857" fill="#90d7c6" stroke="#16354b" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="925.909,129.091 884.143,87.325 807.571,108.208" fill="#ffd389" stroke="#16354b" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="967.675,170.857 999.000,56.000 960.714,66.442" fill="#aac8ef" stroke="#16354b" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="967.675,170.857 960.714,66.442 922.429,76.883" fill="#dce9f8" stroke="#16354b" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="967.675,170.857 922.429,76.883 884.143,87.325" fill="#aac8ef" stroke="#16354b" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="731.000,129.091 925.909,129.091 807.571,108.208" fill="#ea917a" stroke="#16354b" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="925.909,129.091 925.909,324.000 946.792,247.429" fill="#ea917a" stroke="#16354b" stroke-width="1.6" stroke-linejoin="round"/>
+<text x="865" y="35" font-size="22" font-weight="700" fill="#16354b">Add both wings</text>
+<text x="865" y="357" font-size="18" font-weight="500" fill="#16354b">7 triangles   ·   a = 11/8</text>
+</svg>

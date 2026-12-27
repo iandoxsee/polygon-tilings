@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 290"
+ font-family="DejaVu Sans,sans-serif" font-weight="bold" text-anchor="middle" fill="#193752">
+<title>Two ways to subdivide four triangles</title>
+<rect width="900" height="290" rx="14" fill="#f7fafc"/>
+<polygon points="150.00,18.00 90.00,121.92 210.00,121.92" fill="#83d4c2" stroke="#193752" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="90.00,121.92 30.00,225.85 150.00,225.85" fill="#ffd18a" stroke="#193752" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="150.00,225.85 270.00,225.85 210.00,121.92" fill="#b8cdf9" stroke="#193752" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="150.00,225.85 210.00,121.92 90.00,121.92" fill="#f3a5a0" stroke="#193752" stroke-width="2" stroke-linejoin="round"/>
+<text x="150.00" y="266.00" font-size="20">4 small triangles</text>
+<polygon points="450.00,18.00 390.00,121.92 450.00,121.92" fill="#83d4c2" stroke="#193752" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="450.00,18.00 510.00,121.92 450.00,121.92" fill="#ffd18a" stroke="#193752" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="390.00,121.92 330.00,225.85 390.00,225.85" fill="#83d4c2" stroke="#193752" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="390.00,121.92 450.00,225.85 390.00,225.85" fill="#ffd18a" stroke="#193752" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="450.00,225.85 570.00,225.85 540.00,173.88" fill="#83d4c2" stroke="#193752" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="450.00,225.85 510.00,121.92 540.00,173.88" fill="#ffd18a" stroke="#193752" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="450.00,225.85 510.00,121.92 450.00,121.92" fill="#83d4c2" stroke="#193752" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="450.00,225.85 390.00,121.92 450.00,121.92" fill="#ffd18a" stroke="#193752" stroke-width="2" stroke-linejoin="round"/>
+<text x="450.00" y="266.00" font-size="20">4 × 2 = 8 pieces</text>
+<polygon points="750.00,18.00 780.00,69.96 750.00,87.28" fill="#83d4c2" stroke="#193752" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="810.00,121.92 780.00,69.96 750.00,87.28" fill="#ffd18a" stroke="#193752" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="690.00,121.92 720.00,69.96 750.00,87.28" fill="#83d4c2" stroke="#193752" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="750.00,18.00 720.00,69.96 750.00,87.28" fill="#ffd18a" stroke="#193752" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="810.00,121.92 750.00,121.92 750.00,87.28" fill="#83d4c2" stroke="#193752" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="690.00,121.92 750.00,121.92 750.00,87.28" fill="#ffd18a" stroke="#193752" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="690.00,121.92 720.00,173.88 690.00,191.21" fill="#83d4c2" stroke="#193752" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="750.00,225.85 720.00,173.88 690.00,191.21" fill="#ffd18a" stroke="#193752" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="630.00,225.85 660.00,173.88 690.00,191.21" fill="#83d4c2" stroke="#193752" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="690.00,121.92 660.00,173.88 690.00,191.21" fill="#ffd18a" stroke="#193752" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="750.00,225.85 690.00,225.85 690.00,191.21" fill="#83d4c2" stroke="#193752" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="630.00,225.85 690.00,225.85 690.00,191.21" fill="#ffd18a" stroke="#193752" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="750.00,225.85 780.00,173.88 810.00,191.21" fill="#83d4c2" stroke="#193752" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="810.00,121.92 780.00,173.88 810.00,191.21" fill="#ffd18a" stroke="#193752" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="870.00,225.85 810.00,225.85 810.00,191.21" fill="#83d4c2" stroke="#193752" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="750.00,225.85 810.00,225.85 810.00,191.21" fill="#ffd18a" stroke="#193752" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="810.00,121.92 840.00,173.88 810.00,191.21" fill="#83d4c2" stroke="#193752" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="870.00,225.85 840.00,173.88 810.00,191.21" fill="#ffd18a" stroke="#193752" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="750.00,225.85 720.00,173.88 750.00,156.56" fill="#83d4c2" stroke="#193752" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="690.00,121.92 720.00,173.88 750.00,156.56" fill="#ffd18a" stroke="#193752" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="810.00,121.92 780.00,173.88 750.00,156.56" fill="#83d4c2" stroke="#193752" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="750.00,225.85 780.00,173.88 750.00,156.56" fill="#ffd18a" stroke="#193752" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="690.00,121.92 750.00,121.92 750.00,156.56" fill="#83d4c2" stroke="#193752" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="810.00,121.92 750.00,121.92 750.00,156.56" fill="#ffd18a" stroke="#193752" stroke-width="1.6" stroke-linejoin="round"/>
+<text x="750.00" y="266.00" font-size="20">4 × 6 = 24 pieces</text>
+</svg>

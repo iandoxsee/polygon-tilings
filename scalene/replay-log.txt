@@ -1,0 +1,10 @@
+Checked 77 nodes for 3,5,7 in side 15
+Checked 19 nodes for 3,8,7 in side 24
+Checked 173 nodes for 5,8,7 in side 40
+Checked 120153 nodes for 7,8,13 in side 56
+Checked 1518568 nodes for 3,5,7 in side 30
+Checked 523320 nodes for 5,16,19 in side 80
+Checked 2100834 nodes for 3,8,7 in side 48
+Checked 21384 nodes for 5,21,19 in side 105
+Checked 47473 nodes for 7,15,13 in side 105
+Checked 1064507 nodes for 8,15,13 in side 120

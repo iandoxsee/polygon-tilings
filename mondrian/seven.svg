@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 385" font-family="DejaVu Sans,sans-serif" fill="#16354b" text-anchor="middle">
+<title>Seven noncongruent rectangles with defect 8</title>
+<rect width="100%" height="100%" fill="#fff"/>
+<text x="400" y="40" font-size="23" font-weight="700" fill="#16354b">1,638 × 585</text>
+<polygon points="31.000,111.350 158.800,111.350 158.800,328.250 31.000,328.250" fill="#90d7c6" stroke="#16354b" stroke-width="1.8" stroke-linejoin="round"/>
+<text x="94.9" y="224.8" font-size="15" font-weight="600" fill="#16354b">284 × 482</text>
+<polygon points="31.000,65.000 629.050,65.000 629.050,111.350 31.000,111.350" fill="#ffd389" stroke="#16354b" stroke-width="1.8" stroke-linejoin="round"/>
+<text x="330.02500000000003" y="93.175" font-size="15" font-weight="600" fill="#16354b">1329 × 103</text>
+<polygon points="629.050,65.000 768.100,65.000 768.100,264.350 629.050,264.350" fill="#ffd389" stroke="#16354b" stroke-width="1.8" stroke-linejoin="round"/>
+<text x="698.575" y="169.675" font-size="15" font-weight="600" fill="#16354b">309 × 443</text>
+<polygon points="334.300,264.350 768.100,264.350 768.100,328.250 334.300,328.250" fill="#90d7c6" stroke="#16354b" stroke-width="1.8" stroke-linejoin="round"/>
+<text x="551.2" y="301.3" font-size="15" font-weight="600" fill="#16354b">964 × 142</text>
+<polygon points="158.800,170.300 334.300,170.300 334.300,328.250 158.800,328.250" fill="#e5ecf3" stroke="#16354b" stroke-width="1.8" stroke-linejoin="round"/>
+<text x="246.55" y="254.27500000000003" font-size="15" font-weight="600" fill="#16354b">390 × 351</text>
+<polygon points="158.800,111.350 629.050,111.350 629.050,170.300 158.800,170.300" fill="#b5cefb" stroke="#16354b" stroke-width="1.8" stroke-linejoin="round"/>
+<text x="393.925" y="145.825" font-size="15" font-weight="600" fill="#16354b">1045 × 131</text>
+<polygon points="334.300,170.300 629.050,170.300 629.050,264.350 334.300,264.350" fill="#b5cefb" stroke="#16354b" stroke-width="1.8" stroke-linejoin="round"/>
+<text x="481.675" y="222.32500000000002" font-size="15" font-weight="600" fill="#16354b">655 × 209</text>
+<text x="400" y="363" font-size="17" font-weight="500" fill="#16354b">Smallest area 136,887     ·     Largest area 136,895</text>
+</svg>
