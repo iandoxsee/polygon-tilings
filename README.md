@@ -132,7 +132,7 @@ The two sectors must balance around the original red corners. The proposed exten
 
 <a href="explorations/second.svg"><img src="explorations/second.svg" width="680" alt="The two-ring test reduces 615 records to six, then rules out all six by projection."></a>
 
-How many distinct side lengths can a strictly convex heptagon have? With one complete edge-to-edge ring, at most four. The proposed proof for **two rings** lowers this to **three**. The final obstruction for four lengths is that the directed edges cannot add to zero. With three lengths used at least twice each, [only two patterns remain](explorations/three.md) and [both require an angle below 15°](explorations/acute.md). [Compare the patterns](explorations/three.svg).
+How many distinct side lengths can a strictly convex heptagon have? With one complete edge-to-edge ring, at most four. The proposed proof for **two rings** lowers this to **three**. The final obstruction for four lengths is that the directed edges cannot add to zero. For two rings with three lengths, the [proposed extension](explorations/balanced.md) forces **a length used only once**. The two words marked open on the [earlier pattern sheet](explorations/three.svg) both fail the new test.
 
 [Walkthrough](WALKTHROUGH.md#14-one-and-two-rings-of-heptagons) · [Research note](explorations/second.md) · [First-ring angle bounds](explorations/heptagon.md) · [Integer verifier](explorations/second.py)
 
@@ -149,6 +149,10 @@ A matching between two colors determines the third if it passes a tree test. Ref
 <a href="explorations/six-squares/comparison.svg"><img src="explorations/six-squares/comparison.svg" width="680" alt="Counts of square tilings after omitting one or two sizes from 1 through 8."></a>
 
 Forbid a shared full side of both squares and require symmetry between any two squares of the same size. The proposed count with consecutive sizes starting at 1 is **31** for six sizes, **34** for seven, **40** for eight and [**16** for nine](explorations/nine.md). Across all 37 sets in the chart, two give unique tilings.
+
+<a href="explorations/dimensions.svg"><img src="explorations/dimensions.svg" width="600" alt="Two strips can slide independently around a fixed strip."></a>
+
+How many distinct sizes buy independent motion? The [proposed sharp thresholds](explorations/offsets-128.md) run from **9 sizes for two offsets** to **1,465 for 128 offsets**.
 
 [All 16 nine-size tilings](explorations/six-squares/nine.svg) · [13 size sets that slide](explorations/cylinders.md) ([gallery](explorations/six-squares/cylinders.svg)) · [Four size sets with two offsets through side 23](explorations/companions.md) ([gallery](explorations/six-squares/levels.svg))
 

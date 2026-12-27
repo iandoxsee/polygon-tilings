@@ -1,5 +1,7 @@
 # How many strips can move independently?
 
+**Extension.** The [larger strip calculation](offsets-128.md) gives proposed sharp thresholds through 128 offsets.
+
 **Proposed sharp thresholds.** For unilateral equitransitive square tilings with fixed side lengths, two independently adjustable parallel offsets require at least **nine sizes**. Nine suffice. We obtain the following minimum for every d from 2 through 14.
 
 | Independent offsets d | Minimum number of sizes |

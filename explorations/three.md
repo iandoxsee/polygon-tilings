@@ -1,5 +1,7 @@
 # Two rings with three lengths
 
+**Later result.** The [projection test](balanced.md) excludes both cases marked open below, with no minimum angle assumption.
+
 **Follow-up.** Both remaining patterns with multiplicities 3+2+2 [require an angle below 15°](acute.md).
 
 **Proposed computer-assisted result.** Suppose a strictly convex heptagon with exactly three side lengths has two complete edge-to-edge rings of congruent copies. Allow reflections. If every length occurs at least twice, then up to rotation, reversal and renaming, its side lengths read

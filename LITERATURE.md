@@ -157,3 +157,7 @@ The [mixed-order cutoff and its density consequence](dominoes/all-powers.md) ext
 ## Minimal domino recurrences
 
 The [product expansion](dominoes/stanley.md) uses the Kasteleyn and Temperley–Fisher formula with Stanley’s fixed-width interpretation. The two sources of repeated roots come from Guo and Tao. We make no priority claim for the positive-coefficient argument or for counting the resulting collisions. The [order calculation](dominoes/orders.md) proposes a sufficient norm hypothesis and a finite verification through width 999,999. The [prime-tuple corollary](dominoes/stanley.md#a-stronger-consequence-for-almost-every-prime-tuple) concerns irreducibility for most tuples, conditional on the arguments of the linked drafts. A direct comparison with the full literature on minimal recurrences remains to be done.
+
+## Projection and strip extensions
+
+The [three-length projection argument](explorations/balanced.md) addresses the two remaining 3+2+2 words in the edge-to-edge restriction of Mann’s problem. The [strip thresholds](explorations/offsets-128.md) combine the earlier symmetry argument with a finite enumeration and a bound on disjoint normalized size sets. Both are proposals awaiting independent mathematical and literature checks.

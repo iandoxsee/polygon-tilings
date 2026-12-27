@@ -1,5 +1,7 @@
 # Two rings with three repeated lengths force an angle below 15°
 
+**Later result.** The [projection argument](balanced.md) now excludes both words even with arbitrarily sharp corners. This earlier step is retained for its method.
+
 **Proposed computer-assisted result.** Let a strictly convex heptagon have exactly three distinct side lengths, each used at least twice. If it admits two complete edge-to-edge rings of congruent copies, **its smallest interior angle is strictly below 15°**. Reflections are allowed. We use [the same contact assumptions](second.md) as before. This does not exclude very sharp corners, partial contacts or patterns with a length used just once.
 
 ![The two open patterns are the last two in the main group](three.svg)
