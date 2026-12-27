@@ -4,7 +4,7 @@ Can two tilings of the same board be trapped forever, with no way to move from o
 
 **[Start here · A beginner’s walkthrough of all 18 notes](WALKTHROUGH.md)**
 
-**Missing pictures or slow connection?** [Download all 31 illustrations in one offline gallery](https://github.com/iandoxsee/polygon-tilings/raw/refs/heads/main/guide/polygon-tilings-gallery.zip) (67 KB ZIP). Unzip it and open the HTML file in your browser. You can also [save the HTML file directly](guide/polygon-tilings-gallery.html) using GitHub’s **Download raw file** button.
+**Missing pictures or slow connection?** [Download all 35 illustrations in one offline gallery](https://github.com/iandoxsee/polygon-tilings/raw/refs/heads/main/guide/polygon-tilings-gallery.zip) (84 KB ZIP). Unzip it and open the HTML file in your browser. You can also [save the HTML file directly](guide/polygon-tilings-gallery.html) using GitHub’s **Download raw file** button.
 
 > **Heavy use of Astra.** Ian Doxsee used Astra extensively to explore conjectures, develop proposed proofs, write and run search and verification code, and draft these notes. This includes the mathematics as well as the exposition. [How to evaluate the evidence](WALKTHROUGH.md#reading-the-evidence)
 
@@ -142,13 +142,13 @@ A matching between two colors determines the third if it passes a tree test. Ref
 
 [Walkthrough](WALKTHROUGH.md#15-triangular-boards-and-stones) · [Research note](explorations/stones.md) · [Check the small boards](explorations/stone_tree.py)
 
-### 16. Square tilings with six sizes
+### 16. Square tilings with six or seven sizes
 
-<a href="explorations/six-squares/sample.svg"><img src="explorations/six-squares/sample.svg" width="680" alt="Three different periodic tilings, each using all six sizes of squares."></a>
+<a href="explorations/six-squares/compare.svg"><img src="explorations/six-squares/compare.svg" width="680" alt="Three tilings using sizes 1 to 6 above three using sizes 1 to 7."></a>
 
-With all sizes from 1 to 6, forbid a shared full side of both squares and require symmetry between any two squares of the same size. The proposed classification gives **31 tilings** up to rigid motion and reflection.
+Forbid a shared full side of both squares and require symmetry between any two squares of the same size. The proposed classification gives **31 tilings** for sizes 1 through 6 and **34 tilings** for sizes 1 through 7, counting reflections and rigid motions as equivalent.
 
-[Walkthrough](WALKTHROUGH.md#16-can-strips-of-squares-slide) · [Research note](explorations/squares.md) · [All 31 pictures](explorations/six-squares/atlas.svg) · [Checker](explorations/six-squares/verify.py)
+[Walkthrough](WALKTHROUGH.md#16-can-strips-of-squares-slide) · [Research note](explorations/squares.md) · [Six-size atlas](explorations/six-squares/atlas.svg) · [Seven-size atlas](explorations/six-squares/seven.svg) · [When can strips slide?](explorations/sliding.md)
 
 ### 17. Rotation-fixed benzels
 

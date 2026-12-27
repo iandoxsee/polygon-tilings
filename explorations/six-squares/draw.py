@@ -1,8 +1,10 @@
 """Draw actual patches of the periodic square tilings."""
 
-from verify import ROOT, library, reduce_grid
+from verify import TOP, ROOT, library, reduce_grid
 
 colors = ["#153655", "#cb633c", "#ecc253", "#f8ebcb", "#89c9bd", "#327b85"]
+if TOP == 7:
+    colors.append("#675487")
 patterns = library()
 
 
@@ -16,7 +18,7 @@ def page(name, title, columns, indices):
         f'<text x="18" y="31" font-weight="bold">{title}</text>',
     ]
     for s, c in enumerate(colors, 1):
-        x = width - 340 + 50 * s
+        x = width - (40 + 50 * TOP) + 50 * s
         svg.append(
             f'<rect x="{x}" y="15" width="17" height="17" fill="{c}" stroke="#153655"/><text x="{x+22}" y="31">{s}</text>'
         )
@@ -43,5 +45,26 @@ def page(name, title, columns, indices):
     (ROOT / name).write_text("\n".join(svg + ["</g></svg>", ""]))
 
 
-page("sample.svg", "Six sizes  /  Three of the 31 tilings", 3, [1, 17, 31])
-page("atlas.svg", "Six square sizes  /  31 tilings up to congruence", 4, range(1, 32))
+if TOP == 7:
+    page(
+        "seven.svg",
+        "Seven square sizes  /  34 tilings up to congruence",
+        4,
+        range(1, 35),
+    )
+    page("seven-sample.svg", "Seven sizes  /  Three of the 34 tilings", 3, [1, 18, 34])
+else:
+    page("sample.svg", "Six sizes  /  Three of the 31 tilings", 3, [1, 17, 31])
+    page(
+        "atlas.svg", "Six square sizes  /  31 tilings up to congruence", 4, range(1, 32)
+    )
+
+if TOP == 7:
+    # Generate the six-size sample first. Keep both keys in the README image.
+    sheets = [(ROOT / name).read_text() for name in ("sample.svg", "seven-sample.svg")]
+    (ROOT / "compare.svg").write_text(
+        '<svg xmlns="http://www.w3.org/2000/svg" width="912" height="750" viewBox="0 0 912 750">'
+        '<title>Compare the six-size and seven-size tilings</title>\n'
+        + sheets[0] + sheets[1].replace("<svg ", '<svg y="375" ', 1)
+        + "</svg>\n"
+    )

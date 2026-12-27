@@ -105,6 +105,8 @@ The [query ledger](searches.tsv) records 141 successful query responses across a
 
 Coverage is weakest for unpublished archives, non-English sources, paywalled literature, and projects not indexed by title or README. OpenAlex quota limits and unavailable Semantic Scholar results prevented a systematic forward-citation census. No comprehensive MathSciNet or zbMATH check was made. Corrections and earlier sources are welcome.
 
-## Six prescribed square sizes
+## Six and seven prescribed square sizes
 
 [Wang and Sun, conclusion](https://arxiv.org/abs/2612.08705v1) classify five sizes and discuss continuous sliding as a direction for further research. The [31 proposed classes](explorations/squares.md) concern the fixed ratio 1 to 2 to 3 to 4 to 5 to 6. General six-size ratios remain outside this calculation. Priority for the particular ratio is unverified.
+
+The [seven-size extension](explorations/squares.md#adding-side-length-7) fixes sizes 1 through 7. The [proposed half-grid criterion](explorations/sliding.md) instead addresses the structural question from the conclusion of Wang and Sun for all commensurable sets. The four-size illustration is a known sliding case. The potential contribution is the argument via the action on fault heights. A wider check of rigidity results on periodic tilings is still needed.

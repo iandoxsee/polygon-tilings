@@ -48,7 +48,8 @@ def find(top):
     for (s,t),n in sorted(out.items()):print(s,t,n)
     return set(s for s,t in out)
 if __name__=='__main__':
-    a=find(6)
+    import sys
+    a=find(7 if "--seven" in sys.argv else 6)
     assert a=={(1,2,3,4),(1,3,4,5,6)}
     assert all(2 not in s or 6 not in s for s in a)
     assert all(1 in s for s in a)

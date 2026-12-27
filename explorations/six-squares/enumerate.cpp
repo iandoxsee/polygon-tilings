@@ -4,10 +4,11 @@
 #include <cassert>
 #include <cstring>
 #include <iostream>
+#include <string>
 #include <vector>
 using namespace std;
 const int N = 1500;
-int scale;
+int top, area, scale;
 struct P {
   int x, y;
   P operator+(P q) const { return {x + q.x, y + q.y}; }
@@ -36,17 +37,17 @@ int id(P p) {
   return y * W + (x % W + W) % W;
 }
 P pt(int i) { return {i % W, i / W}; }
-int plusT[N][N], diffT[N][N], linT[8][N], offT[8][7];
-bool clash[7][7][N];
+int plusT[N][N], diffT[N][N], linT[8][N], offT[8][8];
+bool clash[8][8][N];
 int gs[9], ng, sh[8];
 struct Orb {
   int n, p[8];
 };
-Orb current[7];
-bool possible[7][N][9]; // remaining side, remaining area, count on side
-bool rem[7][N];
+Orb current[8];
+bool possible[8][N][9]; // remaining side, remaining area, count on side
+bool rem[8][N];
 bool fits(int s, int i) {
-  for (int t = s + 1; t <= 6; t++)
+  for (int t = s + 1; t <= top; t++)
     for (int k = 0; k < current[t].n; k++)
       if (clash[s][t][diffT[i][current[t].p[k]]])
         return false;
@@ -56,7 +57,7 @@ void fillit(int s, int left) {
   if (!s) {
     assert(!left);
     cout << scale << " " << group << " " << W << " " << B << " " << H;
-    for (int i = 1; i <= 6; i++) {
+    for (int i = 1; i <= top; i++) {
       cout << " " << current[i].n;
       for (int j = 0; j < current[i].n; j++)
         cout << " " << current[i].p[j];
@@ -70,7 +71,7 @@ void fillit(int s, int left) {
   int shift[8];
   for (int j = 1; j < ng; j++)
     shift[j] = plusT[sh[gs[j]]][offT[gs[j]][s]];
-  for (int i = 0; i < (s == 6 ? 1 : A); i++) {
+  for (int i = 0; i < (s == top ? 1 : A); i++) {
     if (!fits(s, i))
       continue;
     o.n = 1;
@@ -107,7 +108,7 @@ void fillit(int s, int left) {
       fillit(s - 1, left - scale * s * s * o.n);
   }
 }
-bool compatible(int i) { return i == 0 || !clash[6][6][i]; }
+bool compatible(int i) { return i == 0 || !clash[top][top][i]; }
 void solve(vector<int> generators) {
   for (int g : generators) {
     if (id(lin(g, {W, 0})) || id(lin(g, {B, H})))
@@ -123,10 +124,10 @@ void solve(vector<int> generators) {
       linT[g][i] = id(lin(g, pt(i)));
   }
   for (int g = 0; g < 8; g += scale)
-    for (int s = 1; s <= 6; s++)
-      offT[g][s] = id(off(g) * (s - 6));
-  for (int s = 1; s <= 6; s++)
-    for (int t = s; t <= 6; t++) {
+    for (int s = 1; s <= top; s++)
+      offT[g][s] = id(off(g) * (s - top));
+  for (int s = 1; s <= top; s++)
+    for (int t = s; t <= top; t++) {
       memset(clash[s][t], 0, A);
       for (int x = 1 - scale * s; x < scale * t; x++)
         for (int y = 1 - s; y < t; y++)
@@ -135,7 +136,7 @@ void solve(vector<int> generators) {
         for (P d : {U * scale, V, U * (-scale), V * -1})
           clash[s][t][id(d * s)] = true;
     }
-  // Generator shifts on the lower left corners of size 6 squares.
+  // Generator shifts on the lower left corners of the largest squares.
   vector<int> poss[2] = {{0}, {0}};
   for (int k = 0; k < (int)generators.size(); k++) {
     int g = generators[k];
@@ -178,7 +179,7 @@ void solve(vector<int> generators) {
           }
         }
       if (ok) {
-        fillit(6, A);
+        fillit(top, A);
       }
     }
 }
@@ -195,24 +196,25 @@ void run(int factor) {
     memset(possible, 0, sizeof possible);
     // Dynamic programming for the possible total areas of sizes 1 through s.
     rem[0][0] = true;
-    for (int s = 1; s <= 6; s++)
+    for (int s = 1; s <= top; s++)
       for (int v = 0; v < N; v++)
         if (rem[s - 1][v])
           for (int k = 1; k <= K; k *= 2) {
             int t = v + scale * k * s * s;
             rem[s][t] = possible[s][t][k] = true;
           }
-    for (A = scale * 91; A <= K * scale * 91; A++)
-      if (rem[6][A]) {
-        for (W = scale * 7; W <= A; W += scale)
+    for (A = scale * area; A <= K * scale * area; A++)
+      if (rem[top][A]) {
+        for (W = scale * (top + 1); W <= A; W += scale)
           if (A % W == 0) {
             H = A / W;
             for (B = 0; B < W; B++) {
               bool ok = true;
-              for (int j = 1; j * H <= 6; j++) {
+              for (int j = 1; j * H <= top; j++) {
                 int x = B * j % W;
                 x = min(x, W - x);
-                if ((j * H < 6 && x < scale * 6) || (j * H == 6 && x == 0)) {
+                if ((j * H < top && x < scale * top) ||
+                    (j * H == top && x == 0)) {
                   ok = false;
                   break;
                 }
@@ -224,7 +226,9 @@ void run(int factor) {
       }
   }
 }
-int main() {
+int main(int argc, char **argv) {
+  top = (argc == 2 && string(argv[1]) == "7") ? 7 : 6;
+  area = top * (top + 1) * (2 * top + 1) / 6;
   run(1);
   run(2);
 }

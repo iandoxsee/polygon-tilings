@@ -5,6 +5,7 @@ from math import gcd
 import sys, json, subprocess, tempfile
 from pathlib import Path
 
+TOP = 7 if "--seven" in sys.argv else 6
 ROOT = Path(__file__).resolve().parent
 
 
@@ -18,7 +19,7 @@ def parse(line):
     cat, w, b, h = [next(entries) for _ in range(4)]
     tiles = [
         (s, j % w, j // w)
-        for s in range(1, 7)
+        for s in range(1, TOP + 1)
         for _ in range(next(entries))
         for j in (next(entries),)
     ]
@@ -44,7 +45,7 @@ def valid(G, tiles):
     assert w > 0 and 0 <= b < w and h > 0
     assert all(red(x, y) == (x, y) for s, x, y in tiles)
     assert len(set(tiles)) == len(tiles)
-    assert {s for s, x, y in tiles} == set(range(1, 7))
+    assert {s for s, x, y in tiles} == set(range(1, TOP + 1))
     cells = Counter(
         red(x + i, y + j) for s, x, y in tiles for i in range(s) for j in range(s)
     )
@@ -61,7 +62,7 @@ def canonical(G, tiles):
         return reduce_grid(*G, x, y)
 
     ts = set(tiles)
-    _, x0, y0 = next(t for t in tiles if t[0] == 6)
+    _, x0, y0 = next(t for t in tiles if t[0] == TOP)
 
     def translates(x, y):
         return all((s, *red(u + x, v + y)) in ts for s, u, v in tiles)
@@ -69,7 +70,7 @@ def canonical(G, tiles):
     shifts = [
         red(u - x0, v - y0)
         for s, u, v in tiles
-        if s == 6 and translates(u - x0, v - y0)
+        if s == TOP and translates(u - x0, v - y0)
     ]
     assert shifts == [(0, 0)], shifts
 
@@ -95,12 +96,12 @@ def canonical(G, tiles):
             L = W, B, H
             rot = list(transformed(tiles, r, f))
             for s, x, y in rot:
-                if s != 6:
+                if s != TOP:
                     continue
                 new = tuple((m, *reduce_grid(*L, i - x, j - y)) for m, i, j in rot)
                 out.append((L, tuple(sorted(new))))
     # Check transitivity directly by mapping a base square to every other of its size.
-    for s in range(1, 7):
+    for s in range(1, TOP + 1):
         base = next(i for i, t in enumerate(tiles) if t[0] == s)
         orbit = set()
         num = 0
@@ -127,7 +128,7 @@ def search():
         subprocess.run(
             ["g++", "-O3", "-std=c++17", ROOT / "enumerate.cpp", "-o", exe], check=True
         )
-        data = subprocess.check_output([exe], text=True)
+        data = subprocess.check_output([exe, str(TOP)], text=True)
     counts = Counter()
     codes = set()
     for line in data.splitlines():
@@ -154,7 +155,9 @@ def search():
 def library():
     return [
         (tuple(G), tuple(map(tuple, T)))
-        for G, T in json.loads((ROOT / "tiles.json").read_text())
+        for G, T in json.loads(
+            (ROOT / ("tiles.json" if TOP == 6 else "seven.json")).read_text()
+        )
     ]
 
 
@@ -162,14 +165,14 @@ if __name__ == "__main__":
     if not __debug__:
         raise RuntimeError("Enable assertions")
     saved = library()
-    assert len(saved) == len(set(saved)) == 31
+    assert len(saved) == len(set(saved)) == (31 if TOP == 6 else 34)
     orders = Counter()
     for G, T in saved:
         valid(G, T)
         key, n = canonical(G, T)
         assert key == (G, T)
         orders[n] += 1
-    assert orders == {2: 19, 4: 12}
-    print("31 distinct verified square tilings. Point group orders", orders)
+    assert orders == {2: (19 if TOP == 6 else 22), 4: 12}
+    print(len(saved), "distinct verified square tilings. Point group orders", orders)
     if "--search" in sys.argv:
         assert search() == set(saved)

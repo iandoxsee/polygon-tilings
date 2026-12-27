@@ -1,5 +1,7 @@
 # A proposed classification for squares of sides 1 through 6
 
+[Jump to the 34 seven-size tilings](#adding-side-length-7) · [When can strips slide?](sliding.md)
+
 **Computer-assisted result for review.** There are exactly **31** unilateral equitransitive tilings of the plane with these six sizes up to isometry, including reflection. Every one lies on a unit grid after a rigid motion.
 
 ![Three repeating square patterns with one color per size](six-squares/sample.svg)
@@ -89,3 +91,36 @@ python3 -B six-squares/draw.py
 ```
 
 The second command independently checks the lower bound. It counts covered unit cells on each quotient, checks contacts across seams, and tries all eight linear maps with all shifts taking one chosen square to another of its size. This checks transitivity and rules out extra translations. To compare two tilings, transform each by every grid symmetry, restore the unique lattice basis, anchor each possible largest square, sort the tiles and take the least description. Any congruence must occur among these choices because square edges determine the axes. The third command compiles the C++17 search with g++, rechecks its output and compares the resulting set to the saved list. The last command redraws both figures from the list.
+
+## Adding side length 7
+
+**Proposed extension.** Requiring all seven sizes 1 through 7 gives **34 congruence classes**, again all on a unit grid.
+
+![Three examples with seven sizes](six-squares/seven-sample.svg)
+
+[All 34 patterns](six-squares/seven.svg) · [Coordinates](six-squares/seven.json) · [General sliding criterion](sliding.md)
+
+The seven-size strip search has exactly the same two surviving sets with the same counts as before. Neither contains 7. This excludes the case of a single fault direction without a perpendicular mirror. The half-grid reduction follows as before.
+
+In the lattice enumeration replace the largest side 6 by 7 throughout, including in the corner shift formula and the self-contact test. The area sum for one of each size is 140. There are at most 1,120 grid cells per period in either search because the doubled search uses groups of order at most four.
+
+| Linear parts | Integral records | Doubled x records |
+|---|---:|---:|
+| Half-turn group | 156 | — |
+| Quarter-turn group | 46 | — |
+| Both diagonal reflections and their products | 4 | — |
+| One axial reflection group | 0 | 0 |
+| Both axial reflections and their products | 0 | 0 |
+| All other groups combined | 0 | — |
+
+Of the 206 records, 34 survive identification up to congruence. Twenty-two have point group order two and twelve have order four. No doubled-grid records appear, so in fact no seven-size tiling in the list can have just one fault direction. From the explorations directory run
+
+```sh
+python3 strip.py --seven
+python3 six-squares/verify.py --seven
+python3 six-squares/verify.py --seven --search
+python3 -B six-squares/draw.py
+python3 -B six-squares/draw.py --seven
+```
+
+The strip search can take several minutes. For the general question of when to expect a continuous family at fixed lengths, see the separate [sliding argument](sliding.md).
