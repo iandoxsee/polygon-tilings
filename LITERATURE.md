@@ -124,3 +124,7 @@ The [two-ring argument](explorations/second.md) addresses the restricted form of
 ## Number of sliding parameters
 
 [Wang and Sun](https://arxiv.org/abs/2612.08705v1) motivate a structural study of sliding. The [parameter bounds](explorations/dimensions.md) use an electrical network on levels, an adaptation of the classical squared-rectangle method of Brooks, Smith, Stone and Tutte. Individual perfect dissections, including the Moroń example, are prior material. The candidate contribution is the relation between the number of independently movable strips and disjoint sets of normalized sizes. Previous work on cylinder dissections deserves a separate priority check.
+
+## Size sets drawn from 1 through 8
+
+The [37-set classification](explorations/survey.md) applies to a finite selection of six-, seven- and eight-size ratios. It includes the two earlier consecutive lists. A classification with variable lengths comparable in scope to [Wang and Sun’s five-size study](https://arxiv.org/abs/2612.08705v1) remains a distinct problem. No priority claim is made for these particular counts.

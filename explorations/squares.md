@@ -1,6 +1,6 @@
 # A proposed classification for squares of sides 1 through 6
 
-[Jump to the 34 seven-size tilings](#adding-side-length-7) · [When can strips slide?](sliding.md)
+[Survey of all 37 sets, including eight sizes](survey.md) · [Jump to the 34 seven-size tilings](#adding-side-length-7) · [When can strips slide?](sliding.md)
 
 **Computer-assisted result for review.** There are exactly **31** unilateral equitransitive tilings of the plane with these six sizes up to isometry, including reflection. Every one lies on a unit grid after a rigid motion.
 

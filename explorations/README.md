@@ -7,7 +7,7 @@ These six investigations extend the [main collection](../README.md). They are ea
 | [Polygonal Spectres](spectre.md) | A sufficient condition covering all single turns strictly between 0° and 90° on simple oriented replacements | Independent review of the exceptional 60° case |
 | [Heptagon](heptagon.md) | Four lengths at most for one ring, [three for two rings](second.md) | 22 of 33 four-length patterns and partial contacts |
 | [Triangular stones](stones.md) | A tree criterion and an anchored parity reduction | Eventual divisibility by four |
-| [Square sizes 1–6 and 1–7](squares.md) | 31 and 34 classes, plus a [sliding criterion](sliding.md) | Other sets of lengths |
+| [Square sizes up to 8](survey.md) | 432 classes across 37 sets and [independent sliding thresholds](dimensions.md) | Variable ratios and more sizes |
 | [Benzels](benzels.md) | Count fixed by rotation at k = 5, giving the full residue modulo three | Independent computation at order five |
 | [160 triangles](contacts.md) | At least 58 split contacts required | Existence or exclusion |
 

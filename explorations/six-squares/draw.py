@@ -3,9 +3,16 @@
 from verify import TOP, ROOT, library, reduce_grid
 
 colors = ["#153655", "#cb633c", "#ecc253", "#f8ebcb", "#89c9bd", "#327b85"]
-if TOP == 7:
+import sys
+
+if "--eight" in sys.argv:
+    from survey import records
+
+    TOP = 8
+    colors.extend(["#675487", "#a75368"])
+elif TOP == 7:
     colors.append("#675487")
-patterns = library()
+patterns = records()["12345678"] if TOP == 8 else library()
 
 
 def page(name, title, columns, indices):
@@ -45,7 +52,14 @@ def page(name, title, columns, indices):
     (ROOT / name).write_text("\n".join(svg + ["</g></svg>", ""]))
 
 
-if TOP == 7:
+if TOP == 8:
+    page(
+        "eight.svg",
+        "Eight square sizes  /  40 tilings up to congruence",
+        4,
+        range(1, 41),
+    )
+elif TOP == 7:
     page(
         "seven.svg",
         "Seven square sizes  /  34 tilings up to congruence",
@@ -64,7 +78,8 @@ if TOP == 7:
     sheets = [(ROOT / name).read_text() for name in ("sample.svg", "seven-sample.svg")]
     (ROOT / "compare.svg").write_text(
         '<svg xmlns="http://www.w3.org/2000/svg" width="912" height="750" viewBox="0 0 912 750">'
-        '<title>Compare the six-size and seven-size tilings</title>\n'
-        + sheets[0] + sheets[1].replace("<svg ", '<svg y="375" ', 1)
+        "<title>Compare the six-size and seven-size tilings</title>\n"
+        + sheets[0]
+        + sheets[1].replace("<svg ", '<svg y="375" ', 1)
         + "</svg>\n"
     )

@@ -1,0 +1,35 @@
+# Five questions worth asking about tilings
+
+These questions connect two kinds of evidence. A coordinate list shows exactly how a tiling works. A proof of completeness must explain why every possible tiling has been counted. That distinction matters especially when the answer seems to depend on a single side length or a single prime factor.
+
+## 1. Why should the width of a domino board know about primes?
+
+Counting domino tilings of a rectangle with fixed width gives a sequence as the length grows. Stanley’s explicit generating function packages many contributions into one denominator. A repeated root means that two formally different choices give the same root. Understanding these coincidences could explain why two simple divisibility rules emerge from a complicated product involving cosines. Cancellation can change the minimal denominator, so the question here concerns the explicit one.
+
+[Guo and Tao](https://arxiv.org/abs/2605.28195v1) prove repetitions when the width plus one is divisible by 14 or 30. The challenge is to exclude all other coincidences. Our [prime-pair argument](dominoes/density.md) rules out many at once. A natural next target is to prove that the exceptional fraction tends to zero for two prime factors. One obstruction to a fixed list of tests is that a prime congruent to 1 modulo every period can make all the comparisons agree.
+
+## 2. How soon does a heptagon fail?
+
+A convex heptagon cannot tile the whole plane. Yet some can be surrounded by copies once. The [Heesch number question](https://arxiv.org/abs/2612.06357v1) asks how many complete rings fit before the contradiction appears. Finding a two-ring example would refute Mann’s conjecture. Ruling out two rings would identify a local reason for failure.
+
+The [two-ring test](explorations/second.md) now leaves at most three lengths with full edge matching. With fewer lengths many more edges can match. An attractive next experiment is to keep the entire cyclic order of tiles at each vertex and require neighboring vertices to agree on their shared copies. That may prevent a combinatorial match from surviving long enough to require delicate angle estimates.
+
+## 3. What does adding an eighth square size change?
+
+Forbid two tiles from sharing a whole side of both. Require any two squares of the same size to be related by a symmetry of the entire tiling. Adding another size can help fill a gap, but every copy of that size now has to obey the same global symmetry rule. There is no obvious monotonicity.
+
+The [counts of 31, 34 and 40](explorations/survey.md) for six, seven and eight consecutive sizes are a starting point. The first structural question is whether the consecutive sets ever support a continuously adjustable offset. The general construction with nine carefully chosen sizes does not settle that question for 1 through 9.
+
+## 4. How much motion can global symmetry allow?
+
+A single sliding seam can force all the others to move in step. Two independent offsets mean that fixing one separation still leaves a genuine choice for another. A designer can see this in a picture. A proof needs to count which pieces of the motion the symmetry group determines.
+
+The [proposed thresholds](explorations/dimensions.md) lead to a different problem about packing lists of fractions. Each additional freely positioned strip needs a tiling of a cylinder by distinct squares. Normalize the circumference to one. How many such strips can be chosen with disjoint side-length sets for a given budget of sizes? This is a way to use work on perfect squared rectangles to study flexibility in the plane.
+
+## 5. Can changing just one size force uniqueness?
+
+The answer varies sharply even when the largest size and number of sizes stay fixed. With {1,2,3,4,5,8} there are nine classes in the survey. Replace 4 by 7 and the count becomes 25. Other choices leave only a single class. Each new equation between lengths changes which contacts can line up and which rotations or reflections can survive.
+
+[The survey chart](explorations/six-squares/comparison.svg) is a small test case for the harder problem of classifying ratios rather than individual examples. A next step is to replace one side length by a variable and track the values at which a tiling gains symmetry, disappears or becomes part of a sliding family. [Wang and Sun](https://arxiv.org/abs/2612.08705v1) provide the five-size precedent.
+
+All results linked here are research drafts. The numerical counts and exact witnesses can be reproduced. The reductions and priority claims need independent review. The repository describes the extensive role of Astra in the research and writing.

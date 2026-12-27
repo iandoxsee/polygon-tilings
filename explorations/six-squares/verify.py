@@ -14,12 +14,12 @@ def reduce_grid(W, B, H, x, y):
     return (x - B * t) % W, r
 
 
-def parse(line):
+def parse(line, sizes=range(1, TOP + 1)):
     entries = iter(map(int, line.split()))
     cat, w, b, h = [next(entries) for _ in range(4)]
     tiles = [
         (s, j % w, j // w)
-        for s in range(1, TOP + 1)
+        for s in sizes
         for _ in range(next(entries))
         for j in (next(entries),)
     ]
@@ -36,7 +36,7 @@ def transformed(tiles, r, f):
         yield s, x, y
 
 
-def valid(G, tiles):
+def valid(G, tiles, sizes=range(1, TOP + 1)):
     w, b, h = G
 
     def red(x, y):
@@ -45,7 +45,7 @@ def valid(G, tiles):
     assert w > 0 and 0 <= b < w and h > 0
     assert all(red(x, y) == (x, y) for s, x, y in tiles)
     assert len(set(tiles)) == len(tiles)
-    assert {s for s, x, y in tiles} == set(range(1, TOP + 1))
+    assert {s for s, x, y in tiles} == set(sizes)
     cells = Counter(
         red(x + i, y + j) for s, x, y in tiles for i in range(s) for j in range(s)
     )
@@ -55,14 +55,15 @@ def valid(G, tiles):
             assert (s, *red(x + i, y + j)) not in tiles
 
 
-def canonical(G, tiles):
+def canonical(G, tiles, sizes=range(1, TOP + 1)):
+    largest = max(sizes)
     w, b, h = G
 
     def red(x, y):
         return reduce_grid(*G, x, y)
 
     ts = set(tiles)
-    _, x0, y0 = next(t for t in tiles if t[0] == TOP)
+    _, x0, y0 = next(t for t in tiles if t[0] == largest)
 
     def translates(x, y):
         return all((s, *red(u + x, v + y)) in ts for s, u, v in tiles)
@@ -70,7 +71,7 @@ def canonical(G, tiles):
     shifts = [
         red(u - x0, v - y0)
         for s, u, v in tiles
-        if s == TOP and translates(u - x0, v - y0)
+        if s == largest and translates(u - x0, v - y0)
     ]
     assert shifts == [(0, 0)], shifts
 
@@ -96,12 +97,12 @@ def canonical(G, tiles):
             L = W, B, H
             rot = list(transformed(tiles, r, f))
             for s, x, y in rot:
-                if s != TOP:
+                if s != largest:
                     continue
                 new = tuple((m, *reduce_grid(*L, i - x, j - y)) for m, i, j in rot)
                 out.append((L, tuple(sorted(new))))
     # Check transitivity directly by mapping a base square to every other of its size.
-    for s in range(1, TOP + 1):
+    for s in sizes:
         base = next(i for i, t in enumerate(tiles) if t[0] == s)
         orbit = set()
         num = 0
