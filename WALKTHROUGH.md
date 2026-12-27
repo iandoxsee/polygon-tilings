@@ -239,7 +239,7 @@ Which sizes allow sliding? Imagine rolling one strip into a cylinder by joining 
 
 How many strips can move at once? In [this nine-size example](explorations/dimensions.md) you can move the upper and lower strips separately while the middle one stays put. One offset no longer predicts the other. Nine is the proposed minimum for this freedom, and the construction extends to fourteen independent offsets.
 
-There is also a [minimum largest square](explorations/offsets.md) for two independent offsets. Keep one strip fixed and slide its two neighbors separately. For this to work the central strip can use each size only once in a period. Look at [eight such strips](explorations/six-squares/levels.svg). Even the smallest needs a square of side **18**. In some examples there is no straight cut where you could unroll the cylinder without slicing a square.
+There is also a [minimum largest square](explorations/offsets.md) for two independent offsets. Keep one strip fixed and slide its two neighbors separately. For this to work the central strip can use each size only once in a period. Look at [eight such strips](explorations/six-squares/levels.svg). Even the smallest needs a square of side **18**. Could you add extra sizes in a different strip? Both strips would have to repeat after the same horizontal distance. Through side 23 this leaves [exactly four sets of sizes](explorations/companions.md). In some examples there is no straight cut where you could unroll the cylinder without slicing a square.
 
 [All 37 size sets](explorations/survey.md) · [Eight-size atlas](explorations/six-squares/eight.svg) · [Seven-size atlas](explorations/six-squares/seven.svg) · [See a sliding example](explorations/sliding.md) · [See the search](explorations/squares.md)
 

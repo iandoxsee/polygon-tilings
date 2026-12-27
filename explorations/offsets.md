@@ -1,5 +1,7 @@
 # Two independent offsets need a square of side at least 18
 
+**Follow-up.** [Exactly four size sets through side 23 allow two independent offsets](companions.md). The new search excludes additional strip orbits at each of the five possible periods.
+
 **Proposed computer-assisted result.** For fixed positive integer square sizes, the smallest possible largest side in a unilateral equitransitive tiling with **two independently variable offsets** is **18**. This allows any number of different sizes. Moreover, when all sizes are at most 23, two independent offsets require sizes 7, 9 and 18 to occur. Three independent offsets require a largest side of at least 24. We make no claim that 24 suffices.
 
 Here offsets measure horizontal differences between marked vertical tile edges, with common translation removed. Two offsets are independent if they can vary over an open set in the plane. The [earlier parameter bound](dimensions.md) asks how many different sizes are needed. This calculation asks how *large* they must be.

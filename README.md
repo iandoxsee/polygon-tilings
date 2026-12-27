@@ -148,7 +148,7 @@ A matching between two colors determines the third if it passes a tree test. Ref
 
 Forbid a shared full side of both squares and require symmetry between any two squares of the same size. The proposed count with consecutive sizes starting at 1 is **31** for six sizes, **34** for seven, **40** for eight and [**16** for nine](explorations/nine.md). Across all 37 sets in the chart, two give unique tilings.
 
-[All 16 nine-size tilings](explorations/six-squares/nine.svg) · [13 size sets that slide](explorations/cylinders.md) ([gallery](explorations/six-squares/cylinders.svg)) · [Why two offsets need side 18](explorations/offsets.md) ([gallery](explorations/six-squares/levels.svg))
+[All 16 nine-size tilings](explorations/six-squares/nine.svg) · [13 size sets that slide](explorations/cylinders.md) ([gallery](explorations/six-squares/cylinders.svg)) · [Four size sets with two offsets through side 23](explorations/companions.md) ([gallery](explorations/six-squares/levels.svg))
 
 [Walkthrough](WALKTHROUGH.md#16-can-strips-of-squares-slide) · [Research note](explorations/survey.md) · [Eight-size atlas](explorations/six-squares/eight.svg) · [Six-size atlas](explorations/six-squares/atlas.svg) · [Seven-size atlas](explorations/six-squares/seven.svg) · [When can strips slide?](explorations/sliding.md) · [Independent offsets](explorations/dimensions.md)
 
