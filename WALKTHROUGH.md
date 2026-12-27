@@ -167,6 +167,22 @@ Imagine wrapping a strip around a tube and joining its two long edges. Count the
 
 **What if the pieces cover three cells?** A [straight tromino](dominoes/bars.md) can stick into the next two columns. We track both columns and use the empty profile to count finished boards. When we count every length, the shortest rule uses 786 terms at 11 rows and 783 at 12 rows. At 11 rows, restricting to lengths divisible by three changes the order to 262.
 
+**Where do Pell numbers enter?** Start with 0 and 1. To get the next number, double the last number and add its predecessor.
+
+~~~text
+Index                  1    2    3    4    5    6     7    8
+Pell number            1    2    5   12   29   70   169  408
+Primitive part         1    2    5    6   29    7   169   34
+~~~
+
+At index six the smaller divisors are 1, 2 and 3. Divide 70 by their primitive parts, giving 70 ÷ (1 × 2 × 5) = 7. At index seven the primitive part is 169, a perfect square. At index 30 another square appears. Robinson asked whether any others occur beyond the trivial starting value. These numbers also appear when we multiply together related square roots from the domino formula. A prime occurring an odd number of times can help distinguish different choices of signs.
+
+The [new investigation](dominoes/pell-result.md) tackles the question in two ways. A computer checks every index through 4,294,967,295. The proposed proofs cover other indices that can be arbitrarily large, such as 6 times a prime raised to the hundredth power. They leave cases such as the product of two unrelated large primes open.
+
+**Can changing the price of a domino remove the surprise?** Give each domino lying within a column a weight of two and each horizontal domino a weight of one. A tiling with three within-column dominoes now contributes eight. At width 13 the usual answer needs 112 earlier counts. With these weights the [new draft](dominoes/local-two.md) gives 128, the full size of the original formula. The same full-size rule holds at every width under its weight condition.
+
+**How do the proofs for five positions work?** Think of a term in the counting formula as a checklist. For [dominoes](dominoes/five-weights.md) at positive rational weights other than one and [rooted forests](dominoes/forest-five.md) at any positive rational weight, the drafts show that two checklists differing in at most five places cannot produce the same growth rate. They allow larger boards. A collision on such a board would have to involve more places.
+
 How did the earlier work handle growing primes? Pick two different primes up to a large cutoff. Ask whether the test can certify **all** widths obtained by raising them to any positive powers, multiplying and subtracting one. The earlier [combined tests](dominoes/combined.md) sort pairs into boxes according to the remainders of both primes on division by 840. Inside each box nine further tests can be combined by multiplication. The proposed upper bound on the fraction left unresolved is below one in a trillion as the cutoff tends to infinity. Each pair counts once, regardless of the number of widths it generates.
 
 The [all-powers argument](dominoes/all-powers.md) takes this further. In the limit the exceptional fraction goes to zero. The trick is that large exponents make a square root so close to a particular noninteger fraction that it cannot be an integer. For 317 and 331 only [three mixed cases](dominoes/all-powers.md#the-key-example) need individual checks. The same strategy works for almost every tuple of any fixed number of primes.

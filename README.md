@@ -94,6 +94,16 @@ Multiply the two side lengths printed on each piece. The largest area exceeds th
 
 [Research package, reading order and reproducibility guide](dominoes/README.md#initial-research-package)
 
+**Three new research drafts.** The [Pell square investigation](dominoes/pell-result.md) studies the arithmetic behind repeated roots. The [weighted domino proof](dominoes/local-two.md) proposes an infinite family with full recurrence order at every width. The [forest calculation](dominoes/forest-five.md) uses a different argument at positive rational weights. Each needs independent review.
+
+~~~text
+Primitive Pell factors     3 → 4,294,967,295       only 7 and 30 give squares
+Infinite families          a × p^b, a ≤ 100       same answer proposed for every b ≥ 1
+
+Width 13 dominoes          weight 1 → 112         weight 2 → 128
+Five rows of forests       rational weight > 0 → 32 terms
+~~~
+
 **Weights and factorization.** A [short argument for three factors](dominoes/three-factors.md) leaves just five identities at rational squared weights. The [irreducibility draft](dominoes/irreducibility.md) asks a different question about the same polynomial.
 
 ```text

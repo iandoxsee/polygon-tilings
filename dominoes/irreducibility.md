@@ -2,6 +2,8 @@
 
 **Proposed criterion for independent review.** The new point is to permit a prime dividing the norm of one mode to divide the board parameter as well. The argument below does not need the uniform denominator reduction. It does require a stated norm condition. Extensive AI assistance from Astra was used.
 
+**Further checks.** The [segmented computation](pell-prime.md#5-independent-sweep-and-prime-powers) extends the local arithmetic check below through $2^{32}-1$. The [prime-power multiplier draft](pell-result.md) also applies the criterion to infinite families and gives the exceptional even-parameter table. The Galois argument here remains a separate dependency.
+
 ## Statement
 
 Put $n=k+1$ as in the [rectangle formula](stanley.md). Consider Stanley's original polynomial over the rationals, with all lengths included. If $14\mid n$ or $30\mid n$, repeated roots already give reducibility by Guo and Tao. If $7\mid n$ with $n$ odd, there are rationally distinguished groups of choices at sevenths, as proved below. Thus suppose $7\nmid n$ and $30\nmid n$.

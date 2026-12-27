@@ -1,0 +1,75 @@
+# Robinson's primitive Pell squares and a consequence for dominoes
+
+**Proposed results for independent review.** Let $P_0=0,P_1=1,P_{n+2}=2P_{n+1}+P_n$. Remove from $P_m$ the factors already accounted for at proper divisors, once each. This gives the primitive factors $L_1=1,\ L_m=P_m/\prod_{d\mid m,\ d<m}L_d$. They form [OEIS A008555](https://oeis.org/A008555), where T. D. Noe records a test through 10,000. The nontrivial known squares are $L_7=13^2$ and $L_{30}=31^2$. Raphael Robinson asked whether any others occur.
+
+The notes below were developed by Ian Doxsee with extensive use of Astra for derivation, exploration, program design, checking and writing. The arguments have not received independent review. We make no priority or computational record claim.
+
+## What the new drafts cover
+
+~~~text
+Index m                         Question                  Outcome in these notes
+
+3 through 4,294,967,295         Any more squares?         None in the finite test
+a × p^b with 1 ≤ a ≤ 100        Any prime, any b ≥ 1?     Only 7 and 30 proposed
+Fixed primes plus one more      Finitely many squares?    Proposed effective bound
+Two unrestricted large primes  All squares classified?   Open
+~~~
+
+For example the second line covers $3p$, $30p^2$ and $97p^{1000}$ for arbitrarily large primes. The third line allows an index such as $2^i3^j5^k p^l$ with every exponent varying. Its effective bound is much larger than the practical range. The statement for a fixed set of primes plus one more is a finiteness result. It does not give an explicit list of all solutions for every fixed set.
+
+### Reading order
+
+1. The [first-exponent note](pell-prime.md) converts a hypothetical square at $ap$ to a unit very close to two in a field of bounded discriminant. A logarithmic lower bound sets a ceiling, then a modular calculation forces any prime candidate beyond it. The same note handles exponents at least three by a different argument.
+2. The [second-exponent note](pell-second.md) cancels many terms of a power series with integer differential operators. It is a separate check for $ap^2$, including a different congruence sieve.
+3. The [uniform estimate](pell-support.md) controls the number of possible exponents even when the one outside prime is unknown. It uses integer-valued polynomials to keep the size of the operator under control.
+4. The extra calculation below turns the first two results into an odd-valuation guarantee. That is what the [irreducibility criterion](irreducibility.md) needs.
+
+The powerful-index bound and prime-power results in the [earlier draft by other authors](priority.md) are important precedents. The present notes seek to cover a variable prime times an arbitrary small multiplier, and a fixed finite set with one unrestricted additional prime. The proof at $ap$ uses the explicit logarithmic estimate from [Bérczes, Evertse and Győry](https://arxiv.org/abs/1301.7168), Proposition 3.10. We have not found a full resolution of Robinson's question in the sources checked.
+
+## Assembling all powers
+
+We propose the following stronger form. For $m=ap^b>2$ with $1\le a\le100$, $p$ any prime and $b\ge1$, except at $7,30$, there is **an odd prime outside $m$ having odd valuation in $L_m$**.
+
+First check nonsquareness. For $a\ge3$ combine the first and second exponent notes. The case $a=1$ is the [prime-power result](README.md#2-a-nonsquare-estimate-for-every-higher-odd-prime-power) and the [power-of-two argument](README.md#3-the-factors-at-powers-of-two). For $a=2$ and odd $p$ at the first exponent use [Ribenboim §2.7](https://publi.math.unideb.hu/paper/1189/download/10_5486_PMD_1999_1987.pdf), on the associated Pell numbers. At higher exponents with $p^{b-1}\ge64$ use the $2p$ radical estimate in the first note. The smaller cases are in the sweep. At pure powers of two the same sweep and power-of-two argument give the stronger assertion directly.
+
+For the other indices $L_m$ is odd. The only further obstruction is $q L_m$ square for the largest odd prime divisor $q$ of $m$, with $q\mid L_m$. Indeed write $m=q^j r$ with $q\nmid r$. Modulo $q$ the homogeneous cyclotomic factor equals $\Phi_r(\alpha,\beta)^{\varphi(q^j)}$ by Frobenius. Thus $\alpha/\beta$ has order exactly $r$ after reduction, and $r\mid q-1$ or $r\mid q+1$. Orders one and two are impossible at odd $q$, since $\alpha-\beta=2\sqrt2$ and $\alpha+\beta=2$. This also explains why any odd prime of $m$ dividing $L_m$ must be the largest one.
+
+If $q\ne p$ then $q^j\le a\le100$ and $m\le100\cdot101$. The [sweep](pell-prime.md#5-independent-sweep-and-prime-powers) covers this case. Otherwise $r\le100$, and $p$ divides $L_r$. There are **183 pairs** $(r,p)$ with $3\le r\le100$, $p$ an odd prime outside $r$ dividing $L_r$. The [multiplier checker](pell-multiplier.py) factors these small-index norms, verifies the factorizations and certifies primality recursively by producing elements of order $p-1$ modulo each prime candidate $p$ using the verified prime factors of $p-1$. Its largest prime in these pairs is $4\,760\,981\,394\,323\,203\,445\,293\,052\,612\,223\,893\,281$.
+
+For each pair compare the quadratic character of
+$p G_r(C_{p^j})G_r(C_{p^{j-1}})$
+at auxiliary primes, using the notation in [Section 3 of the first note](pell-prime.md#3-certifying-all-primes-up-to-an-exponential-ceiling). A negative character excludes $p L_{rp^j}$ square. The state is $p^{j-1}$ modulo a period of $C$. Only trials cycling back to their starting state are used. Combining their periods by least common multiple and removing every residue with a negative witness leaves no exponent. The largest auxiliary prime used was 47 and the largest combined period was 90. This completes the proposed stronger assertion.
+
+## Consequence for Stanley's polynomial
+
+Let $n=k+1=ap^b$ with $a,p,b$ as above. All divisors of $n$ are again of the stated form or are at most 100. Thus, subject to review of the [Galois argument](irreducibility.md), for odd $n$ we obtain irreducibility exactly when $7\nmid n$. For even $n$ divisibility by 14 or 30 already gives repeated roots. In the remaining cases use the square-class comparison with $n/2$ from that note.
+
+For **even $a$, $p>100$** and $7\nmid a,\ 30\nmid a$ this comparison simplifies. In any expression for the class of $n/2$ as a product of $R_m$, no chosen $m$ can involve $p$. Otherwise a maximal-score chosen block has score $\operatorname{lcm}(m,2)\ge2p$. Its distinguishing prime is at least $2p-1$, divides no other chosen class to odd order by the descent in the irreducibility proof, and is larger than every prime in $n$. This is impossible. Only the divisors of $a$ remain.
+
+The following table records **splitting into two equal-degree irreducibles** under those hypotheses. A dash means no prime $p>100$ in that column. All omitted admissible even multipliers and unlisted primes give irreducibility.
+
+| $a$ | Even $b$ | Odd $b$, list of $p$ |
+|---:|---|---|
+| 2, 8, 50 | All | — |
+| 18 | All | 197 |
+| 24 | All | 1153 |
+| 32 | All | 577, 665857 |
+| 38 | — | 9369319 |
+| 54 | — | 199, 7761799 |
+| 58 | — | 63018038201 |
+| 72 | All | 197, 199, 1153 |
+| 94 | — | 489133282872437279 |
+| 96 | All | 577, 1153, 665857 |
+
+The [table program](pell-even.py) performs elimination on sets of primes with odd valuation, using symmetric difference. For odd $b$ the prime $p>100$ would be the largest prime of the target class. Hence only leading primes of basis rows need testing. For example $R_9=197$, so $n=18\cdot197$ gives $n/2=9\cdot197$ in the span. This phenomenon concerns polynomial factorization even when all roots are distinct.
+
+## Reproducing the work
+
+Use the instructions in [the first](pell-prime.md#4-reproduction) and [second](pell-second.md#5-the-remaining-primes-at-exponent-two) notes. Then, with the generated plan file, run
+
+~~~sh
+python3 dominoes/pell-multiplier.py < pell-plan.txt
+python3 dominoes/pell-even.py < pell-plan.txt
+~~~
+
+The second program reruns the first one. Use Python 3 with SymPy and leave assertions enabled. For the full numerical sweep see [the separate invocation](pell-prime.md#5-independent-sweep-and-prime-powers). It is much longer than the finite test needed for the multiplier theorem. None of these programs verifies the analytic proofs.

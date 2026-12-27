@@ -1,0 +1,32 @@
+# Review checklist for the Pell, weight and forest drafts
+
+These are working results developed with extensive assistance from Astra. The computations below have been run. They do not replace independent checking of the mathematical reductions. No Lean formalization has been attempted for these results.
+
+## Where to try to break the proofs
+
+1. In the [first-exponent proof](pell-prime.md) check the local removal of square factors from the discriminant, the rank and regulator conventions and the constants in the logarithmic lower bound. For a power-of-two multiplier, the preliminary period can preserve only the quadratic character. The sign argument is needed.
+2. In the [second-exponent proof](pell-second.md) check the direction of each coefficient shift and the lower bound obtained by the backwards recurrence. The [uniform extension](pell-support.md) needs integer-valued polynomials, a bound on the entire row of the operator and cancellation beyond the retained term. An error estimate that stops immediately after the retained term need not work uniformly in the prime.
+3. The two congruence sieves have different starting moduli for lifting. The first uses 720720. For the second the initial calculation modulo 720720 implies the required congruence only modulo 48048 in general. The smaller modulus is used for all subsequent divisibility tests. In particular 6, 10 and 30 left extra residues before this change.
+4. In the [domino argument at 2](local-two.md) use the field of the squared modes. Enlarging the field unnecessarily can merge square classes. In the ramified case compare top positions before dividing by elements of the residue ring, which can have zero divisors. The [five-position argument](five-weights.md) has an independent reduction for twice an odd integer.
+5. In the [forest calculation](forest-five.md), check the bound on the derivative variation, the nonvanishing of the Laurent polynomial under an angular shift, and the passage from a square in a larger abelian field to a square of a quotient in a smaller one. The two finite-field programs exclude orders and then test arguments. The large test must produce **empty standard output and six completion lines on standard error**.
+
+## What was checked
+
+| Calculation | Observed result |
+|---|---|
+| [Segmented Pell check](pell-32.cpp) | 4,294,967,291 successes, excluding indices 7 and 30 from the range starting at 3. Largest auxiliary prime 379 |
+| [First exponent](pell-lift.cpp) | 98 rows. At multiplier 97 the bound on the natural logarithm is 44,838, and the last lifting prime is 48,593 |
+| [Second exponent](pell-second.cpp) | 98 rows with last lifting prime 97 |
+| [Prime times a square](pell-multiplier.py) | 183 pairs, largest combined exponent period 90 |
+| [Normalized operator](pell-operator-test.py) | Eight exact small examples, including both signs |
+| [Local weight test](local-two-test.py) | 90 independent finite-field checks |
+| [Five domino positions](five-weights.py) | Final lists give 32 and 256 distinct subset products |
+| [Lightweight forest check](forest-small.py) | All 64 subset products distinct at the final six positions |
+
+A separate development test compared the Pell trace character calculation against the original Pell quotients at sample primes. The first and second exponent calculations share polynomial generation and some routines. The independent checks do not rule out all implementation errors.
+
+The [Pell guide](pell-result.md) links the exact commands, including the optional long sweep. The two other entry points are [weighted dominoes](local-two.md) and [rooted forests](forest-five.md). Use Python 3.10 or later with SymPy and a GNU-compatible C++17 compiler. Keep assertions enabled. The largest programs here can take several minutes.
+
+## Limits of the literature comparison
+
+[OEIS A008555](https://oeis.org/A008555) records Noe's 2009 check through 10,000. [Guo and Tao](https://arxiv.org/abs/2605.28195v1) discuss the same question in connection with dominoes. [Ribenboim](https://publi.math.unideb.hu/paper/1189/download/10_5486_PMD_1999_1987.pdf) treats square classes of Pell and associated Pell numbers. The [priority notes](priority.md) identify overlapping work on powerful indices, prime powers and fixed prime supports. This comparison is limited. We have not established a record, priority for the infinite families, or novelty of the weight and forest arguments.

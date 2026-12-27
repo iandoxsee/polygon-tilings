@@ -6,10 +6,22 @@
 
 [Beginner’s guide](../WALKTHROUGH.md) · [Working manuscript](manuscript.md) · [Prior work](priority.md) · [Adversarial review](audit.md)
 
+## New research drafts
+
+| Question | Proposed answer | Checks and dependencies |
+|---|---|---|
+| Which [primitive Pell factors](pell-result.md) are squares? | Only indices 7 and 30 in the finite range through $2^{32}-1$ and in the family $ap^b$ for $1\le a\le100$ | [First exponent](pell-prime.md), [second exponent](pell-second.md), [32-bit check](pell-32.cpp) |
+| What if [one prime is unrestricted](pell-support.md)? | For a fixed finite prime set plus one varying prime, the possible squares form an effectively bounded set | A coefficient estimate and the bounded-field argument. No all-index conclusion |
+| Does a [change in weight](local-two.md) remove all coincidences? | Yes for squared weights equal to four times a ratio of odd integers | Local arithmetic at 2 and [three factors](three-factors.md) |
+| What holds at other rational domino weights besides one? | A collision must differ at six or more positions | [Four factors](four-factors.md) and [five factors](five-weights.md) |
+| What about rooted forests? | Full order through width five at every positive rational weight | [Four](forest-four.md) and [five](forest-five.md) positions, with explicit finite tests |
+
+The [walkthrough](../WALKTHROUGH.md#10-repetitions-in-domino-formulas) explains the examples. The [review checklist](review-sprint.md) separates the arguments that most need outside scrutiny from the calculations that can be rerun. These are Astra-assisted research drafts with no claim of publication priority.
+
 ## Follow-up investigations
 
 * [Five three-factor identities](three-factors.md) for rational squared weights, with a separate [finite rational-weight check](ratios.js).
-* [A criterion for irreducibility](irreducibility.md) using a norm test that allows ramification at primes in the board parameter. The [longer check](pell-sweep.js) verifies the required local arithmetic through ten million.
+* [A criterion for irreducibility](irreducibility.md) using a norm test that allows ramification at primes in the board parameter. The [earlier check](pell-sweep.js) through ten million has been extended by the [segmented calculation](pell-32.cpp).
 * [Grid spanning trees and perfect mazes](grid-trees.md). At 15 rows the alternating signs leave 10,240 terms. The individual checks at 7 and 15 rows are independent of Theorem A. The proposed uniform formula uses it.
 * [Rooted forests and a general quadratic equation](curves.md). A separate argument gives a proposed periodicity theorem for fixed algebraic parameters. The exceptional parameters are dense, even though each fixed width has just finitely many. This uses the sparse coefficient argument of the weighted note, independently of Theorem A.
 * [Cylinders, Möbius strips, tori and Klein bottles](surfaces.md). General minimum orders for even lengths use Theorem A. The note gives a transfer argument, multiplicities, and [product checks](surface-products.js) at exceptional widths using only known identities.
