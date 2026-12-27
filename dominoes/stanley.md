@@ -51,7 +51,7 @@ Write the reduced generating function as P(z)/D(z), D(0)=1. Expanding the partia
 
     order < 2^ceil(k/2)    if and only if    14 divides k+1 or 30 divides k+1.
 
-The forward implication is the difficult direction. The [prime support draft](support.md) gives the equivalence for every k through 99,999, every n whose distinct prime factors have product at most 100,000, every n supported on primes at most 29, and every prime power n. The [exact order calculation](orders.md) goes further through width 999,999. A factor of 14 in n multiplies the order by 7/8 and a factor of 30 by 3/4, each applied once.
+The forward implication is the difficult direction. The [prime support draft](support.md) gives the equivalence for every k through 99,999, every n whose distinct prime factors have product at most 100,000, every n supported on primes at most 29, and every prime power n. The [exact order calculation](orders.md) goes further through width 999,999 and for every n whose prime factors are all at most 19. A factor of 14 in n multiplies the order by 7/8 and a factor of 30 by 3/4, each applied once.
 
 For a concrete comparison use the identity at sevenths cited in [the support argument](support.md). When k = 6, c₁ = c₂c₃. Selecting c₁ and the two negative reciprocals gives base 1. The complementary choice gives −1. These are distinct, and the proposed result gives order 8 even though the polynomial factors. At k = 13 use indices 2,4,6 and hold the other choices fixed. The extra sign for odd width identifies two entries in the expanded list, giving order 112 by [the exact calculation](orders.md).
 

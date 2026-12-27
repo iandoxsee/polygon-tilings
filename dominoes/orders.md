@@ -1,6 +1,6 @@
 # How much does the recurrence order drop?
 
-**Proposed computer-assisted result.** For each width 1 ≤ k ≤ 999,999, put n = k+1 and M = 2^ceil(k/2). The shortest homogeneous constant-coefficient recurrence for the domino counts as the length varies has order
+**Proposed computer-assisted result.** For a positive width k, put n = k+1 and M = 2^ceil(k/2). Suppose **k ≤ 999,999 or every prime divisor of n is at most 19**. The shortest homogeneous constant-coefficient recurrence for the domino counts as the length varies has order
 
     M × (7/8)^[14 divides n] × (3/4)^[30 divides n].
 
@@ -111,3 +111,29 @@ Nonzero exponent vectors excluded 39374
 Prime powers use the [earlier estimates](README.md). For every mixed m ≤ 1,000,000 except 30, the program uses the [Pell character test](support.md#4-certifying-all-exponents-at-once) directly at m. With r the product of the distinct primes of m, v = m/r and p the largest prime of r, Lₘ is odd. The only possible common prime with m is p, and only if r/p divides p−1 or p+1. The checker certifies that Lₘ and, when needed, p Lₘ are nonsquares. It finds a negative quadratic character by multiplying the characters of Pell numbers P(vd) over d dividing r, including the multiplier when needed. A zero term disqualifies that test prime. This is valid by the Möbius formula because inversion preserves nonzero signs. The program computes each period by returning to the initial Pell pair. These modular calculations use exact integers well below 2^53.
 
 The last line reports the cutoff, the number of mixed orders checked and the largest witness prime used. The cutoff applies to n, one more than the width. No claim of priority or proof for all n is made.
+
+## 6. An infinite family with both sources of repetitions
+
+There is no width cutoff when all primes dividing n are at most 19. For instance, take n = 210^a for **any positive integer a**. The order is 21M/32, and the explicit denominator has M/128 different roots of multiplicity six. This counts the full recurrence in length, including the zeros at odd lengths.
+
+Use [the earlier verification](support.md#4-certifying-all-exponents-at-once) for every mixed radical r without a factor of 14 or 30, and the same prime-power estimates as before. The remaining radicals are products of subsets of the eight primes through 19 containing {2,7} or {2,3,5}. There are 64+32−16 = 80 such subsets.
+
+Run `node dominoes/repeat-support.js` with Node.js 18 or newer for these 80 cases, in addition to the earlier checks. The [program](repeat-support.js) uses the same modular test as in Section 5 with one modification. For a common multiple B of the Pell periods used, start at residue 1 and close under multiplication by each prime of r modulo B. This visits every possible v = m/r modulo B. A table is used only if the Pell pair returns to (0,1) in a period dividing B. A radical passes if every needed sign is witnessed at every required residue. The program retries failures with other periods.
+
+There is one exception to the residue check. For r = 30 and 30 dividing B, skip the sign test at residue 1, but still visit its successors. Every v > 1 made from 2, 3 and 5 has a prime factor in common with B and therefore cannot be 1 modulo B. The only case set aside is exactly m = 30, already handled by the identities. When 30 does not divide B the program makes no exception. All divisors times residues are bounded by 9,699,690 × 416,640, within exact integer range.
+
+| B | Radicals still unresolved |
+|---:|---:|
+| 27,720 | 31 |
+| 110,880 | 30 |
+| 44,928 | 20 |
+| 56,000 | 16 |
+| 84,672 | 9 |
+| 137,280 | 7 |
+| 114,240 | 7 |
+| 127,680 | 4 |
+| 154,560 | 3 |
+| 389,760 | 1 |
+| 416,640 | 0 |
+
+Thus every mixed divisor other than 30 passes the test for the norm hypothesis, completing this unbounded case.
