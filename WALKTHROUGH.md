@@ -2,7 +2,7 @@
 
 A tiling covers a region with pieces whose interiors never overlap. A dissection starts with the region and asks where to cut it. You can usually picture both with paper and scissors. The rules about the pieces are what make the puzzles different.
 
-[Download all 29 illustrations for offline viewing](https://github.com/iandoxsee/polygon-tilings/raw/refs/heads/main/guide/polygon-tilings-gallery.zip) (65 KB ZIP). Unzip it and open the HTML file.
+[Download all 30 illustrations for offline viewing](https://github.com/iandoxsee/polygon-tilings/raw/refs/heads/main/guide/polygon-tilings-gallery.zip) (67 KB ZIP). Unzip it and open the HTML file.
 
 **Three places to start** · [Count five domino arrangements](#2-aztec-pillows) · [Find the repeated piece](#8-equal-areas-in-a-regular-hexagon) · [Try a puzzle with no legal moves](#1-frozen-tilings)
 
@@ -185,13 +185,15 @@ The follow-up proposes that every single bend strictly between 0° and 90° work
 
 [Inspect the first-bend test](explorations/spectre.md)
 
-### 14. Five edge lengths on a heptagon
+### 14. Heptagons with four or five lengths
 
-![Schematic edge labels with one triple or two repeated pairs. The lengths are not drawn to scale.](guide/patterns.svg)
+![All 33 patterns of four lengths, with ten ruled out by angle sums and one by a gap.](explorations/four.svg)
 
 Seven sides with exactly five lengths can have one length used three times, or two lengths each used twice. Place those labels around the boundary. After allowing turns, reflections and relabeling, there are 16 different patterns.
 
-The search tries the neighbors across each side and checks whether the corner angles can add up. Each rejected combination comes with integer arithmetic showing why the angles cannot fit. The proposed bound is **at most four distinct side lengths** for a complete edge-to-edge first ring. It leaves open whether a four-length example works.
+The search tries the neighbors across each side and checks whether the corner angles can add up. Each rejected combination comes with integer arithmetic showing why the angles cannot fit. The proposed bound is **at most four distinct side lengths** for a complete edge-to-edge first ring. With four lengths there are 33 patterns. Ten fail the same test.
+
+In the picture, AABCABD has a different problem. One corner still has a gap. Matching the side lengths requires at least two more angles, and even two copies of the smallest available angle would take up too much room. That rules out an eleventh pattern. The 22 marked open still need a construction or an exclusion.
 
 [See the proof and certificates](explorations/heptagon.md)
 

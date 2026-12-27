@@ -5,7 +5,7 @@ These six investigations extend the [main collection](../README.md). They are ea
 | Note | Main progress | Open issue |
 |---|---|---|
 | [Polygonal Spectres](spectre.md) | A sufficient condition covering all single turns strictly between 0° and 90° on simple oriented replacements | Independent review of the exceptional 60° case |
-| [Heptagon](heptagon.md) | At most four distinct lengths for a full edge-to-edge first corona | Four-length patterns and partial contacts |
+| [Heptagon](heptagon.md) | At most four distinct lengths for a full edge-to-edge first corona | 22 of 33 four-length patterns and partial contacts |
 | [Triangular stones](stones.md) | A tree criterion and an anchored parity reduction | Eventual divisibility by four |
 | [Square sizes 1–6](squares.md) | 31 congruence classes with exact representatives | Other sets of six lengths |
 | [Benzels](benzels.md) | Count fixed by rotation at k = 5, giving the full residue modulo three | Independent computation at order five |
@@ -16,6 +16,7 @@ Run the short checks with Python 3.10 or later, with assertions enabled.
 ```sh
 python3 stars60.py
 python3 heptagon.py
+python3 heptagon.py --four
 python3 stone_tree.py
 python3 strip.py
 python3 six-squares/verify.py

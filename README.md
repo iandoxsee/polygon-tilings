@@ -4,7 +4,7 @@ Can two tilings of the same board be trapped forever, with no way to move from o
 
 **[Start here · A beginner’s walkthrough of all 18 notes](WALKTHROUGH.md)**
 
-**Missing pictures or slow connection?** [Download all 29 illustrations in one offline gallery](https://github.com/iandoxsee/polygon-tilings/raw/refs/heads/main/guide/polygon-tilings-gallery.zip) (65 KB ZIP). Unzip it and open the HTML file in your browser. You can also [save the HTML file directly](guide/polygon-tilings-gallery.html) using GitHub’s **Download raw file** button.
+**Missing pictures or slow connection?** [Download all 30 illustrations in one offline gallery](https://github.com/iandoxsee/polygon-tilings/raw/refs/heads/main/guide/polygon-tilings-gallery.zip) (67 KB ZIP). Unzip it and open the HTML file in your browser. You can also [save the HTML file directly](guide/polygon-tilings-gallery.html) using GitHub’s **Download raw file** button.
 
 > **Heavy use of Astra.** Ian Doxsee used Astra extensively to explore conjectures, develop proposed proofs, write and run search and verification code, and draft these notes. This includes the mathematics as well as the exposition. [How to evaluate the evidence](WALKTHROUGH.md#reading-the-evidence)
 
@@ -126,13 +126,13 @@ The two sectors must balance around the original red corners. The proposed exten
 
 [Walkthrough](WALKTHROUGH.md#13-the-first-bend) · [Research note](explorations/spectre.md) · [Check the exceptional ratio](explorations/stars60.py)
 
-### 14. Five edge lengths on a heptagon
+### 14. Heptagons with four or five lengths
 
-<a href="guide/patterns.svg"><img src="guide/patterns.svg" width="680" alt="Schematic edge labels with one triple or two repeated pairs. The lengths are not drawn to scale."></a>
+<a href="explorations/four.svg"><img src="explorations/four.svg" width="680" alt="All 33 patterns of four lengths, with ten ruled out by angle sums and one by a gap."></a>
 
-Exactly five lengths give 16 cyclic patterns. The elimination certificates would force every convex heptagon admitting a complete edge-to-edge first ring to have at most four distinct side lengths.
+The angle tests rule out all 16 patterns with five lengths for a strictly convex heptagon with a complete edge-to-edge first ring. For four lengths, the proposed exclusions cover **11 of 33 patterns**.
 
-[Walkthrough](WALKTHROUGH.md#14-five-edge-lengths-on-a-heptagon) · [Research note](explorations/heptagon.md) · [Integer verifier](explorations/heptagon.py)
+[Walkthrough](WALKTHROUGH.md#14-heptagons-with-four-or-five-lengths) · [Research note](explorations/heptagon.md) · [Integer verifier](explorations/heptagon.py)
 
 ### 15. Triangular boards and stones
 
