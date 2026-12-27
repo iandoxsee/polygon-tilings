@@ -1,5 +1,7 @@
 # What changes at 59 split contacts?
 
+**Follow-up.** The [exceptional line search](seams.md) proposes a stronger bound of 62. The earlier counts below explain the constraints behind the search.
+
 **Proposed conditional result.** Suppose an equilateral triangle of side 80 is tiled by 160 copies of the 5–7–8 triangle, with exactly 59 split contacts. Then each board side consists of eight 5s and five 8s. The construction below identifies disjoint patches containing **at least 114 and at most 140 tiles** in total. The rest consist of **10 to 23 pairs**, each matched along a whole 7. No existence claim is made.
 
 ![An example of building a patch from a row of three 7s](patches.svg)

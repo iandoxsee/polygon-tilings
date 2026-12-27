@@ -161,3 +161,7 @@ The [product expansion](dominoes/stanley.md) uses the Kasteleyn and Temperley–
 ## Projection and strip extensions
 
 The [three-length projection argument](explorations/balanced.md) addresses the two remaining 3+2+2 words in the edge-to-edge restriction of Mann’s problem. The [strip thresholds](explorations/offsets-128.md) combine the earlier symmetry argument with a finite enumeration and a bound on disjoint normalized size sets. Both are proposals awaiting independent mathematical and literature checks.
+
+## Split contacts through 61
+
+The [exceptional line test](explorations/seams.md) uses the direction and parity method credited in the earlier work and the blocked-segment method of the triangle search. The proposed extension limits where the contact rules can fail, allowing a finite search for a lower bound. This addresses a necessary condition for a particular board and tile, leaving the existence question open. Independent replication and comparison with other searches are needed.

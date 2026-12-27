@@ -1,5 +1,7 @@
 # At 58 splits, at least 118 tiles belong to forced patches
 
+**Follow-up.** The [exceptional line search](seams.md) proposes a stronger bound of 62. The earlier counts below explain the constraints behind the search.
+
 **Next case.** [At 59 splits](fifty-nine.md), the board boundary changes and the patches account for 114 to 140 tiles.
 
 **Proposed conditional result.** Suppose 160 copies of the 5–7–8 triangle tile an equilateral triangle of side 80 with exactly **58 split contacts**, the lower bound in [the first note](contacts.md). Then at least **118 different tiles** lie in patches built from rows of parallel 7-edges. The remaining tiles form at most **21 pairs** matched on their 7-edges, with at most one unpaired tile. The patch locations and some row orientations remain free. The argument does not settle existence or treat higher split counts.

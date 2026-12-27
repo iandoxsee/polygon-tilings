@@ -1,5 +1,7 @@
 # A lower bound for split contacts in 5–8–7 tilings
 
+**Follow-up.** The [exceptional line search](seams.md) proposes a stronger bound of 62. The earlier counts below explain the constraints behind the search.
+
 Suppose an equilateral triangle of side 40m is tiled by 40m² copies of the triangle with sides 5,8,7 opposite α,β,60° respectively, for positive integer m. Reflections are allowed. A split contact is a point in the relative interior of one tile edge where the tiles on the opposite side change.
 
 **Proposed result.** If K boundary edges have length 7, the number of split contacts is at least (85m+4K)/3. At m = 2 at least 58 are required. At exactly 58, [at least 118 tiles lie in forced patches](patches.md). The question of existence for 160 tiles remains open here.

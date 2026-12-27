@@ -170,7 +170,7 @@ Both small examples are unchanged by a 120° rotation. At order five the program
 
 <a href="guide/contacts.svg"><img src="guide/contacts.svg" width="680" alt="A length of 21 divided into three sevens above and a five and two eights below. Four dots mark split contacts."></a>
 
-A split contact occurs where one edge meets a break on the other side of a seam. The proposed bound requires at least 58 such contacts for 160 copies of the 5–7–8 triangle. At exactly 58, [at least 118 tiles](explorations/patches.md) would belong to [patches built up from rows of sevens](explorations/patches.svg). [At 59 splits](explorations/fifty-nine.md) the corresponding count is 114 to 140. Existence remains unresolved.
+A split contact occurs where one edge meets a break on the other side of a seam. For 160 copies of the 5–7–8 triangle, the [proposed new bound](explorations/seams.md) is **at least 62 split contacts**. The argument builds on [forced patches](explorations/patches.md) ([diagram](explorations/patches.svg)) and [boundary arithmetic](explorations/fifty-nine.md). Existence remains unresolved.
 
 [Walkthrough](WALKTHROUGH.md#18-why-160-pieces-is-harder-than-40) · [Research note](explorations/contacts.md) · [Check the inequalities](explorations/contacts.py)
 

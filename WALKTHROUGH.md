@@ -263,11 +263,13 @@ Double the side of the 40-piece board from 40 to 80. Its area quadruples. The sa
 
 ![A seam of length 21 divided into three sevens above and a five and two eights below](guide/contacts.svg)
 
-Trace the breaks at 5, 7, 13 and 14. Each is a *split contact*, where an endpoint on one side meets the middle of an edge on the other. The diagram shows the length arithmetic only. The proposed counting argument forces at least **58** split contacts in a hypothetical 160-piece tiling. Whether such a tiling exists is still unresolved here.
+Trace the breaks at 5, 7, 13 and 14. Each is a *split contact*, where an endpoint on one side meets the middle of an edge on the other. The diagram shows the length arithmetic only. The first counting argument forces at least **58** split contacts in a hypothetical 160-piece tiling. Whether such a tiling exists is still unresolved here.
 
-What if there are exactly 58 splits? Look at the row of three sevens above. In the [patch diagram](explorations/patches.svg), each gap between two bottom triangles fits one upside-down triangle. Their tips make a shorter row of two sevens. Repeat once more to get one seven. Counting all such patches accounts for at least 118 tiles. The challenge now is to fit those patches together, or show they cannot fit.
+What if there are exactly 58 splits? Look at the row of three sevens above. In the [patch diagram](explorations/patches.svg), each gap between two bottom triangles fits one upside-down triangle. Their tips make a shorter row of two sevens. Repeat once more to get one seven. Counting all such patches accounts for at least 118 tiles. This gave a way to test whether all the patches could fit.
 
 At [59 splits](explorations/fifty-nine.md) the board has no 7s along its boundary. Each side has eight 5s and five 8s. Following the 8s along the boundary rules out one of the three possible ways to assemble the even-parity seams.
+
+The [new search](explorations/seams.md) proposes **at least 62 splits**. Here is the shortcut. With at most 61, certain ways of matching two sides are too costly to use in two different places off the same line. Whenever the program sees the first costly contact, it marks the line through that contact. A second costly contact off the line rules out the whole partial tiling. In one boundary case even a single violation is too costly.
 
 [Read the bound](explorations/contacts.md) · [Why the patches are disjoint](explorations/patches.md)
 
