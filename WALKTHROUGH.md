@@ -263,6 +263,8 @@ Trace the breaks at 5, 7, 13 and 14. Each is a *split contact*, where an endpoin
 
 What if there are exactly 58 splits? Look at the row of three sevens above. In the [patch diagram](explorations/patches.svg), each gap between two bottom triangles fits one upside-down triangle. Their tips make a shorter row of two sevens. Repeat once more to get one seven. Counting all such patches accounts for at least 118 tiles. The challenge now is to fit those patches together, or show they cannot fit.
 
+At [59 splits](explorations/fifty-nine.md) the board has no 7s along its boundary. Each side has eight 5s and five 8s. Following the 8s along the boundary rules out one of the three possible ways to assemble the even-parity seams.
+
 [Read the bound](explorations/contacts.md) · [Why the patches are disjoint](explorations/patches.md)
 
 ---

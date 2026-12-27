@@ -140,3 +140,12 @@ The [11 pattern exclusions](explorations/three.md) extend the four-length test u
 ## Equality in the 160-tile contact bound
 
 The [patch argument](explorations/patches.md) combines equality in the signed block counts with propagation across 7-edge rows. It uses the direction framework credited in [the original contact note](explorations/contacts.md). Priority for the patch count is unchecked. This is a conditional restriction, and leaves existence at 160 open.
+
+## Further results awaiting independent review
+
+* The [prime-pair refinement](dominoes/combined.md) uses the same reduction as the earlier estimate. The additional work is a finite sieve retaining the common base residues and their possible Pell witnesses. The limiting upper bound remains positive.
+* The [15° restriction](explorations/acute.md) combines exact vertex sums and projection in the 3+2+2 case of the two-ring problem. It assumes full contacts.
+* The [four sets with two offsets](explorations/companions.md) use the previous catalog and exclude additional strip orbits sharing a period.
+* The [59-split analysis](explorations/fifty-nine.md) builds on the signed block method and the preceding 58-split argument. Existence remains open here.
+
+No further priority search has been completed for these refinements.

@@ -6,13 +6,13 @@ These questions connect two kinds of evidence. A coordinate list shows exactly h
 
 Counting domino tilings of a rectangle with fixed width gives a sequence as the length grows. Stanley’s explicit generating function packages many contributions into one denominator. A repeated root means that two formally different choices give the same root. Understanding these coincidences could explain why two simple divisibility rules emerge from a complicated product involving cosines. Cancellation can change the minimal denominator, so the question here concerns the explicit one.
 
-[Guo and Tao](https://arxiv.org/abs/2605.28195v1) prove repetitions when the width plus one is divisible by 14 or 30. The challenge is to exclude all other coincidences. Our [prime-pair argument](dominoes/density.md) rules out many at once. The [proposed density-one theorem](dominoes/one.md) handles any fixed number of prime factors, and prime tuples with bounded powers. Can one prove density one for prime pairs with all exponents allowed simultaneously? One obstruction to a fixed list of tests is that a prime congruent to 1 modulo every period can make all the comparisons agree.
+[Guo and Tao](https://arxiv.org/abs/2605.28195v1) prove repetitions when the width plus one is divisible by 14 or 30. The challenge is to exclude all other coincidences. Our [combined prime-pair argument](dominoes/combined.md) rules out many at once. The [proposed density-one theorem](dominoes/one.md) handles any fixed number of prime factors, and prime tuples with bounded powers. Can one prove density one for prime pairs with all exponents allowed simultaneously? One obstruction to a fixed list of tests is that a prime congruent to 1 modulo every period can make all the comparisons agree.
 
 ## 2. How soon does a heptagon fail?
 
 A convex heptagon cannot tile the whole plane. Yet some can be surrounded by copies once. The [Heesch number question](https://arxiv.org/abs/2612.06357v1) asks how many complete rings fit before the contradiction appears. Finding a two-ring example would refute Mann’s conjecture. Ruling out two rings would identify a local reason for failure.
 
-The [two-ring test](explorations/second.md) now leaves at most three lengths with full edge matching. With fewer lengths many more edges can match. The [walk and angle test](explorations/three.md) eliminates 11 of 31 three-length patterns. Only AABACCB and AABBACC remain when each length occurs at least twice. Can a single set of angles and neighboring copies work at all seven vertices simultaneously?
+The [two-ring test](explorations/second.md) now leaves at most three lengths with full edge matching. With fewer lengths many more edges can match. The [walk and angle test](explorations/three.md) eliminates 11 of 31 three-length patterns. Only AABACCB and AABBACC remain when each length occurs at least twice. Both [need a corner below 15°](explorations/acute.md). Can very long runs of sharp corners be treated together without imposing a cutoff?
 
 ## 3. Why does the count drop at nine square sizes?
 
@@ -24,7 +24,7 @@ The [counts of 31, 34 and 40](explorations/survey.md) for six, seven and eight c
 
 A single sliding seam can force all the others to move in step. Two independent offsets mean that fixing one separation still leaves a genuine choice for another. A designer can see this in a picture. A proof needs to count which pieces of the motion the symmetry group determines.
 
-The [proposed thresholds](explorations/dimensions.md) lead to a different problem about packing lists of fractions. Each additional freely positioned strip needs a tiling of a cylinder by distinct squares. Normalize the circumference to one. How many such strips can be chosen with disjoint side-length sets for a given budget of sizes? A [search through side 23](explorations/offsets.md) finds only four possible sets and they all overlap. How large must a square be to permit three independent offsets?
+The [proposed thresholds](explorations/dimensions.md) lead to a different problem about packing lists of fractions. Each additional freely positioned strip needs a tiling of a cylinder by distinct squares. Normalize the circumference to one. How many such strips can be chosen with disjoint side-length sets for a given budget of sizes? A [search through side 23](explorations/offsets.md) finds only four possible sets and they all overlap. The [second strip test](explorations/companions.md) also rules out adding further sizes. How large must a square be to permit three independent offsets?
 
 ## 5. Can changing just one size force uniqueness?
 
