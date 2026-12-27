@@ -45,3 +45,40 @@ Let i minimize the angle among 3, 4 and 5. We may require the additional inequal
 | 5 | 05666, 144, 34555 | 6, 7, 4 | 37 | 36 |
 
 In the middle case the coefficients are nonconstant, making the upper bound strict. The verifier checks both the surviving rows and these three contradictions. This leaves **22 words unresolved**. The test does not assert existence for any of them.
+
+## A four-length example would need an angle strictly below 60°
+
+**Proposed strengthening.** A strictly convex heptagon with an edge-to-edge first ring and all angles at least 60° has at most **three** distinct side lengths. We already excluded five or more. Here is the argument for four, including the equality case.
+
+The figure gives an upper bound on the smallest angle for every remaining word. Two patterns, AABBCCD and AABCBCD, even require an angle at most 10°. The bounds need not be optimal.
+
+### Verifying the bounds
+
+Continue measuring angles in units of π, and write t for the least angle. The defects satisfy 0 < dᵢ ≤ 1 − t and sum to 2. For each distinct system of retained rows in the 615 records, [angle-bounds.txt](angle-bounds.txt) gives a threshold h, comma-separated nonnegative weights and the corresponding rows. The weights give c·d ≥ b as before. Put E = ∑ max(cᵢ − h, 0). Then
+
+    b ≤ c·d = 2h + ∑ (cᵢ − h)dᵢ ≤ 2h + (1 − t) E.
+
+The last inequality is strict if some cᵢ < h. Each certificate has E > 0, so t ≤ 1 − (b − 2h)/E, with the same strictness rule. The same command `python3 heptagon.py --four` checks these rational bounds. Linear programming was used to find weights. They only need to give valid inequalities.
+
+Of the 554 distinct systems, only the following three require more work to exclude t ≥ 1/3. The verifier checks the list of exceptions. For each, assume every angle is at least 1/3. A retained row summing to more than 5/3 must already total 2, since there is too little space for another corner.
+
+### AAABACD
+
+The rows are 056, 144, 255, 3444, 5566. Row 3444 gives A₃ + A₄ ≤ 2 − 2A₄ ≤ 4/3. Since A₁ and A₂ are strictly below 1, the angle sum of the heptagon gives
+
+    A₀ + A₅ + A₆ = 5 − A₁ − A₂ − A₃ − A₄ > 5/3.
+
+Thus row 056 totals 2, forcing A₅ + A₆ > 1. Row 5566 forbids this.
+
+### AABCACD
+
+The two systems are
+
+    046    155    234    3345
+    056    144    235    4566
+
+In either line the first three rows together sum to 5 + A₄ + A₅. Their combined missing angle is at most 1/3. For any missing corner at all we would therefore need A₄ = A₅ = 1/3. But then the second row alone is strictly below 5/3, a contradiction. Hence A₄ + A₅ = 1 and the first three rows are exact.
+
+The final row totals 1 + 2A₃ or 1 + 2A₆ respectively. The only possible gap would have size 1/3, filled by a single corner. The row already contains three distinct indices, so no other index can appear. None of the indices 3, 4, 5, 6 joins equal labels in AABCACD. A single erased corner would have to be a loop, which is impossible.
+
+Thus in the first line A₃ = 1/2. Row 234 forces A₄ > 1/2 and row 155 forces A₅ > 1/2. In the second line A₆ = 1/2. Row 056 forces A₅ > 1/2 and row 144 forces A₄ > 1/2. Both contradict A₄ + A₅ = 1.

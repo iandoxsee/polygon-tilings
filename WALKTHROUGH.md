@@ -195,7 +195,7 @@ Seven sides with exactly five lengths can have one length used three times, or t
 
 The search tries the neighbors across each side and checks whether the corner angles can add up. Each rejected combination comes with integer arithmetic showing why the angles cannot fit. The proposed bound is **at most four distinct side lengths** for a complete edge-to-edge first ring. With four lengths there are 33 patterns. Ten fail the same test.
 
-In the picture, AABCABD has a different problem. One corner still has a gap. Matching the side lengths requires at least two more angles, and even two copies of the smallest available angle would take up too much room. That rules out an eleventh pattern. The 22 marked open still need a construction or an exclusion.
+In the picture, AABCABD has a different problem. One corner still has a gap. Matching the side lengths requires at least two more angles, and even two copies of the smallest available angle would take up too much room. That rules out an eleventh pattern. The numbers beside the other 22 patterns bound the smallest angle. Every one needs an angle strictly below 60°. Two of them need a corner of 10° or less. We still have no construction for any of them.
 
 [See the proof and certificates](explorations/heptagon.md)
 

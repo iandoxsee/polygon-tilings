@@ -4,6 +4,7 @@ from itertools import permutations
 from functools import lru_cache
 from itertools import combinations
 import sys
+from html import escape
 from pathlib import Path
 from math import lcm
 from fractions import Fraction
@@ -157,7 +158,42 @@ def label(w):
     return "".join("ABCD"[sorted(set(w)).index(i)] for i in w)
 
 
+def parse_rows(items):
+    return tuple(tuple(map(int, r)) for r in items)
+
+
+def angle_certificates():
+    # Each line starts with a threshold, then nonnegative row weights.
+    table = {}
+    for line in Path(__file__).with_name("angle-bounds.txt").read_text().splitlines():
+        h, weights, *items = line.split()
+        h = int(h)
+        rs = parse_rows(items)
+        v = tuple(map(int, weights.split(",")))
+        assert len(v) == len(rs) and min(v) >= 0
+        c = [sum(a * r.count(i) for r, a in zip(rs, v)) for i in range(7)]
+        need = sum(a * (len(r) - 2) for r, a in zip(rs, v))
+        excess = sum(max(0, x - h) for x in c)
+        assert excess > 0
+        # The second component is True if equality has not been ruled out.
+        table[rs] = 1 - Fraction(need - 2 * h, excess), min(c) >= h
+    return table
+
+
+def minimum_angle_limit(name, rs, table, manual):
+    limit = table[rs]
+    if limit < (Fraction(1, 3), True):
+        return limit
+    # These three systems use the separate proof in heptagon.md.
+    key = (name, tuple("".join(map(str, r)) for r in rs))
+    manual.add(key)
+    return Fraction(1, 3), False
+
+
 def four_lengths():
+    table = angle_certificates()
+    manual = set()
+    limits = {}
     words = patterns()
     assert len(words) == 33
     counts = {}
@@ -165,6 +201,10 @@ def four_lengths():
         sols = list(options(w))
         name = label(w)
         counts[name] = len(sols)
+        if sols:
+            limits[name] = max(
+                minimum_angle_limit(name, rs, table, manual) for es, rs in sols
+            )
         if name == "AABCABD":
             assert len(sols) == 1
             _, rs = sols[0]
@@ -181,25 +221,37 @@ def four_lengths():
         print(name, len(sols), flush=True)
     assert sum(counts.values()) == 615 and list(counts.values()).count(0) == 10
     print(len(certs), "certificates. 10 exclusions plus AABCABD by the gap argument.")
+    assert manual == {
+        ("AAABACD", ("056", "144", "255", "3444", "5566")),
+        ("AABCACD", ("046", "155", "234", "3345")),
+        ("AABCACD", ("056", "144", "235", "4566")),
+    }
+    print(
+        len(table), "angle certificates. Three systems require the written gap proofs."
+    )
+    labels = {
+        w: ("≤" if ok else "<") + f"{float(180*t):g}°" for w, (t, ok) in limits.items()
+    }
+    print(labels)
     if "--draw" in sys.argv:
-        draw(counts)
+        draw(counts, labels)
 
 
-def draw(counts):
+def draw(counts, labels):
     svg = [
         '<svg xmlns="http://www.w3.org/2000/svg" width="896" height="493" viewBox="0 0 896 493"><title>Heptagons with four side lengths</title>',
         '<rect width="896" height="493" fill="#f4f7f8"/>',
         '<g font-family="DejaVu Sans,sans-serif" fill="#183450">',
         '<text x="22" y="37" font-size="25" font-weight="bold">Four lengths · 33 cyclic patterns</text>',
-        '<text x="22" y="67" font-size="18">10 fail the angle test. One more fails when we fill the gap.</text>',
+        '<text x="22" y="67" font-size="18">11 excluded. Every remaining pattern needs an angle below 60°.</text>',
     ]
     for j, (word, n) in enumerate(counts.items()):
         x = 22 + 288 * (j // 11)
         y = 87 + 34 * (j % 11)
-        note = "angle test" if not n else "gap test" if word == "AABCABD" else "open"
-        color = {"open": "#275665", "angle test": "#a53925", "gap test": "#763779"}[
-            note
-        ]
+        note = (
+            "angle test" if not n else "gap test" if word == "AABCABD" else labels[word]
+        )
+        color = {"angle test": "#a53925", "gap test": "#763779"}.get(note, "#195e61")
         svg.append(
             f'<rect x="{x}" y="{y}" width="275" height="31" rx="4" fill="{color}" fill-opacity=".09"/>'
         )
@@ -207,10 +259,10 @@ def draw(counts):
             f'<text x="{x+10}" y="{y+22}" font-family="DejaVu Sans Mono,monospace" font-size="20" letter-spacing="2">{word}</text>'
         )
         svg.append(
-            f'<text x="{x+262}" y="{y+22}" text-anchor="end" font-size="17" fill="{color}">{note}</text>'
+            f'<text x="{x+262}" y="{y+22}" text-anchor="end" font-size="17" fill="{color}">{escape(note)}</text>'
         )
     svg.append(
-        '<text x="22" y="482" font-size="16">Each letter is one side length. An open pattern may still be impossible.</text></g></svg>'
+        '<text x="22" y="482" font-size="16">Letters mark lengths. Bounds apply to the smallest angle and do not imply existence.</text></g></svg>'
     )
     Path(__file__).with_name("four.svg").write_text("\n".join(svg) + "\n")
 

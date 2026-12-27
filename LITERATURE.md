@@ -110,3 +110,7 @@ Coverage is weakest for unpublished archives, non-English sources, paywalled lit
 [Wang and Sun, conclusion](https://arxiv.org/abs/2612.08705v1) classify five sizes and discuss continuous sliding as a direction for further research. The [31 proposed classes](explorations/squares.md) concern the fixed ratio 1 to 2 to 3 to 4 to 5 to 6. General six-size ratios remain outside this calculation. Priority for the particular ratio is unverified.
 
 The [seven-size extension](explorations/squares.md#adding-side-length-7) fixes sizes 1 through 7. The [proposed half-grid criterion](explorations/sliding.md) instead addresses the structural question from the conclusion of Wang and Sun for all commensurable sets. The four-size illustration is a known sliding case. The potential contribution is the argument via the action on fault heights. A wider check of rigidity results on periodic tilings is still needed.
+
+## Edge-to-edge heptagon coronas
+
+[Džuklevski](https://arxiv.org/abs/2612.06357v1) discusses Mann’s broader conjecture. The [pattern exclusions and angle bounds](explorations/heptagon.md) concern a complete first ring with full contacts at the central vertices. The proposed refinement for four lengths is a strict upper bound of 60° on the smallest angle, with stronger bounds for individual patterns. The unrestricted case, including partial contacts, remains outside this result. Priority for these restrictions has not been established.

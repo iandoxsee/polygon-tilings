@@ -130,7 +130,7 @@ The two sectors must balance around the original red corners. The proposed exten
 
 <a href="explorations/four.svg"><img src="explorations/four.svg" width="680" alt="All 33 patterns of four lengths, with ten ruled out by angle sums and one by a gap."></a>
 
-The angle tests rule out all 16 patterns with five lengths for a strictly convex heptagon with a complete edge-to-edge first ring. For four lengths, the proposed exclusions cover **11 of 33 patterns**.
+The angle tests rule out all 16 patterns with five lengths for a strictly convex heptagon with a complete edge-to-edge first ring. For four lengths, the proposed exclusions cover **11 of 33 patterns**. Every remaining pattern requires an angle **below 60°**.
 
 [Walkthrough](WALKTHROUGH.md#14-heptagons-with-four-or-five-lengths) · [Research note](explorations/heptagon.md) · [Integer verifier](explorations/heptagon.py)
 
