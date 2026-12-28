@@ -3085,3 +3085,163 @@ FirstPrimes.Unrestricted.primitive_odd (P Q : ℤ) (co : P.gcd Q = 1) (op : Odd 
       ¬p ∣ (P ^ 2 - 4 * Q).natAbs ∧
         (∀ (j : ℕ), p ∣ (FirstPrimes.TargetEquivalence.W P Q j).natAbs ↔ n ∣ j) ∧
           Odd ((FirstPrimes.TargetEquivalence.W P Q n).natAbs.factorization p)
+FirstPrimes.Stride.forward {P C : ℤ} {p n m : ℕ} (hm : 0 < m) (hn : 1 < n)
+  (h : FirstPrimes.Lucas.PrimitiveAt P C p (m * n)) :
+  FirstPrimes.Lucas.PrimitiveAt (FirstPrimes.Lucas.V P C m) (-(-C) ^ m) p n ∧
+    ∀ (k : ℕ),
+      ↑p ^ k ∣ FirstPrimes.Lucas.U P C (m * n) ↔ ↑p ^ k ∣ FirstPrimes.Lucas.U (FirstPrimes.Lucas.V P C m) (-(-C) ^ m) n
+FirstPrimes.Stride.odd_forward {P C : ℤ} {p n m : ℕ} (hm : 0 < m) (hn : 1 < n)
+  (h : FirstPrimes.Lucas.OddAt P C p (m * n)) : FirstPrimes.Lucas.OddAt (FirstPrimes.Lucas.V P C m) (-(-C) ^ m) p n
+FirstPrimes.Stride.sampled {P C : ℤ} (h : FirstPrimes.LucasTarget.Admissible P C) (m n : ℕ) (hn : 1 < n)
+  (l : 13 ≤ m * n) : ∃ p, FirstPrimes.Lucas.OddAt (FirstPrimes.Lucas.V P C m) (-(-C) ^ m) p n
+FirstPrimes.Stride.triple {P C : ℤ} (h : FirstPrimes.LucasTarget.Admissible P C) (n : ℕ) (hn : 5 ≤ n) :
+  ∃ p, FirstPrimes.Lucas.OddAt (P * (P ^ 2 + 3 * C)) (C ^ 3) p n
+FirstPrimes.Stride.long_stride {P C : ℤ} (h : FirstPrimes.LucasTarget.Admissible P C) (m : ℕ) (hm : 7 ≤ m) (n : ℕ)
+  (hn : 2 ≤ n) : ∃ p, FirstPrimes.Lucas.OddAt (FirstPrimes.Lucas.V P C m) (-(-C) ^ m) p n
+FirstPrimes.Stride.product_obstruction {P C : ℤ} {p n : ℕ} {s : Finset ℕ} (hn : n ∈ s) (pos : ∀ i ∈ s, 0 < i)
+  (top : ∀ i ∈ s, i ≤ n) (f : FirstPrimes.Lucas.OddAt P C p n) : ¬IsSquare (∏ i ∈ s, (FirstPrimes.Lucas.U P C i).natAbs)
+FirstPrimes.Stride.square_iff {P C : ℤ} (h : FirstPrimes.LucasTarget.Admissible P C) (m : ℕ) (hm : 7 ≤ m) (s : Finset ℕ)
+  (pos : ∀ i ∈ s, 0 < i) :
+  IsSquare (∏ i ∈ s, (FirstPrimes.Lucas.U (FirstPrimes.Lucas.V P C m) (-(-C) ^ m) i).natAbs) ↔ s ⊆ {1}
+FirstPrimes.Stride.exact_transfer {P C : ℤ} {p n m : ℕ} (hm : 0 < m) (hn : 1 < n)
+  (hs : FirstPrimes.Lucas.Supported m n) :
+  FirstPrimes.Lucas.OddAt P C p (m * n) ↔ FirstPrimes.Lucas.OddAt (FirstPrimes.Lucas.V P C m) (-(-C) ^ m) p n
+FirstPrimes.MixedSigns.point (w a b f : ℝ) (hw : w ≠ 0) (ha : a ≠ 0) (hb : b ≠ 0) (hf : f ≠ 0) :
+  4 ∣
+    FirstPrimes.PhaseLaw.neg (w * a * f) - FirstPrimes.PhaseLaw.neg (w * a) -
+        (FirstPrimes.PhaseLaw.neg (w * b * f) - FirstPrimes.PhaseLaw.neg (w * b)) -
+      2 * ((FirstPrimes.PhaseLaw.neg a + FirstPrimes.PhaseLaw.neg b) * FirstPrimes.PhaseLaw.neg f)
+FirstPrimes.MixedSigns.compare_waves {ι : Type} [Fintype ι] (w a b f : ι → ℝ) (hw : ∀ (i : ι), w i ≠ 0)
+  (ha : ∀ (i : ι), a i ≠ 0) (hb : ∀ (i : ι), b i ≠ 0) (hf : ∀ (i : ι), f i ≠ 0) :
+  FirstPrimes.PhaseLaw.wave
+        (↑(FirstPrimes.Inertia.count fun i => w i * a i * f i) - ↑(FirstPrimes.Inertia.count fun i => w i * a i)) *
+      FirstPrimes.PhaseLaw.wave
+        (↑(FirstPrimes.Inertia.count fun i => w i * b i * f i) - ↑(FirstPrimes.Inertia.count fun i => w i * b i)) =
+    FirstPrimes.TraceUnits.sign
+      (∑ i, (↑(FirstPrimes.PhaseLaw.neg (a i)) + ↑(FirstPrimes.PhaseLaw.neg (b i))) * ↑(FirstPrimes.PhaseLaw.neg (f i)))
+FirstPrimes.MixedSigns.compare {k : ℕ} {θ : FirstPrimes.PowerBasis.Idx k → ℝ}
+  {T : FirstPrimes.PowerBasis.Z (FirstPrimes.PowerBasis.Idx k)} (h : FirstPrimes.PowerBasis.Model θ T)
+  (b v c u t t' : ℤ) (p : Polynomial ℤ)
+  (pos : ∀ (i : FirstPrimes.PowerBasis.Idx k), FirstPrimes.GlobalQR.value θ b v i ≠ 0)
+  (cn : ∀ (i : FirstPrimes.PowerBasis.Idx k), FirstPrimes.GlobalQR.value θ c u i ≠ 0) (hb : b ≡ c [ZMOD 4])
+  (hv : v ≡ u [ZMOD 4]) (o : Odd (FirstPrimes.PowerBasis.H T b v).det)
+  (cv : IsCoprime v (FirstPrimes.PowerBasis.H T b v).det) (cu : IsCoprime u (FirstPrimes.PowerBasis.H T c u).det)
+  (e : b + v * t ≡ 0 [ZMOD (FirstPrimes.PowerBasis.H T b v).det])
+  (j : c + u * t' ≡ 0 [ZMOD (FirstPrimes.PowerBasis.H T c u).det]) (fu : IsUnit (Matrix.det ((Polynomial.aeval T) p))) :
+  jacobiSym ((Polynomial.aeval t) p) (FirstPrimes.PowerBasis.H T b v).det.natAbs *
+        jacobiSym ((Polynomial.aeval t') p) (FirstPrimes.PowerBasis.H T c u).det.natAbs =
+      FirstPrimes.TraceUnits.sign
+        (∑ i,
+          (↑(FirstPrimes.PhaseLaw.neg (FirstPrimes.GlobalQR.value θ b v i)) +
+              ↑(FirstPrimes.PhaseLaw.neg (FirstPrimes.GlobalQR.value θ c u i))) *
+            ↑(FirstPrimes.PhaseLaw.neg ((Polynomial.aeval (θ i)) p))) ∧
+    IsCoprime ((Polynomial.aeval t') p) (FirstPrimes.PowerBasis.H T c u).det
+FirstPrimes.TraceParity.det_mod {k : ℕ} {b v c u : ℤ} (T : FirstPrimes.PowerBasis.Z (FirstPrimes.PowerBasis.Idx k))
+  {n : ℕ} (hb : b ≡ c [ZMOD ↑n]) (hv : v ≡ u [ZMOD ↑n]) :
+  Matrix.det (FirstPrimes.PowerBasis.A T b v) ≡ Matrix.det (FirstPrimes.PowerBasis.A T c u) [ZMOD ↑n]
+FirstPrimes.TraceParity.cop {k m : ℕ} {b v : ℤ}
+  {s : FirstPrimes.PowerBasis.Idx k ≃ { x // x ∈ FirstPrimes.LatticeBridge.places m }}
+  {T : FirstPrimes.PowerBasis.Z (FirstPrimes.PowerBasis.Idx k)}
+  (h : FirstPrimes.PowerBasis.Model (FirstPrimes.UnitPoly.θ s) T) (hc : IsCoprime b v) :
+  IsCoprime v (FirstPrimes.PowerBasis.H T b v).det
+FirstPrimes.TraceParity.range {m j : ℕ} (hm : 3 < m) (hj : j ∈ FirstPrimes.LatticeBridge.places m) :
+  -2 < FirstPrimes.TracePlaces.trace m j ∧ FirstPrimes.TracePlaces.trace m j < 2
+FirstPrimes.TraceParity.edge {m : ℕ} (hm : 3 < m) (o : Odd m) :
+  ∏ j ∈ FirstPrimes.LatticeBridge.places m, (2 + FirstPrimes.TracePlaces.trace m j) = 1
+FirstPrimes.TraceParity.parity {k m : ℕ} {b v : ℤ}
+  {s : FirstPrimes.PowerBasis.Idx k ≃ { x // x ∈ FirstPrimes.LatticeBridge.places m }}
+  {T : FirstPrimes.PowerBasis.Z (FirstPrimes.PowerBasis.Idx k)} (hm : 3 < m) (o : Odd m)
+  (h : FirstPrimes.PowerBasis.Model (FirstPrimes.UnitPoly.θ s) T) (hc : IsCoprime b v) :
+  Odd (FirstPrimes.PowerBasis.H T b v).det
+FirstPrimes.TraceParity.nonzero {k m : ℕ} {b v : ℤ}
+  {s : FirstPrimes.PowerBasis.Idx k ≃ { x // x ∈ FirstPrimes.LatticeBridge.places m }}
+  {T : FirstPrimes.PowerBasis.Z (FirstPrimes.PowerBasis.Idx k)} (hm : 3 < m) (o : Odd m)
+  (h : FirstPrimes.PowerBasis.Model (FirstPrimes.UnitPoly.θ s) T) (hc : IsCoprime b v)
+  (i : FirstPrimes.PowerBasis.Idx k) : FirstPrimes.GlobalQR.value (FirstPrimes.UnitPoly.θ s) b v i ≠ 0
+FirstPrimes.MovingCut.setup {m : ℕ} (hm : 3 < m) (o : Odd m) :
+  ∃ k s T, FirstPrimes.PowerBasis.Model (FirstPrimes.UnitPoly.θ s) T
+FirstPrimes.MovingCut.realize {k m : ℕ}
+  {s : FirstPrimes.PowerBasis.Idx k ≃ { x // x ∈ FirstPrimes.LatticeBridge.places m }}
+  {T : FirstPrimes.PowerBasis.Z (FirstPrimes.PowerBasis.Idx k)}
+  (h : FirstPrimes.PowerBasis.Model (FirstPrimes.UnitPoly.θ s) T) (b v : ℤ) :
+  FirstPrimes.MovingCut.norm m b v = ↑(FirstPrimes.PowerBasis.H T b v).det.natAbs
+FirstPrimes.MovingCut.arithmetic {m : ℕ} {b v : ℤ} (hm : 3 < m) (o : Odd m) (cv : IsCoprime b v) :
+  ∃ D, FirstPrimes.MovingCut.norm m b v = ↑D ∧ Odd D ∧ IsCoprime v ↑D ∧ ∃ t, b + v * t ≡ 0 [ZMOD ↑D]
+FirstPrimes.MovingCut.compare {m D D' : ℕ} {b v c w t r x u : ℤ} (hm : 3 < m) (o : Odd m) (cv : IsCoprime b v)
+  (cw : IsCoprime c w) (bc : b ≡ c [ZMOD 4]) (vw : v ≡ w [ZMOD 4]) (d : FirstPrimes.MovingCut.norm m b v = ↑D)
+  (d' : FirstPrimes.MovingCut.norm m c w = ↑D') (e : b + v * t ≡ 0 [ZMOD ↑D]) (e' : c + w * r ≡ 0 [ZMOD ↑D'])
+  (nx : ¬↑m ∣ x) (ou : Odd u) (cu : u.natAbs.Coprime m) (both : Bool) :
+  jacobiSym (FirstPrimes.TraceUnits.eval t m both x u) D * jacobiSym (FirstPrimes.TraceUnits.eval r m both x u) D' =
+      FirstPrimes.TraceUnits.sign
+        (FirstPrimes.MovingCut.corr m b v x u both + FirstPrimes.MovingCut.corr m c w x u both) ∧
+    IsCoprime (FirstPrimes.TraceUnits.eval r m both x u) ↑D'
+FirstPrimes.MovingLaw.odd_case {m D : ℕ} {b v t x u : ℤ} (hm : 3 < m) (o : Odd m) (cv : IsCoprime b v)
+  (hb : b ≡ -1 [ZMOD 4]) (ov : Odd v) (d : FirstPrimes.MovingCut.norm m b v = ↑D) (e : b + v * t ≡ 0 [ZMOD ↑D])
+  (nx : ¬↑m ∣ x) (ou : Odd u) (cu : u.natAbs.Coprime m) :
+  have both := decide (v % 4 = 3);
+  jacobiSym (FirstPrimes.TraceUnits.eval t m both x u) D =
+    FirstPrimes.TraceUnits.sign
+      (FirstPrimes.MovingCut.corr m b v x u both +
+        (FirstPrimes.SignAudit.interval m (x * u) + FirstPrimes.SignAudit.interval m x))
+FirstPrimes.MovingLaw.unit_case {m D : ℕ} {b v c w t x u : ℤ} (hm : 3 < m) (o : Odd m) (cv : IsCoprime b v)
+  (cw : IsCoprime c w) (bc : b ≡ c [ZMOD 4]) (vw : v ≡ w [ZMOD 4]) (d : FirstPrimes.MovingCut.norm m b v = ↑D)
+  (d' : FirstPrimes.MovingCut.norm m c w = 1) (e : b + v * t ≡ 0 [ZMOD ↑D]) (nx : ¬↑m ∣ x) (ou : Odd u)
+  (cu : u.natAbs.Coprime m) (both : Bool) :
+  jacobiSym (FirstPrimes.TraceUnits.eval t m both x u) D =
+    FirstPrimes.TraceUnits.sign (FirstPrimes.MovingCut.corr m b v x u both + FirstPrimes.MovingCut.corr m c w x u both)
+FirstPrimes.MovingLaw.trace_norm {m : ℕ} (hm : 3 < m) (o : Odd m) : FirstPrimes.MovingCut.norm m 0 1 = 1
+FirstPrimes.MovingLaw.lucas_coprime {P C : ℤ} (cp : IsCoprime P C) (a : ℕ) :
+  IsCoprime (FirstPrimes.ExplicitComparison.B P C a) (FirstPrimes.ExplicitComparison.coeff C a)
+FirstPrimes.MovingLaw.lucas {m : ℕ} {P C : ℤ} (cp : IsCoprime P C) (op : Odd P) (oc : Odd C) (a : ℕ) (hm : 3 < m)
+  (o : Odd m) :
+  have b := FirstPrimes.ExplicitComparison.B P C a;
+  have v := FirstPrimes.ExplicitComparison.coeff C a;
+  have both := decide (v % 4 = 3);
+  ∃ D t,
+    FirstPrimes.MovingCut.norm m b v = ↑D ∧
+      Odd D ∧
+        b + v * t ≡ 0 [ZMOD ↑D] ∧
+          ∀ (x u : ℤ),
+            ¬↑m ∣ x →
+              Odd u →
+                u.natAbs.Coprime m →
+                  jacobiSym (FirstPrimes.TraceUnits.eval t m both x u) D =
+                    FirstPrimes.TraceUnits.sign
+                      (FirstPrimes.MovingCut.corr m b v x u both +
+                        (FirstPrimes.SignAudit.interval m (x * u) + FirstPrimes.SignAudit.interval m x))
+FirstPrimes.QuarterLaw.ratio {m j y : ℕ} (hm : 3 < m) (o : Odd m) (hj : j ∈ FirstPrimes.LatticeBridge.places m)
+  (cy : y.Coprime m) :
+  FirstPrimes.TraceQuotient.value (FirstPrimes.TracePlaces.trace m j) (2 * ↑y) (↑m + 2) =
+    FirstPrimes.Lucas.V (FirstPrimes.TracePlaces.trace m j) (-1) y
+FirstPrimes.QuarterLaw.evaluate_trace {R : Type} [CommRing R] (z : R) (y : ℕ) :
+  (Polynomial.aeval z) (FirstPrimes.Lucas.V Polynomial.X (-1) y) = FirstPrimes.Lucas.V z (-1) y
+FirstPrimes.QuarterLaw.trace_unit {k m y : ℕ}
+  {s : FirstPrimes.PowerBasis.Idx k ≃ { x // x ∈ FirstPrimes.LatticeBridge.places m }}
+  {T : FirstPrimes.PowerBasis.Z (FirstPrimes.PowerBasis.Idx k)} (hm : 3 < m) (o : Odd m)
+  (h : FirstPrimes.PowerBasis.Model (FirstPrimes.UnitPoly.θ s) T) (cy : y.Coprime m) :
+  IsUnit (Matrix.det ((Polynomial.aeval T) (FirstPrimes.Lucas.V Polynomial.X (-1) y)))
+FirstPrimes.QuarterLaw.compare {m D D' y : ℕ} {b v c w t r : ℤ} (hm : 3 < m) (o : Odd m) (cv : IsCoprime b v)
+  (cw : IsCoprime c w) (bc : b ≡ c [ZMOD 4]) (vw : v ≡ w [ZMOD 4]) (d : FirstPrimes.MovingCut.norm m b v = ↑D)
+  (d' : FirstPrimes.MovingCut.norm m c w = ↑D') (e : b + v * t ≡ 0 [ZMOD ↑D]) (e' : c + w * r ≡ 0 [ZMOD ↑D'])
+  (cy : y.Coprime m) :
+  jacobiSym (FirstPrimes.Lucas.V t (-1) y) D * jacobiSym (FirstPrimes.Lucas.V r (-1) y) D' =
+      FirstPrimes.TraceUnits.sign
+        (∑ j ∈ FirstPrimes.LatticeBridge.places m,
+          (FirstPrimes.MovingCut.cut m b v j + FirstPrimes.MovingCut.cut m c w j) *
+            FirstPrimes.SineUnit.tone (FirstPrimes.Lucas.V (FirstPrimes.TracePlaces.trace m j) (-1) y)) ∧
+    IsCoprime (FirstPrimes.Lucas.V r (-1) y) ↑D'
+FirstPrimes.QuarterLaw.quarter {m j : ℕ} (hm : 3 < m) (hj : j ∈ FirstPrimes.LatticeBridge.places m) :
+  FirstPrimes.MovingCut.cut m 0 1 j = if m < 4 * j then 1 else 0
+FirstPrimes.QuarterLaw.split_law {m D y : ℕ} {t P h : ℤ} (hm : 3 < m) (o : Odd m) (cy : y.Coprime m)
+  (cv : IsCoprime P h) (hp : P ≡ 0 [ZMOD 4]) (hh : h ≡ 1 [ZMOD 4]) (large : 2 * |h| < P)
+  (d : FirstPrimes.MovingCut.norm m P (-h) = ↑D) (e : P + -h * t ≡ 0 [ZMOD ↑D]) :
+  jacobiSym (FirstPrimes.Lucas.V t (-1) y) D =
+    FirstPrimes.TraceUnits.sign
+      (∑ j ∈ FirstPrimes.LatticeBridge.places m,
+        (if 4 * j < m then 1 else 0) *
+          FirstPrimes.SineUnit.tone (FirstPrimes.Lucas.V (FirstPrimes.TracePlaces.trace m j) (-1) y))
+FirstPrimes.QuarterLaw.upper_law {m D : ℕ} {t P h x u : ℤ} (hm : 3 < m) (o : Odd m) (cv : IsCoprime P h)
+  (hp : P ≡ 0 [ZMOD 4]) (hh : h ≡ 1 [ZMOD 4]) (large : 2 * |h| < P) (d : FirstPrimes.MovingCut.norm m P h = ↑D)
+  (e : P + h * t ≡ 0 [ZMOD ↑D]) (nx : ¬↑m ∣ x) (ou : Odd u) (cu : u.natAbs.Coprime m) :
+  jacobiSym (FirstPrimes.TraceUnits.E t x u) D =
+    FirstPrimes.TraceUnits.sign (FirstPrimes.QuarterLaw.upper m (x * u) + FirstPrimes.QuarterLaw.upper m x)

@@ -1,0 +1,1 @@
+Counter({'sign tests': 216768, 'integer comparisons': 3504, 'old prime witnesses': 91})

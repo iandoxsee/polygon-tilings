@@ -1,0 +1,12 @@
+1 <= P <= 200, 1 <= |Q| <= 200, coprime, nondegenerate. Indices 13 through 150
+Each row gives number of sequences, exception counts by index and
+up to three examples at the largest indices as (index, P, Q, remaining part).
+('complex', '4 divides Q') 387 {30: 1} [(30, 1, 8, 841)]
+('complex', 'Q = 2 mod 4') 377 {13: 1, 18: 3, 30: 1} [(30, 1, 2, 1), (18, 7, 30, 1369), (18, 5, 42, 32761)]
+('complex', 'even P') 762 {} []
+('complex', 'odd pair') 768 {14: 2, 16: 1} [(16, 1, 5, 289), (14, 5, 33, 841), (14, 3, 5, 169)]
+('real', '4 divides Q') 7831 {18: 2} [(18, 19, -136, 221027689), (18, 1, -4, 361)]
+('real', 'Q = 2 mod 4') 7717 {} []
+('real', 'even P') 15549 {14: 1, 30: 1} [(30, 2, -1, 961), (14, 4, -39, 829921)]
+('real', 'odd pair') 15533 {} []
+Total sequences: 48924

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="872" height="262" viewBox="0 0 872 262" role="img" aria-labelledby="title desc">
+<title id="title">Which prime is new at index 16?</title>
+<desc id="desc">The Lucas sequence with P equal to 1 and Q equal to 2 has term minus 3 at index 4, minus 3 at index 8 and 93 at index 16. Its prime factor 31 first occurs at index 16, with exponent one.</desc>
+<rect width="872" height="262" rx="15" fill="#f5f7fa"/>
+<g font-family="system-ui,sans-serif" fill="#172b46">
+<text x="32" y="39" font-weight="700" font-size="24">Which prime is new at index 16?</text>
+<text x="834" y="38" text-anchor="end" font-size="18">P = 1, Q = 2</text>
+<path d="M104 107 H754" stroke="#a2b6c9" stroke-width="3"/>
+<g text-anchor="middle" font-size="17" fill="#45627d">
+<text x="105" y="85">Index 4</text><text x="322" y="85">Index 8</text><text x="684" y="85">Index 16</text>
+<g fill="#45627d"><circle cx="105" cy="107" r="6"/><circle cx="322" cy="107" r="6"/><circle cx="684" cy="107" r="6"/></g>
+<g font-size="32" font-weight="600" fill="#8b490f">
+<text x="105" y="155">−3</text><text x="322" y="155">−3</text>
+<text x="684" y="155" fill="#172b46">93 = <tspan fill="#8b490f">3</tspan> × <tspan fill="#007458">31</tspan></text></g>
+<rect x="33" y="185" width="389" height="49" rx="9" fill="#faecd8"/>
+<rect x="441" y="185" width="398" height="49" rx="9" fill="#d9f2e9"/>
+<text x="227" y="216" fill="#763b0c">3 already divided the term at index 4.</text>
+<text x="640" y="216" fill="#005640" font-weight="600">31 appears for the first time, once.</text>
+</g></g></svg>

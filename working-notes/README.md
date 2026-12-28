@@ -4,6 +4,8 @@
 
 **[Read the standalone paper](fibonacci/unrestricted.pdf)** · [Beginner’s guide](reader-guide.md) · [Checks and review priorities](fibonacci/README.md) · [Lean proof](lean/README.md)
 
+**[Beyond odd coefficients and real roots](lucas-frontier/README.md)** · [Uniform finiteness and effective bounds](lucas-frontier/heights.md) · [Sampling in Lean](lean/FirstPrimes/Stride.lean)
+
 ## The complete proof in Lean
 
 **[Guide to the argument](lean/proof.md)** · [Final theorem](lean/FirstPrimes/Unrestricted.lean) · [Scope check](lean/CheckScope.lean) · [Kernel replay](lean/replay.txt) · [Axioms](lean/axioms.txt)

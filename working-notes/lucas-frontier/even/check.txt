@@ -1,0 +1,2 @@
+62 coefficient pairs at every odd index from 5 through 121
+93558 individual Jacobi signs matched the quarter formula

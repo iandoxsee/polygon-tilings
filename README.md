@@ -16,6 +16,8 @@ Can two tilings of the same board be trapped forever, with no way to move from o
 
 **[Lucas and Fibonacci theorem in Lean](working-notes/lean/proof.md)** · [Formal proof](working-notes/lean/FirstPrimes/Unrestricted.lean) · [Research draft](working-notes/fibonacci/unrestricted.pdf) · [Read the argument and reproduce the checks](working-notes/fibonacci/README.md) · [What Lean verifies](working-notes/lean/README.md)
 
+[**Lucas extensions**](working-notes/lucas-frontier/README.md) · [New Lean results](working-notes/lean/FirstPrimes/Stride.lean) · [Proof drafts for both signs of the discriminant](working-notes/lucas-frontier/heights.md)
+
 At every Fibonacci index from 13 onward, some prime appears for the first time with odd exponent. The Lean proof covers every index in a family of Lucas sequences with coprime odd coefficients and positive discriminant. The [kernel replay](working-notes/lean/replay.txt) includes the final theorem. Independent review is pending.
 
 ![Two example indices lead to one parity contradiction](working-notes/fibonacci/unrestricted.svg)

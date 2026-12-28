@@ -1,0 +1,3 @@
+Squarefree levels: 36
+Quarter differences: 90272
+Signed four-term identities: 99732

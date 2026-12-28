@@ -131,3 +131,9 @@ import FirstPrimes.UnitPoly
 import FirstPrimes.RefNorm
 import FirstPrimes.LucasNorm
 import FirstPrimes.Unrestricted
+import FirstPrimes.Stride
+import FirstPrimes.MixedSigns
+import FirstPrimes.TraceParity
+import FirstPrimes.MovingCut
+import FirstPrimes.MovingLaw
+import FirstPrimes.QuarterLaw

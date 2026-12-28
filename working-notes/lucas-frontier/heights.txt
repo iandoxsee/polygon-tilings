@@ -1,0 +1,4 @@
+Trace and twist identities: 23896
+Negative discriminant: 4944
+Odd degree requiring correction: 7888
+Failures tested against (1), including small indices: 310
