@@ -1,7 +1,16 @@
 import FirstPrimes.Adjacent
+import FirstPrimes.Conductor25
 import FirstPrimes.Conic
+import FirstPrimes.Cyclic
 import FirstPrimes.Denominators
+import FirstPrimes.Descent
+import FirstPrimes.FiveFamily
 import FirstPrimes.Index25
 import FirstPrimes.LocalNorm
+import FirstPrimes.NormBridge
 import FirstPrimes.Powers
+import FirstPrimes.RealPlace
 import FirstPrimes.Recurrence
+import FirstPrimes.Signatures
+import FirstPrimes.Signs
+import FirstPrimes.UnitBound

@@ -2,6 +2,8 @@
 
 [Read the draft (PDF)](lucas.pdf) · [Markdown source](lucas.md) · [Fibonacci inputs](../fibonacci/README.md) · [Working notes](../README.md)
 
+**Lean update.** [The proof at 25 and 50](../lean/conductor25.md) now connects the recurrence to both square exclusions, assuming the principal ideal property of the degree-ten ring. See [the exact statements](../lean/statements.txt) for the hypotheses.
+
 **28 December 2026 · Proposed proof awaiting independent review.** Ian Doxsee used Astra 6.3 extensively in this project. ChatGPT and Codex also assisted with this extension. No claim of priority is made.
 
 **Revision after [the adversarial audit](audit/audit.md).** Section 4 now includes the character of the extra factor 2 and makes the parity of the test parameter explicit. Section 7 limits the higher-power substitution to odd C. For even C congruent to 2 modulo 4 the audit proposes a separate proof at the full conductor. The original main claim uses odd C throughout. [Selected Lean checks](../lean/README.md) cover the local argument and the reason for the restriction.

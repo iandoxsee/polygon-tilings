@@ -3,27 +3,76 @@ import FirstPrimes
 #print axioms FirstPrimes.Adjacent.consecutive
 #print axioms FirstPrimes.Adjacent.translate
 #print axioms FirstPrimes.Adjacent.vanishes
+
+#print axioms FirstPrimes.Conductor25.positive_unit_square
+#print axioms FirstPrimes.Conductor25.two_signs
+#print axioms FirstPrimes.Conductor25.base_cases
+#print axioms FirstPrimes.Conductor25.higher
+#print axioms FirstPrimes.Conductor25.U_pos
+#print axioms FirstPrimes.Conductor25.double
+#print axioms FirstPrimes.Conductor25.atoms
+
 #print axioms FirstPrimes.Conic.compose
 #print axioms FirstPrimes.Conic.closed
 #print axioms FirstPrimes.Conic.outputs
 #print axioms FirstPrimes.Conic.orbit_all
 #print axioms FirstPrimes.Conic.nonsquare
+
+#print axioms FirstPrimes.Cyclic.monic
+#print axioms FirstPrimes.Cyclic.theta_root
+#print axioms FirstPrimes.Cyclic.Hmem
+#print axioms FirstPrimes.Cyclic.Hcop
+#print axioms FirstPrimes.Cyclic.cyclic
+#print axioms FirstPrimes.Cyclic.upper
+#print axioms FirstPrimes.Cyclic.evaluation
+#print axioms FirstPrimes.Cyclic.lower
+#print axioms FirstPrimes.Cyclic.card
+
 #print axioms FirstPrimes.Series.odd_coeff_sq
 #print axioms FirstPrimes.Series.descend
 #print axioms FirstPrimes.Series.no_clearing
 #print axioms FirstPrimes.Series.unbounded
 #print axioms FirstPrimes.Series.first_term
 #print axioms FirstPrimes.Series.cube
+
+#print axioms FirstPrimes.Descent.norm_J
+#print axioms FirstPrimes.Descent.J_mul_le
+#print axioms FirstPrimes.Descent.J_mul
+#print axioms FirstPrimes.Descent.J_full
+#print axioms FirstPrimes.Descent.plain
+#print axioms FirstPrimes.Descent.lambda_norm
+#print axioms FirstPrimes.Descent.root_at_five
+#print axioms FirstPrimes.Descent.five
+#print axioms FirstPrimes.Descent.twisted
+
+#print axioms FirstPrimes.FiveFamily.step
+#print axioms FirstPrimes.FiveFamily.iterate
+#print axioms FirstPrimes.FiveFamily.base
+#print axioms FirstPrimes.FiveFamily.all_powers
+
 #print axioms FirstPrimes.Index25.degree_f
 #print axioms FirstPrimes.Index25.monic_f
+#print axioms FirstPrimes.Index25.ft
+#print axioms FirstPrimes.Index25.four
+#print axioms FirstPrimes.Index25.Fdoubling
+#print axioms FirstPrimes.Index25.root2
+#print axioms FirstPrimes.Index25.σt
 #print axioms FirstPrimes.Index25.square_test
+#print axioms FirstPrimes.Index25.σB
 #print axioms FirstPrimes.Index25.not_square
 #print axioms FirstPrimes.Index25.not_twisted
 #print axioms FirstPrimes.Index25.redθ
 #print axioms FirstPrimes.Index25.index25
 #print axioms FirstPrimes.Index25.index50
+
 #print axioms FirstPrimes.LocalNorm.obstruction
 #print axioms FirstPrimes.LocalNorm.imprimitive
+
+#print axioms FirstPrimes.NormBridge.remove_unit
+#print axioms FirstPrimes.NormBridge.nonzero
+#print axioms FirstPrimes.NormBridge.reduce
+#print axioms FirstPrimes.NormBridge.exclude_both
+
 #print axioms FirstPrimes.Powers.odd_trace
 #print axioms FirstPrimes.Powers.both
 #print axioms FirstPrimes.Powers.lost_hypothesis
@@ -31,6 +80,13 @@ import FirstPrimes
 #print axioms FirstPrimes.Powers.trace_identity
 #print axioms FirstPrimes.Powers.polynomial25
 #print axioms FirstPrimes.Powers.polynomial50
+
+#print axioms FirstPrimes.RealPlace.irreducible
+#print axioms FirstPrimes.RealPlace.inside
+#print axioms FirstPrimes.RealPlace.sides
+#print axioms FirstPrimes.RealPlace.positive_lambda
+#print axioms FirstPrimes.RealPlace.positive_elements
+
 #print axioms FirstPrimes.Lucas.jump
 #print axioms FirstPrimes.Lucas.sampled
 #print axioms FirstPrimes.Lucas.U_mul
@@ -41,9 +97,14 @@ import FirstPrimes
 #print axioms FirstPrimes.Lucas.V_five_step
 #print axioms FirstPrimes.Lucas.transfer25
 #print axioms FirstPrimes.Lucas.transfer50
-#print axioms FirstPrimes.Index25.ft
-#print axioms FirstPrimes.Index25.four
-#print axioms FirstPrimes.Index25.Fdoubling
-#print axioms FirstPrimes.Index25.root2
-#print axioms FirstPrimes.Index25.σt
-#print axioms FirstPrimes.Index25.σB
+
+#print axioms FirstPrimes.Signatures.bit_mul
+#print axioms FirstPrimes.Signatures.bit_one
+#print axioms FirstPrimes.Signatures.bit_square
+#print axioms FirstPrimes.Signatures.individual
+#print axioms FirstPrimes.Signatures.all_patterns
+
+#print axioms FirstPrimes.Signs.certificate
+
+#print axioms FirstPrimes.UnitBound.representatives
+#print axioms FirstPrimes.UnitBound.bound

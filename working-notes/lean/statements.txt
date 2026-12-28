@@ -1,0 +1,33 @@
+FirstPrimes.RealPlace.irreducible : Irreducible FirstPrimes.Index25.fZ
+FirstPrimes.Cyclic.card (x d : ℤ) (cop : IsCoprime x d) (m : ℕ) (pos : 0 < m)
+  (val : FirstPrimes.Powers.homogenized x d = ↑m) :
+  Nat.card (FirstPrimes.Index25.O ⧸ Ideal.span {FirstPrimes.Cyclic.B x d}) = m
+FirstPrimes.Descent.plain [IsDedekindDomain FirstPrimes.Index25.O] (x d : ℤ) (cop : IsCoprime x d) (n : ℕ) (hn : 0 < n)
+  (h : FirstPrimes.Powers.homogenized x d = ↑n ^ 2) :
+  FirstPrimes.Descent.J x d n ^ 2 = Ideal.span {FirstPrimes.Cyclic.B x d}
+FirstPrimes.Descent.twisted [IsDedekindDomain FirstPrimes.Index25.O] (x d : ℤ) (cop : IsCoprime x d) (n : ℕ)
+  (hn : 0 < n) (h : FirstPrimes.Powers.homogenized x d = 5 * ↑n ^ 2) :
+  Ideal.span {2 + FirstPrimes.Index25.θ} * FirstPrimes.Descent.J x d n ^ 2 = Ideal.span {FirstPrimes.Cyclic.B x d}
+FirstPrimes.Signatures.all_patterns : ∃ σ, Function.Surjective fun x i => FirstPrimes.Signatures.bit (σ i) x
+FirstPrimes.UnitBound.bound [IsIntegrallyClosed FirstPrimes.Index25.O] :
+  ∃ r ≤ 9, ∃ rep, ∀ (u : FirstPrimes.Index25.Oˣ), ∃ i v, u = rep i * v ^ 2
+FirstPrimes.Conductor25.positive_unit_square [IsIntegrallyClosed FirstPrimes.Index25.O] :
+  FirstPrimes.NormBridge.UnitSquares
+FirstPrimes.Conductor25.base_cases [IsPrincipalIdealRing FirstPrimes.Index25.O] (p c : ℤ) (cop : IsCoprime p c)
+  (hp : 0 < p) (hd : 0 < p ^ 2 + 4 * c) (odd : Odd p) (hc : ¬4 ∣ c) : FirstPrimes.FiveFamily.Factors p c 1
+FirstPrimes.Conductor25.higher [IsPrincipalIdealRing FirstPrimes.Index25.O] (p c : ℤ) (cop : IsCoprime p c) (hp : 0 < p)
+  (hd : 0 < p ^ 2 + 4 * c) (odd : Odd p) (hc : Odd c) (i : ℕ) :
+  ∃ a b,
+    FirstPrimes.Lucas.U p c (5 ^ i * 25) = FirstPrimes.Lucas.U p c (5 ^ i * 5) * a ∧
+      FirstPrimes.Lucas.V p c (5 ^ i * 25) = FirstPrimes.Lucas.V p c (5 ^ i * 5) * b ∧
+        (∀ (z : ℤ), a ≠ z ^ 2 ∧ a ≠ 5 * z ^ 2) ∧ ∀ (z : ℤ), b ≠ z ^ 2 ∧ b ≠ 5 * z ^ 2
+FirstPrimes.Conductor25.atoms [IsPrincipalIdealRing FirstPrimes.Index25.O] (p c : ℤ) (cop : IsCoprime p c) (hp : 0 < p)
+  (hd : 0 < p ^ 2 + 4 * c) (odd : Odd p) (hc : Odd c) (i : ℕ) :
+  have m := 5 ^ i;
+  0 < FirstPrimes.Lucas.U p c (m * 5) ∧
+    0 < FirstPrimes.Lucas.U p c (m * 25) * FirstPrimes.Lucas.U p c (m * 10) ∧
+      ∃ a b,
+        FirstPrimes.Lucas.U p c (m * 25) = FirstPrimes.Lucas.U p c (m * 5) * a ∧
+          FirstPrimes.Lucas.U p c (m * 50) * FirstPrimes.Lucas.U p c (m * 5) =
+              FirstPrimes.Lucas.U p c (m * 25) * FirstPrimes.Lucas.U p c (m * 10) * b ∧
+            FirstPrimes.NormBridge.Excluded a ∧ FirstPrimes.NormBridge.Excluded b

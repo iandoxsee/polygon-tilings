@@ -6,7 +6,7 @@ Early results from the [polygon tilings project](../README.md). Each update reco
 
 **[Lean package and proof guide](lean/README.md)** · [Axiom report](lean/axioms.txt) · [Corrections to the first Lucas draft](lucas/audit/audit.md)
 
-The first seven Lean modules check selected arguments for Pell, Fibonacci and Lucas sequences. The full classifications still depend on unformalized steps. One audit finding changed the draft. If $C=2$, replacing it by $C^5=32$ loses a hypothesis needed at index 25. The [revised paper](lucas/lucas.pdf) restricts that substitution. A separate argument for even $C$ is under review.
+The 16 Lean modules check selected arguments for Pell, Fibonacci and Lucas sequences. The [new proof at 25 and 50](lean/conductor25.md) connects the square tests to the recurrence factors at all higher powers for odd coefficients, conditional on the principal ideal property of a degree-ten ring. The full classifications still depend on unformalized steps. One audit finding changed the draft. If $C=2$, replacing it by $C^5=32$ loses a hypothesis needed at index 25. The [revised paper](lucas/lucas.pdf) restricts that substitution. A separate argument for even $C$ is under review.
 
 | Recurrence coefficients | Proposed result | What to read |
 | --- | --- | --- |

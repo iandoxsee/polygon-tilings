@@ -2,6 +2,8 @@
 
 [Read the draft (PDF)](three.pdf) · [Mathematical source](three.md)
 
+**Lean update.** [The proof at 25 and 50](../lean/conductor25.md) now connects the recurrence to both square exclusions, assuming the principal ideal property of the degree-ten ring. See [the exact statements](../lean/statements.txt) for the hypotheses.
+
 Start at 0 and 1, then form each term by adding $P$ times the preceding term and $C$ times the one before that. A prime appearing for the first time with **odd exponent** prevents that term from making a square when multiplied by any selection of earlier terms.
 
 For coprime odd $P>0$ and $C\equiv3\pmod4$ with $P^2+4C>0$, the draft proposes that every index from **11** onward has such a prime. Among indices greater than two, only 3, 6 and 10 can fail. Each occurs in an actual example.
