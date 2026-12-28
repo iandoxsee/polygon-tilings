@@ -1,5 +1,7 @@
 # Primitive Pell factors at two primes when one prime is 2
 
+**Priority update.** The [2002 summary of Maohua Le’s result](https://zbmath.org/6173945) reports the associated Pell square-class statement covering this case. See the [source comparison](pell-literature.md) and [shorter independent calculation in Appendix A](pell-manuscript.md). We treat the present proof as an alternative derivation.
+
 **Proposed theorem for independent review.** Ian Doxsee used Astra extensively for derivation, code, checking and writing. This note specializes the [shifted coefficient argument](pell-support.md) to a single binomial. It uses the existing [first-exponent proof](pell-prime.md) for five small multipliers. We make no priority claim.
 
 Let $P_0=0$, $P_1=1$, $P_{n+2}=2P_{n+1}+P_n$, and $L_m=\prod_{d\mid m}P_{m/d}^{\mu(d)}$.

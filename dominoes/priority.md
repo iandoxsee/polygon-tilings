@@ -1,5 +1,7 @@
 # Which domino results were already known?
 
+**Updated Pell comparison.** The [Sylvester–Pell literature review](pell-literature.md) records the direct check of Guo and Tao’s v1 PDF, Le’s 2002 square-class result, a recent simple-divisor claim and the eta quotient precedent. The earlier access notes below describe the first search.
+
 **New draft.** The [reduction to 53](lift53.md) and [complete divisor calculation](all-widths.md) now propose the full classification for all widths. This extends the claims to review. The literature limitations below still apply.
 
 **Priority review, 27 December 2026.** A reduction to 7/8 of the usual order means a 12.5% saving in recurrence order. It leaves every tiling count unchanged. Throughout, k is the width and n=k+1.

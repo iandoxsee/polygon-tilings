@@ -1,5 +1,7 @@
 # Robinson's primitive Pell squares and a consequence for dominoes
 
+[Consolidated manuscript](pell-manuscript.md) · [PDF](pell-manuscript.pdf) · [Audit and replay](pell-audit.md) · [Prior results](pell-literature.md)
+
 **Proposed results for independent review.** Let $P_0=0,P_1=1,P_{n+2}=2P_{n+1}+P_n$. Remove from $P_m$ the factors already accounted for at proper divisors, once each. This gives the primitive factors $L_1=1,\ L_m=P_m/\prod_{d\mid m,\ d<m}L_d$. They form [OEIS A008555](https://oeis.org/A008555), where T. D. Noe records a test through 10,000. The nontrivial known squares are $L_7=13^2$ and $L_{30}=31^2$. Raphael Robinson asked whether any others occur.
 
 The notes below were developed by Ian Doxsee with extensive use of Astra for derivation, exploration, program design, checking and writing. The arguments have not received independent review. We make no priority or computational record claim.
@@ -47,7 +49,7 @@ The [modulo-13 proof](pell-thirteen.md) treats odd indices with at least two dis
 
 The [prime-2 argument](pell-two.md) proposes nonsquareness at every $2^a q^b$ with $a,b\ge1$ and $q$ an odd prime. It also excludes squares in $X_{vq}/X_v$ whenever $v\ge64$ and $q\ge3$ is odd, even composite. See the [verifier](pell-two.py). The [internal audit](pell-two-audit.md) gives a [separate verifier](pell-two-audit.cpp) for the route via associated Pell numbers.
 
-The [broader classification](pell-companion.md) proposes that $X_i X_j$ is a square for positive indices precisely when $i=j$. It also gives a second route to the small multipliers, including every odd composite quotient of indices. See the [congruence check](pell-companion.py).
+The [2002 summary by Le](https://zbmath.org/6173945) reports the square-class result for these sequences. The [broader classification](pell-companion.md) proposes that $X_i X_j$ is a square for positive indices precisely when $i=j$. It also gives a second route to the small multipliers, including every odd composite quotient of indices. See the [congruence check](pell-companion.py).
 
 ### A uniform reduction for arbitrary prime pairs
 

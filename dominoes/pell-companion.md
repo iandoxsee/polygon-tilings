@@ -1,6 +1,8 @@
 # Square classes of the associated Pell numbers
 
-**Proposed computer-assisted theorem for independent review.** Ian Doxsee used Astra extensively for the derivation, experiments, code and writing. The problem is related to [Ribenboim, *Pell numbers, squares and cubes*, §3.6](https://publi.math.unideb.hu/paper/1189/download/10_5486_PMD_1999_1987.pdf). That paper uses $V_i=2X_i$ and discusses restrictions on products $V_iV_j$ that are squares. A fuller literature review is needed. We make no priority claim.
+**Priority update.** The [2002 summary of Maohua Le’s result](https://zbmath.org/6173945) reports the associated Pell square-class statement covering this case. See the [source comparison](pell-literature.md) and [shorter independent calculation in Appendix A](pell-manuscript.md). We treat the present proof as an alternative derivation.
+
+**Proposed computer-assisted theorem for independent review.** Ian Doxsee used Astra extensively for the derivation, experiments, code and writing. The problem is related to [Ribenboim, *Pell numbers, squares and cubes*, §3.6](https://publi.math.unideb.hu/paper/1189/download/10_5486_PMD_1999_1987.pdf). That paper uses $V_i=2X_i$ and discusses restrictions on products $V_iV_j$ that are squares. We make no priority claim.
 
 Put $\alpha=1+\sqrt2$, $\beta=1-\sqrt2$, and $\alpha^j=X_j+P_j\sqrt2$ with $X_j,P_j$ integers. Thus $X_j=(\alpha^j+\beta^j)/2$. The sequence begins with $X_0=1,X_1=1,X_2=3$ and satisfies $X_{j+2}=2X_{j+1}+X_j$.
 

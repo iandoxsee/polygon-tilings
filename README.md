@@ -12,7 +12,7 @@ Can two tilings of the same board be trapped forever, with no way to move from o
 
 **Drafts for independent review.** We make no claim of priority. Each note identifies the source problem and what the computation checks. The mathematical arguments have not been peer reviewed or formally verified.
 
-**New research draft** · [A proposed answer to Robinson’s Sylvester–Pell square question at every index](dominoes/pell-classification.md) · [Run the proof calculations](dominoes/check-pell-classification.py)
+**Proposed solution to Robinson’s Sylvester–Pell question** · [18-page PDF](dominoes/pell-manuscript.pdf) · [Manuscript](dominoes/pell-manuscript.md) · [Audit and replay](dominoes/pell-audit.md) · [Prior results](dominoes/pell-literature.md)
 
 [Main results](#main-results) · [Six explorations](#six-explorations) · [Run the checks](#reproduce-the-checks)
 
@@ -146,7 +146,7 @@ Index p²q with q very large     earlier bound on log q     new bound
 If L_(p²q) is a square         order p² log p             order p²
 ~~~
 
-**Which primitive Pell factors are squares?** Our [proposed classification](dominoes/pell-classification.md) gives only 7 and 30 among indices above 1. It includes [a shorter proof for every prime pair](dominoes/pell-pair-short.md). The argument uses finite proofs and still needs independent mathematical review. [Replay the checks](dominoes/check-pell-classification.py).
+**Which primitive Pell factors are squares?** Our [proposed classification](dominoes/pell-classification.md) gives only 7 and 30 among indices above 1. It includes [a shorter proof for every prime pair](dominoes/pell-pair-short.md). The argument uses finite proofs and still needs independent mathematical review. [Replay the shorter proof](dominoes/pell-audit.md) or [check the original version](dominoes/check-pell-classification.py).
 
 ~~~text
 Split the index into a power of two and an odd part M
@@ -205,7 +205,7 @@ Prime     Neighbor          Level
 12289  12288 = 2¹² × 3       12   ┘
 ~~~
 
-**Do two associated Pell numbers ever multiply to a square?** The [proposed classification](dominoes/pell-companion.md) says the two positive indices must be identical. Removing all square factors gives a different number each time. [Congruence verification](dominoes/pell-companion.py)
+**Do two associated Pell numbers ever multiply to a square?** [Le’s 2002 summary](https://zbmath.org/6173945) reports this result. The [proposed classification](dominoes/pell-companion.md) says the two positive indices must be identical. Removing all square factors gives a different number each time. [Congruence verification](dominoes/pell-companion.py)
 
 ~~~text
 Index             1   2   3    4    5    6     7     8
