@@ -104,6 +104,13 @@ Width 13 dominoes          weight 1 → 112         weight 2 → 128
 Five rows of forests       rational weight > 0 → 32 terms
 ~~~
 
+**Two primes.** The [proposed congruence proof](dominoes/pell-pairs.md) and [standalone verifier](dominoes/pell-pairs.cpp) rule out a square at index $pq$ for distinct primes up to $10^{85}$. Some gaps between the primes can be ruled out at every size.
+
+~~~text
+Prime gap              2           4 through 220          222
+Gap test           unresolved         excluded         unresolved
+~~~
+
 **How often can the Pell test fail?** A [two-prime estimate](dominoes/pell-box.md) leads to a [proposed density-zero result for all indices](dominoes/pell-tail.md). The [consequence for dominoes](dominoes/stanley-density.md) concerns irreducibility of the original polynomial. Its exact density remains open.
 
 ~~~text

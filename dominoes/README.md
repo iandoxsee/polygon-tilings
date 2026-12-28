@@ -11,6 +11,7 @@
 | Question | Proposed answer | Checks and dependencies |
 |---|---|---|
 | Which [primitive Pell factors](pell-result.md) are squares? | Only indices 7 and 30 in the finite range through $2^{32}-1$ and in the family $ap^b$ for $1\le a\le100$ | [First exponent](pell-prime.md), [second exponent](pell-second.md), [32-bit check](pell-32.cpp) |
+| Can a pair of primes give a Pell square? | The [larger prime would exceed $10^{85}$](pell-pairs.md), and gaps 4 to 220 are excluded at all sizes | [Standalone modular checker](pell-pairs.cpp) |
 | What if both primes vary? | A [power saving for pairs](pell-box.md), including comparable primes | [Local checker](pell-box-test.py), character sums and an estimate for boxes of primes |
 | How common are exceptions among all integers? | [Density zero](pell-tail.md) for the exceptional Pell indices, with control of their large multiples | A gap between prime factors, then the box estimate |
 | How common is irreducibility at arbitrary widths? | [A positive density at most 29/35](stanley-density.md) | The Pell estimate and an argument on the Galois action |

@@ -19,6 +19,10 @@ For example the second line covers $3p$, $30p^2$ and $97p^{1000}$ for arbitraril
 
 A [refinement for very unequal factors](pell-unbalanced.md) also excludes $m=ap$ whenever $a\ge3$ and the prime $p$ is at least $(8a)^{40\varphi(a)}$. Both factors can vary. This leaves the general two-prime problem open.
 
+### Two-prime square test
+
+The [finite congruence proof](pell-pairs.md) proposes that for $p<q$ distinct primes, a square $L_{pq}$ requires $q>10^{85}$. It also rules out every gap from 4 through 220 at **any size**. The [standalone verifier](pell-pairs.cpp) takes about a minute on the development machine. This result concerns squares. The counting argument below also handles failures involving a prime times a square.
+
 ### Counting possible exceptions
 
 Three proposed arguments reach beyond the fixed-prime setting.

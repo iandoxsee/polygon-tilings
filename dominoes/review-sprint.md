@@ -11,6 +11,15 @@ These are working results developed with extensive assistance from Astra. The co
 5. In the [second proof at 2](local-two-more.md) check the choice of truncation length when one denominator is a nonunit and the argument grouping eight roots modulo 2. The last elimination requires a gcd of all cyclotomic coordinates.
 6. In the [forest calculation](forest-five.md), check the bound on the derivative variation, the nonvanishing of the Laurent polynomial under an angular shift, and the passage from a square in a larger abelian field to a square of a quotient in a smaller one. The two finite-field programs exclude orders and then test arguments. The large test must produce **empty standard output and six completion lines on standard error**.
 
+## Two-prime square test
+
+The [pair verifier](pell-pairs.md) passed all 47 fixed primes, 43 additional primes and 903 pairs of additional primes. The two key checks are completeness of the equal-residue case with square 1 and the order of the loop using earlier primes. A separate calculation using direct Pell numbers found a negative character at an auxiliary prime at most 83 for each of the 1,081 pairs up to 211. An additional build of the C++ checker passed with the following flags.
+
+~~~sh
+g++ -O2 -std=c++17 -fsanitize=undefined -fno-sanitize-recover=all -D_GLIBCXX_ASSERTIONS dominoes/pell-pairs.cpp -o pell-pairs-audit
+./pell-pairs-audit
+~~~
+
 ## Additional review for the density results
 
 * In the [box estimate](pell-box.md), check that the largest shift has a simple root even with the small factor $a$ present. Check the distinction between period $sR$ for the Pell character and the extra factor $\ell$ when a variable multiplier is used. The Fourier weights give exact uniformity for each pair of periods.
