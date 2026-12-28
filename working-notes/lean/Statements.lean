@@ -49,3 +49,10 @@ import FirstPrimes
 #check FirstPrimes.FibSmooth.sixteen
 #check FirstPrimes.FibSmooth.sample
 #check FirstPrimes.FibThree.powers
+#check FirstPrimes.PrimeParity.heights
+#check FirstPrimes.PrimeParity.nonzero
+#check FirstPrimes.PrimeParity.witnesses
+#check FirstPrimes.TripleParity.witnesses
+#check FirstPrimes.ParityProjection.survives
+#check FirstPrimes.ParityProjection.excludes
+#check FirstPrimes.ParityProjection.single

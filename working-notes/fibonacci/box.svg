@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 438" width="960" height="438" role="img" aria-labelledby="title desc">
+<title id="title">One large exponent suffices</title><desc id="desc">For odd prime factors 83 and 4871, the new parity test succeeds once either exponent reaches 3. Four positive exponent pairs need a different test.</desc>
+<rect x="0" y="0" width="960" height="438" rx="18" fill="#f8fbfc"/>
+<text x="30" y="47" font-family="DejaVu Sans" font-weight="bold" font-size="31" text-anchor="start" fill="#102e44">When does one prime settle the test?</text>
+<text x="30" y="86" font-family="DejaVu Sans" font-weight="normal" font-size="22" text-anchor="start" fill="#35576c">Example    Take 83 and 4871 to any positive powers.</text>
+<text x="38" y="143" font-family="DejaVu Sans" font-weight="bold" font-size="19" text-anchor="start" fill="#102e44">Power of 4871</text>
+<text x="98" y="190" font-family="DejaVu Sans" font-weight="bold" font-size="20" text-anchor="middle" fill="#35576c">4+</text>
+<rect x="174" y="160" width="65" height="45" rx="6" fill="#d9f1e9"/>
+<text x="206" y="190" font-family="DejaVu Sans" font-weight="bold" font-size="19" text-anchor="middle" fill="#00675f">yes</text>
+<rect x="245" y="160" width="65" height="45" rx="6" fill="#d9f1e9"/>
+<text x="277" y="190" font-family="DejaVu Sans" font-weight="bold" font-size="19" text-anchor="middle" fill="#00675f">yes</text>
+<rect x="316" y="160" width="65" height="45" rx="6" fill="#d9f1e9"/>
+<text x="348" y="190" font-family="DejaVu Sans" font-weight="bold" font-size="19" text-anchor="middle" fill="#00675f">yes</text>
+<rect x="387" y="160" width="65" height="45" rx="6" fill="#d9f1e9"/>
+<text x="419" y="190" font-family="DejaVu Sans" font-weight="bold" font-size="19" text-anchor="middle" fill="#00675f">yes</text>
+<text x="98" y="241" font-family="DejaVu Sans" font-weight="bold" font-size="20" text-anchor="middle" fill="#35576c">3</text>
+<rect x="174" y="211" width="65" height="45" rx="6" fill="#d9f1e9"/>
+<text x="206" y="241" font-family="DejaVu Sans" font-weight="bold" font-size="19" text-anchor="middle" fill="#00675f">yes</text>
+<rect x="245" y="211" width="65" height="45" rx="6" fill="#d9f1e9"/>
+<text x="277" y="241" font-family="DejaVu Sans" font-weight="bold" font-size="19" text-anchor="middle" fill="#00675f">yes</text>
+<rect x="316" y="211" width="65" height="45" rx="6" fill="#d9f1e9"/>
+<text x="348" y="241" font-family="DejaVu Sans" font-weight="bold" font-size="19" text-anchor="middle" fill="#00675f">yes</text>
+<rect x="387" y="211" width="65" height="45" rx="6" fill="#d9f1e9"/>
+<text x="419" y="241" font-family="DejaVu Sans" font-weight="bold" font-size="19" text-anchor="middle" fill="#00675f">yes</text>
+<text x="98" y="292" font-family="DejaVu Sans" font-weight="bold" font-size="20" text-anchor="middle" fill="#35576c">2</text>
+<rect x="174" y="262" width="65" height="45" rx="6" fill="#fff0de"/>
+<text x="206" y="292" font-family="DejaVu Sans" font-weight="bold" font-size="19" text-anchor="middle" fill="#983812">—</text>
+<rect x="245" y="262" width="65" height="45" rx="6" fill="#fff0de"/>
+<text x="277" y="292" font-family="DejaVu Sans" font-weight="bold" font-size="19" text-anchor="middle" fill="#983812">—</text>
+<rect x="316" y="262" width="65" height="45" rx="6" fill="#d9f1e9"/>
+<text x="348" y="292" font-family="DejaVu Sans" font-weight="bold" font-size="19" text-anchor="middle" fill="#00675f">yes</text>
+<rect x="387" y="262" width="65" height="45" rx="6" fill="#d9f1e9"/>
+<text x="419" y="292" font-family="DejaVu Sans" font-weight="bold" font-size="19" text-anchor="middle" fill="#00675f">yes</text>
+<text x="98" y="343" font-family="DejaVu Sans" font-weight="bold" font-size="20" text-anchor="middle" fill="#35576c">1</text>
+<rect x="174" y="313" width="65" height="45" rx="6" fill="#fff0de"/>
+<text x="206" y="343" font-family="DejaVu Sans" font-weight="bold" font-size="19" text-anchor="middle" fill="#983812">—</text>
+<rect x="245" y="313" width="65" height="45" rx="6" fill="#fff0de"/>
+<text x="277" y="343" font-family="DejaVu Sans" font-weight="bold" font-size="19" text-anchor="middle" fill="#983812">—</text>
+<rect x="316" y="313" width="65" height="45" rx="6" fill="#d9f1e9"/>
+<text x="348" y="343" font-family="DejaVu Sans" font-weight="bold" font-size="19" text-anchor="middle" fill="#00675f">yes</text>
+<rect x="387" y="313" width="65" height="45" rx="6" fill="#d9f1e9"/>
+<text x="419" y="343" font-family="DejaVu Sans" font-weight="bold" font-size="19" text-anchor="middle" fill="#00675f">yes</text>
+<text x="206" y="388" font-family="DejaVu Sans" font-weight="bold" font-size="20" text-anchor="middle" fill="#35576c">1</text>
+<text x="277" y="388" font-family="DejaVu Sans" font-weight="bold" font-size="20" text-anchor="middle" fill="#35576c">2</text>
+<text x="348" y="388" font-family="DejaVu Sans" font-weight="bold" font-size="20" text-anchor="middle" fill="#35576c">3</text>
+<text x="419" y="388" font-family="DejaVu Sans" font-weight="bold" font-size="20" text-anchor="middle" fill="#35576c">4+</text>
+<text x="313" y="421" font-family="DejaVu Sans" font-weight="bold" font-size="19" text-anchor="middle" fill="#102e44">Power of 83</text>
+<rect x="502" y="142" width="429" height="108" rx="10" fill="#d9f1e9"/>
+<text x="522" y="174" font-family="DejaVu Sans" font-weight="bold" font-size="22" text-anchor="start" fill="#00675f">Either exponent reaches 3</text>
+<text x="522" y="207" font-family="DejaVu Sans" font-weight="normal" font-size="20" text-anchor="start" fill="#102e44">The parity test rules out the</text>
+<text x="522" y="232" font-family="DejaVu Sans" font-weight="normal" font-size="20" text-anchor="start" fill="#102e44">proposed failure pattern.</text>
+<rect x="502" y="267" width="429" height="127" rx="10" fill="#fff0de"/>
+<text x="522" y="302" font-family="DejaVu Sans" font-weight="bold" font-size="22" text-anchor="start" fill="#983812">Both exponents are 1 or 2</text>
+<text x="522" y="336" font-family="DejaVu Sans" font-weight="normal" font-size="19" text-anchor="start" fill="#102e44">The test gives no answer. A separate</text>
+<text x="522" y="362" font-family="DejaVu Sans" font-weight="normal" font-size="19" text-anchor="start" fill="#102e44">calculation handles all four cases.</text>
+</svg>

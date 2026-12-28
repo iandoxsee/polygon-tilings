@@ -27,3 +27,6 @@ import FirstPrimes.FibSampling
 import FirstPrimes.FibSmall
 import FirstPrimes.FibSmooth
 import FirstPrimes.FibThree
+import FirstPrimes.PrimeParity
+import FirstPrimes.TripleParity
+import FirstPrimes.ParityProjection

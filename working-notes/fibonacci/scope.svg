@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 455" width="960" height="455" role="img" aria-labelledby="title desc">
+<title id="title">Three routes for testing arbitrary support</title><desc id="desc">The high exponent and largest prime arguments avoid the global modular step. The unrestricted reduction still needs that step. All use the reciprocity input for Lucas sequences.</desc>
+<rect x="0" y="0" width="960" height="455" rx="18" fill="#f8fbfc"/>
+<text x="30" y="47" font-family="DejaVu Sans" font-weight="bold" font-size="31" text-anchor="start" fill="#102e44">What changes when we add more primes?</text>
+<text x="30" y="84" font-family="DejaVu Sans" font-weight="normal" font-size="21" text-anchor="start" fill="#35576c">All three routes start from the proposed reciprocity test.</text>
+<rect x="30" y="111" width="900" height="88" rx="10" fill="#d9f1e9"/>
+<text x="48" y="162" font-family="DejaVu Sans" font-weight="bold" font-size="21" text-anchor="start" fill="#00675f">High powers</text>
+<text x="307" y="145" font-family="DejaVu Sans" font-weight="bold" font-size="22" text-anchor="start" fill="#102e44">Any set of primes</text>
+<text x="307" y="176" font-family="DejaVu Sans" font-weight="normal" font-size="19" text-anchor="start" fill="#35576c">One exponent above an explicit threshold suffices.</text>
+<rect x="30" y="212" width="900" height="88" rx="10" fill="#d9f1e9"/>
+<text x="48" y="263" font-family="DejaVu Sans" font-weight="bold" font-size="21" text-anchor="start" fill="#00675f">Largest prime</text>
+<text x="307" y="246" font-family="DejaVu Sans" font-weight="bold" font-size="22" text-anchor="start" fill="#102e44">No numerical cutoff in several families</text>
+<text x="307" y="277" font-family="DejaVu Sans" font-weight="normal" font-size="19" text-anchor="start" fill="#35576c">Conditions on the prime replace the old search limit.</text>
+<rect x="30" y="313" width="900" height="88" rx="10" fill="#fff0de"/>
+<text x="48" y="364" font-family="DejaVu Sans" font-weight="bold" font-size="21" text-anchor="start" fill="#983812">General reduction</text>
+<text x="307" y="347" font-family="DejaVu Sans" font-weight="bold" font-size="22" text-anchor="start" fill="#102e44">All prime factors and exponents</text>
+<text x="307" y="378" font-family="DejaVu Sans" font-weight="normal" font-size="19" text-anchor="start" fill="#35576c">Still requires the two global modular arguments.</text>
+<text x="30" y="441" font-family="DejaVu Sans" font-weight="normal" font-size="19" text-anchor="start" fill="#102e44">Lean checks the prime floor sums and the abstract cancellation step.</text>
+</svg>

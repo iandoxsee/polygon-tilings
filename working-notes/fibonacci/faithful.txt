@@ -1,0 +1,4 @@
+Three-prime d through q = 8!: 702
+Of these, all with inversion passed the direct AJ test: 31
+Examples checked: 251 241498268327
+Even sign group example checked: 1000589

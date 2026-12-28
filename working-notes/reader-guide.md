@@ -8,6 +8,8 @@
 
 **A complete example.** [Sixteen ways to make a square](fibonacci/smooth.pdf) proves the Fibonacci product result on all indices built from 2, 3 and 5. The [formal proof](lean/FirstPrimes/FibSmooth.lean) includes the classification and the count.
 
+**A step beyond that example.** [One high exponent](fibonacci/powers.pdf) explains why allowing bigger powers can make a question easier. [The unrestricted reduction](fibonacci/bridge.pdf) identifies what remains to check when many different primes occur together.
+
 ## A pencil-and-paper starting point
 
 Take the Pell sequence. Start at 0 and 1. Double the last number and add the one before it. This gives 0, 1, 2, 5, 12, 29, 70, 169, …

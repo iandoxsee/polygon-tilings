@@ -1,6 +1,17 @@
 # Lean checks for first appearances of primes
 
-**Partial formalization · Lean 4.24.0 and Mathlib v4.24.0.** This package contains 29 modules checking parts of the [working notes](../README.md). The full Pell, Fibonacci and Lucas classifications remain research proposals. Ian Doxsee used Astra 6.3 extensively in the underlying research. ChatGPT and Codex assisted with the mathematics, code, formal proofs, tests and exposition.
+**Partial formalization · Lean 4.24.0 and Mathlib v4.24.0.** This package contains 32 modules checking parts of the [working notes](../README.md). The full Pell, Fibonacci and Lucas classifications remain research proposals. Ian Doxsee used Astra 6.3 extensively in the underlying research. ChatGPT and Codex assisted with the mathematics, code, formal proofs, tests and exposition.
+
+## Prime parity and cancellation
+
+The three modules below prove components of the [shorter parity arguments](../fibonacci/README.md). They do not assume the Fibonacci conjecture.
+
+* [PrimeParity](FirstPrimes/PrimeParity.lean) proves that for every prime $p>5$ the interval floor sum is neither identically even nor the Legendre bit. The theorem `FirstPrimes.PrimeParity.witnesses` uses Mathlib's Eisenstein lemma.
+* [TripleParity](FirstPrimes/TripleParity.lean) gives a single even $D$ coprime to $p$ for which the two multipliers $p+D$ and $p+3D$ give opposite parities. This is used in the [argument at multiples of nine](../fibonacci/powers.md). The theorem includes $p=5$.
+* [ParityProjection](FirstPrimes/ParityProjection.lean) proves cancellation for a list of any length in a commutative monoid. The hypothesis on each outside factor is explicit. Some power of that factor must equal one of the specified translations of odd order. The single-cycle case is `FirstPrimes.ParityProjection.single`.
+
+The identifications between the recurrence, the parity test, the group elements and the projected sum are still paper arguments. The build emits unused-argument warnings for two matching hypotheses on the auxiliary lemmas `signparity` and `triple_zero`. Both final witness theorems pass the axiom audit.
+
 
 ## A complete theorem for 5-smooth Fibonacci indices
 
@@ -86,6 +97,6 @@ lake env lean Audit.lean > local-axioms.txt
 diff -u axioms.txt local-axioms.txt
 ~~~
 
-[Audit.lean](Audit.lean) requests axiom dependencies for 187 declarations. [The saved output](axioms.txt) contains only `propext`, `Classical.choice` and `Quot.sound` or subsets thereof. The project uses no proof placeholders or native decision procedure. A successful build checks the precise statements in the files. It cannot certify that a manuscript supplies the hypotheses of those statements.
+[Audit.lean](Audit.lean) requests axiom dependencies for 208 declarations. [The saved output](axioms.txt) contains only `propext`, `Classical.choice` and `Quot.sound` or subsets thereof. The project uses no proof placeholders or native decision procedure. A successful build checks the precise statements in the files. It cannot certify that a manuscript supplies the hypotheses of those statements.
 
 **Remaining issue for the original route.** The principal ideal property for this ring is still assumed in Lean. The [new reciprocity argument](../reciprocity/README.md) avoids this hypothesis for odd coefficients on paper. It has not been formalized. The paper proposes an integral basis, a discriminant computation, a Minkowski bound, and generators for the small prime ideals. None of these is supplied by a clean axiom report. See [the statements](statements.txt) to distinguish premises from conclusions.

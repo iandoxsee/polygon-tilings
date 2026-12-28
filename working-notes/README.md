@@ -1,5 +1,13 @@
 # Working notes
 
+## What happens with arbitrarily many primes?
+
+**[One large exponent suffices](fibonacci/powers.pdf)** · [Unrestricted reduction](fibonacci/bridge.pdf) · [Lean checks](lean/README.md) · [All supporting notes and code](fibonacci/README.md)
+
+For any fixed finite set of odd primes, the new floor-sum test works outside an explicit finite set of odd parts. A separate argument removes the earlier numerical cutoff for certain largest primes. The unrestricted reduction still needs the global arguments in the Fibonacci draft. The arithmetic conclusions depend on the proposed reciprocity step.
+
+![Three approaches to arbitrary prime support with their remaining dependencies](fibonacci/scope.svg)
+
 ## Which Fibonacci numbers multiply to a square?
 
 **[Three-page explanation](fibonacci/smooth.pdf)** · [The Lean theorem](lean/FirstPrimes/FibSmooth.lean) · [Research extensions and checks](fibonacci/README.md)

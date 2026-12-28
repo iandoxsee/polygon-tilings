@@ -120,3 +120,28 @@ FirstPrimes.FibSmooth.sixteen (S : Finset ℕ) (sm : ∀ i ∈ S, FirstPrimes.Fi
 FirstPrimes.FibSmooth.sample {r n : ℕ} (hr : 0 < r) (hn : 1 < n) (sm : FirstPrimes.FibSmooth.Smooth (r * n))
   (hi : 13 ≤ r * n) : ∃ p, FirstPrimes.Lucas.OddAt (FirstPrimes.Lucas.V 1 1 r) (-(-1) ^ r) p n
 FirstPrimes.FibThree.powers (a b : ℕ) : ∃ q, FirstPrimes.Lucas.OddAt 1 1 q (2 ^ a * 3 ^ (b + 2))
+FirstPrimes.PrimeParity.heights {p z D x t K δ r : ℕ} (hp : 0 < p) (hz : 0 < z) (hx : 0 < x) (hd : δ ≤ 1)
+  (sign : δ = 0 ∧ 0 < r ∨ δ = 1 ∧ r = 0) (he : p + δ = z * D + r) (hr : r < x) (tk : t * x < p) (kt : p < (t + 1) * x)
+  (kl : K * x < D) (ku : D ≤ (K + 1) * x) :
+  FirstPrimes.PrimeParity.S p D t + z * FirstPrimes.PrimeParity.tri K = K * (t + δ)
+FirstPrimes.PrimeParity.nonzero (p : ℕ) (hp : p % 6 = 1 ∨ p % 6 = 5) (big : 5 < p) :
+  ∃ v, v % 2 = 1 ∧ p.Coprime v ∧ FirstPrimes.PrimeParity.J p v % 2 = 1
+FirstPrimes.PrimeParity.witnesses (p : ℕ) [hp : Fact (Nat.Prime p)] (big : 5 < p) :
+  (∃ v, v % 2 = 1 ∧ p.Coprime v ∧ FirstPrimes.PrimeParity.J p v % 2 = 1) ∧
+    ∃ v, v % 2 = 1 ∧ p.Coprime v ∧ (-1) ^ FirstPrimes.PrimeParity.J p v ≠ legendreSym p ↑v
+FirstPrimes.TripleParity.witnesses (p : ℕ) (hp : p % 6 = 1 ∨ p % 6 = 5) (big : 5 ≤ p) :
+  ∃ D,
+    D % 2 = 0 ∧
+      p.Coprime D ∧ FirstPrimes.PrimeParity.J p (p + D) % 2 = 1 ∧ FirstPrimes.PrimeParity.J p (p + 3 * D) % 2 = 0
+FirstPrimes.ParityProjection.survives.{u_1} {G : Type u_1} [CommMonoid G] (l mask : List G) (f : G → ZMod 2)
+  (covers : ∀ a ∈ l, ∃ t ∈ mask, ∃ i n, a ^ i = t ∧ t ^ n = 1 ∧ Odd n)
+  (signal : FirstPrimes.ParityProjection.project mask f ≠ 0) :
+  FirstPrimes.ParityProjection.project mask (FirstPrimes.ParityProjection.project l f) ≠ 0
+FirstPrimes.ParityProjection.excludes.{u_1} {G : Type u_1} [CommMonoid G] (l mask : List G) (f target : G → ZMod 2)
+  (covers : ∀ a ∈ l, ∃ t ∈ mask, ∃ i n, a ^ i = t ∧ t ^ n = 1 ∧ Odd n)
+  (signal : FirstPrimes.ParityProjection.project mask f ≠ 0)
+  (killed : FirstPrimes.ParityProjection.project mask target = 0) : FirstPrimes.ParityProjection.project l f ≠ target
+FirstPrimes.ParityProjection.single.{u_1} {G : Type u_1} [CommMonoid G] (l : List G) (t : G) (n : ℕ)
+  (f target : G → ZMod 2) (cyc : t ^ n = 1) (odd : Odd n) (covers : ∀ a ∈ l, ∃ i, a ^ i = t)
+  (signal : ∃ x, f (t * x) ≠ f x) (fixed : ∀ (x : G), target (t * x) = target x) :
+  FirstPrimes.ParityProjection.project l f ≠ target

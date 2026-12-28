@@ -1,0 +1,4 @@
+134 levels with two or more prime factors
+52384 exact and parity identities with nonzero odd arguments
+39090 unit scaling checks at levels coprime to three
+35544 distribution checks at levels divisible by nine

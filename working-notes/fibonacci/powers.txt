@@ -1,0 +1,5 @@
+1227 prime tripling witnesses
+119 nonzero top differences at prime powers
+1686 mixed identities at multiples of nine
+113 projected differences after adjoining outside primes
+The two tests at 83 and 4871 both fail at exponent 2 and work at 3.

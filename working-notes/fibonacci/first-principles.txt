@@ -1,0 +1,3 @@
+20 odd composite levels with at least two prime factors
+82752 primitive pairs with parity, correction and four-term checks
+18688 exact prime moves

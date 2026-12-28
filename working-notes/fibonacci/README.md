@@ -16,9 +16,36 @@ Take Fibonacci numbers at indices whose only possible prime factors are 2, 3 and
 
 Lean checks the entire statement on this family. At every such index above 2 the strict primitive prime condition holds except at 5, 6 and 12. The prime 5 at index 5 is new but divides the discriminant. The proof covers both the newness of the other primes and the parity of their exponents. It also proves a transfer to sampled recurrences. The general Fibonacci theorem in the longer paper remains a proposal.
 
+## Can we allow any number of prime factors?
+
+**[Short route for high powers](powers.pdf)** · [Proposed unrestricted reduction](bridge.pdf) · [What Lean proves](../lean/README.md)
+
+Write the index as a product of prime powers. Raising an exponent and introducing a new prime have very different effects. The new calculation handles any chosen set of primes as soon as one exponent exceeds its own threshold. It works even with arbitrarily many factors of three. The separate reduction treats every remaining combination by invoking deeper parts of the longer draft.
+
+![Three routes with their hypotheses and remaining dependencies](scope.svg)
+
+### One high exponent suffices
+
+For each prime $p\ge5$ in the index, test the other distinct primes $r\ge5$. If $p$ has exponent $e\ge2$ and none of the numbers $r^{p-1}-1$ is divisible by $p^e$, the floor-sum obstruction works. For the largest prime $p\ge5$, the simple bound $e\ge(p-1)/2$ guarantees success for every choice of smaller primes and exponents. Given a fixed set of primes, only finitely many odd parts need another method. The arithmetic conclusion requires the [reciprocity argument](../reciprocity/signs.md).
+
+![With primes 83 and 4871, reaching exponent three on either prime suffices. Four positive exponent pairs remain for another method.](box.svg)
+
+[Proof](powers.md) · [Python checks](powers.py) · [Results](powers.txt)
+
+### Removing the numerical cutoff in the largest-prime argument
+
+The [odd-order proof](faithful.md) gives three criteria on $q\equiv3\bmod4$. The [even-order argument](even-group.md) includes certain $q\equiv5\bmod8$. In these cases every subset of smaller primes above 3 is allowed. Any powers of those primes and 2 are permitted, with at most one factor of 3. Examples beyond the earlier limit are $q=1\,000\,589$ and $q=241\,498\,268\,327$. There is no assertion that the criteria cover every prime. [Checker](faithful.py) · [Results](faithful.txt)
+
+### The unrestricted question
+
+[From a single interval to unrestricted prime support](bridge.md) and [its finite identities](first-principles.md) connect the original sign condition directly to the two global contradictions. The argument handles the two branches with and without a factor of nine. A single factor of three reduces away, and the prime and small-support arguments remain separate. The [five-page PDF](bridge.pdf) combines these notes. The path identities, modular arguments and reciprocity step need independent review.
+
+Run the checks with Python 3.10 or later. The [interval checker](bridge.py) tests [52,384 arguments](bridge.txt). The [companion](first-principles.py) tests [82,752 primitive pairs](first-principles.txt). These calculations check the finite formulas only. The entire project used Astra 6.3 extensively, with ChatGPT and Codex assistance on mathematics, code, formalization and writing.
+
+
 ## Shorter routes through the general argument
 
-These depend on the [reciprocity implication](../reciprocity/signs.md) for two odd coprime coefficients and positive discriminant. They have not been formalized.
+These depend on the [reciprocity implication](../reciprocity/signs.md) for two odd coprime coefficients and positive discriminant. The elementary prime witnesses and an abstract cancellation step have now been formalized. The reciprocity step has not.
 
 1. [Two elementary prime witnesses](prime-floor.md) exclude both possible patterns at every prime above five. Three floor identities remove repeated primes above three and one factor of three. [Code](primecheck.py) · [Output](primecheck.txt)
 2. [Projecting the parity obstruction](projection.md) handles safe largest primes with at most one factor of three. At $3^b s$, $b\ge2$ and $(s,6)=1$, it handles all cases with no $p\mid s$ congruent to $\pm1$ modulo $3^b$. For example it works at $9\cdot5\cdot7$ and is silent at $9\cdot17$. [Code](projection.py) · [Output](projection.txt)
