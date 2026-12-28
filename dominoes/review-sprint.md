@@ -8,7 +8,8 @@ These are working results developed with extensive assistance from Astra. The co
 2. In the [second-exponent proof](pell-second.md) check the direction of each coefficient shift and the lower bound obtained by the backwards recurrence. The [uniform extension](pell-support.md) needs integer-valued polynomials, a bound on the entire row of the operator and cancellation beyond the retained term. An error estimate that stops immediately after the retained term need not work uniformly in the prime.
 3. The two congruence sieves have different starting moduli for lifting. The first uses 720720. For the second the initial calculation modulo 720720 implies the required congruence only modulo 48048 in general. The smaller modulus is used for all subsequent divisibility tests. In particular 6, 10 and 30 left extra residues before this change.
 4. In the [domino argument at 2](local-two.md) use the field of the squared modes. Enlarging the field unnecessarily can merge square classes. In the ramified case compare top positions before dividing by elements of the residue ring, which can have zero divisors. The [five-position argument](five-weights.md) has an independent reduction for twice an odd integer.
-5. In the [forest calculation](forest-five.md), check the bound on the derivative variation, the nonvanishing of the Laurent polynomial under an angular shift, and the passage from a square in a larger abelian field to a square of a quotient in a smaller one. The two finite-field programs exclude orders and then test arguments. The large test must produce **empty standard output and six completion lines on standard error**.
+5. In the [second proof at 2](local-two-more.md) check the choice of truncation length when one denominator is a nonunit and the argument grouping eight roots modulo 2. The last elimination requires a gcd of all cyclotomic coordinates.
+6. In the [forest calculation](forest-five.md), check the bound on the derivative variation, the nonvanishing of the Laurent polynomial under an angular shift, and the passage from a square in a larger abelian field to a square of a quotient in a smaller one. The two finite-field programs exclude orders and then test arguments. The large test must produce **empty standard output and six completion lines on standard error**.
 
 ## What was checked
 
@@ -20,6 +21,7 @@ These are working results developed with extensive assistance from Astra. The co
 | [Prime times a square](pell-multiplier.py) | 183 pairs, largest combined exponent period 90 |
 | [Normalized operator](pell-operator-test.py) | Eight exact small examples, including both signs |
 | [Local weight test](local-two-test.py) | 90 independent finite-field checks |
+| [Squared weight twice an odd ratio](local-two-more.py) | Nine pairs at each odd modulus and 52 polynomial tests. Maximum gcd degree 70 |
 | [Five domino positions](five-weights.py) | Final lists give 32 and 256 distinct subset products |
 | [Lightweight forest check](forest-small.py) | All 64 subset products distinct at the final six positions |
 

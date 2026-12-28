@@ -14,6 +14,8 @@ Width 13          ordinary x = 1           112 terms
 
 By the [weighted rectangle expansion](weights.md) this gives minimum order $2^{\lfloor(k+1)/2\rfloor}$ for a strip of $k$ rows, including all lengths. By the [weighted tree formula](grid-trees.md#weighted-trees) it also gives order $2^{k-1}$ for every grid width at transverse conductance $4w$. Signed coefficients cannot cancel if the bases are distinct.
 
+A [second proof](local-two-more.md) covers squared weights twice a ratio of odd integers. For example, $x=\sqrt 2$ also gives order 128 at width 13.
+
 ## 1. Work with the squared factors
 
 Suppose a shortest nonempty relation between disjoint subsets exists. Put $z_i=\exp(2\pi i u_i)$, $U_i=2+z_i+z_i^{-1}$, $D_i=1+wU_i$. The numbers $Y_i=c_x(u_i)^2$ satisfy

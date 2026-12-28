@@ -94,7 +94,7 @@ Multiply the two side lengths printed on each piece. The largest area exceeds th
 
 [Research package, reading order and reproducibility guide](dominoes/README.md#initial-research-package)
 
-**Three new research drafts.** The [Pell square investigation](dominoes/pell-result.md) studies the arithmetic behind repeated roots. The [weighted domino proof](dominoes/local-two.md) proposes an infinite family with full recurrence order at every width. The [forest calculation](dominoes/forest-five.md) uses a different argument at positive rational weights. Each needs independent review.
+**Three new research drafts.** The [Pell square investigation](dominoes/pell-result.md) studies the arithmetic behind repeated roots. The [weighted domino proof](dominoes/local-two.md) and [its extension](dominoes/local-two-more.md) propose two infinite families with full recurrence order at every width. The [forest calculation](dominoes/forest-five.md) uses a different argument at positive rational weights. Each needs independent review.
 
 ~~~text
 Primitive Pell factors     3 → 4,294,967,295       only 7 and 30 give squares
