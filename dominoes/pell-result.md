@@ -38,6 +38,8 @@ The [modulo-13 proof](pell-thirteen.md) treats odd indices with at least two dis
 
 The [prime-2 argument](pell-two.md) proposes nonsquareness at every $2^a q^b$ with $a,b\ge1$ and $q$ an odd prime. It also excludes squares in $X_{vq}/X_v$ whenever $v\ge64$ and $q\ge3$ is odd, even composite. See the [verifier](pell-two.py).
 
+The [broader classification](pell-companion.md) proposes that $X_i X_j$ is a square for positive indices precisely when $i=j$. It also gives a second route to the small multipliers, including every odd composite quotient of indices. See the [congruence check](pell-companion.py).
+
 ### A uniform reduction for arbitrary prime pairs
 
 The [sign-list proof](pell-symmetry.md) proposes a necessary condition at every odd index depending only on its distinct prime factors. For two primes, a square at any exponents would force the multiplier from each prime to preserve the entire sign list of the other. A conjecture about a single prime would exclude all pairs. See the [scaling verification and experiments](pell-symmetry.py). The conjecture remains open.

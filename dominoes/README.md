@@ -48,6 +48,7 @@ Width 13    128 choices   →  112 distinct roots   →    3 distinct factors
 | Can we sharpen the bound for large divisors? | [Internal audit and proposed exponent $1/1000$](lucas-audit.md) for Lucas and Pell | Geometric valuations and an exponential moment |
 | Does the Pell density argument generalize? | [Lucas and Lehmer sequences](lucas-density.md), including Fibonacci, for powers growing up to any fixed power of the logarithm | [Local checks](lucas-check.py), character sums and the divisor estimate |
 | How far apart can the levels be? | [All differences through ten](pell-levels.md) for distinct primes above 7 with arbitrary positive exponents | [Verifier](pell-levels.py), [counts](pell-levels-counts.txt), [local check](pell-levels-local.py) |
+| Can two different associated Pell terms give a square product? | [Proposed classification for all positive indices](pell-companion.md) | [Lifting check](pell-companion.py) |
 | What if one of two primes is 2? | [All positive exponents](pell-two.md) and a broader associated Pell quotient | [Finite verification](pell-two.py) |
 | What would settle all pairs of odd primes? | [Sign-list symmetries](pell-symmetry.md) remove the exponents from a necessary condition. The remaining one-prime conjecture is open | [Scaling proof and experiments](pell-symmetry.py) |
 | Can we compute the signs by counting? | [Floor sums and half-circles](pell-floors.md) | [Proof verification](pell-floors.py) |

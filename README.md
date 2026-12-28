@@ -180,6 +180,16 @@ Prime     Neighbor          Level
 12289  12288 = 2¹² × 3       12   ┘
 ~~~
 
+**Do two associated Pell numbers ever multiply to a square?** The [proposed classification](dominoes/pell-companion.md) says the two positive indices must be identical. Removing all square factors gives a different number each time. [Congruence verification](dominoes/pell-companion.py)
+
+~~~text
+Index             1   2   3    4    5    6     7     8
+Associated Pell   1   3   7   17   41   99   239   577
+Squarefree part   1   3   7   17   41   11   239   577
+                                        ↑
+                                    99 = 9 × 11
+~~~
+
 **Two prime factors, one of them 2.** The [prime-2 proof](dominoes/pell-two.md) proposes that $L_{2^a q^b}$ is never square for any odd prime $q$ and any positive exponents. It also treats a broader quotient of associated Pell numbers. See the [finite checks](dominoes/pell-two.py).
 
 ~~~text
