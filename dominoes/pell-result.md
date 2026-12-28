@@ -26,7 +26,13 @@ The [smaller-field argument](pell-radical.md) sharpens the ceiling for repeated 
 
 The [rank test](paley-rank.md) and [two prime sieves](paley-sieve.md) propose that **$qL_m$ cannot be square for any odd prime $q\mid m$ below $2^{32}$**. Here $m$ itself has no upper bound. This allows a direct reduction to the ordinary square question for all mixed indices with prime factors below that cutoff. The same note gives a convergent reciprocal sum over the potentially obstructing primes.
 
+### Unbounded numbers of distinct primes
+
+The [modulo-13 proof](pell-thirteen.md) treats odd indices with at least two distinct primes, all congruent to $\pm2,\pm3,\pm4,\pm6\bmod13$, with an even number of distinct prime factors congruent to $\pm2,\pm6$. Every positive exponent is allowed. The proof also treats these indices multiplied by 13 once. See the [sign table check](pell-thirteen.py).
+
 ### Two-prime square test
+
+**Combined result.** For distinct primes $p,q>7$, the [level comparison](pell-levels.md) proposes nonsquareness at $p^e q^f$ for every positive $e,f$ whenever the valuations $v_2(p^2-1)$ and $v_2(q^2-1)$ differ by at most ten. This condition covers a limiting proportion of $1535/1536$ of prime pairs. See the [verifier](pell-levels.py), [local calculation](pell-levels-local.py) and [counts](pell-levels-counts.txt).
 
 The [all-exponent congruence proof](pell-pair-powers.md) proposes that for $p<q$ distinct primes and $a,b\ge1$, a square $L_{p^a q^b}$ requires $q>10^{90}$ and $\min(a,b)=1$. For every gap from 4 through 230 at any size it also establishes the stronger odd-valuation condition. See the [verifier](pell-pair-powers.cpp) and the [earlier first-power argument](pell-pairs.md).
 

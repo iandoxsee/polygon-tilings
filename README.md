@@ -161,7 +161,7 @@ Method             reciprocity      congruences
 17 and 47 work, as do 17 and every prime q ≠ 17 with q ≡ ±15 (mod 32).
 ~~~
 
-**More prime factors.** The [eight-position test](dominoes/pell-eight.md) proposes four infinite families for odd indices and their doubles. Each line allows all positive exponents on the odd primes. A prime's level counts the factors of two in its even neighbor divisible by four. Together with the equal-level theorem, the two-prime rules cover a limiting two-thirds of squarefree prime pairs. See the [calculator](dominoes/pell-eight.py) and [second implementation](dominoes/pell-eight-replay.cpp).
+**More prime factors.** The [eight-position test](dominoes/pell-eight.md) proposes four infinite families for odd indices and their doubles. Each line allows all positive exponents on the odd primes. A prime's level counts the factors of two in its even neighbor divisible by four. These rules and the equal-level theorem alone cover a limiting two-thirds of squarefree prime pairs. See the [calculator](dominoes/pell-eight.py) and [second implementation](dominoes/pell-eight-replay.cpp).
 
 ~~~text
 Levels of distinct odd primes        Example of an odd index
@@ -169,6 +169,25 @@ a, a+2                               7 × 31
 a, a+1, a+1                          3 × 7 × 23
 a, a, a, a+1                         3 × 5 × 11 × 7
 a, a, a, a, a                        3 × 5 × 11 × 13 × 19
+~~~
+
+**A broader two-prime rule.** The [combined sign tests](dominoes/pell-levels.md) propose nonsquareness for all positive powers of two distinct primes above 7 whose levels differ by at most ten. This explicit condition covers about 99.93% of prime pairs in the limit. See the [verifier](dominoes/pell-levels.py), [local check](dominoes/pell-levels-local.py) and [counts](dominoes/pell-levels-counts.txt).
+
+~~~text
+Prime     Neighbor          Level
+17        16 = 2⁴ × 1         4   ┐
+                                  ├  difference 8, covered
+12289  12288 = 2¹² × 3       12   ┘
+~~~
+
+**No limit on the number of primes.** The [modulo-13 argument](dominoes/pell-thirteen.md) gives another family of nonsquares for odd indices with at least two distinct primes. Use only the classes below. The same result holds after multiplying the index by 13 once. See the [short check](dominoes/pell-thirteen.py).
+
+~~~text
+Prime residues modulo 13      Number of distinct primes
+3, 4, 9, 10                   any
+2, 6, 7, 11                   even
+
+Example                       3 × 17 × 23 × 43 × 61 × 101
 ~~~
 
 **Beyond Pell.** For [Lucas and Lehmer sequences](dominoes/lucas-density.md), the new draft studies how many times a prime divides the first term where it appears. The proof would give a new prime of odd multiplicity at almost every index, including in the Fibonacci and Pell sequences.
