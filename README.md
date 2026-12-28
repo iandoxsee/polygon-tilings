@@ -180,6 +180,15 @@ Prime     Neighbor          Level
 12289  12288 = 2¹² × 3       12   ┘
 ~~~
 
+**A filter for every index.** The [modulo-seven proof](dominoes/pell-seven.md) proposes that any further primitive Pell square must have an index divisible by 49 or by a prime that is 1 or −1 modulo 7. It allows arbitrarily many primes and every power of 2. See the [standalone verifier](dominoes/pell-seven.py).
+
+~~~text
+Index factors                  Filter result
+2⁸ × 3⁵ × 5 × 7 × 11 × 17      nonsquare
+7 or 2 × 3 × 5                 known squares
+7² or 13 × 17                  this filter is silent
+~~~
+
 **No limit on the number of primes.** The [modulo-13 argument](dominoes/pell-thirteen.md) gives another family of nonsquares for odd indices with at least two distinct primes. Use only the classes below. The same result holds after multiplying the index by 13 once. See the [short check](dominoes/pell-thirteen.py).
 
 ~~~text

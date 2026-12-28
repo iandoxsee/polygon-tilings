@@ -28,6 +28,8 @@ The [rank test](paley-rank.md) and [two prime sieves](paley-sieve.md) propose th
 
 ### Unbounded numbers of distinct primes
 
+The [modulo-seven proof](pell-seven.md) proposes that for every $n\ge2$ with $49\nmid n$ and no prime factor congruent to $\pm1$ modulo 7, the only squares occur at 7 and 30. It allows any power of two. See the [standalone verifier](pell-seven.py).
+
 The [modulo-13 proof](pell-thirteen.md) treats odd indices with at least two distinct primes, all congruent to $\pm2,\pm3,\pm4,\pm6\bmod13$, with an even number of distinct prime factors congruent to $\pm2,\pm6$. Every positive exponent is allowed. The proof also treats these indices multiplied by 13 once. See the [sign table check](pell-thirteen.py).
 
 ### Two-prime square test
