@@ -1,4 +1,10 @@
+import argparse
 import sympy as s
+
+parser = argparse.ArgumentParser(description="Generate the primitive Pell lifting input")
+parser.add_argument("--distributed", action="store_true",
+                    help="Use the optional discriminant bound in pell-unbalanced.md")
+args = parser.parse_args()
 
 x=s.Symbol('x')
 def make(a):
@@ -16,7 +22,7 @@ def lg(x):
 def bound(a):
     phi=int(totient(a))
     D=4*phi if a%8 else 2*phi
-    t=D*(1+lg(8*a)+(phi+2)//3)
+    t=D*lg(8*a) if args.distributed else D*(1+lg(8*a)+(phi+2)//3)
     r=D//2-1
     S=2*t+4*D+r*lg(8*t*D*D)+(4*(r+2)+6)*lg(32*D)
     assert 4+(3*(r+2)+2)*lg(44*D)+2*lg(D)+r*lg(D)+t+D*lg(2*t)<=S

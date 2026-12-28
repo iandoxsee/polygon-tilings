@@ -17,6 +17,8 @@ Two unrestricted large primes  All squares classified?   Open
 
 For example the second line covers $3p$, $30p^2$ and $97p^{1000}$ for arbitrarily large primes. The third line allows an index such as $2^i3^j5^k p^l$ with every exponent varying. Its effective bound is much larger than the practical range. The statement for a fixed set of primes plus one more is a finiteness result. It does not give an explicit list of all solutions for every fixed set.
 
+A [refinement for very unequal factors](pell-unbalanced.md) also excludes $m=ap$ whenever $a\ge3$ and the prime $p$ is at least $(8a)^{40\varphi(a)}$. Both factors can vary. This leaves the general two-prime problem open.
+
 ### Reading order
 
 1. The [first-exponent note](pell-prime.md) converts a hypothetical square at $ap$ to a unit very close to two in a field of bounded discriminant. A logarithmic lower bound sets a ceiling, then a modular calculation forces any prime candidate beyond it. The same note handles exponents at least three by a different argument.
