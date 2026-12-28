@@ -1,0 +1,2048 @@
+\documentclass[11pt,reqno]{amsart}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,booktabs,microtype}
+\usepackage[letterpaper,margin=1.13in,includeheadfoot,headheight=14pt]{geometry}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Primitive divisors of odd multiplicity and square relations among Pell numbers},
+ pdfauthor={Ian Doxsee},pdfsubject={Number theory. Manuscript for independent review},
+ pdfkeywords={Pell numbers, Lucas sequences, quadratic reciprocity, Dedekind sums, modular units}}
+\newtheorem{result}{Theorem}
+\renewcommand{\theresult}{\Alph{result}}
+\newtheorem{lemma}{Lemma}
+\newtheorem{proposition}[lemma]{Proposition}
+\newtheorem{corollary}[lemma]{Corollary}
+\numberwithin{equation}{section}
+\setlength{\emergencystretch}{2em}
+\renewcommand{\footnotesize}{\small}
+\raggedbottom
+\begin{document}
+\title[Primitive divisors and square relations among Pell numbers]{Primitive divisors of odd multiplicity\\and square relations among Pell numbers}
+\author{Ian Doxsee}
+\date{}
+\thanks{Manuscript for independent review. Extensive assistance from Astra~6.3 is described at the end.}
+\subjclass[2020]{Primary 11B39. Secondary 11F20, 11Y50}
+\keywords{Pell numbers, primitive divisors, quadratic reciprocity, Dedekind sums, modular units}
+\begin{abstract}
+Let $P_0=0$, $P_1=1$ and $P_{n+2}=2P_{n+1}+P_n$. We give a
+computer-assisted argument that for $n>2$ an odd prime first divides
+the Pell sequence at $P_n$ with odd multiplicity exactly when
+$n\notin\{7,30\}$. This gives the threshold $31$ in Granville's
+conjecture for this sequence. We deduce all square relations among
+arbitrary finite sets of Pell numbers and a criterion for products to
+be $2^s$-th powers in $\mathbb Q$. The main difficulty is that a
+cyclotomic factor can still contain a prime from an earlier term.
+Scaling a denominator in a family of quadratic residue symbols cancels
+this prime. The resulting sign equations lead to congruences for
+Dedekind sums. Vanishing of their doubling differences would give a
+fractional power of a modular unit with unbounded denominators.
+\end{abstract}
+\maketitle
+
+\section{First appearances and products}\label{sec:1}
+
+Call a prime $p$ \emph{new at $N$} if $p\mid P_N$ and $p\nmid P_i$
+for $1\le i<N$. A primitive prime divisor also avoids the discriminant,
+which here is $8$. Thus every odd new prime is primitive. Write
+$v_p$ for the normalized prime valuation.
+
+\begin{result}[Odd multiplicity]\label{thm:A}
+For every integer $N>2$ there is an odd prime $p$ new at $N$ with
+$v_p(P_N)$ odd if and only if $N\notin\{7,30\}$.
+\end{result}
+
+The distinction between odd and simple multiplicity is important.
+The theorem allows odd valuations greater than one. Even this parity information
+determines all relations between the classes of the $P_j$ in
+$\mathbb Q^\times/(\mathbb Q^\times)^2$.
+
+\begin{result}[Square relations]\label{thm:B}
+For integers $c_j$ of finite support indexed by $j\ge1$, write
+$d_m=\sum_{j:\,m\mid j}c_j$ for $m\ge1$. Then
+\[
+ \prod_{j\ge1}P_j^{c_j}\in(\mathbb Q^\times)^2
+ \quad\Longleftrightarrow\quad
+ d_m\equiv0\pmod2\quad(m\notin\{1,7,30\}).
+\]
+A basis for the relations over $\mathbb F_2$ consists of the indicator
+vectors of
+\[
+ \{1\},\qquad \{7\},\qquad \{2,3,5,6,10,15,30\}.
+\]
+\end{result}
+For example, the last relation reads
+\[
+ P_2P_3P_5P_6P_{10}P_{15}P_{30}=1{,}006{,}379{,}706{,}500^2.
+\]
+Section~\ref{sec:products} proves Theorem~\ref{thm:B} and treats higher powers and associated Pell numbers.
+
+\subsection{Background}
+Granville~\cite[Sec.~7]{Gran} conjectures that every nonperiodic Lucas
+sequence eventually has a primitive prime divisor of odd multiplicity
+at every index. His Theorems~2 and~3 and Corollary~2 already connect
+this question with square products. They treat coprime parameters in
+$x_{n+2}=b x_{n+1}+c x_n$ with positive discriminant and
+$c\equiv2\pmod4$. Here $(b,c)=(2,1)$. Theorem~\ref{thm:A} gives
+$31$ as the least possible threshold for this particular sequence.
+The general primitive-divisor theorem of Bilu, Hanrot and
+Voutier~\cite{BHV} guarantees a primitive divisor beyond $30$ without
+a multiplicity condition.
+
+Write $\alpha=1+\sqrt2$, $\beta=1-\sqrt2=-1/\alpha$ and
+$\alpha^j=X_j+\sqrt2 P_j$ for $j\in\mathbb Z$. Thus $X_0=X_1=1$,
+the $X_j$ satisfy the Pell recurrence, and $X_j^2-2P_j^2=(-1)^j$.
+Define the cyclotomic factors
+\[
+ L_N=\prod_{d\mid N}P_{N/d}^{\mu(d)},\qquad
+ P_N=\prod_{d\mid N}L_d \qquad(N\ge1),
+\]
+where $\mu$ is the M\"obius function. For $N>1$ Binet's formula gives
+$L_N=\Phi_N(\alpha,\beta)$ with the homogeneous cyclotomic polynomial.
+This algebraic integer is fixed by conjugation by symmetry of $\Phi_N$,
+and is positive by the product formula. Also $L_1=1$.
+
+Robinson's question on squares among these factors is recorded by
+Guy~\cite[p.~18]{Guy} as cited by Guo and Tao~\cite[Sec.~3]{GT}.
+See also~\cite{OEIS}. Theorem~\ref{thm:A} implies
+\begin{equation}\label{eq:squares}
+ L_N\text{ is square for }N>1\quad\Longleftrightarrow\quad N\in\{7,30\},
+\end{equation}
+since a new prime has the same valuation in $L_N$ and $P_N$, and
+\[
+ L_7=P_7=13^2,\qquad L_{30}=\frac{X_{15}X_1}{X_3 X_5}
+ =\frac{275807}{7\cdot41}=31^2,\qquad L_2=2.
+\]
+Guo and Tao express $L_N$ for $N>2$ as the square of a positive real
+product from a domino tiling recurrence. The same two indices therefore
+give all rational values of that product. The converse passage from
+\eqref{eq:squares} to odd multiplicity needs more work. For example
+$L_{12}=33$ contains $3$, already present in $P_4=12$.
+
+Ribenboim~\cite[Secs.~2--3]{Rib} studied square classes in $P_j$ and
+$2X_j$. The English summary of Le~\cite{Le} reports only the
+nontrivial class $\{1,169\}$ in the first sequence and none in the
+second. This covers square quotients for one distinct odd prime in
+the index. We give a separate proof. For further work see Luo and
+Yuan~\cite{LY}. Kym~\cite[Thms.~1.1 and 7.1]{Kym} studies products at
+pairwise coprime indices. Theorem~\ref{thm:B} allows arbitrary overlap.
+
+For simple multiplicity, Riasat~\cite{Riasat} proves a density-one
+result under the rational $abc$ conjecture. The abstract of
+Ercan~\cite{Ercan} reports results on simple primitive divisors for
+Lucas and Lehmer pairs from $2^{173}$ onwards. If applicable, these
+would give a stronger multiplicity conclusion in that range. The
+comparison here uses the abstract only. Neither report is needed
+in the proof. The present paper incorporates and extends the author's
+earlier manuscript~\cite{PS}, including its finite computations.
+The full argument is given here.
+
+\subsection{Reduction to two possible obstructions}\label{sec:red}
+We use the classical order argument behind Granville's
+Corollaries~4 and~5~\cite{Gran}. See also the exact valuation
+formula of Alecci, Miska, Murru and Romeo~\cite[Thm.~14]{Atoms}
+and Granville's discussion after Corollary~6.4 for prime powers.
+
+Write
+\[
+ N=2^a M,\qquad M\text{ odd},\qquad n=\operatorname{rad}(M),
+ \qquad k=\omega(n),\qquad w=M/n.
+\]
+Since $P_j$ is odd for odd $j$, $X_j$ is always odd and
+$P_{2u}=2X_uP_u$, we have $v_2(P_N)=a$. Hence $L_N$ is odd if
+$M>1$ and $L_{2^a}=2X_{2^{a-1}}$ for $a\ge1$.
+
+For an odd prime $q\mid L_N$ put $N=rq^b$ with $q\nmid r$ and
+$b\ge0$. Modulo any prime over $q$, the element
+$\rho=\alpha/\beta=-\alpha^2$ has order exactly $r$.
+Indeed $\Phi_N(x,1)=\Phi_r(x,1)^{\varphi(q^b)}$ in characteristic
+$q$ by the cyclotomic identity, and $x^r-1$ is separable. As
+$\alpha-\beta$ is a unit there, $r$ is the first index of divisibility
+by $q$, so $r>2$. Frobenius fixes or inverts $\rho$. Thus $r\mid q-1$
+or $r\mid q+1$, whose prime factors are all less than $q$ since
+$q+1$ is even and exceeds $2$. If $b>0$, then $q$ must be the largest
+prime factor of $N$. In particular at most one odd prime of $L_N$
+can be inherited from earlier terms.
+
+For $a\ge2$, $X_{2^{a-1}}\equiv3\pmod7$ by $X_2=3$ and
+$X_{2u}=2X_u^2-1$ for even $u$. This is a nonsquare residue, so the
+odd part of $L_{2^a}$ has a prime to odd valuation. It must be new.
+This settles pure powers of two.
+
+Suppose now that $M>1$ and there is no odd new prime of odd
+multiplicity at $N$. Every odd prime in $L_N$ outside $N$ is new.
+Consequently it suffices to consider
+\begin{equation}\label{eq:cases}
+ \text{(I)}\quad L_N\text{ square},\qquad
+ \text{(II)}\quad qL_N\text{ square for an odd prime }q\mid N.
+\end{equation}
+In (II), $q\mid L_N$ and $b>0$ above. For either case, factoring the
+M\"obius product gives
+\begin{equation}\label{eq:prod}
+ L_N=\prod_{m\mid n}Y_m^{\mu(n/m)},\qquad
+ Y_m=\begin{cases}
+ P_{wm} & a=0,\\
+ X_{2^{a-1}wm} & a\ge1.
+ \end{cases}
+\end{equation}
+For $a\ge1$ this uses $P_{2u}/P_u=2X_u$ and $\sum_{m\mid n}\mu(n/m)=0$.
+
+\begin{lemma}\label{lem:q}
+In case \textup{(II)}, $q\equiv1\pmod8$ and $2r\mid q-1$.
+If also $k=1$, then $a\ge3$, $r=2^a$ and $q\equiv1\pmod{16}$.
+\end{lemma}
+\begin{proof}
+For odd $j\equiv1,3,5,7\pmod8$, respectively, the residues of $P_j$
+are $1,5,5,1$ and those of $X_j$ are $1,7,1,7$ by the recurrence.
+Both patterns are multiplicative on odd classes. When $a=0,1$ we
+have $k\ge2$, since otherwise $r\le2$. In \eqref{eq:prod} each
+odd prime of $n$ then occurs in an even number of divisors, and
+every odd residue is its own inverse modulo eight. When $a\ge2$,
+$X_{2^{a-1}j}$ is constant modulo eight for odd $j$ by doubling.
+Thus $L_N\equiv1\pmod8$ in (II), forcing $q\equiv1\pmod8$.
+Both $2$ and $-1$ are squares in $\mathbb F_q$. Hence $\rho$ is a
+square in that field and $r\mid(q-1)/2$. If $k=1$, then $r=2^a$.
+The value $r=4$ is impossible since $P_4=12$ has no prime divisor
+$1\bmod8$. This proves all assertions.
+\end{proof}
+
+\subsection{Guide to the proof}
+Section~\ref{sec:2} reduces both cases of \eqref{eq:cases} to the same
+four families of sign tests. For (II) the key comparison changes
+the denominator by the factor $q$. Sections~\ref{sec:3}--\ref{sec:5}
+convert the tests to Dedekind sums and prove the modular obstruction,
+including at prime level. Sections~\ref{sec:6}--\ref{sec:8} use the
+tests as follows.
+\begin{center}
+\begin{tabular}{lll}
+\toprule
+Range & Argument & Possible $N$\\
+\midrule
+$k\ge2$, $a=0$ & Period nine and local tests & None\\
+$k\ge2$, $a=1$ & Period ten and four residues & $30$ in (I)\\
+$k\ge2$, $a\ge2$ & Doubling invariance & None\\
+$k=1$, (II) & Paired lifts at prime level & None\\
+$k=1$, (I) & Appendix~\ref{sec:A} & $7$\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Throughout, $[E]$ denotes the indicator of $E$. Congruence modulo
+$2^r$ for rational numbers means that the difference has $2$-adic
+valuation at least $r$. A bit is an element of $\mathbb F_2$. In
+a congruence modulo four, twice a bit has the unambiguous value
+$0$ or $2$. Letters such as $q$ in general sign and sum identities
+denote local variables unless (II) is specified.
+
+\section{Quadratic signs and scaling}\label{sec:2}
+
+For an odd positive integer $m$ let $A_m$ denote the unique choice of $\pm m$ congruent to 1
+modulo four. Then $A_{uv}=A_u A_v$. The main point is to scale the first coordinates of two
+rows simultaneously even when their common multiplier shares factors with their entries.
+
+Use $K=\mathbb Q(\zeta)$, $\zeta=(1+i)/\sqrt2$, $\alpha=1+\sqrt2$, $\beta=-1/\alpha$ and
+$\alpha^j=X_j+\sqrt2P_j$. Fix $j\equiv1\pmod4$, with either sign, and put $l=(j-1)/2$. Since
+$l$ is even, $\alpha^{-l}=\beta^l$. Thus
+\[
+\alpha^{-l}\frac{\alpha^j-i}{\alpha-i}
+=\frac{\alpha\alpha^l-i\beta^l}{\alpha-i}
+=X_l+(1+i)P_l=P_{l+1}+iP_l=:G_j.
+\]
+The Gaussian norm is $P_{l+1}^2+P_l^2=P_j$, by addition of indices. In particular it is
+positive and odd even if $j<0$.
+
+If a Gaussian prime divides both $G_j$ and $\overline{G_h}$, extend it to a prime of $K$. The
+residue characteristic is odd. The identity just proved and its complex conjugate imply
+$\alpha^j=i$ and $\alpha^h=-i$. Raising to the powers $h$ and $j$ respectively yields $i=-i$,
+since $j,h\equiv1\pmod4$. All the powers here are legitimate because $\alpha$ is a unit. Thus
+for any product $G$ of these factors, $G$ and $\bar G$ are coprime in $\mathbb Z[i]$.
+
+Write $B(u,v)=\alpha^u-\zeta^v$ and denote the product of quadratic residue symbols of $B(V)$
+over odd prime ideals dividing $B(W)$ by $S(V,W)$, including all prime-ideal multiplicities. At
+a common odd prime of the two elements, the order of $\zeta$ would divide $\det(V,W)$. Its
+order remains eight because $\zeta^4=-1$. Consequently odd determinant suffices, without any
+coprimality condition on the first coordinates.
+
+For $k$ even, the nontrivial automorphism of $K/\mathbb Q(i)$ sends $\alpha^k$ to $\alpha^{-k}$
+and $\zeta$ to $-\zeta$. Hence
+\[
+N_{K/\mathbb Q(i)}B(k,1)
+=1-i+2\sqrt2\zeta P_k=(1-i)(1+2iP_k).
+\]
+The character of a lower-field element restricts from a residue extension of degree $f$ as its
+original character to the power $f$. This accounts for the residue-degree weight in the
+relative ideal norm. The quotient by $1+2iP_k$ identifies $i$ with $2P_k$ and has cardinality
+$M=1+4P_k^2$. Indeed the substitution gives a surjection to $\mathbb Z/M\mathbb Z$ and the
+cardinality is the Gaussian norm. At each odd $p\mid M$ the local factor therefore has residue
+degree one and length $v_p(M)$. The character of $G_j$ is precisely
+\[
+\left(\frac{P_{l+1}+2P_kP_l}{M}\right).
+\]
+At $k=0$ the odd support is empty, giving sign $+1$.
+
+\subsection{Reciprocity, locality and periodicity}
+
+Normalize $\nu(\pi)=1$ for $\pi=1-\zeta$. The translated cyclotomic polynomial is Eisenstein at
+two, giving the unique dyadic place with $\nu(2)=4$ and residue field $\mathbb F_2$. When at
+least one coordinate is odd, the valuation of $B(u,v)$ is 1 for $v$ odd, 2 for $4\mid v$, and 3
+for $v\equiv2\pmod4$. For the first case use $\alpha\equiv1\pmod{\pi^2}$. For the others $u$ is
+odd, $\alpha^2-1=2\alpha$ and $1\pm i=\sqrt2\zeta^{\pm1}$. This proves the valuation claim also
+for negative exponents. Directly $\nu(\alpha^8-1)=\nu(576+408\sqrt2)=14$, so changing either
+entry by a multiple of eight changes $B$ by an element of valuation at least 14. The quotient
+of the two values lies in $1+\pi^{11}\mathcal O$ in the completion. It is square by Hensel's
+lemma since $11>2\nu(2)$.
+
+The quadratic Hilbert product formula and the tame formula (see, e.g.,~\cite{Neukirch}) now give
+\[
+S(V,W)S(W,V)=(B(V),B(W))_\pi.
+\]
+The archimedean places are complex, and the odd places contribute just the two indicated
+characters by disjointness. Likewise the odd character of a fixed element supported only at
+two, including a unit, against $B(W)$ is its Hilbert pairing with $B(W)$ at $\pi$. Both
+assertions depend only on the indicated rows modulo eight. For $V\mapsto V+rW$ the correction
+is the character of $\zeta^{rd}$ against $B(W)$, with $W=(w,d)$. This follows by substituting
+$\alpha^w=\zeta^d$ at denominator primes and uses only residue-field equalities even when the
+denominator has higher valuation.
+
+For $A_m=\pm m\equiv1\pmod4$, $m$ positive odd, the ordinary sign is therefore
+\[
+F_m(t)=S((A_m,2),(8t,1)).
+\]
+The factor $\alpha^{-l}$ is square. The correction from $\alpha-i$ is trivial since its
+absolute norm is 8 and the denominator row agrees modulo eight with $(0,1)$, whose element has
+no odd prime factors. To vary the denominator by eight copies of the numerator one must swap,
+add and swap back. The two swap corrections agree and the addition factor is 1. The remaining
+change in the second coordinate is a multiple of eight. This proves periodicity modulo $m$ on
+the entire integer line, including negative positions and zero.
+
+\subsection{A direct proof of the scaling identity}
+
+\begin{lemma}[Scaling]\label{lem:scaling}
+For $V=(u,v)$, $W=(w,d)$ with $\delta=ud-wv$ odd, set
+\[
+\Psi(V,W)=[d\text{ even and } d\not\equiv2\delta\pmod8].
+\]
+For a signed integer $c\equiv1\pmod4$, put $V^*=(cu,v)$ and $W^*=(cw,d)$. If $c\equiv5\pmod8$, then
+\begin{equation}\label{eq:scale}
+S(V,W)S(V^*,W^*)=(-1)^{\Psi(V,W)}.
+\end{equation}
+For $c\equiv1\pmod8$ one has $S(V,W)=S(V^*,W^*)$.
+\end{lemma}
+In particular, choosing $c=A_n$ and $d=1$ gives
+\begin{equation}\label{eq:ordinary}
+ F_{mn}(A_nt)=F_m(t)
+ \qquad (m,n>0\text{ odd},\ t\in\mathbb Z).
+\end{equation}
+There is no coprimality restriction on $m,n,t$.
+
+\begin{proof}
+ Write $r_V=B(V^*)/B(V)$. For local square classes one can use $c=5$ by the local calculation
+above. Since $\nu(\alpha^4-1)=10$, $r_V$ belongs to $1+\pi^7\mathcal O$ for this
+representative, and it is square if $v$ is odd, by the bound $10-1=9>8$.
+
+Every $r=1+R$ with $\nu(R)\ge7$ pairs trivially with $1+t$ for $\nu(t)\ge2$. If $r$ is
+nonsquare, the norm of $1+b(\sqrt r-1)$ is $1-2b-Rb^2$. The map $b\mapsto-(t+Rb^2)/2$ takes
+$\pi^{-2}\mathcal O$ into itself and raises the valuation of a difference by at least
+$7-2-4=1$. Completeness gives a fixed point, so $1+t$ is a norm. This establishes the
+Hilbert-symbol assertion, which also holds trivially for square $r$.
+
+\textbf{Addition.} The difference of addition corrections is trivial. If $d$ is even the
+multiplier is square, while for $d$ odd the local ratio $r_W$ is square. Also $\Psi$ is
+unchanged under $V\mapsto V+rW$.
+
+\textbf{Swap.} Its difference bit must be $\Psi(V,W)+\Psi(W,V)$. If $v,d$ are odd both local
+ratios are squares. Otherwise exactly one is even, and by symmetry take $v$ even and $d$ odd.
+The quotient of the two swap factors is the Hilbert pairing $(r_V,B(W))_\pi$. As
+$\sqrt2=\zeta-\zeta^3\equiv\pi^2\pmod{\pi^3}$,
+\[
+B(w,d)/\pi \equiv 1+\big(w-\tbinom d2\big)\pi
+\equiv (1-\zeta^{d+2w})/\pi\pmod{\pi^2}.
+\]
+The local estimate permits replacing $B(W)$ by $1-\zeta^L$ for $L=d+2w$.
+
+Choose $a=\pm1$ congruent to $u$ modulo four. Multiplication by five permutes the two residues
+$a,-3a$ modulo eight. Thus $r_V$ is represented up to squares by $B(a,v)B(-3a,v)$. Both
+$B(a,v)$ and $1-\zeta^L$ have only dyadic support. By reciprocity the desired sign reduces to
+the character of $1-\zeta^L$ at the odd support of $B(-3a,v)$.
+
+\begin{itemize}
+\item For $4\mid v$ the absolute norm of $B(-3a,v)$ is $4\cdot7^2$. Since the order of 7 modulo
+eight is two, there is one odd prime of degree two and valuation one. Modulo that prime
+$5\sqrt2=\zeta^v=\pm1$, so $\sqrt2=\pm3$ modulo seven. The norm of $1-\zeta^L$ from $\mathbb
+F_{49}$ to $\mathbb F_7$ is $2-(\zeta^L+\zeta^{-L})=2\pm3$. Both possibilities are nonsquares.
+This agrees with $\Psi(W,V)=1$.
+\item For $v\equiv2\epsilon\pmod8$, $\epsilon=\pm1$, the absolute norm is $8\cdot5^2$. Again
+the sole odd prime has degree two and valuation one. In the residue field,
+$\zeta^{2\epsilon}=\alpha^{-3a}=-2a$, giving $\zeta^2=-2a\epsilon$. The norm from $\mathbb
+F_{25}$ to $\mathbb F_5$ is $1-\zeta^{2L}$, a nonsquare precisely for $\zeta^{2L}=-2$. This is
+equivalent to $a L\equiv\epsilon\pmod4$. Since $\delta\equiv aL\pmod4$, the condition is
+exactly $v\not\equiv-2\delta\pmod8$.
+\end{itemize}
+
+In both fields the quadratic character is the character of the finite-field norm. This proves
+the swap claim.
+
+\textbf{Termination.} Apply swaps and additions to both matrices until $u=0$ in the original,
+as permitted by the Euclidean algorithm. The scaled first column follows the same operations
+and also starts with zero there. The first element $1-\zeta^v$ then has no odd support, so
+after one last swap both symbols are 1. The swapped state has $\Psi=0$ because $v$ is odd. The
+addition and swap calculations telescope to \eqref{eq:scale}. For $c\equiv1\pmod8$ all
+corrections coincide by locality and the same termination applies.
+\end{proof}
+
+\subsection{One family of tests for both obstructions}\label{sec:transfer}
+
+Take $n>1$, put $j=A_{wm}$ in each row and write $h=2^{a-2}$ for
+$a\ge2$. Use the following numerator and denominator rows, where
+$t\in\mathbb Z$ and $s$ ranges over positive odd multiples of $w$.
+\begin{center}
+\begin{tabular}{lll}
+\toprule
+Case & $V_m$ & $W$\\
+\midrule
+$a=0$ & $(j,2)$ & $(8A_wt,1)$\\
+$a=1$ & $(j,0)$ & $(8A_wt,1)$\\
+$a=2$ & $(j,j)$ & $(8A_wt,1)$\\
+$a\ge3$ & $(hj,j)$ & $(A_s,2)$\\
+\bottomrule
+\end{tabular}
+\end{center}
+Each determinant is odd. Set
+\[
+ U=\prod_{m\mid n} B(V_m),\qquad
+ C(W)=\prod_{m\mid n} S(V_m,W).
+\]
+Here the letter $C$ denotes a sign, independently of its later use for
+the cotangent.
+
+\begin{proposition}[Transfer of the sign tests]\label{prop:transfer}
+Under either hypothesis of \eqref{eq:cases} one has
+\begin{equation}\label{eq:transfer}
+ C(W)=1
+\end{equation}
+for $a\le2$ and also for $a\ge3$ unless $k=1$ in case \textup{(I)}.
+In that remaining case $C(W)=C(W')$ whenever $W\equiv W'\pmod8$.
+\end{proposition}
+
+\begin{proof}
+\textit{Choice of factors.}
+The product $\prod_{m\mid n}Y_m$ differs from $L_N$ by a square, by
+\eqref{eq:prod}. We show that $U$ has even valuation at every odd
+prime ideal of $K$, with the possible exception in (II) of the places
+over $q$. The choice of one factor on each row is what makes this
+consequence of the rational norm valid.
+
+For $a=0$, the factors $\alpha^j-i$ agree with $G_j$ up to factors
+supported over two, and $G_j\overline G_j=P_{wm}$. The products of
+the $G_j$ and their conjugates have disjoint odd support, as proved
+above. Thus at an odd place of $K$ meeting the first product its
+valuation equals that of $\prod_{m\mid n}P_{wm}$.
+
+For $a=1$ the norm of $\alpha^j-1$ in $\mathbb Q(\sqrt2)$ is
+$-2X_j$, with $X_j=\pm X_{wm}$. A prime meeting both this product
+and its conjugate would give $\alpha^j=1$ and $\alpha^{j'}=-1$
+for odd signed indices $j,j'$. Raising to the powers $j',j$ rules
+this out at every odd place. The same norm argument applies.
+
+For $a\ge2$, put $z=\alpha^h/\zeta$. Then
+\[
+ B(V_m)=-\zeta^j(1-z^j),\qquad
+ 1-z^{4j}=2\alpha^{2hj} X_{2hj},\qquad X_{2hj}=Y_m .
+\]
+At an odd place dividing some $1-z^j$, the order of $z$ is odd.
+Every complementary factor $(1+z^{j'})(1+z^{2j'})$ is therefore a
+unit there. This proves the valuation assertion for all four rows.
+
+\smallskip
+\noindent\textit{Case (I).}
+After reversing every symbol, the product of the reverse symbols is
+one by the valuation assertion. Only the swap corrections remain.
+For $a\le2$ compare with $W_0=(0,1)$. Locality gives the same
+corrections and $C(W_0)=1$ because $B(W_0)$ has no odd support.
+
+For $a\ge3$ and $k\ge2$, the residues of $j$ modulo eight are $1,5$, each
+occurring an even number of times if it occurs at all. If a signed
+prime representative is $5$, toggling that prime pairs the two
+classes. Otherwise all indices lie in one class. Thus the original
+swap corrections cancel in pairs, giving \eqref{eq:transfer}.
+In the optional Appendix~\ref{sec:B} the higher row for $k=1$ in (I)
+is needed only in pairs
+of denominators congruent modulo eight. For such a pair we already
+have $C(W)=C(W')$ by locality.
+
+\smallskip
+\noindent\textit{Case (II), comparison at two denominators.}
+Write $W=(u,d)$ and $W^*=(qu,d)$. By Lemma~\ref{lem:q} these rows
+agree modulo eight. The same swap corrections therefore arise at
+both denominators. In the reverse products all odd places away
+from $q$ give a total contribution of one. At a place over $q$,
+\[
+ B(W^*)=\alpha^{qu}-\zeta^d\equiv(\alpha^u-\zeta^d)^q=B(W)^q.
+\]
+These residues have equal quadratic character, and at every place
+being tested they are nonzero by the odd determinants. We conclude
+that $C(W^*)=C(W)$, without any global square assertion about $U$.
+
+\smallskip
+\noindent\textit{Case (II), pairing the numerator rows.}
+Pair $m$ with $qm$ for $m\mid n/q$. The first entry of $V_{qm}$ is
+$q$ times that of $V_m$, and the second entries agree modulo eight.
+This uses $A_q=q$. Simultaneous scaling by $q$ gives
+\[
+ S(V_{qm},W^*)=S(V_m,W).
+\]
+Moreover $S(V_m,W^*)=S(V_m,W)$. In fact for a row $(x,y)$ with $x\ne0$ the
+symbol with denominator $(u,d)$ is periodic in $u$ with period $8|x|$.
+Swap and add eight copies of the numerator as in the proof for
+$F_m$ above. For the first three rows we have
+\[
+ 8wm\mid(q-1)8A_wt
+\]
+because $m\mid r\mid q-1$. For the last,
+\[
+ 8hwm\mid(q-1)A_s
+\]
+because $w\mid s$ and $8hm=2^{a+1}m\mid2r\mid q-1$.
+Both statements allow $q\mid w$. Thus every pair contributes one
+at $W^*$, proving the claim.
+\end{proof}
+
+\subsection{Removing repeated prime powers}\label{sec:remove}
+For odd $N>1$ under either hypothesis of \eqref{eq:cases}, the
+first row of Proposition~\ref{prop:transfer} and
+\eqref{eq:ordinary} give
+\begin{equation}\label{eq:oddtest}
+ 1=\prod_{m\mid n}F_{wm}(A_wt)=\prod_{m\mid n}F_m(t).
+\end{equation}
+There is no need to invert $w$ modulo $n$. In particular for any
+$t$ the sign for modulus $m$ reduces to modulus $m/g$ at position
+$t/A_g$, where $g=\gcd(m,t)$. Replacing $A_g$ by $g$ can change
+a bit. In the even cases the corresponding reductions are made in
+Section~\ref{sec:7}.
+
+\section{A floor identity and Dedekind sums}\label{sec:3}
+
+Write $F_q(t)=(-1)^{f_q(t)}$ with $f_q(t)$ a bit.
+
+\begin{lemma}[Floor identity]\label{lem:floor}
+For odd $q>0$ and $\gcd(q,t)=1$,
+\[
+f_q(t)\equiv\sum_{q/8<i<3q/8}
+\left(1+\left\lfloor\frac{32it}q\right\rfloor+
+\left\lfloor\frac{64it}q\right\rfloor+
+\left\lfloor\frac{128it}q\right\rfloor\right)\pmod2.
+\]
+
+\end{lemma}
+\begin{proof}
+For $a=1,3$ write $L_a(x)=\lfloor(ax-1)/8\rfloor$ and $D_a(x,y)=\sum_{i=1}^{L_a(x)}\lfloor
+yi/x\rfloor$, taking $D_a(0,y)=0$. An upper limit $m<0$ means the negative of the sum from
+$m+1$ to zero. Put $D=D_1+D_3\bmod2$. For positive coprime $x,y$ the two floor sums with
+interchanged arguments partition the $L_a(x)$ by $L_a(y)$ rectangle because $i<ax/8$ implies
+$yi/x<ay/8$, and the line has no positive lattice point in the rectangle. For $X,Y>0$ coprime,
+set $b=[8\mid X]$. Reversing the sum gives
+\[
+\begin{aligned}
+L_a(-X)&=-1-L_a(X)-b,\\
+D_a(X,-Y)&=-D_a(X,Y)-L_a(X),\\
+D_a(-X,Y)&=-D_a(X,Y)-bL_a(Y),\\
+D_a(-X,-Y)&=D_a(X,Y)+L_a(X)+b(L_a(Y)+1).
+\end{aligned}
+\]
+Thus $D(x,y)+D(y,x)=\sum_{a=1,3}L_a(x)L_a(y)\bmod2$. The endpoint term when $8\mid X$ is valid
+because $Y$ is odd. Thus for both entries negative the rectangle formula loses exactly one at
+each $a$, which cancels in the bit. If one coordinate vanishes the other is $\pm1$ and both
+sides of the bit identity vanish. The shear $y\mapsto y+nx$ adds $n\sum_a L_a(x)(L_a(x)+1)/2$,
+also valid at zero. Shifting $x$ by 16 changes $L_a$ by $2a$, and the sum of the two triangular
+numbers changes by an even integer. Both correction rules therefore use only residues modulo
+16.
+
+Set $x=A_q$, $y=8t$ with $\gcd(q,t)=1$. For $h=4,8,16$ each $(x,hy)$ is primitive. Since $x$ is
+odd, the right side of the formula in Lemma~\ref{lem:floor} is
+\[
+L_3(x)-L_1(x)+\sum_{h=4,8,16}D(x,hy)\pmod2,
+\]
+including $x<0$ by the displayed reversal rules. If
+$G=\left(\begin{smallmatrix}a&b\\c&d\end{smallmatrix}\right)\in\Gamma(16)$, its action on
+$(x,hy)$ uses $\left(\begin{smallmatrix}a&b/h\\hc&d\end{smallmatrix}\right)$, an integral
+unimodular matrix. The total change in the floor bit depends only on $G$ and the initial column
+modulo 16. The same holds for the symbol bit since the second column $(2,1)^T$ returns modulo
+eight and the intervening corrections are local. Each of the three matrices acting on the
+scaled columns may be written as a word of shears and swaps by Euclidean reduction. The change
+of the difference is therefore constant on each initial residue class.
+
+To make the symbol step explicit, $G$ acts by row operations on the
+matrix with columns $(x,y)^T$ and $(2,1)^T$. Its determinant is odd.
+The correction for a word in elementary matrices is fixed by the
+initial residues modulo eight. After applying $G$, the second column
+can be reset to $(2,1)^T$ without changing either element $B$, since
+$\zeta^8=1$.
+
+Primitive columns agreeing modulo 16 lie in the same $\Gamma(16)$ orbit. Complete them to
+determinant-one matrices and adjust one second column by a multiple of its first to match the
+other second column modulo 16. The quotient sends one primitive column to the other and belongs
+to the kernel. It thus suffices to show equality at one base per class and its images under a
+generating set of the kernel. The preceding change rule makes the inverse transformations valid
+as well.
+
+\textbf{Finite certificate.} The ancillary program \texttt{check-basics.py} uses only the
+Python standard library. It evaluates both rules without a precomputed sign table. To compute
+the correction factors, the possible first coordinates of residue representatives run from $-4$
+to 3. Norms are computed using $X_u,P_u$. For odd $v$ they are $4X_u^2-2$ if $u$ is even and
+$2(2P_u-\chi_2(v))^2$ otherwise, where $\chi_2(v)=(2/v)$ interpreted by $v\bmod8$. For even $v$
+the norms are $4X_u^2$ or $8P_u^2$ according as $4\mid v$ or not. These follow by pairing
+$\zeta^v$ with $\zeta^{-v}$ first. At an odd prime $p$ the residue degree in $K$ is the order
+of $p$ modulo eight, hence one or two. The exponent of the prime ideal is the norm exponent
+divided by this degree when a single orbit occurs. The script enumerates the roots of $z^4=-1$
+in $\mathbb F_p$ or $\mathbb F_{p^2}$ and checks a single Frobenius orbit for each odd support.
+For a residue field of size $Q$ the character of a primitive eighth root is $(-1)^{(Q-1)/8}$.
+Thus unit corrections for odd second entries use the odd part of the absolute norm modulo 16,
+since each relevant residue size is 1 or 9 modulo 16.
+
+The upper unit shear and the quarter turn generate the full integral special linear group by
+Euclidean reduction. Write $\Gamma(m)$ for the subgroup of determinant-one integer matrices
+congruent to the identity modulo $m$. For the kernel $\Gamma(16)$, the script uses
+\textbf{right} multiplication by a quarter turn and both unit shears in the top row. For any
+edge $U=VE$ it takes $U\bar U^{-1}$, where the bar selects the representative of the residue
+matrix. Along a word the resulting factors telescope, proving generation of the kernel.
+Including inverses is automatic by reversing edges. The script finds 3,072 residue matrices and
+915 distinct nonidentity generators. It evaluates both sides directly at the eight bases with
+$x=1,-3,5,-7$ and $y=8,-16$ (using $y=0$ instead of $-16$ for $x=1$), and at every generator
+image. It computes the symbol by reducing until the \textbf{denominator} has first entry zero.
+All 7,328 comparisons agree.
+\end{proof}
+
+\subsection{Converting to Dedekind sums}
+
+For the standard identities of Dedekind sums, see~\cite{RG}. Use $((v))=\{v\}-1/2$ for
+nonintegers, zero at integers, and $s(x,q)=\sum_{i\bmod q}((i/q))((xi/q))$ for $q>0$. Put
+$\ell(q)=[q\equiv3\bmod4]$ and $e(q)=[q\equiv\pm3\bmod8]$ for odd $q$. Both are additive on
+products modulo two. The functions $B_q(v)=q s(v,q)+(q-1)/4$ and $J_q(v)=B_q(v)-B_q(v/2)$ will
+always take unit arguments, with division interpreted modulo $q$.
+
+Let $m=(q-1)/2$ for odd $q>1$, with all multipliers in this paragraph units. Write $J(u)$ for
+those $i\in[1,m]$ with $ui\bmod q>m$ and $N(u)=|J(u)|$. Multiplication by $u$ permutes the
+pairs $\{i,-i\}$, including those where $i$ is a nonunit. Therefore
+\[
+2|J(u)\cap J(v)|=N(u)+N(v)-N(v/u).
+\]
+In particular $N$ is additive modulo two. The interval $I=(q/8,3q/8)\cap\mathbb Z$ equals
+$J(2)\mathbin{\triangle}J(4)$. The three floors in each summand detect membership in
+$J(16t),J(32t),J(64t)$ modulo two. Doubling the bit and using the intersection identity gives,
+modulo four,
+\[
+2f_q(t)\equiv 2|I|+3(N(2)+N(4))+N(4t)-N(32t).
+\]
+For clarity, the discarded term is $2(-N(8t)+N(32t)+N(64t)-N(4t))$, divisible by four by
+additivity. For $q\equiv1,3,5,7\pmod8$ the constant $2|I|+3(N(2)+N(4))$ is respectively
+$0,1,-1,0$ modulo four. This uses $N(2)=m-\lfloor q/4\rfloor$ and $N(4)=\lfloor
+q/4\rfloor-\lfloor q/8\rfloor+m-\lfloor3q/8\rfloor$. In particular the correction at
+$q\equiv3\pmod8$ has the stated sign.
+
+For $r_i=xi\bmod q$ the full permutation of nonzero residues gives
+\[
+q^2(s(1,q)-s(x,q))=\tfrac12\sum_{i=1}^{q-1}(i-r_i)^2=\sum_{i=1}^{m}(i-r_i)^2.
+\]
+Replacing the representatives by $2,4,\ldots,2m$ preserves the last sum pairwise up to
+permutation. The residue of $2ix$ is odd precisely for $r_i>m$. Squares modulo four now give
+$N(x)$. Thus, with $e(q)=[q\equiv\pm3\pmod8]$,
+\[
+q^2(s(32t,q)-s(4t,q))
+\equiv 2f_q(t)+e(q)-2[q\equiv3\pmod8]\pmod4.
+\]
+The expression on the left including the factor $q^2$ is an integer. In particular there is no
+division by a nonunit at two when $3\mid q$. Equivalently $B_q(32t)-B_q(4t)\equiv2f_q(t)+e(q)$
+for $B_q(v)=q s(v,q)+(q-1)/4$. Also $f_q(-t)+f_q(t)\equiv e(q)\pmod2$ by complementation of
+both counts. Use the scaling in Section~\ref{sec:2} at nonunit positions, giving
+$e(q/\gcd(q,t))$ for the latter bit. The convention $s(v,1)=0$ makes the empty case valid.
+
+\section{Two sums on projective positions}\label{sec:4}
+
+In this section $n$ is any odd squarefree integer greater than one.
+The prime case will be distinguished where needed. Identify pairs related by multiplying both
+coordinates by the same unit modulo $n$. We write $c/d$ for the position $[c:d]$ even for
+nonunit $d$, and $c$ for $[c:1]$. For $[c:d]$ modulo $n$ with $\gcd(c,d,n)=1$ let
+\[
+D(c,d)=n\sum_{x\bmod n}^* ((cx/n))((dx/n)),\quad
+T(c,d)=\frac{\varphi(n)}4+\frac14\sum_{x\bmod n}^* C(cx/n)C(dx/n),
+\]
+where stars restrict to units, $C(y)=\cot(\pi y)$ and both functions are zero at integers. For
+$V=D,T$ put
+$J_V[c:d]=V(c,d)-V(c,2d)$. When this is even at two, define $j_V[c:d]=J_V[c:d]/2\pmod2$.
+
+Put $a_0=\gcd(c,n)$, $b_0=\gcd(d,n)$, $c=a_0u$, $d=b_0v$ with $u,v$ chosen as units modulo $n$ by adjusting the representatives, and $w_0=n/(a_0
+b_0)$. For $A\mid a_0$, $B\mid b_0$, $m\mid w_0$, put $y_{AB}=(a_0/A)u/((b_0/B)v)$ modulo $m$
+and $\lambda=\mu(n/(ABm))$. Then
+\[
+D(c,d)=n\sum_{A,B,m}\lambda s(y_{AB},m),\qquad
+T(c,d)=\frac{\varphi(n)}4+\sum_{A,B,m}ABm\lambda s(y_{AB},m).
+\]
+These formulas follow by inclusion-exclusion over $ABm$ and summing lifts over each residue
+modulo $m$. Indeed at denominator $ABm$ the two arguments are $(a_0/A)u x/(Bm)$ and $(b_0/B)v
+x/(Am)$. The lifts at fixed $x$ modulo $m$ are independent by the Chinese remainder theorem.
+The sawtooth distributions give factor 1, the cotangents give $AB$ by multiplication, including
+zero arguments by oddness. The coefficients of $s(y_{AB},m)$ in $D,T$ are therefore $n\lambda$
+and $ABm\lambda$ respectively, by the finite cotangent formula for $s$. The only additional
+term is $\varphi(n)/4$ in $T$.
+
+\subsection{Comparison for composite levels}
+Suppose $k\ge2$. The bit numerators are sums of $J_m(y_{AB})$ with respective weights $(n/m)\lambda$ and
+$AB\lambda$. All are odd weights. Their parity is $\sum_{A,B,m}e(m)=0$ since $k\ge2$ and this
+is a linear function summed over the full Boolean cube. On subtracting and dividing by two,
+\[
+j_D+j_T=\sum_{A,B,m}\ell(n/(ABm))e(m)
+=\begin{cases}
+0 & k\ge3,\\
+e(p)\ell(q)[p\nmid cd]+e(q)\ell(p)[q\nmid cd] & n=pq.
+\end{cases}
+\]
+The first equality uses $(n/m-AB)/2\equiv\ell(n/(ABm))\pmod2$. The degree is at most two, and
+for $k=2$ only the mixed term survives. This comparison is unchanged on doubling either
+coordinate.
+
+Replacing $B$ by $b_0/B$ in the $D$ sum proves $D(c,d)=\mu(b_0)D(a_0 b_0 y,1)$ with $y\equiv
+u/(b_0v)\pmod{w_0}$ a unit modulo $n$. This works also for $w_0=1$. The corresponding $j_D$
+values agree, and so do $j_T$ by the comparison, because $\gcd(cd,n)=a_0 b_0$. Multiplication
+of $c$ by 2 or 4 multiplies the affine argument by the same factor.
+
+Write $j=j_T$. Common unit scaling, symmetry and negation give $j[d:c]=j[2c:d]$ and
+$j[-c:d]=j[c:d]$. At zero coordinates both differences vanish. Also
+\[
+T(1,1)=2T(1,2)=\frac1{12}\prod_{p\mid n}(p^2-1)
+\]
+by inclusion-exclusion and $B_m(1)=2B_m(2)=(m^2-1)/12$. The last identity for $B_m$ follows from
+$2\cot(2z)\cot z=\cot^2 z-1$ and the finite Fourier formula below, or directly at $m=1$. The
+valuation of $T(1,1)$ is at least four, so $j[1:1]=j[2:1]=0$.
+
+For completeness the finite Fourier transform of the sawtooth on residues modulo $m$, with
+positive exponential, is $-i C(t/m)/2$ at frequency $t\ne0$ by geometric summation and zero at
+frequency zero. Pairing opposite frequencies gives $4m s(y,m)=\sum_{x\bmod m}C(x/m)C(yx/m)$ for
+unit $y$. The parity $J_m(y)\equiv e(m)\pmod2$ used above follows from the crossing count and
+Gauss's lemma for the Jacobi symbol. In particular $B_m(1)=(m^2-1)/12$ and all $B_m$ at units
+are integral at two by Section~\ref{sec:3}.
+
+\subsection{Prime levels and a common identity}
+For $n=p$ prime, the definitions directly give
+\[
+ D(c,d)=p\,s(c/d,p)\quad(d\ne0),\qquad
+ T(c,d)=D(c,d)+(p-1)/4.
+\]
+Here $D=0$ at a zero entry and the second equality holds there as
+well. Thus $J_D=J_T$, zero at the endpoints and equal to
+$J_p(c/d)$ for two nonzero entries. Its parity on units is $e(p)$.
+When $p\equiv\pm1\pmod8$ the two bits agree everywhere. As in the
+composite case they obey interchange $j[d:c]=j[2c:d]$, negation
+invariance, and affine reduction (the point at infinity has bit zero).
+Now
+\[
+ j[1:1]=j[2:1]=(p^2-1)/48\pmod2,
+\]
+which is zero for $p\equiv\pm1\pmod{16}$.
+For general odd prime $p$, $J_p(-x)=-J_p(x)$ and
+$J_p(1/x)=-J_p(2x)$ on units by symmetry and scaling.
+
+\begin{lemma}\label{lem:four}
+For $c,d,c-d$ nonzero modulo $n$ and $\gcd(c,d,n)=1$,
+\begin{equation}\label{eq:fourJ}
+ J_T[c:d]+J_T[d:c]+J_T[c-d:d]-J_T[c-d:c]=0.
+\end{equation}
+When all four differences are even,
+\[
+j[c:d]+j[d:c]+j[c-d:d]+j[c-d:c]=0.
+\]
+
+\end{lemma}
+\begin{proof}
+For a unit $x$, put $A=C(cx/n)$, $B=C(-dx/n)$, $E=C((c-d)x/n)$, $V=C(2cx/n)$ and $W=C(-2dx/n)$.
+Addition and duplication give
+\[
+AB-AE-BE=1,\qquad VB+WA+EW+VE-3AB=2VW-2AB-1.
+\]
+These follow by substituting $E=(AB-1)/(A+B)$ and $V=(A^2-1)/(2A)$ and likewise for $W$. The
+nonzero hypotheses and oddness of $n$ ensure valid divisions. Summing, the $VW$ terms cancel
+the corresponding $AB$ terms by permuting the units. Thus
+\[
+\begin{aligned}
+T(c,-d)&=T(c-d,-d)+T(c-d,c),\\
+3T(c,-d)&=T(c,-2d)+T(-d,2c)+T(c-d,-2d)+T(c-d,2c).
+\end{aligned}
+\]
+Subtract the second right side from the first right side plus $2T(c,-d)$.
+The resulting sum of four differences is zero. Negating one entry
+negates $J_T$, giving \eqref{eq:fourJ} after multiplying by $-1$.
+Divide by two when permitted and reduce modulo two.
+\end{proof}
+
+\section{At least one doubling bit must be nonzero}\label{sec:5}
+
+\begin{lemma}[Nonvanishing]\label{lem:nz}
+For every odd squarefree $n$ with at least two prime divisors there
+is a position $[c:d]$ with $j_T[c:d]=1$. For every odd prime $p$,
+$J_p$ is nonconstant modulo four on the units. In particular if
+$p\equiv\pm1\pmod8$ then some $j_T[c:d]=1$ at level $p$.
+\end{lemma}
+The proof uses a rational path and a modular unit. The obstruction to
+extracting roots of modular units is described by L\"ageler~\cite[Sec.~1.3]{Lag},
+who traces the method to Ogg~\cite{Ogg}. Here the path congruence and
+the correction for two primes link that method to the Pell signs.
+In the prime case a constant residue must be even by oddness, so
+the parity formula reduces us to $p\equiv\pm1\pmod8$.
+
+\subsection{Summation over a rational path}
+
+Use $k$ locally for the number of edges in a path, and $a$ for a numerator. Let $a/C$ be a
+reduced fraction with $C>0$ divisible by $n$. Take a decreasing path from infinity to $a/C$
+with vertices represented by column vectors
+\[
+u_0=(1,0),\quad u_1=(a_1,c_1),\ldots,\quad u_k=(a,C)
+\]
+with $c_i>0$ for $i>0$ and $\det(u_{i-1},u_i)=1$. Such a path exists by the Euclidean
+algorithm. For example, when $C>1$ choose $0<C'<C$ with $aC'\equiv-1\pmod C$, take the
+preceding vertex $((aC'+1)/C,C')$, and recurse. Put $u_{i-1}+u_{i+1}=b_i u_i$ for $0<i<k$.
+Define
+\[
+S(a,C)=\sum_{r\mid n}\mu(n/r)s(a,C/r),\qquad
+Y=\sum_{i=1}^k D(c_{i-1},c_i).
+\]
+
+We use $f=\varphi(n)$. We will prove the path congruence
+
+\begin{equation}\label{eq:path}
+Y\equiv n\big(S(a,C)-f s(a,C)\big)+nf(k-1)/4\pmod4.
+\end{equation}
+
+Congruences for rationals here refer to the valuation at two. In particular odd denominators
+are invertible.
+
+For a vector $u=(A,B)$ let $L(u)=A+TB$ with $T$ large enough that all the $L(u_i)$ are
+positive. For a shift $(x/n,0)$ consider the points of $(x/n,0)+\mathbb Z^2$ in the cone
+$su+tv$ with $s>0,t\ge0$, for each consecutive pair $u,v$. Sum $\exp(-z L(su+tv))$ over those
+points, $z>0$. The half-open conventions partition the whole cone from $u_0$ to $u_k$. Compare
+constant terms at $z=0$, which exist as Laurent coefficients since each sum is a finite
+combination of products of geometric series.
+
+In a fundamental parallelogram use coordinates $0<s\le1$, $0\le t<1$. Each point contributes
+\[
+(s-1/2)(t-1/2)+
+\frac{L(u)}{2L(v)} B_2(s)+\frac{L(v)}{2L(u)} B_2(t)
+\]
+to the constant term, where $B_2(t)=t^2-t+1/6$. This follows by multiplying the expansions of
+$e^{-s w}/(1-e^{-w})=1/w+(1/2-s)+B_2(s)w/2+O(w^2)$ at $w=zL(u)$ and its second-coordinate
+counterpart.
+
+Use the \textbf{sum over all unit shifts $x$ minus $f$ copies of the unshifted sum}. On an edge
+the determinant is one, so $s,t$ are respectively $c_i x/n,-c_{i-1}x/n$ modulo one. In the
+shifted sums the product term totals $-D(c_{i-1},c_i)/n$. Indeed at an integral coordinate the
+other is nonintegral, and its contributions cancel between $x$ and $-x$. The unshifted product
+is $-1/4$. The weighted product terms over all edges therefore give $-Y/n+k f/4$.
+
+Put $h(c)=\sum_{x\text{ unit}}B_2(\{cx/n\})$. The weighted $B_2$ terms at either outer vertex
+vanish since $h(0)=h(C)=f/6$. Those at each interior vertex give $b_i(h(c_i)-f/6)/2$ by the
+identity for $u_{i-1}+u_{i+1}$.
+
+In the whole cone the parallelogram coordinates are $t=j/C$, $s\equiv x/n-aj/C\pmod1$ for $0\le
+j<C$. The $B_2$ contributions cancel between shifted and unshifted sums since $n\mid C$ and $a$
+is coprime to $C$. In the product term a single integral coordinate makes zero net contribution
+after pairing $(x,j)$ with $(-x,-j)$ in the respective residue classes. The only double
+integral case is $x=j=0$ for the unshifted sum. Thus the unshifted sum of products is
+$-s(a,C)-1/4$. The sum of products over unit shifts is $-S(a,C)$ since
+\[
+\sum_{x\text{ unit}}((aj/C-x/n))=\sum_{r\mid n}\mu(n/r)((raj/C)),
+\]
+and summing $((j/C))((raj/C))$ over $j$ gives $s(a,C/r)$ by grouping modulo $C/r$.
+
+Equating the two calculations gives
+\[
+Y=n(S(a,C)-f s(a,C))+nf(k-1)/4+
+\sum_{i=1}^{k-1} b_i\frac n2\left(h(c_i)-f/6\right).
+\]
+
+For $g=\gcd(c,n)$ the Bernoulli multiplication formula gives $nh(c)=f\mu(n/g)g/6$, by summing
+over the units modulo $n/g$ with equal multiplicities. Thus each last factor is
+$f(\mu(n/g)g-n)/12$.
+
+For $\omega(n)\ge2$, if $8\mid f$ the parenthesis is even, as
+needed. Otherwise both prime factors are $3$ modulo four and
+$\mu(n/g)g\equiv n\equiv1\pmod4$, again sufficient.
+At prime level $n=p\equiv\pm1\pmod8$ the factor is zero if $p\mid c$
+and $-(p^2-1)/12$ otherwise, also zero modulo four. Thus
+\eqref{eq:path} holds in both settings. At prime level it reads
+\[
+Y\equiv p\big(s(a,C/p)-p s(a,C)\big)+p(p-1)(k-1)/4\pmod4.
+\]
+The last term may be nonintegral at two. It cancels exactly in
+the comparison of paths of the same length.
+
+\subsection{Halving the path}
+
+At composite level suppose $j_T$ vanishes everywhere. At prime level
+suppose $J_p$ is constant on units modulo four, necessarily $0$ or
+$2$ as above. Take $M=\left(\begin{smallmatrix}a&b\\
+C&d\end{smallmatrix}\right)\in\Gamma(2n)$ with $C>0$. The matrix name $M$ is local to this
+section. In the path above subdivide each edge with two odd numerators by inserting the vector
+sum. Both new determinants equal one. Adjacent numerators now have opposite parity, so the edge
+count is even since the first and last numerators are odd. Divide every fraction by two, using
+$(a_i/2,c_i)$ for even numerators and $(a_i,2c_i)$ for odd numerators. The new path still has
+all determinants one and goes to $a/(2C)$.
+
+Exactly one denominator doubles on each edge. At composite level its contribution to the change in $Y$ is twice
+the Section~\ref{sec:4} correction $j_D+j_T$ modulo four, by symmetry. For each prime $p\mid
+n$, adjacent denominators $u,v$ cannot both vanish modulo $p$. Thus $[p\nmid uv]\equiv1+[p\mid
+u]+[p\mid v]\pmod2$. On summing along the path every interior denominator occurs twice, both
+endpoints are divisible by $p$, and the length is even. The corrections therefore sum to zero.
+At prime level each edge contributes the common residue if both
+denominators are units and zero otherwise. The number of edges
+with both denominators units is even, by the same incidence count.
+Thus here also the total change vanishes. In either case the two
+values of $Y$ agree modulo four.
+
+Write $M'=\left(\begin{smallmatrix}a&b/2\\2C&d\end{smallmatrix}\right)$, and for $r\mid n$ put
+$M_r=\left(\begin{smallmatrix}a&rb\\C/r&d\end{smallmatrix}\right)$ and likewise $M'_r$. For
+matrices with positive lower left entry use
+\[
+\Phi(M)=(a+d)/C-12s(a,C),\qquad
+R(M)=\sum_{r\mid n}\mu(n/r)\Phi(M_r)-f\Phi(M).
+\]
+
+Since $\sum_{r\mid n}\mu(n/r)r=f$, we have $R(M)=-12(S(a,C)-f s(a,C))$.
+At prime level this is $\Phi(M_p)-p\Phi(M)$. The path lengths agree
+and $n$ is odd. Multiplying the difference in \eqref{eq:path} by
+$-12/n$ therefore gives
+
+\begin{equation}\label{eq:eta}
+R(M)-R(M')\equiv0\pmod {16}.
+\end{equation}
+
+The $\Phi$ values are integers by the classical Dedekind eta transformation formula (or the
+integrality of the Rademacher function)~\cite{RG,Lag}.
+
+\subsection{A contradiction at infinity}
+
+Use the Dedekind eta function and put
+\[
+V(z)=\left(\frac{\eta(z/2)}{\eta(z)}\right)^f
+\prod_{r\mid n}\left(\frac{\eta(rz)}{\eta(rz/2)}\right)^{\mu(n/r)}.
+\]
+
+Use the canonical logarithm $\log\eta(z)=\pi i z/12+\sum_{j\ge1}\log(1-e^{2\pi i jz})$ on the
+upper half-plane. In the \textbf{logarithmic} Dedekind transformation formula
+\cite[Eq.~(1.1)]{Lag} the additive term for $M$ with $C>0$ is $\pi i\Phi(M)/12$ in addition to
+$\tfrac12\log((Cz+d)/i)$. The latter cancels between each numerator and denominator since
+$M'_r$ acts on $rz/2$ as $rM(z)/2$. Thus
+\[
+\log V(Mz)-\log V(z)=\frac{\pi i}{12}(R(M)-R(M')) .
+\]
+
+By \eqref{eq:eta}, $W=\exp(\tfrac32\log V)$ is invariant under $M$. This also covers $C<0$ by
+inversion. For $C=0$ in $\Gamma(2n)$ the action is translation by a multiple of $2n$, and the
+eta exponents give zero net change since $\sum_{r\mid n}\mu(n/r)r=f$. Thus $W$ is invariant
+under $\Gamma(2n)$. It is holomorphic on the upper half-plane and meromorphic at the cusps. For
+the latter, $W^{16}=V^{24}$ is a quotient of products of the modular discriminant at rational
+dilations, hence meromorphic at every cusp, and $W$ is single-valued on punctured cusp
+neighborhoods by invariance.
+
+More explicitly, for a positive rational dilation $t$ and cusp matrix $\gamma$, choose
+$\rho\in\mathrm{SL}_2(\mathbb Z)$ with $\rho\infty=t\gamma\infty$. Then
+$\rho^{-1}\operatorname{diag}(t,1)\gamma$ is upper triangular with positive rational slope, so
+$\Delta(tz)$ transformed at the cusp in weight 12 is a constant times $\Delta(uz+v)$ for
+rational $u>0,v$. This gives a Laurent expansion with finite principal part for the quotient in
+fractional powers of the local variable. Invariance of $W$ makes it single-valued there, and
+$W^{16}$ of finite pole order gives a polynomial growth bound for $W$. The same argument for
+the inverse makes $W$ a modular unit.
+
+Put $N_0=2n$. By the integral basis theorem for congruence cusp forms of
+Shimura~\cite[Thm.~3.52]{Shimura}, as applied in~\cite[Lemma~6.1]{Lag}, the rational expansion
+of $W$ in $e^{2\pi i z/N_0}$ must have bounded denominators. Indeed multiply by a sufficiently
+high power of $\Delta$ to obtain a cusp form, solve a nonsingular finite coefficient minor in
+an integral basis, then divide back by that power of $\Delta$, whose inverse has integral
+Laurent coefficients. The rational expansion and its contradiction follow directly.
+
+Take $X=e^{\pi i z}=(e^{2\pi i z/N_0})^n$. The eta product gives $V\in 1+X\mathbb Z[[X]]$ with
+linear coefficient $\mu(n)-f$, which is odd. Indeed the ratio at $r$ contributes
+$\prod_{j\ge1}(1+X^{rj})$ after its leading power, and all leading powers cancel. Thus
+at prime level $V=\prod_{j\ge1}(1+X^{pj})/(1+X^j)^p$
+with linear coefficient $-p$. At every level $W^2=V^3$ has odd linear coefficient and $W$ has rational coefficients with constant term one.
+In the binomial series of $(1+(V^3-1))^{1/2}$ the term of degree index $j$ has strictly smaller
+coefficient valuation at two than all earlier binomial terms in degree $j$, because the
+successive binomial valuations decrease by $1+v_2(j)$ and the linear coefficient is odd.
+Consequently the coefficient of $X^j$ in $W$ has valuation $-j-v_2(j!)$, unbounded below. This
+contradicts bounded denominators and proves Lemma~\ref{lem:nz}.\qed
+
+\section{Odd indices with at least two prime factors}\label{sec:6}
+
+\begin{proposition}\label{prop:odd}
+If $k\ge2$ and $N$ is odd, neither case of \eqref{eq:cases} occurs.
+\end{proposition}
+In what follows $j(c/d)=j[c:d]$ and $j(c)=j[c:1]$.
+Suppose $a=0$, $k\ge2$ and either (I) or (II) holds. Put $R=e(p)e(q)$ if $n=pq$, and $R=0$ if $k\ge3$. With
+$\lambda(c,d)=[\gcd(cd,n)=1]$, we claim
+\begin{equation}\label{eq:eight}
+T(8c,d)-T(c,d)\equiv 2R\lambda(c,d)\pmod4.
+\end{equation}
+
+By Section~\ref{sec:4} it suffices to compare the three successive doubling bits in the affine
+chart. Write $c=a_0u$ as there, $d=1$, and choose $4z\equiv u\pmod n$. The divisor formula and
+the crossing identity of Section~\ref{sec:3} give
+\[
+D(8c,1)-D(c,1)\equiv n\sum_{A\mid a_0,\ m\mid n/a_0}\mu(n/(Am))
+\big(2f_m((a_0/A)z)+h(m)\big),
+\]
+where $h(m)=e(m)-2[m\equiv3\bmod8]=(\chi_{-1}(m)-\chi_{-2}(m))/2$ and $\chi_s(m)=(s/m)$ is the
+Jacobi symbol. All sign arguments here are units modulo $m$. By scaling and \eqref{eq:oddtest},
+$\sum_{A,m}f_m(A_{a_0/A}z)=\sum_{A,m} f_{Am}(A_{a_0}z)=0$ modulo two. Dropping the signed
+representatives therefore contributes $\sum_{A,m}\ell(a_0/A)e(m)$ to half the difference modulo
+two.
+
+When $a_0>1$ the $h$ sum cancels by summation over $A$. When $a_0=1$, the sum for each
+character is $\prod_{p\mid n}(\chi_s(p)-1)$. If $k\ge3$ this is divisible by eight and the
+preceding sign correction sums to zero by degree. This proves \eqref{eq:eight} in that case
+since $j_D=j_T$.
+
+If $n=pq$ and $a_0=1$, the contribution of $h$ to half the difference modulo two is
+\[
+\ell(p)\ell(q)+(\ell(p)+e(p))(\ell(q)+e(q)).
+\]
+If $a_0=p$ the only contribution is the sign correction $\ell(p)e(q)$, and similarly for $q$.
+If $a_0=n$ both sums vanish. Passing from $D$ to $T$ adds the Section~\ref{sec:4} correction
+three times, once per doubling. This cancels the cross terms exactly, leaving $R$ on units and
+zero elsewhere. This proves \eqref{eq:eight}.
+
+Consequently the bit $j=j_T$ obeys
+\begin{equation}\label{eq:three}
+j(c/d)+j(2c/d)+j(4c/d)=R\lambda(c,d).
+\end{equation}
+Indeed the three differences telescope starting at $c/2$, which has the same unit status.
+Shifting the equation also gives $j(8c/d)=j(c/d)$. Write $\lambda(c/d)=\lambda(c,d)$ and
+$\lambda(c)=\lambda(c,1)$.
+
+\subsection{Five rows}
+
+Let $t\ne0,1,-1\bmod n$, $A=t$, $B=t-1$, $C=t+1$, and $K(c/d)=j(c/d)+j(d/c)$. Then \eqref{eq:three} gives
+\[
+j(c/(2d))=K(c/d)+R\lambda(c/d).
+\]
+The following table applies Lemma~\ref{lem:four}. The coordinates and differences are nonzero
+modulo $n$ and the pairs are valid since $2$ is a unit and $A,B,C$ have pairwise unit
+differences.
+
+\begin{center}
+\begin{tabular}{ll}
+\toprule
+Pair & Sum equal to zero\\
+\midrule
+$(C,2)$ & $j(1/C)+K(B)+j(B/C)+R(\lambda(C)+\lambda(B))$\\
+$(C,2A)$ & $j(A/C)+K(B/A)+j(B/C)+R(\lambda(C/A)+\lambda(B/A))$\\
+$(B,-1)$ & $K(B)+j(A)+j(A/B)$\\
+$(C,1)$ & $K(C)+j(A)+j(A/C)$\\
+$(A,1)$ & $K(A)+j(B)+j(B/A)$\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Adding gives $j(B)+j(C)+K(A)=R(1+\lambda(A))(\lambda(B)+\lambda(C))$.
+
+Set $W(t)=j(t)$, $\rho(t)=[\gcd(t,n)=1]$. On functions modulo $n$ in bits let $U$ shift the
+argument by one, $P=U+U^{-1}$, and $(SW)(t)=W(t/2)$. Write
+\[
+\sigma=(1+\rho)P\rho,\qquad H=\rho+\sigma
+\]
+using pointwise multiplication for $\sigma$. When $n=pq$, its support is precisely the four
+positions $(0,\pm1),(\pm1,0)$ in the two prime coordinates. Adding the equations uses
+$K(A)=W(t/2)+R\rho(t)$, which follows from \eqref{eq:three}. We obtain
+\begin{equation}\label{eq:ops}
+PW=SW+RH,\qquad (1+S+S^2)W=R\rho.
+\end{equation}
+At zero the first formula holds by evenness, and at $\pm1$ it follows from $W(1)=W(2)=0$ and $W(1/2)=R$.
+
+\subsection{Period nine in the homogeneous case}
+
+Suppose $R=0$. This includes all of (II), since the prime of
+Lemma~\ref{lem:q} divides $n$ and has $e(q)=\ell(q)=0$. We have $PW=SW$. Since $P^2S=SP$, we have $P^3W=S^2W$. Hence $(1+P+P^3)W=0$, or
+$(1+U^3+U^{-3})W=0$. Multiplication by $U^3(1+U^3)$ shows that nine is a period. Since $n$ is
+squarefree, $\gcd(9,n)$ divides three. The values at $0,1,-1$ all vanish, so $W=0$ everywhere.
+The affine reduction shows $j=0$ on every projective pair. This contradicts Lemma~\ref{lem:nz}.
+
+\subsection{The inhomogeneous local obstruction}
+
+Here $n=pq$ with $p<q$ both 3 or 5 modulo eight. Equation \eqref{eq:ops} gives $S^3W=W$ since
+$S\rho=\rho$. Applying $S$ and $S^3$ respectively to the first equation of \eqref{eq:ops} and
+using $P^2S=SP$ gives
+\[
+(1+P+P^3)W=G=(1+P^2)H+SH+\rho,\qquad
+(P^8+P)W=H+S^3H.
+\]
+Let $Q=P^5+P^3+P^2+P$. Since $Q(1+P+P^3)=P^8+P$, the two equations imply
+\begin{equation}\label{eq:shifts}
+0=QG+H+S^3H=Q(1+P^2)H+QS\sigma+\sigma+S^3\sigma.
+\end{equation}
+Here $Q$ sums shifts by $\pm2,\pm5$, and $Q(1+P^2)$ sums shifts by $\pm2,\pm3,\pm4,\pm5,\pm7$.
+
+Take $t\equiv0\bmod q$, $t\equiv x\bmod p$. If $q\ge11$, none of the ten shifts in the first
+term lands at $0,1,-1\bmod q$. Hence that term adds the ten indicators $[x+i=0\bmod p]$ for
+those shifts $i$, since it sums an even number of complements. In $QS\sigma$ only shifts $\pm2$
+can contribute, and they cancel exactly the two indicators for these shifts. Finally
+$\sigma+S^3\sigma$ contributes the four indicators for $\pm1,\pm8$. Thus \eqref{eq:shifts} says
+the number of offsets
+\[
+i\in\{\pm1,\pm3,\pm4,\pm5,\pm7,\pm8\},\qquad x+i\equiv0\pmod p
+\]
+is even. Choose $x=1$ for $p=3$ or $p\ge11$ and $x=2$ for $p=5$. The counts are respectively
+five, one and three, all odd.
+
+The only other possibility is $n=15$. At $t=10$ the four terms on the right in
+\eqref{eq:shifts} are $1,0,1,1$ respectively. Again the sum is odd. This settles all odd
+indices with at least two different primes.\qed
+
+\section{Even indices and their sign equations}\label{sec:7}
+
+Return to $N=2^a M$ with $a\ge1$, $k\ge1$, under either hypothesis
+of \eqref{eq:cases}. For $\gcd(t,d)=1$ put $x=4t$. A
+useful signed form of Section~\ref{sec:3} is
+\[
+2 f_{|d|}(t)+e(|d|)\equiv H_x(d):=s(8x,d)-s(x,d)\pmod4,\qquad d\equiv1\pmod4
+\]
+with $s(v,-d)=-s(v,d)$. Indeed for $d<0$ we have $|d|\equiv3\pmod4$, so
+$[|d|\equiv3\pmod8]=e(|d|)$, and negating $2f$ preserves it modulo four. This sign matters when
+a parameter crosses zero.
+
+\subsection{Twice an odd index}
+
+Define $(-1)^{f'_m(t)}=F'_m(t)=S((A_m,0),(8t,1))$. Its period $m$ follows by swapping, changing
+$8t$ by $8A_m$ and swapping back. At the odd denominator primes $\alpha^{16t}=i$, so
+$F'_m(t)=F_{|A_m+16t|}(t)$. The extra factor $i$ is a square in $K$. The signed denominator
+index scales by $A_u$ when $(m,t)$ becomes $(um,A_u t)$. This proves companion scaling. The second row of
+Proposition~\ref{prop:transfer} now gives $\sum_{m\mid n} f'_m(t)=0$ modulo two.
+
+For unit $t$, take a large positive representative, $j=A_m$, $x=4t$ and $d=j+4x>0$. To check
+the reciprocity calculation, let
+\[
+R(v,d)=\frac{v^2+d^2+1}{12vd}.
+\]
+For $v>0$, $d\ne0$, $\gcd(v,d)=1$, signed reciprocity reads
+\[
+ s(v,d)+s(d,v)=R(v,d)-\operatorname{sgn}(d)/4.
+\]
+The constant is $-\operatorname{sgn}(d)/4$. It cancels within $H_x(d)$ and in each weighted reverse application below. The
+half-shift rule at $4\mid l$ is
+\[
+s(y+l/2,l)+s(y,l)=3s(y,l/2)-s(y,l/4).
+\]
+Indeed the even indices give $2s(y,l/2)$, and the odd indices give $s(y,l/2)-s(y,l/4)$ by
+sawtooth duplication and grouping lifts. In fact this requires no coprimality.
+
+Applying reciprocity, this shift at $l=8x$, and reverse reciprocity gives coefficients
+$(-1,3,-1,-1)$ on $s(v,j)$ for $v=(8x,4x,2x,x)$. The rational remainder is
+\[
+R(8x,d)-R(x,d)+R(j,8x)-3R(j,4x)+R(j,2x)+R(j,x)
+=\frac{-7j^2-16jx-8x^2+7}{24jd}.
+\]
+Since $4\mid x$ and $jd\equiv1\pmod4$, this is $(m^2-1)/24$ modulo four. On the sum with
+coefficients adding to zero, replacing $s(v,j)$ by $B_m(v)$ multiplies by $j\equiv1\pmod4$ and
+does not change its residue. The result differs from $-J_m(8x)-J_m(2x)$ by $2(B_m(4x)-B_m(x))$,
+zero modulo four. The two $J$ terms have equal parity and their sum can be negated.
+Consequently
+\[
+2f'_m(t)\equiv J_m(32t)+J_m(8t)+g(m),\qquad
+g(m)=(m^2-1)/24-e(m).
+\]
+The constant is even. Negation of $t$ preserves the bit, first at units and then by scaling at
+$t$ with $g_0=\gcd(t,m)$ using $(m/g_0,t/A_{g_0})$.
+
+\subsection{Four times an odd index}
+
+Here $h=1$. Define the paired bit by
+\[
+ (-1)^{b_m(t)}=\prod_{r=\pm t}S((A_m,A_m),(8r,1)),
+\]
+counting both factors even for $t=0$. With $j=A_m$, $x=4t$ and $d_\pm=j\pm2u x$, $u\equiv1\pmod4$, the choice $u=2-j$
+realizes the two symbols as $F_{|d_\pm|}(\pm t)$. At their denominator primes the extra factor
+is $\zeta^{2-j}$, trivial by the local reciprocity fact. Both determinants are odd.
+
+At unit positions take $t>0$ by symmetry. Subtract the second signed congruence above from the
+first. Since $d_\pm\equiv j\pmod8$, the constants cancel and the result is $H_x(d_+)+H_x(d_-)$,
+regardless of the signs of $d_\pm$. The half-shift rule twice gives
+\[
+s(j+2x,8x)+s(j-2x,8x)=-3s(j,4x)+8s(j,2x)-3s(j,x).
+\]
+The rational part from the first reciprocity application is
+\[
+Q_u=\frac7{12}\left[\left(x-\frac1{8x}\right)\frac{2j}{j^2-4u^2x^2}-\frac{j}{4x}\right].
+\]
+Indeed $d_\pm\equiv j\pm2x\pmod{8x}$. If $v_2(x)=r\ge2$, the difference of the reciprocal
+denominators inside $Q_u-Q_1$ has valuation at least $5+2r$, so $v_2(Q_u-Q_1)\ge1+r$. Reverse
+reciprocity gives coefficients $(-3,8,-5)$ on $s(v,j)$ at $v=(4x,2x,x)$ and rational remainder
+modulo four
+\[
+Q_1+3R(j,4x)-8R(j,2x)+5R(j,x)
+=\frac{x(-15j^2+4x^2+7)}{12j(4x^2-j^2)}\equiv0.
+\]
+The parenthesis is divisible by eight. The coefficients reduce to $(1,0,-1)$ because their
+changes are multiples of four \textbf{on differences} of sums. This proves
+\[
+2b_m(t)\equiv B_m(4x)-B_m(x)\pmod4.
+\]
+The argument works for every allowed $u$. For arbitrary $t$ remove $g_0=\gcd(t,m)$ by dividing
+$j,t,d_+,d_-$ by $A_{g_0}$ at fixed $u$ and applying ordinary scaling. This proves independence
+of $u$ even when it changes with the index, and hence scaling of $b_m$. At zero both symbols
+are positive. The third row of Proposition~\ref{prop:transfer} applied at $\pm A_w t$ yields $\sum_{m\mid n} b_m(t)=0$
+modulo two.
+
+\subsection{Higher powers and paired lifts}
+
+Take $a\ge3$, $h=2^{a-2}$ and $j=A_{wm}$. Use the last row of
+Proposition~\ref{prop:transfer} at $B(A_s,2)$ for any odd positive
+multiple $s$ of $w$, and put $l=A_s$. The rows $(hj,j),(l,2)$ have odd determinant. Choose $v$ with $hj+vl=8b$. Necessarily
+$v$ is even and $v\equiv2\pmod4$ exactly when $h=2$. Adding $v$ times the second row to the
+first contributes a square power of $i$. The new first row is $(8b,j+2v)$ with second entry 1
+or 5 modulo eight. The swap correction depends only on these residues and $l\bmod8$.
+In fact the corrections for the two classes are equal. By locality
+evaluate them on $((0,u),(l,2))$ for $u=1,5$. The reverse symbols
+are one since $1-\zeta^u$ has purely dyadic support. The automorphism
+$\zeta\mapsto\zeta^5$ interchanges these two elements and takes
+$B(l,2)$ to its associate $-i\alpha^{-l}B(l,2)$. It permutes the
+denominator primes with multiplicity. The forward symbols therefore
+agree. Since $2^k$ is even, the product of the swap corrections is one,
+including when $k=1$.
+
+In class 5 the automorphism $\zeta\mapsto\zeta^5$ fixes $i$ and takes $\alpha$ to
+$-\alpha^{-1}$. It sends the denominator to $B(-8b,1)$ and the numerator to
+$-i\alpha^{-l}B(l,2)$. The additional unit has trivial symbol by Section~\ref{sec:2}.
+In class 1 no automorphism is needed. Since $8b\equiv hj\pmod s$
+and $j+2v\equiv5\pmod8$ precisely when $e(wm)+[h=2]$ is odd, the
+ordinary sign has argument $(-1)^{e(wm)+[h=2]}h A_{wm}/8$ modulo $s$. By the signed formula or
+the crossing congruence, reversing the position changes its bit by $e(s/\gcd(s,wm))$, where
+ordinary scaling removes the gcd. At zero this is $e(1)=0$.
+
+Set $s=wb$ and $s'=wb'$ for positive odd $b,b'$ with $b'\equiv b\pmod n$, $b'\equiv-b\pmod8$.
+Since $A_{s'}\equiv A_s\pmod8$, Proposition~\ref{prop:transfer}
+gives $C((A_s,2))C((A_{s'},2))=1$ in every case.
+We have $\gcd(s,wm)=w\gcd(b,m)$ and similarly for $s'$. The reversal changes are equal, even if
+$w$ shares primes with $b$. After scaling by $w$ we obtain
+\[
+\sum_{m\mid n}\left(f_b(h A_m/8)+f_{b'}(h A_m/8)\right)=0\pmod2.
+\]
+Division by eight is modular at each odd modulus.
+
+For any $t\bmod n$ choose one positive $b\equiv t\pmod n$ per odd class modulo $2^a$. Pair
+opposite classes and arrange $b'\equiv-b\pmod{2^{a+4}}$ by CRT. No odd class is its own
+opposite here. For each $m\mid n$ let $g=\gcd(t,m)$, $u=m/g$, $r=b/g$, $X=2^{a-3}u$ and
+$\delta=A_u/u$. Then $\gcd(r,8X)=1$ and scaling gives
+\[
+2f_b(h A_m/8)\equiv \delta(s(8X,r)-s(X,r))-e(r)+2[r\equiv3\pmod8].
+\]
+This remains true at $r=1$. Reciprocity and $s(gv,gd)=s(v,d)$ give
+\[
+s(8X,r)-s(X,r)=s(b,2^{a-3}m)-s(b,2^a m)
++\frac7{12}\left(\frac Xr-\frac{r+1/r}{8X}\right).
+\]
+The common-factor identity follows by grouping lifts of the first sawtooth over residues modulo
+$d$. In the pair $r,r'=b'/g$, the bit correction constants cancel exactly. Both $r+r'$ and
+$1/r+1/r'$ have valuation at least $a+4$ and the largest denominator valuation is $a+2$, so the
+rational remainders cancel modulo four. The resulting \textbf{pair} sum is even. Only now may
+one discard $\delta$, change signs and insert $\mu(n/m)$. Summing gives
+\[
+\sum_{m\mid n}\mu(n/m)\sum_b\left(s(b,2^a m)-s(b,2^{a-3}m)\right)\equiv0\pmod4.
+\]
+
+For fixed $m$, let $L_0=s(t,m)$ and $L_i$ sum the lifts at odd classes modulo $2^i m$ congruent
+to $t\pmod m$. The half-shift rule gives $L_2=3L_1-L_0$, $L_i=3L_{i-1}-2L_{i-2}$ for $i\ge3$,
+hence $L_i=(2^i-1)L_1-(2^{i-1}-1)L_0$ for $i\ge1$. The displayed inner sum is $L_3-4L_0$ when
+$a=3$, and $L_a-8L_{a-3}$ otherwise. In both cases it equals $7(L_1-L_0)$. Finally at
+denominator $2m$ the even summands from $b,b+m$ give $2s(t,m)$ and the odd ones
+$s(t,m)-s(2t,m)$ by duplication. The even numerator contributes $s(t/2,m)$ after dividing out
+two. Thus $L_1-L_0=2s(t,m)-s(2t,m)-s(t/2,m)$, including nonunits.
+
+\section{Closing the even cases}\label{sec:8}
+
+\begin{proposition}\label{prop:even}
+For $k\ge2$ and $N$ even, the only possibility in \eqref{eq:cases}
+is $N=30$ in \textup{(I)}. For $k=1$ and $N$ even, case \textup{(II)}
+is impossible.
+\end{proposition}
+For this proposition assume $k\ge2$ or case (II) with $k=1$.
+In the latter case $a\ge3$ and $n=q\equiv1\pmod{16}$ by
+Lemma~\ref{lem:q}. Thus the two bits of Section~\ref{sec:4} are
+defined and $j[1:1]=0$ in every case under consideration.
+
+For $a\ge3$, Section~\ref{sec:7} and inclusion-exclusion $D(t,1)=n\sum_{m\mid n}\mu(n/m)s(t,m)$ give
+\[
+2D(t,1)-D(2t,1)-D(t/2,1)\equiv0\pmod4.
+\]
+This is precisely $j_D[2t:1]=j_D[t:1]$.
+
+For $a=2$ use the affine divisor formula with $c=a_0u$, $4z\equiv u\pmod n$. The difference
+$D(4c,1)-D(c,1)$ is a sum of the even differences $B_m(4(a_0/A)u)-B_m((a_0/A)u)$ with odd
+weights. Modulo four it equals
+\[
+2\sum_{A,m} b_m((a_0/A)z)=2\sum_{A,m} b_{Am}(A_{a_0} z)\equiv0.
+\]
+Evenness removes the positional sign, scaling restores the divisor $A$, and $Am$ runs once
+through all divisors of $n$. Applying this at $c=t/2$ gives $j_D[2t:1]=j_D[t:1]$ again, by
+telescoping the differences at $2t,t$.
+
+In both cases Section~\ref{sec:4} now makes $j$ invariant under doubling and hence interchange
+at every pair. The four-term relation at $(t+1,t)$ for $1\le t\le n-2$ forces
+$j[t:1]=j[t+1:1]$. The endpoint value is zero. Affine reduction implies $j=0$ everywhere,
+contradicting Lemma~\ref{lem:nz}.
+
+For $a=1$ there is a single calculation for all $k\ge2$. Define $R=e(p)e(q)$ for $n=pq$ and
+$R=0$ otherwise. In the same affine divisor formula put $8z\equiv u\pmod n$. Adding the two bit
+numerators at $c$ and $4c$ pairs each $J_m$ with its value at four times the argument. Each
+pair sum is even, so the odd weights disappear modulo four. Section~\ref{sec:7} gives
+\[
+2j_D[c:1]+2j_D[4c:1]\equiv
+\sum_{A,m}\big(2f'_{Am}(A_{a_0} z)-g(m)\big)\pmod4.
+\]
+The sign sum vanishes as before. For $a_0>1$ each even $g(m)$ has even multiplicity. For
+$a_0=1$, $(m^2-1)/24$ is additive modulo four on odd products, since $(u^2-1)(v^2-1)/24$ has
+valuation at least three. Expanding the XOR of the bits $e(p)$ modulo four now gives $g(m)/2$
+modulo two as the sum of the selected $g(p)/2$ and all selected pair products $e(p)e(q)$. Its
+sum is $R$. By affine reduction and the comparison,
+\[
+j[4c:d]=j[c:d]+R\lambda(c,d),\qquad \lambda(c,d)=[\gcd(cd,n)=1].
+\]
+This derivation includes pairs with neither coordinate invertible.
+
+Write $j(c/d)=j[c:d]$ as projective notation, $K(c/d)=j(c/d)+j(d/c)$, and abbreviate
+denominator 1. Then $j(c/(2d))=j(d/c)+R\lambda(c,d)$. For $A=t$, $B=t-1$, $C=t+1$ nonzero
+modulo $n$, Lemma~\ref{lem:four} gives the following rows over $\mathbb F_2$.
+
+\begin{center}
+\begin{tabular}{lll}
+\toprule
+Pair & Left side & Right side\\
+\midrule
+$(C,2)$ & $K(C)+j(1/B)+j(B/C)$ & $R(\lambda(C,1)+\lambda(B,1))$\\
+$(C,2A)$ & $K(C/A)+j(A/B)+j(B/C)$ & $R(\lambda(C,A)+\lambda(B,A))$\\
+$(B,-1)$ & $K(B)+j(A)+j(A/B)$ & 0\\
+$(C,1)$ & $K(C)+j(A)+j(A/C)$ & 0\\
+$(A,-1)$ & $K(A)+j(C)+j(C/A)$ & 0\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The differences of $A,B,C$ are units and each displayed pair has nonzero entries and
+difference. Write $W(t)=j(t)$, $\rho(t)=[\gcd(t,n)=1]$, $U$ for shift by one, $P=U+U^{-1}$,
+$SW(t)=W(t/2)$ and $H=\rho+(1+\rho)P\rho$. Adding the rows gives
+\[
+(1+P)W=SW+RH,\qquad S^2W=W+R\rho .
+\]
+Here $K(A)=W(t)+W(t/2)+R\rho(t)$. The equations also hold at zero and $\pm1$ by evenness,
+$W(0)=W(1)=W(2)=0$, and $W(1/2)=R$.
+
+Use $SP=P^2 S$ and apply $S$ to the first equation. Substitution gives
+\[
+LW=RG,\qquad L=P+P^2+P^3,\qquad G=(1+P^2)H+SH+\rho .
+\]
+For $R=0$, $U^3 L=(1+U)(1+U^5)$ divides $1+U^{10}$. Thus $W$ has period dividing $\gcd(10,n)$,
+which divides 5. The known zeros at $0,\pm1,\pm2$ cover all residue classes. This contradicts
+Lemma~\ref{lem:nz} by affine reduction.
+
+For $R=1$ only (I) remains, by Lemma~\ref{lem:q}. Apply $S^2$ to the first equation and use $S^2 P=P^4 S^2$, $S\rho=\rho$. Since
+$P^4+P=(1+P)L$, one obtains
+\[
+(1+P)G+H+S^2 H+P^4\rho=0.
+\]
+Here $n=pq$, $p<q$, and both primes are 3 or 5 modulo eight. For $q\ge11$ choose $t\equiv5\pmod
+q$. The function $H+\rho$ is supported only on CRT positions $(0,\pm1),(\pm1,0)$. Its
+occurrences have arguments $t+i$ for $|i|\le3$, $(t+i)/2$ for $|i|\le1$, or $t/4$. Thus a
+nonzero occurrence would force $t$ modulo $q$ into $0,\pm1,\ldots,\pm4$, impossible.
+Substitution leaves $\sum_i\rho(t+i)=0$ for $i=0,\pm2,\pm3,\pm4$. The $q$-components are all
+units. For $p=3$ choose $t\equiv1\pmod p$, which loses only $2,-4$. For $p=5$ choose
+$t\equiv2\pmod p$, losing only $-2,3$. For $p\ge11$ choose $t\equiv5\pmod p$, losing none. In
+each case the sum is odd. The only remaining pair is $(3,5)$.
+
+\subsection{A four-residue certificate for 3 and 5}
+
+Write $w=3^i5^j$ with $i,j\ge0$ and $Z(w)=X_w X_{3w} X_{5w} X_{15w}$. A square at $30w$ forces
+$Z(w)$ square. For $w=1$, $X_{15}=275807=31^2 X_3 X_5$, so $L_{30}=31^2$. For odd $w$ one has
+$Z(-w)=Z(w)$.
+
+The following table can be checked by the recurrence starting with $X_0=X_1=1$. The factors
+column lists $X_w,X_{3w},X_{5w},X_{15w}$ in that order modulo $p$. Each pair $(X_h,X_{h+1})$ is
+$(s,s)$ modulo the indicated prime, so $X_{u+h}=s X_u$ and $Z$ has period $h$ modulo that
+prime. The final column consists of nonzero nonsquares, verified by raising to $(p-1)/2$ or
+listing the squares.
+
+\begin{center}
+\begin{tabular}{llllll}
+\toprule
+$p$ & $h$ & $s$ & $w$ & Factors & $Z(w)\bmod p$\\
+\midrule
+13 & 14 & $-1$ & 3 & $(7,2,12,6)$ & 7\\
+13 & 14 & $-1$ & 5 & $(2,12,6,11)$ & 11\\
+71 & 70 & $1$ & 15 & $(43,6,41,43)$ & 28\\
+83 & 84 & $-1$ & 57 & $(24,7,16,81)$ & 19\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Since $7\nmid w$ and $w$ is odd, the first two rows force $w\equiv\pm1\pmod7$. Choose its sign
+so that $w'\equiv1\pmod7$. If $5\mid w$, then $w'\equiv15\pmod{70}$ and the third row excludes
+it. Otherwise $w=3^i$. The order of 3 modulo 7 is six, with $3^3\equiv-1$, so $3\mid i$. For
+$i>0$ the signed value is $w'=(-27)^{i/3}$. Since $-27\equiv57$ and $57^2\equiv57\pmod{84}$,
+the last row excludes it. This accounts for every exponent without a search.\qed
+
+\subsection{Conclusion of the first-appearance argument}
+
+\begin{proof}[Proof of Theorem~\ref{thm:A}]
+Pure powers of two were treated in Section~\ref{sec:red}. For
+$M>1$, failure of the assertion of existence forces (I) or (II).
+Propositions~\ref{prop:odd} and~\ref{prop:even} leave only $30$ in
+(I) when $k\ge2$. If $k=1$, Lemma~\ref{lem:q} puts (II) in the
+$a\ge3$ range of Proposition~\ref{prop:even}. For (I) with $k=1$,
+Proposition~\ref{prop:one} in Appendix~\ref{sec:A} leaves only $7$.
+At $7$ and $30$ all new primes have even multiplicity since the
+cyclotomic factors are squares. This also proves \eqref{eq:squares}.
+\end{proof}
+
+\section{Relations and higher powers}\label{sec:products}
+\begin{proof}[Proof of Theorem~\ref{thm:B}]
+The classes of $L_m$ for $m\notin\{1,7,30\}$ are independent.
+In a nonzero relation choose the largest index with odd coefficient.
+Its new prime from Theorem~\ref{thm:A} has odd valuation there and is
+absent from every smaller factor. For largest index $2$ use $L_2=2$.
+The omitted factors are squares. Thus substituting
+$P_j=\prod_{m\mid j}L_m$ gives precisely the stated conditions on $d_m$.
+
+On a finite initial interval the map $c\mapsto d$ is triangular
+with diagonal one. Its inverse is
+$c_i=\sum_{u\ge1}\mu(u)d_{iu}$. Over $\mathbb F_2$ the three
+exceptional coordinates $1,7,30$ therefore yield the full sets of
+divisors of $1,7,30$, respectively, since those indices are squarefree.
+Adding the first vector to each of the other two gives the disjoint
+basis in Theorem~\ref{thm:B}.
+\end{proof}
+
+\begin{corollary}
+For $N\ge1$ the square-class rank of $P_1,\ldots,P_N$ is
+\[
+ N-1-[N\ge7]-[N\ge30].
+\]
+For $N\ge30$ exactly eight subsets have square product, including
+the empty set, and
+$[\mathbb Q(\sqrt{P_1},\ldots,\sqrt{P_N}):\mathbb Q]=2^{N-3}$.
+\end{corollary}
+\begin{proof}
+Restrict the disjoint basis to those vectors supported in the
+initial interval. The degree assertion follows from the standard
+multiquadratic degree formula. Indeed adjoining square roots of
+independent classes doubles the degree at each step. To see this
+inductively, in the preceding extension every square root of a rational
+number is a simultaneous eigenvector under the sign changes. The
+monomials in the preceding roots with exponents $0,1$ give the
+distinct one-dimensional eigenspaces, so a new independent class
+cannot yet have a square root there.
+\end{proof}
+
+In particular the only pair of distinct positive indices with square
+ratio is $1,7$. A square product of fewer than seven distinct terms
+uses only indices in $\{1,7\}$.
+
+\begin{corollary}[Associated Pell numbers]\label{cor:X}
+The square relations among $X_j$, $j\ge1$, have basis
+$\{1\}$ and $\{3,5,15\}$ in index notation. In the combined family
+of odd-indexed $P_j$, all $X_j$, and $2$, the only relations are
+generated by these and the singleton relations for $P_1,P_7$.
+\end{corollary}
+\begin{proof}
+For $j=2^a u$ with $u$ odd,
+\[
+ X_j=\frac{P_{2j}}{P_2P_j}=L_2^{-1}\prod_{d\mid u}L_{2^{a+1}d}.
+\]
+Project away from $L_2$ in the independent coordinates of the
+preceding proof. For each fixed $a$ the remaining map is the divisor
+transformation on odd indices. For $a\ge1$ every output coordinate
+is present. For $a=0$ it lacks exactly the coordinates $d=1,15$
+from $L_2,L_{30}$. Inverting gives $\{1\}$ and the divisors of $15$,
+equivalently the two stated sets. Both are genuine square relations
+before projection because $X_1=1$ and $X_{15}=31^2 X_3 X_5$.
+The odd-indexed $P_j$ use disjoint odd coordinates. Thus the two
+families can leave no residual power of $2$ of odd exponent.
+\end{proof}
+For mixed products with arbitrary Pell indices one may substitute
+$X_j=P_{2j}/(P_2P_j)$ directly into Theorem~\ref{thm:B}.
+
+\begin{corollary}[Powers of two]\label{cor:powers}
+Let $s\ge1$ be an integer. In the notation of Theorem~\ref{thm:B},
+set $\nu_m=2$ for $m=7,30$ and $\nu_m=1$ otherwise. Then
+\[
+ \prod_{j\ge1}P_j^{c_j}\in(\mathbb Q^\times)^{2^s}
+ \quad\Longleftrightarrow\quad
+ 2^s\mid \nu_m d_m\quad\text{for every }m\ge2.
+\]
+\end{corollary}
+\begin{proof}
+For $m\ge2$ replace $L_7,L_{30}$ by $13,31$, respectively, and
+denote the resulting list by $H_m$. These replacement primes are new
+at their indices by the order argument, since $13\nmid7$ and
+$31\nmid30$. By Theorem~\ref{thm:A}, and directly for $m=2$,
+each $H_m$ has a prime of odd valuation absent from all preceding
+$H_i$. The original product equals $\prod_{m\ge2}H_m^{\nu_m d_m}$.
+For necessity choose the largest $m$ failing the divisibility test.
+The valuation at its designated prime is congruent modulo $2^s$ to
+an odd multiple of $\nu_m d_m$, a contradiction. Sufficiency follows
+by taking the indicated power of the rational product.
+\end{proof}
+
+No product of distinct terms with some index greater than one is a
+fourth power, by the test at its largest index. For $N\ge30$ the
+kernel on exponents modulo $2^s$ has size $2^{s+2}$ by triangularity.
+The first coordinate is free and each exceptional coordinate has two
+choices. The criterion alone gives no corresponding test at odd
+exponents.
+
+\appendix
+\section{At most one distinct odd prime}\label{sec:A}
+
+\begin{proposition}\label{prop:one}
+For $N>1$ with at most one distinct odd prime divisor, $L_N$ is a
+square exactly when $N=7$.
+\end{proposition}
+Write $\alpha=1+\sqrt2$, $\beta=1-\sqrt2$ and $\alpha^n=X_n+P_n\sqrt2$. Then $X_n$ is odd by
+the recurrence, $X_n^2-2P_n^2=(-1)^n$, and $P_{2n}=2X_nP_n$. In the M\"obius product only
+squarefree divisors contribute. Thus $L_1=1$, $L_{2^a}=2X_{2^{a-1}}$ for $a\ge1$, and for an
+odd prime $p$ and positive $a,b$,
+\[
+L_{p^b}=\frac{P_{p^b}}{P_{p^{b-1}}},\qquad
+L_{2^ap^b}=\frac{X_{vp}}{X_v},\qquad v=2^{a-1}p^{b-1}.
+\]
+
+The pure powers of two have valuation one. At an odd prime, $P_p=y^2$ implies $X_p^2+1=2y^4$.
+Ribenboim~\cite[Sec.~2.3]{Rib} states Ljunggren's result~\cite{Ljunggren} with the first
+coordinate doubled. Its positive solutions give $(X_p,y)=(1,1),(239,13)$, at indices 1 and 7.
+The sequence $X_n$ increases strictly for $n\ge1$.
+
+For $b\ge2$ put $v=p^{b-1}$ and $x=X_v>1$. Dividing the difference of $p$th powers with root
+sum $2x$ and product $-1$ gives $4x^2+1$ for $p=3$, and $(8x^3+5x)^2-(x^2-1)$ for $p=7$. Both
+fall strictly between consecutive squares. For 7 the subtracted quantity is positive and less
+than $2(8x^3+5x)-1$.
+
+The other odd prime powers and the small multipliers in the even branch admit the following
+common trace check.
+
+\subsection{Trace check}
+
+Let $q$ be odd, $T=\alpha^v$, $\epsilon=(-1)^v$, $z=T^{-2}$ and $J=(q-1)/2$. For $X_{vq}/X_v$
+take $\sigma=\epsilon$. For $P_{vq}/P_v$ with odd $v$ take $\sigma=1$. Each positive square
+root is
+\[
+y=T^J\sqrt{1+\sigma z^q}\,(1+\sigma z)^{-1/2}.
+\]
+
+Both quotients are integers by symmetric division of the corresponding sum or difference of
+powers. For the sum this uses odd $q$.
+
+Assume $v\ge q\ge5$ and $q\ne7$. Put $c_i=(-\sigma)^i4^{-i}\binom{2i}{i}$ and $r=\lfloor
+J/2\rfloor$. Retain $0\le i\le r$ in the denominator expansion. Replace $T^k$ by
+$T^k+\epsilon^kT^{-k}=2X_{vk}$ for $k=J-2i>0$ and keep $1$ for $k=0$. The rational sum $A$
+obtained this way satisfies
+\[
+|y-A|\le 2T^{J-2q}+\frac{2T^{-1}}{1-z}<4/T<4^{-r}.
+\]
+
+The numerator error uses $|\sqrt{1+\sigma z^q}-1|\le z^q$. The other errors sum the omitted
+terms and added conjugates in steps of two. The last strict inequality uses $4\cdot4^r\le4\cdot
+2^{(q-1)/2}<2^q<T$.
+
+The coefficient valuation drops by $1+\nu_2(i)$ at step $i$. Each positive trace adds one to
+the valuation and the constant adds zero. Therefore the last summand has uniquely lowest
+valuation. It is negative for $r\ge2$, and for $q=5$ the last term is a half-integer. Since
+$4^rA$ is integral, $y$ cannot be an integer.
+
+For $X_{vq}/X_v$ with $v\ge27$ and $q=3,7$ put $D=2X_v>4$. The quotients are respectively
+\[
+D^2-3\epsilon,\qquad
+H^2+7D^2/4-7\epsilon,\quad H=D^3-7\epsilon D/2.
+\]
+
+The first misses $D^2$ by three, less than either adjacent square gap. In the second $H$ is
+integral and $0<7D^2/4-7\epsilon<2H+1$. This finishes all odd prime powers and, in particular, all
+associated quotients for $v\ge27$ and odd $3\le q\le19$.
+
+\subsection{A coefficient estimate for large indices}
+
+Assume $v\ge27$ and odd $q\ge21$ in the associated quotient $X_{vq}/X_v$.
+Retain $T,\epsilon,z,J,c_i$ from the trace check, now defining $c_i$
+for all nonnegative $i$.
+
+Here $\sigma=\epsilon$. Set
+\[
+h=\lfloor(q-5)/16\rfloor,\quad S=4h,\quad n=J+6h+1.
+\]
+
+Then $h\ge1$, $16h+5\le q\le16h+19$, $n\le14h+10$, $n-S-J=2h+1$ and $q-n\ge2h+2$. Also
+$z<2^{-67}$ since $\alpha^4=17+12\sqrt2>32$.
+
+Suppose $y$ is integral. For $n-S\le m\le n$ take
+\[
+E_m=y(T^{2m-J}+\epsilon^J T^{J-2m})
+   -c_m-\sum_{i=1}^m c_{m-i}(T^{2i}+T^{-2i}).
+\]
+
+Both parentheses are integral traces, so $4^n E_m$ is integral. The first product with $y$
+starts with $z^{-m}(1+\epsilon z)^{-1/2}$ after removing the numerator square root. Its
+nonpositive powers cancel exactly. Consequently
+\[
+E_m=\sum_{\ell=1}^{2h}(c_{m+\ell}-c_{m-\ell})z^\ell+R_m,
+\quad
+|R_m|\le2z^{q-m}+2z^{m-J}+2z^{2h+1}/(1-z)<6z^{2h+1}.
+\]
+
+Here the second error covers the conjugate in the first trace. The two tails use $|c_i|\le1$.
+
+Let $F=1+\epsilon x$, $U=F^{-1/2}$, $\theta=x\,d/dx$, and define
+\[
+B(t)=\binom{t+2h}{3h}\binom{2h-t}{h},\qquad
+\mathcal D=F^{S-1/2} B(\theta) F^{1/2}.
+\]
+
+On the integers from $-2h$ through $2h$, $B$ has value one at $h$ and zero elsewhere. The
+operator sends $x^t U$ to $B(t)x^tF^{S-1/2}$. The row giving its coefficient at $x^n$ only uses
+positions $n-S,\ldots,n$, with denominators dividing $4^S$ and sum of absolute weights at most
+$2^{25h+n}$. To verify these assertions expand $B(t)=\sum_i b_i\binom ti$ by differences. On
+$0\le t\le S$ the binomial tops, after negative-top reflection, are at most $6h$ and $3h$.
+Hence the integers $b_i$ have modulus at most $2^{9h+i}\le2^{13h}$. By the product rule the
+terms of the operator are
+\[
+b_i\binom{1/2}{j}\epsilon^j x^jF^{S-j}\binom\theta{i-j},
+\qquad 0\le j\le i\le S.
+\]
+
+The polynomial factor has degree $S$ and coefficient norm at most $2^S$. The half-binomial has
+modulus at most one and denominator dividing $4^j$ by $F^{1/2}=FU$. The diagonal binomials have
+nonnegative top at most $n$ and modulus at most $2^n$. Finally $(S+1)^2\le2^{2S}$, giving the
+stated bound.
+
+Apply this row to the $E_m$ to get $W$. Their truncated parts are coefficients of
+$\sum_{\ell=1}^{2h}z^\ell(x^{-\ell}-x^\ell)U$. Only the negative summand at $\ell=h$ survives,
+giving
+\[
+4^{n+S}W\in\mathbb Z,\quad
+|W+z^hg|<6\cdot 2^{25h+n} z^{2h+1},
+\qquad g=[x^{n-h}]F^{S-1/2}.
+\]
+
+The nonintegral exponent gives $g\ne0$. The identity $F^{S-1/2}=F^S U$ gives $2^{-2n}\le
+|g|\le2^S$. Dividing the error by $z^h$ gives less than $2^{-2n}$ because
+\[
+3+25h+3n\le67h+33<67(h+1).
+\]
+
+Thus $W\ne0$. Yet $|W|<z^h(2^S+1)<4^{-n-S}$ since $2n+3S+1\le40h+21\le61h<67h$. This
+contradicts integrality after scaling.
+
+\subsection{A logarithmic bound for small initial indices}
+
+For the remaining range $1\le v\le26$, suppose $X_{vq}=X_v y^2$.
+Use $N=vq$ locally in this estimate, with $q$ odd and at least three. Let $K=\mathbb Q(i,\sqrt2)$,
+$w=1+\epsilon\alpha^{-2N}=2X_v y^2\alpha^{-N}$ and $F=K(\sqrt w)$. The field is totally
+imaginary of degree $d=4$ or $8$. When the extension is quadratic, $\sqrt{2X_v\alpha^{-N}}$ is
+an integral generator over $K$. Its order has relative discriminant ideal $(8X_v)$ since
+$\alpha$ is a unit. Using $|\Delta_K|=256$ and the tower formula gives
+\[
+|\Delta_F|\le256^2(8X_v)^4=2^{28}X_v^4<e^{128}
+\]
+for $v\le26$, including the trivial extension. This uses $X_v<\alpha^v$, $\log\alpha<1$,
+$\log2<0.7$.
+
+Put $u=1+\sqrt w$ with the positive square root at the chosen place. Its product with $1-\sqrt
+w$ is a unit, so $u$ is a unit. At any embedding both factors have absolute value at most
+$3\alpha^N$, and their product has modulus at least $\alpha^{-2N}$. Hence
+$|\log|\tau(u)||\le4N$. At the chosen place $0<|u/2-1|<\alpha^{-2N}/2$.
+
+We use the estimates of B\'erczes, Evertse and Gy\H{o}ry~\cite[Lemmas 3.5 and 3.9, Proposition
+3.10]{BEG}. We give the constants explicitly.
+
+\begin{itemize}
+\item With $s=d/2-1\le3$, use ordinary log moduli from one embedding of each complex pair,
+dropping the last coordinate. The unit lattice determinant is $R=2^{-s}R_F\le e^{64}128^8$ by
+Lemma 3.5. The factor $2^{-s}$ accounts for the complex-place normalization.
+\item Let $b_j$ be successive minima for the sup norm, achieved by units $\eta_j$ with
+independent vectors. Minkowski's second theorem~\cite{Cassels} gives $\prod b_j\le R$. Their
+sublattice has determinant $IR\le s!\prod b_j$, so index $I\le6$. Consequently
+$u^I=\xi\prod\eta_j^{m_j}$ with $\xi$ torsion. Cramer's rule gives $|m_j|\le4Ns!\prod_{i\ne j}
+b_i/R\le4Ns!/b_j$.
+\item The omitted logarithm is minus the sum of the others. Thus $h(\eta_j)\le s b_j$ for
+absolute logarithmic height. Lemma 3.9 gives $h(\eta_j)\ge8^{-4}$, and each height is at least
+the proposition's floor $m(d)$ since the individual degree is at most $d$. Thus
+$B=\max(3,I,|m_j|:1\le j\le s)$ satisfies $\log B\le\log N+20$.
+\item Apply Proposition 3.10 to $\Lambda=\xi\,2^{-I}\prod\eta_j^{m_j}-1=(u/2)^I-1$. It cannot
+vanish since a unit cannot have $I$th power $2^I$. The height factors for $\xi$ and 2 are at
+most one. The full product is at most $8^3R$. There are at most five bases and the
+infinite-place multiplier is $2/\log2$. Writing $t$ for the number of bases and $\Theta$ for the
+product of their height factors, the proposition gives
+\[
+ 2\log|\Lambda|>
+ -12(16 e d)^{3t+2}(\log d)^2\frac{2}{\log 2}\Theta\log B
+\]
+at this complex place.
+\end{itemize}
+
+Weakening the resulting lower bound gives
+\[
+\log|\Lambda|>-36(128e)^{17}(\log8)^2\,8^3e^{64}128^8\log B
+>-e^{225}(\log N+20).
+\]
+
+The log of the coefficient is below $4+17\cdot6+6+9+64+8\cdot5=225$. On the other side
+$|(1+t)^I-1|\le I|t|e^{I|t|}$ at $t=u/2-1$ gives
+\[
+\log|\Lambda|<\log3-2N\log\alpha+3\alpha^{-2N}<-N.
+\]
+
+The last inequality holds at $N=3$ and improves thereafter. Since $N/(\log N+20)$ is increasing
+and $e^{10}>255$, we have $q\le N<e^{235}$.
+
+\subsection{Finite verification}
+
+A square quotient makes $X_vX_{vq}$ an integer square. A negative character rules this out.
+Zero is always retained. For each odd prime used in the initial calculation, tabulate the
+quadratic characters of $X_j$ by the recurrence modulo that prime. Stop at the first return of
+$(X_j,X_{j+1})$ to $(1,1)$. The recurrence is reversible, so this gives a full period.
+
+We use these tables for selected primes under 200,000. For each $v$, retain a table only when
+its measured period divides $55440v$ and $X_v$ is nonzero modulo the trial prime. All odd
+classes modulo 55440 outside the desired conclusion are eliminated. The conclusion is
+$q\equiv1\bmod M$ for odd $v$ and $q\equiv\pm1\bmod M$ for even $v$, with $M=27720$ except
+$M=13860$ for $v=16$. Since $X_{-n}=(-1)^n X_n$, we can choose $Q=\pm q$ with $Q\equiv1\bmod M$
+while preserving $X_{vQ}$.
+
+For a new prime $r\nmid M$ and even $k\mid M$ consider $a_t=X_{v+vkt}$. The step $vk$ is even,
+so the exact recurrence is
+\[
+a_{t+2}=2X_{vk}a_{t+1}-a_t.
+\]
+
+The ancillary program \texttt{check-sparse.py} checks directly modulo each trial prime $p$ that
+$(a_r,a_{r+1})$ equals $(a_0,a_1)$ or its negative, permitting the latter only when $-1$ is a
+square. The recurrence is reversible. Thus the character repeats for every integer $t$,
+including negative ones. At $t=(Q-1)/k$ we have $a_t=X_{vQ}$. If $\delta=(Q-1)\bmod r$ then
+$t\equiv \delta k^{-1}\bmod r$. Every nonzero $\delta$ is eliminated, including $\delta=-1$.
+Consequently $Q\equiv1\bmod Mr$. Use even $2\le k<5000$ dividing $M$. Try $p=h-1,h+1,2h+1$ with
+$h=kr$, and additionally $h=kr^2$ when $r\le63$. Retain primes by sieving. The tested period
+justifies each exclusion independently of the choice of candidates. The sieve and the final
+modulus comparison use exact integer arithmetic.
+
+For $v\le26$, the 51 primes from 13 through 263 give minimum modulus greater than
+$2^{350}>e^{235}+1$. Thus $Q=1$, contradicting $q\ge3$. This proves
+Proposition~\ref{prop:one}.\qed
+
+\section{An alternative argument at prime level}\label{sec:B}
+
+This appendix gives an optional proof of Proposition~\ref{prop:one}.
+It uses the same floor certificate as the main text and replaces the
+estimates and congruence lifting of Appendix~\ref{sec:A}.
+The case $N=2^a$, $a\ge1$ follows from $v_2(L_N)=1$.
+Take $N=2^a p^b$ with $p$ an odd prime, $b\ge1$, $w=p^{b-1}$ and
+suppose $L_N$ square. All sign tests of Section~\ref{sec:2} apply
+in their specified ranges. In particular the paired condition for
+$a\ge3$ suffices throughout Section~\ref{sec:7}.
+
+Work modulo four with $J(x)=J_p(x)$, and put $e=e(p)$. On the units
+of $\mathbb F_p$ one has
+\[
+ J(x)\equiv e\pmod2,\qquad J(-x)=-J(x),\qquad J(1/x)=-J(2x).
+\]
+By Lemma~\ref{lem:nz}, $J$ is nonconstant on units. For
+$cd(c-d)\ne0$ the exact four-term identity \eqref{eq:fourJ} gives
+\begin{equation}\label{eq:fourprime}
+ J(c/d)+J(d/c)+J((c-d)/d)-J((c-d)/c)=0.
+\end{equation}
+
+\subsection{Indices divisible by four}
+For $a\ge3$ the last sum of Section~\ref{sec:7} reduces to
+$J(2x)=J(x)$ modulo four, by the calculation at the start of
+Section~\ref{sec:8} before passing to bits. Hence
+$J(1/x)=-J(x)$. Applying \eqref{eq:fourprime} at $(t+1,t)$ gives
+$J(t+1)=J(t)$ for $1\le t\le p-2$, a contradiction.
+
+For $a=2$ the paired bit $b_p$ vanishes because $b_1=0$.
+Indeed $B(1,1)$ has absolute norm two, so the correction for
+this fixed element is trivial against any $(8t,1)$ by locality.
+Thus $B_p(4x)-B_p(x)=0$ modulo four on units, or
+$J(2x)=-J(x)$ after a change of variable. Now $J(1/x)=J(x)$.
+At the same pair the first two terms of \eqref{eq:fourprime}
+give $2e$, so $J(t+1)=J(t)+2e$. For $p\ge5$, comparing
+$J(4)=J(1)$ forces $6e=0$ modulo four. This gives $e=0$ and again
+constancy. For $p=3$ the quotient $X_{3v}/X_v=(2X_v)^2-3$,
+$v=2w$, lies strictly between consecutive squares since $X_v\ge3$.
+
+\subsection{The two remaining cases}
+On units define $j(x)=(J(x)-e)/2\pmod2$, with $j(0)=0$.
+Negation adds $e$, and $j(1/x)=j(2x)+e$. The four-term
+sum for $j$ is $e$ by \eqref{eq:fourprime}. Use the operators
+$U,P,S$ from Section~\ref{sec:6}, put $\delta_i(t)=[t=i]$
+and $\rho=1+\delta_0$. All operator identities below are over
+$\mathbb F_2$, with $SP=P^2S$.
+
+\smallskip
+\noindent\textit{Odd indices.}
+Equation~\eqref{eq:oddtest} implies $f_p=0$ since $F_1=1$.
+Reflection forces $e=0$. The crossing congruence gives
+$j(x)+j(2x)+j(4x)=0$ by telescoping three doublings.
+Put $W=j$ and $c=j(1)=j(2)$. Then $j(1/2)=0$.
+The five rows of Section~\ref{sec:6} apply with $R=0$ off
+$0,\pm1$. Evaluating there as well gives
+\[
+ PW=SW+H,\qquad (1+S+S^2)W=0,\qquad H=c(\delta_1+\delta_{-1}).
+\]
+In fact the discrepancy $PW+SW$ at $0,1,-1$ is $0,c,c$.
+Applying $S$ and $S^3$ to the first equation and using $S^3W=W$
+yields
+\[
+ (1+P+P^3)W=(1+P^2+S)H,\qquad (P^8+P)W=H+S^3H.
+\]
+For $Q=P^5+P^3+P^2+P$, the identity $Q(1+P+P^3)=P^8+P$
+and expansion in shifts give
+\[
+ 0=Q(1+P^2+S)H+H+S^3H
+   =c\sum_{i\in\{2,3,4,5,7\}}(\delta_i+\delta_{-i}).
+\]
+If $p>7$, then $p\ge17$ since $e=0$, so the ten offsets are
+distinct and $c=0$. The homogeneous equation gives period nine
+as in Section~\ref{sec:6}, contradicting nonconstancy. The only
+remaining prime with $e=0$ is $7$. For $p=7$ put $x=X_w$.
+The quotient $P_{7w}/P_w=(8x^3+5x)^2-(x^2-1)$ is square at
+$w=1$ only. Otherwise $0<x^2-1<2(8x^3+5x)-1$.
+
+\smallskip
+\noindent\textit{Twice an odd index.}
+Put $D=2X_w\ge2$. For $p=3$ the quotient is $D^2+3$, strictly
+between $D^2$ and $(D+1)^2$. For $p=5$ it is $D^4+5D^2+5$,
+strictly between $(D^2+2)^2$ and $(D^2+3)^2$.
+Take $p\ge7$. Again $f'_1=0$ by locality since $B(1,0)=\sqrt2$.
+Section~\ref{sec:7} gives $f'_p=0$.
+The formula for $2f'_p$ implies on units
+\[
+ j(4x)=j(x)+R,\qquad R=e+\frac{(p^2-1)/24-e}{2}\pmod2.
+\]
+Put $W(x)=j(x)+j(1)$ on units and $W(0)=0$.
+Then $W(1)=0$, $W(2)=e$, $W(1/2)=e+R$, and
+$W(x/2)=W(1/x)+R+e$ on units.
+
+In the five rows of Section~\ref{sec:8} use $W$ in place of $j$ and
+$K(x)=W(x)+W(1/x)$. For $t\ne0,\pm1$ the right sides become
+$0,0,0,e,0$ in that order. To check this, the initial four-term
+right side is $e$. Each of the first two rows uses two halvings,
+adding $R+e$ each, and one replacement of $W(2/x)$ by $W(x)+e$.
+The five rows have respectively $0,2,3,0,3$ negations, each adding
+$e$. Summing yields $K(t)+W(t-1)+W(t+1)=e$.
+The discrepancy $(1+P)W+SW$ at $0,1,-1$ is $e,R,R+e$.
+We obtain
+\[
+ (1+P)W=SW+H,\qquad S^2W=W+R\rho,\qquad
+ H=R\rho+e(\delta_0+\delta_{-1}).
+\]
+As in Section~\ref{sec:8}, put $L=P+P^2+P^3$ and
+$G=(1+P^2)H+SH+R\rho$. Applying $S$ gives $LW=G$.
+Applying $S^2$ to the first equation and using
+$P^4+P=(1+P)L$ gives, on expanding in shifts,
+\[
+\begin{aligned}
+0&=(1+P)G+H+S^2H+RP^4\rho\\
+ &=R\left(\rho+\sum_{i\in\{2,3,4\}}(\delta_i+\delta_{-i})\right)
+       +e(\delta_3+\delta_{-3}).
+\end{aligned}
+\]
+Evaluation at $1$ gives $R=0$, then evaluation at $3$ gives $e=0$.
+Thus $LW=0$ implies period ten, contradicting nonconstancy
+since $p\ge7$. This proves the alternative argument.\qed
+
+\section{Direct arithmetic checks of the signs}\label{sec:C}
+
+The following formulas explain the independent tests in
+\texttt{direct\_signs.py}. They do not use the finite table of local
+corrections. Write $(x\mid m)$ for the Jacobi symbol, with $(x\mid1)=1$.
+
+For even $u$ put $M=1+4P_u^2$ and $Z=X_u(1+2P_u)$. Then
+\[
+ S((j,v),(u,1))=\big(X_j+2X_uP_j-Z^v\mid M\big)
+\]
+when the determinant is odd. In fact $Z^2=2P_u$, $Z^4=-1$ and
+$Z-Z^3=2X_u$ modulo $M$, using $X_u^2=1+2P_u^2$. Thus
+$\zeta\mapsto Z$ induces a surjection from the quotient by the odd
+part of $(B(u,1))$ to $\mathbb Z/M\mathbb Z$. Its source has size $M$
+by the norm in Section~\ref{sec:2}. The resulting isomorphism gives the
+formula with all multiplicities.
+
+For the last row put $l=A_s$, $j\equiv1\pmod4$, $h$ even and
+$\epsilon_j=(2\mid |j|)$. Then
+\[
+ S((hj,j),(l,2))=\big(1-X_l+2\epsilon_j(1+X_l)P_{hj}\mid P_s\big).
+\]
+Indeed, away from two the ideal of $\alpha^l-i$ is extended from the
+Gaussian ideal $(P_s,i-X_l)$. The conjugate of $\alpha^l-i$ over $\mathbb Q(i)$ is
+an associate. Subtracting gives $2\sqrt2 P_l$ in the ideal, proving
+one inclusion, and the reverse follows by substitution. The Gaussian
+quotient is $\mathbb Z/P_s\mathbb Z$ since $X_l^2\equiv-1\pmod{P_s}$.
+The character against the extended ideal is the character of the
+relative norm by the finite field norm formula, and multiplication gives
+\[
+ N_{K/\mathbb Q(i)}(\alpha^{hj}-\zeta^j)=1-i+2\epsilon_j(1+i)P_{hj}.
+\]
+Swapping the ordinary sign and evaluating its correction
+at $(0,1)$ gives
+$F_s(t)=(1+2X_lP_{8t}\mid P_s)$, since
+$(1+X_l)/(1-X_l)=X_l$ modulo $P_s$.
+For the higher row take
+$8t=\epsilon_j(-1)^{h/2}hj+bl$. Then $b\equiv h\pmod4$ and
+$\alpha^{bl}\equiv X_l^b\equiv(-1)^{h/2}\pmod{P_s}$. As $hj$ is
+even, $P_{8t}\equiv\epsilon_jP_{hj}\pmod{P_s}$. Thus
+\[
+ S((hj,j),(l,2))=(1-X_l\mid P_s) F_s(t).
+\]
+The prefactor cancels over every even number of numerator rows.
+
+\section*{Reproducibility}
+Two finite computations enter the proof via Appendix~\ref{sec:A}. With Python 3.10 or later
+and assertions enabled, run the following commands in the directory
+containing the two ancillary files. Only the standard library is needed.
+\begin{verbatim}
+python3 check-basics.py
+python3 check-sparse.py --short
+\end{verbatim}
+The first program checks all $8(915+1)=7328$ comparisons in
+Section~\ref{sec:3}. It also performs diagnostic tests of the symbol
+computations. The second checks the initial congruences for the
+$26$ values of $v$ in Appendix~\ref{sec:A} and all $26\cdot51=1326$
+lifting steps. The larger range available by omitting the option
+\texttt{-{}-short} is unnecessary for the proof. If the alternative
+argument of Appendix~\ref{sec:B} is used, only the first program
+is required.
+
+Further checks of the proposed argument accompany the source.
+The script \texttt{twist.py} tests the two denominator comparisons
+using the same local symbol code. The script \texttt{direct\_signs.py}
+uses direct integer Jacobi evaluations. The script
+\texttt{prime\_checks.py} tests prime-level identities, paths and
+series coefficients. These checks are diagnostic.
+
+For an independent finite test, \texttt{python3 rank.py 8192}
+uses only the Pell recurrence and ordinary quadratic residues. At
+each test prime avoiding every term in the interval, the bit vector
+of nonsquares annihilates every square relation. Binary elimination
+gives rank $8189$, a lower bound on the square-class rank. The
+three explicit relations give the matching upper bound.
+
+An independent test of Theorem~\ref{thm:A} through the same bound is
+\texttt{first\_appearances.py}. For each $N\ge3$ strip from $P_N$
+all prime powers supported in the terms $P_{N/p}$, $p$ prime dividing
+$N$, by repeated gcd and division. This removes exactly the old primes.
+Indeed $\gcd(P_i,P_j)=P_{\gcd(i,j)}$ by Euclidean reduction using
+$P_{u+v}=P_{u+1}P_v+P_uP_{v-1}$ for $u,v\ge1$ and coprimality of
+consecutive terms. Every proper divisor of $N$ divides some $N/p$.
+The remaining part is odd and is square exactly at $7,30$ in the
+tested interval, with values $169,961$. Neither finite argument
+establishes the assertions for unbounded indices.
+
+\section*{Use of generative AI}
+The author used Astra~6.3 extensively throughout this project,
+including mathematical exploration, development and revision of proofs,
+counterexample searches, literature comparisons, implementation of
+verification programs and preparation of the text. OpenAI's ChatGPT
+and Codex tools also assisted with source checking, mathematical
+analysis, tests and manuscript revision. The computational checks described above
+concern specific finite steps. They do not verify the proof as a whole.
+
+\clearpage
+\begin{thebibliography}{99}
+\raggedright
+\bibitem{Atoms}
+G. Alecci, P. Miska, N. Murru and G. Romeo,
+\emph{On alternative definition of Lucas atoms and their $p$-adic valuations},
+\href{https://arxiv.org/abs/2308.10216v1}{arXiv:2308.10216v1} (2023).
+See also \href{https://doi.org/10.1007/s00605-025-02087-w}{doi:10.1007/s00605-025-02087-w}.
+
+\bibitem{BEG}
+A. B\'erczes, J.-H. Evertse and K. Gy\H{o}ry,
+\emph{Effective results for hyper- and superelliptic equations over number fields},
+Publ. Math. Debrecen \textbf{82} (2013), 727--756. We cite the version
+\href{https://arxiv.org/abs/1301.7168v1}{arXiv:1301.7168v1} [math.NT] (2013).
+
+\bibitem{BHV}
+Y. Bilu, G. Hanrot and P. M. Voutier, \emph{Existence of primitive
+divisors of Lucas and Lehmer numbers}, J. Reine Angew. Math.
+\textbf{539} (2001), 75--122,
+\href{https://doi.org/10.1515/crll.2001.080}{doi:10.1515/crll.2001.080}.
+
+\bibitem{Cassels}
+J. W. S. Cassels, \emph{An Introduction to the Geometry of Numbers},
+Grundlehren der mathematischen Wissenschaften 99, Springer, Berlin, 1959.
+
+\bibitem{PS}
+I. Doxsee, \emph{Squares among the primitive factors of the Pell
+sequence}, earlier manuscript,
+\href{https://github.com/iandoxsee/primitive-pell-squares/blob/de855f17db2061eaa3ca7872636b8e789edb8809/paper/main.tex}{GitHub, primitive-pell-squares, revision de855f1}.
+
+\bibitem{Ercan}
+E. Ercan, \emph{Powerful Fibonacci, Lucas and Pell numbers, non-Wieferich
+primes and arithmetic counting}, Zenodo (2026),
+\href{https://doi.org/10.5281/zenodo.25482904}{doi:10.5281/zenodo.25482904}.
+
+\bibitem{Gran}
+A. Granville, \emph{Primitive prime factors in second-order linear
+recurrence sequences}, Acta Arith. \textbf{155} (2012), 431--452,
+\href{https://doi.org/10.4064/aa155-4-7}{doi:10.4064/aa155-4-7}.
+
+\bibitem{GT}
+X. Guo and Z. Tao, \emph{Counterexamples to Stanley's conjecture on dimer
+coverings}, preprint, \href{https://arxiv.org/abs/2605.28195v1}{arXiv:2605.28195v1} [math.CO] (2026).
+
+\bibitem{Guy}
+R. K. Guy, \emph{Unsolved Problems in Number Theory}, 2nd ed.,
+Problem Books in Mathematics, Springer, New York, 1994.
+
+\bibitem{Kym}
+D. Kym, \emph{Valuation separation for coprime Lucas products},
+preprint, \href{https://arxiv.org/abs/2605.24909v1}{arXiv:2605.24909v1} (2026).
+
+\bibitem{Lag}
+A. L\"ageler, \emph{The values of Dedekind sums: a proof of Girstmair's
+conjecture}, preprint, \href{https://arxiv.org/abs/2612.03767v1}{arXiv:2612.03767v1} [math.NT] (2026).
+
+\bibitem{Le}
+M. Le, \emph{On Ribenboim's problem concerning Pell sequences},
+Adv. Math. (Beijing) \textbf{31} (2002), no.~6, 510--516 (in Chinese).
+English summary, \href{https://zbmath.org/6173945}{Zbl 1264.11021}.
+
+\bibitem{Ljunggren}
+W. Ljunggren, \emph{Zur Theorie der Gleichung $x^2+1=Dy^4$},
+Avh. Norske Vid. Akad. Oslo \textbf{1942}, no.~5, 1--27.
+
+\bibitem{LY}
+J. Luo and P. Yuan, \emph{Square-classes in Lucas sequences},
+Adv. Math. (Beijing) \textbf{35} (2006), no.~2, 211--216 (in Chinese),
+\href{https://zbmath.org/7492021}{Zbl 1482.11025}.
+
+\bibitem{Neukirch}
+J. Neukirch, \emph{Algebraic Number Theory}, translated by N. Schappacher,
+Grundlehren der mathematischen Wissenschaften 322, Springer, Berlin, 1999.
+
+\bibitem{OEIS}
+OEIS Foundation Inc., \emph{The On-Line Encyclopedia of Integer Sequences},
+entry A008555, Primitive parts of Pell numbers,
+\url{https://oeis.org/A008555}.
+
+\bibitem{Ogg}
+A. P. Ogg, \emph{Diophantine equations and modular forms},
+Bull. Amer. Math. Soc. \textbf{81} (1975), 14--27.
+
+\bibitem{RG}
+H. Rademacher and E. Grosswald, \emph{Dedekind Sums},
+Carus Mathematical Monographs 16, Mathematical Association of America,
+Washington, DC, 1972.
+
+\bibitem{Riasat}
+S. Riasat, \emph{On primitive divisor multiplicities of Lucas sequences},
+preprint, \href{https://arxiv.org/abs/2611.20650v1}{arXiv:2611.20650v1} (2026).
+
+\bibitem{Rib}
+P. Ribenboim, \emph{Pell numbers, squares and cubes},
+Publ. Math. Debrecen \textbf{54} (1999), 131--152,
+\href{https://doi.org/10.5486/PMD.1999.1987}{doi:10.5486/PMD.1999.1987}.
+
+\bibitem{Shimura}
+G. Shimura, \emph{Introduction to the Arithmetic Theory of Automorphic
+Functions}, Publications of the Mathematical Society of Japan 11,
+Iwanami Shoten, Tokyo, and Princeton University Press, Princeton, NJ, 1971.
+\end{thebibliography}
+\end{document}

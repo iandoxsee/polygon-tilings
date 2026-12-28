@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="242" viewBox="0 0 900 242" role="img" aria-labelledby="t d">
+<title id="t">A new prime can appear once or twice</title>
+<desc id="d">In Fibonacci term 9 one copy of 17 remains unpaired. In Pell term 7 two copies of 13 make a square.</desc>
+<rect width="900" height="242" rx="12" fill="#f3f6fa"/>
+<path stroke="#c3ced9" d="M450 24V218"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#17314a" text-anchor="middle">
+<g font-size="22" font-weight="bold"><text x="225" y="41">Fibonacci · term 9</text><text x="675" y="41">Pell · term 7</text></g>
+<g fill="#dfe8f1"><rect x="220" y="65" width="64" height="60" rx="10"/></g>
+<rect x="332" y="65" width="74" height="60" rx="10" fill="#026e62"/>
+<rect x="644" y="65" width="200" height="60" rx="10" fill="#375687"/>
+<g font-size="32"><text x="141" y="106">34 =</text><text x="252" y="106">2</text><text x="308" y="106">×</text><text x="561" y="106">169 =</text>
+<g fill="white" font-weight="bold"><text x="369" y="106">17</text><text x="744" y="106">13 × 13</text></g></g>
+<g font-size="21" font-weight="bold"><text x="225" y="167" fill="#026e62">One copy of 17</text><text x="675" y="167" fill="#375687">Two copies of 13</text></g>
+<g font-size="18"><text x="225" y="204">Earlier terms cannot pair it.</text><text x="675" y="204">The new prime already forms a pair.</text></g>
+</g></svg>

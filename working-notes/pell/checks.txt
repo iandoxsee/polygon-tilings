@@ -1,0 +1,57 @@
+Python 3.12.14
+
+$ python3 check-basics.py
+Scaling potential verified on 1536 ordered pairs and 128 ends
+Residue characteristics [3, 5, 7, 11, 17, 577]
+3072 residue matrices and 915 nonidentity generators
+Direct transformed floor comparisons including base cases 7328
+Jacobi and literal floor comparisons 8283 units and 1918 nonunits
+
+$ python3 check-sparse.py --short
+26 starting implications passed
+1326 lifting stages passed
+Least modulus has 354 bits
+
+$ python3 twist.py
+Cases a=0,1,2,>=3 [(0, 150), (1, 156), (2, 276), (3, 303)] max first witness position 18
+r,q,case,first position 35 1800193921 0 9
+r,q,case,first position 41 1746860020068409 0 2
+
+$ python3 direct_signs.py
+q 17 r 8 a 3 b 1 w 1 first negative 1
+q 17 r 8 a 3 b 2 w 17 first negative 1
+q 41 r 10 a 1 b 1 w 1 first negative 1
+q 41 r 10 a 1 b 2 w 41 first negative 1
+q 73 r 36 a 2 b 1 w 3 first negative 1
+q 73 r 36 a 2 b 2 w 219 first negative 1
+q 97 r 48 a 4 b 1 w 1 first negative 2
+q 137 r 17 a 0 b 1 w 1 first negative 2
+q 137 r 17 a 0 b 2 w 137 first negative 2
+q 193 r 96 a 5 b 1 w 1 first negative 2
+q 241 r 40 a 3 b 1 w 1 first negative 6
+q 257 r 64 a 6 b 1 w 1 first negative 1
+q 281 r 140 a 2 b 1 w 1 first negative 5
+q 313 r 78 a 1 b 1 w 1 first negative 1
+q 521 r 65 a 0 b 1 w 1 first negative 4
+q 577 r 16 a 4 b 1 w 1 first negative 5
+q 641 r 320 a 6 b 1 w 1 first negative 7
+q 673 r 336 a 4 b 1 w 1 first negative 5
+q 769 r 384 a 7 b 1 w 1 first negative 6
+Simultaneous signed comparisons 147
+Exact unit tests of all three lower rows 824
+Lower repeated-factor scaling tests 525
+Full lift identities 104 including 32 nonunits and 48 negative results from 442 opposite pairs
+Single higher-power identities 5290 with 2645 negative normalization factors
+
+$ python3 prime_checks.py
+Prime levels 96 through 509, exact unit positions 22450
+Path pairs 555 including 211 negative endpoints and 10 levels with explicit R obstruction in this sample
+Power-series coefficient valuations 336
+Formal Laurent polynomial eliminations passed
+
+$ python3 first_appearances.py
+Indices 3 through 8192. Square new parts {7: 169, 30: 961}
+Full earlier-term comparison through index 128 passed
+
+$ python3 rank.py 8192
+First 8192 terms. Rank 8189 of 8189 nonzero-support rows from 9723 primes. Last prime 123677

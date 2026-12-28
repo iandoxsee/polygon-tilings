@@ -1,0 +1,39 @@
+# New prime divisors of odd multiplicity in the Fibonacci sequence
+
+**Ian Doxsee · Research draft · Extensive use of Astra 6.3**
+
+[Read the paper](Fibonacci.pdf) · [Mathematical background](PS.pdf) · [Source](Fibonacci.md) · [Run log](checks.txt)
+
+The proposed classification leaves only 6 and 12 among positive indices above 2 without a prime appearing for the first time to odd multiplicity. If the prime must avoid the discriminant 5, also exclude 5. A different result in the same paper concerns nonsquare cyclotomic factors at every positive odd recurrence coefficient. Only the ordinary Fibonacci case has the full first-appearance statement here.
+
+## Where to start
+
+Pages 1–2 state both claims and the consequences for products. They illustrate the issue at 153, where the prime 17 occurs despite first appearing at index 9. The paper gives proposed proofs, with no claim of peer review or of historical priority. The author used Astra 6.3 extensively, with further assistance from ChatGPT and Codex. Two separate AI audits are included below.
+
+| Pages | Argument | Question for the reader |
+|---|---|---|
+| 3–4 | I. Tripling obstruction | Are the path sums independent of the choice of path, including signed subdivisions? |
+| 4–10 | II–III. Odd and twice-odd indices | Do the character identities survive reduction at nonunits and the loss of powers of two? |
+| 10–13 | IV. Higher powers of two | Check the corrected local descent, the elementary transitivity argument and the comparison at the prime itself. |
+| 13–15 | V. Inherited primes at the earlier levels | Check the balanced character on the exceptional gcd class and the low-index exceptions. |
+| 15–18 | VI. Local characters for multiples of nine | Check the endpoint in the paired floor sum and the two divisor layers. |
+| 19–23 | VII. All remaining multiples of nine | Check propagation using translation by three, cancellation at missing positions, the cusp argument and the comparison at a multiple of the inherited prime. |
+
+PS reproduces the required parts of §§3–5 of the related Pell paper. The Fibonacci argument uses no computational certificate or result about Pell prime factors. The background on modular forms is the same in both papers, so a specialist check of that input would benefit both projects.
+
+## Audit record
+
+* [Descent, prime comparison and path checks](audit/review.md) identifies a false congruence in the predecessor to Part IV and gives the repair now in the paper. The older notes called Parts II, III, IV and V odd, twice, higher and witness, respectively. Its §5 discusses a discarded route which the current proof does not need.
+* [Second review of the adjacent levels](audit/global-audit.md) checks the repeated prime in the level, the path and the analytic contradiction. The optional alternative argument for bounded denominators is separate from the proof.
+* [Recorded outputs](checks.txt) include 1,600 path pairs. The 539 nonzero sums are expected, as this checks the reduction before imposing the hypothetical vanishing. The 3,640 failures of the old congruence are intentional regression tests. The corrected step passed all of them.
+
+## Reproducing the evidence
+
+Run `sh checks/run.sh` from this folder with Python 3.10 or newer, assertions enabled, a C++17 compiler named g++, and the GMP C++ development package. The direct test uses about 730 MiB. Run any Python file separately with just the standard library. The scripts have no network dependencies.
+
+* `odd.py`, `even.py`, `paired.py`, `prime.py` and `paths.py` check arithmetic, symbolic reductions and path identities.
+* `inherited.py` finds the 154 primes below 10,000 with first index divisible by nine by iterating the recurrence. It checks 924 zero identities and 1,848 Frobenius comparisons, including repeated prime factors.
+* `direct.cpp` works with full Fibonacci integers to index 131,072. Every prime shared with an earlier term divides a term at a maximal proper divisor of the index by strong divisibility. Repeated gcd and division remove exactly these primes. An integer square test on the remaining part detects failure of the proposed property.
+* `rank.py` uses characters at primes avoiding every term in the sample. Every square subset lies in the kernel of the resulting matrix. Binary elimination gives a lower bound of 8,188 on the rank for the first 8,192 terms. Four elementary relations give the matching upper bound. This calculation needs no first-appearance theorem.
+
+The tests do not prove the unrestricted results. For a PDF rebuild, run XeLaTeX twice on [Fibonacci.tex](Fibonacci.tex) and pdfLaTeX twice on [PS.tex](PS.tex). The first TeX source can also be regenerated using `pandoc -s -f markdown+tex_math_single_backslash Fibonacci.md -o Fibonacci.tex`.

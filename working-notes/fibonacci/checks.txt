@@ -1,0 +1,62 @@
+Python 3.12.14
+
+$ python3 odd.py
+symbols 43665 Dedekind 2182 primitive 7104 products 1226
+
+$ python3 even.py
+twice (1) 9270
+twice (3) 7803
+higher (1) 18396
+higher (2) 15300
+even primitive factors (including mixed multiples of nine) 4608
+twice (4) 5100
+higher (3) 10000
+signed identities 2238
+
+$ python3 prime.py
+failed old mod-8 claim 3640
+corrected descent steps 3640
+prime symbol comparisons 18990
+nonunit baselines 414
+explicit prime witnesses 562
+rank-twist comparisons 24
+
+$ python3 paired.py
+paired Dedekind formulas 2345
+twice local 17520
+higher local 35520
+three-way H equality 1988
+twice products 1206
+higher products 1206
+odd products 594
+
+$ python3 paths.py
+signed insertions 66910
+signed prime paths 4080
+Bernoulli terms 6621
+direct D, correction and four terms 12298
+telescoped neighbors 3247
+paired paths 1600
+nonzero paired path sums 539
+paired levels 16
+
+$ python3 inherited.py
+Frobenius comparisons 1848
+H(qt)=0 924
+further primes in rank 138
+higher character comparisons 120
+higher primes 50
+odd primes 49
+ranks divisible by 27 50
+repeated primes above 3 in rank 9
+twice primes 55
+Sample (q, rank) pairs {'odd': (17, 9), 'twice': (19, 18), 'higher': (107, 36), 'higher with q = 1 (mod 4)': (1801, 900)}
+
+$ python3 rank.py
+8192 indices, 9608 primes tried, 8188 retained, last prime 122327
+rank 8188 kernel dimension 4 square subsets 16
+
+$ g++ -O3 -std=c++17 direct.cpp -lgmpxx -lgmp -o direct && ./direct
+exception 6, first-appearance part 1
+exception 12, first-appearance part 1
+Passed 3 through 131072, including 14563 multiples of nine.

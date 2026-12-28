@@ -1,0 +1,390 @@
+\documentclass[11pt,reqno]{amsart}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,booktabs,microtype}
+\usepackage[letterpaper,margin=1.13in,includeheadfoot,headheight=14pt]{geometry}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{result}{Theorem}
+\renewcommand{\theresult}{\Alph{result}}
+\newtheorem{lemma}{Lemma}
+\newtheorem{proposition}[lemma]{Proposition}
+\newtheorem{corollary}[lemma]{Corollary}
+\numberwithin{equation}{section}
+\setlength{\emergencystretch}{2em}
+\renewcommand{\footnotesize}{\small}
+\raggedbottom
+\begin{document}
+\title[Background for Fibonacci]{PS. Projective sums and modular units}
+\author{Ian Doxsee}
+\date{}
+\thanks{Adapted from Sections 3--5 of the companion manuscript on Pell numbers. Prepared with extensive assistance from Astra 6.3.}
+\maketitle
+This supplement retains the section numbers used in the Fibonacci draft.
+It includes the elementary part of the Dedekind conversion, followed by
+the projective identities and the path argument. No Pell floor certificate
+or classification of Pell numbers is assumed. Write $k=\omega(n)$ for
+the number of distinct prime factors except where the letter is assigned
+locally. All congruences of rationals modulo powers of two use odd denominators.
+Write $\Gamma(h)$ for the subgroup of $\mathrm{SL}_2(\mathbb Z)$ congruent to
+the identity modulo $h$.
+\setcounter{section}{2}
+\section{The crossing count}\label{sec:3}
+For the standard identities of Dedekind sums, see~\cite{RG}. Use $((v))=\{v\}-1/2$ for
+nonintegers, zero at integers, and $s(x,q)=\sum_{i\bmod q}((i/q))((xi/q))$ for $q>0$. Put
+$\ell(q)=[q\equiv3\bmod4]$ and $e(q)=[q\equiv\pm3\bmod8]$ for odd $q$. Both are additive on
+products modulo two. The functions $B_q(v)=q s(v,q)+(q-1)/4$ and $J_q(v)=B_q(v)-B_q(v/2)$ will
+always take unit arguments, with division interpreted modulo $q$.
+
+Let $m=(q-1)/2$ for odd $q>1$, with all multipliers in this paragraph units. Write $J(u)$ for
+those $i\in[1,m]$ with $ui\bmod q>m$ and $N(u)=|J(u)|$. Multiplication by $u$ permutes the
+pairs $\{i,-i\}$, including those where $i$ is a nonunit. Therefore
+\[
+2|J(u)\cap J(v)|=N(u)+N(v)-N(v/u).
+\]
+In particular $N$ is additive modulo two.
+
+For $r_i=xi\bmod q$ the full permutation of nonzero residues gives
+\[
+q^2(s(1,q)-s(x,q))=\tfrac12\sum_{i=1}^{q-1}(i-r_i)^2=\sum_{i=1}^{m}(i-r_i)^2.
+\]
+Replacing the representatives by $2,4,\ldots,2m$ preserves the last sum pairwise up to
+permutation. The residue of $2ix$ is odd precisely for $r_i>m$. Squares modulo four now give
+$N(x)$. In other words
+\[
+ q^2(s(1,q)-s(x,q))\equiv N(x)\pmod 4.
+\]
+In particular $J_q(x)$ is integral at two with parity $N(2)\bmod2=e(q)$
+by the crossing count, since $N(2)=(q-1)/2-\lfloor q/4\rfloor$.
+Also $B_q(1)=(q^2-1)/12$ by summing squares, so $B_q(x)$ is integral at two.
+Use $s(x,1)=0$ throughout.
+
+\section{Two sums on projective positions}\label{sec:4}
+
+In this section $n$ is any odd squarefree integer greater than one.
+The prime case will be distinguished where needed. Identify pairs related by multiplying both
+coordinates by the same unit modulo $n$. We write $c/d$ for the position $[c:d]$ even for
+nonunit $d$, and $c$ for $[c:1]$. For $[c:d]$ modulo $n$ with $\gcd(c,d,n)=1$ let
+\[
+D(c,d)=n\sum_{x\bmod n}^* ((cx/n))((dx/n)),\quad
+T(c,d)=\frac{\varphi(n)}4+\frac14\sum_{x\bmod n}^* C(cx/n)C(dx/n),
+\]
+where stars restrict to units, $C(y)=\cot(\pi y)$ and both functions are zero at integers. For
+$V=D,T$ put
+$J_V[c:d]=V(c,d)-V(c,2d)$. When this is even at two, define $j_V[c:d]=J_V[c:d]/2\pmod2$.
+
+Put $a_0=\gcd(c,n)$, $b_0=\gcd(d,n)$, $c=a_0u$, $d=b_0v$ with $u,v$ chosen as units modulo $n$ by adjusting the representatives, and $w_0=n/(a_0
+b_0)$. For $A\mid a_0$, $B\mid b_0$, $m\mid w_0$, put $y_{AB}=(a_0/A)u/((b_0/B)v)$ modulo $m$
+and $\lambda=\mu(n/(ABm))$. Then
+\[
+D(c,d)=n\sum_{A,B,m}\lambda s(y_{AB},m),\qquad
+T(c,d)=\frac{\varphi(n)}4+\sum_{A,B,m}ABm\lambda s(y_{AB},m).
+\]
+These formulas follow by inclusion-exclusion over $ABm$ and summing lifts over each residue
+modulo $m$. Indeed at denominator $ABm$ the two arguments are $(a_0/A)u x/(Bm)$ and $(b_0/B)v
+x/(Am)$. The lifts at fixed $x$ modulo $m$ are independent by the Chinese remainder theorem.
+The sawtooth distributions give factor 1, the cotangents give $AB$ by multiplication, including
+zero arguments by oddness. The coefficients of $s(y_{AB},m)$ in $D,T$ are therefore $n\lambda$
+and $ABm\lambda$ respectively, by the finite cotangent formula for $s$. The only additional
+term is $\varphi(n)/4$ in $T$.
+
+\subsection{Comparison for composite levels}
+Suppose $k\ge2$. The bit numerators are sums of $J_m(y_{AB})$ with respective weights $(n/m)\lambda$ and
+$AB\lambda$. All are odd weights. Their parity is $\sum_{A,B,m}e(m)=0$ since $k\ge2$ and this
+is a linear function summed over the full Boolean cube. On subtracting and dividing by two,
+\[
+j_D+j_T=\sum_{A,B,m}\ell(n/(ABm))e(m)
+=\begin{cases}
+0 & k\ge3,\\
+e(p)\ell(q)[p\nmid cd]+e(q)\ell(p)[q\nmid cd] & n=pq.
+\end{cases}
+\]
+The first equality uses $(n/m-AB)/2\equiv\ell(n/(ABm))\pmod2$. The degree is at most two, and
+for $k=2$ only the mixed term survives. This comparison is unchanged on doubling either
+coordinate.
+
+Replacing $B$ by $b_0/B$ in the $D$ sum proves $D(c,d)=\mu(b_0)D(a_0 b_0 y,1)$ with $y\equiv
+u/(b_0v)\pmod{w_0}$ a unit modulo $n$. This works also for $w_0=1$. The corresponding $j_D$
+values agree, and so do $j_T$ by the comparison, because $\gcd(cd,n)=a_0 b_0$. Multiplication
+of $c$ by 2 or 4 multiplies the affine argument by the same factor.
+
+Write $j=j_T$. Common unit scaling, symmetry and negation give $j[d:c]=j[2c:d]$ and
+$j[-c:d]=j[c:d]$. At zero coordinates both differences vanish. Also
+\[
+T(1,1)=2T(1,2)=\frac1{12}\prod_{p\mid n}(p^2-1)
+\]
+by inclusion-exclusion and $B_m(1)=2B_m(2)=(m^2-1)/12$. The last identity for $B_m$ follows from
+$2\cot(2z)\cot z=\cot^2 z-1$ and the finite Fourier formula below, or directly at $m=1$. The
+valuation of $T(1,1)$ is at least four, so $j[1:1]=j[2:1]=0$.
+
+For completeness the finite Fourier transform of the sawtooth on residues modulo $m$, with
+positive exponential, is $-i C(t/m)/2$ at frequency $t\ne0$ by geometric summation and zero at
+frequency zero. Pairing opposite frequencies gives $4m s(y,m)=\sum_{x\bmod m}C(x/m)C(yx/m)$ for
+unit $y$. The parity $J_m(y)\equiv e(m)\pmod2$ used above follows from the crossing count and
+Gauss's lemma for the Jacobi symbol. In particular $B_m(1)=(m^2-1)/12$ and all $B_m$ at units
+are integral at two by Section~\ref{sec:3}.
+
+\subsection{Prime levels and a common identity}
+For $n=p$ prime, the definitions directly give
+\[
+ D(c,d)=p\,s(c/d,p)\quad(d\ne0),\qquad
+ T(c,d)=D(c,d)+(p-1)/4.
+\]
+Here $D=0$ at a zero entry and the second equality holds there as
+well. Thus $J_D=J_T$, zero at the endpoints and equal to
+$J_p(c/d)$ for two nonzero entries. Its parity on units is $e(p)$.
+When $p\equiv\pm1\pmod8$ the two bits agree everywhere. As in the
+composite case they obey interchange $j[d:c]=j[2c:d]$, negation
+invariance, and affine reduction (the point at infinity has bit zero).
+Now
+\[
+ j[1:1]=j[2:1]=(p^2-1)/48\pmod2,
+\]
+which is zero for $p\equiv\pm1\pmod{16}$.
+For general odd prime $p$, $J_p(-x)=-J_p(x)$ and
+$J_p(1/x)=-J_p(2x)$ on units by symmetry and scaling.
+
+\begin{lemma}\label{lem:four}
+For $c,d,c-d$ nonzero modulo $n$ and $\gcd(c,d,n)=1$,
+\begin{equation}\label{eq:fourJ}
+ J_T[c:d]+J_T[d:c]+J_T[c-d:d]-J_T[c-d:c]=0.
+\end{equation}
+When all four differences are even,
+\[
+j[c:d]+j[d:c]+j[c-d:d]+j[c-d:c]=0.
+\]
+
+\end{lemma}
+\begin{proof}
+For a unit $x$, put $A=C(cx/n)$, $B=C(-dx/n)$, $E=C((c-d)x/n)$, $V=C(2cx/n)$ and $W=C(-2dx/n)$.
+Addition and duplication give
+\[
+AB-AE-BE=1,\qquad VB+WA+EW+VE-3AB=2VW-2AB-1.
+\]
+These follow by substituting $E=(AB-1)/(A+B)$ and $V=(A^2-1)/(2A)$ and likewise for $W$. The
+nonzero hypotheses and oddness of $n$ ensure valid divisions. Summing, the $VW$ terms cancel
+the corresponding $AB$ terms by permuting the units. Thus
+\[
+\begin{aligned}
+T(c,-d)&=T(c-d,-d)+T(c-d,c),\\
+3T(c,-d)&=T(c,-2d)+T(-d,2c)+T(c-d,-2d)+T(c-d,2c).
+\end{aligned}
+\]
+Subtract the second right side from the first right side plus $2T(c,-d)$.
+The resulting sum of four differences is zero. Negating one entry
+negates $J_T$, giving \eqref{eq:fourJ} after multiplying by $-1$.
+Divide by two when permitted and reduce modulo two.
+\end{proof}
+
+\section{At least one doubling bit must be nonzero}\label{sec:5}
+
+\begin{lemma}[Nonvanishing]\label{lem:nz}
+For every odd squarefree $n$ with at least two prime divisors there
+is a position $[c:d]$ with $j_T[c:d]=1$. For every odd prime $p$,
+$J_p$ is nonconstant modulo four on the units. In particular if
+$p\equiv\pm1\pmod8$ then some $j_T[c:d]=1$ at level $p$.
+\end{lemma}
+The proof uses a rational path and a modular unit. The obstruction to
+extracting roots of modular units is described by L\"ageler~\cite[Sec.~1.3]{Lag},
+who traces the method to Ogg~\cite{Ogg}. Here the path congruence and
+the correction for two primes link that method to the projective signs.
+In the prime case a constant residue must be even by oddness, so
+the parity formula reduces us to $p\equiv\pm1\pmod8$.
+
+\subsection{Summation over a rational path}
+
+Use $k$ locally for the number of edges in a path, and $a$ for a numerator. Let $a/C$ be a
+reduced fraction with $C>0$ divisible by $n$. Take a decreasing path from infinity to $a/C$
+with vertices represented by column vectors
+\[
+u_0=(1,0),\quad u_1=(a_1,c_1),\ldots,\quad u_k=(a,C)
+\]
+with $c_i>0$ for $i>0$ and $\det(u_{i-1},u_i)=1$. Such a path exists by the Euclidean
+algorithm. For example, when $C>1$ choose $0<C'<C$ with $aC'\equiv-1\pmod C$, take the
+preceding vertex $((aC'+1)/C,C')$, and recurse. Put $u_{i-1}+u_{i+1}=b_i u_i$ for $0<i<k$.
+Define
+\[
+S(a,C)=\sum_{r\mid n}\mu(n/r)s(a,C/r),\qquad
+Y=\sum_{i=1}^k D(c_{i-1},c_i).
+\]
+
+We use $f=\varphi(n)$. We will prove the path congruence
+
+\begin{equation}\label{eq:path}
+Y\equiv n\big(S(a,C)-f s(a,C)\big)+nf(k-1)/4\pmod4.
+\end{equation}
+
+Congruences for rationals here refer to the valuation at two. In particular odd denominators
+are invertible.
+
+For a vector $u=(A,B)$ let $L(u)=A+TB$ with $T$ large enough that all the $L(u_i)$ are
+positive. For a shift $(x/n,0)$ consider the points of $(x/n,0)+\mathbb Z^2$ in the cone
+$su+tv$ with $s>0,t\ge0$, for each consecutive pair $u,v$. Sum $\exp(-z L(su+tv))$ over those
+points, $z>0$. The half-open conventions partition the whole cone from $u_0$ to $u_k$. Compare
+constant terms at $z=0$, which exist as Laurent coefficients since each sum is a finite
+combination of products of geometric series.
+
+In a fundamental parallelogram use coordinates $0<s\le1$, $0\le t<1$. Each point contributes
+\[
+(s-1/2)(t-1/2)+
+\frac{L(u)}{2L(v)} B_2(s)+\frac{L(v)}{2L(u)} B_2(t)
+\]
+to the constant term, where $B_2(t)=t^2-t+1/6$. This follows by multiplying the expansions of
+$e^{-s w}/(1-e^{-w})=1/w+(1/2-s)+B_2(s)w/2+O(w^2)$ at $w=zL(u)$ and its second-coordinate
+counterpart.
+
+Use the \textbf{sum over all unit shifts $x$ minus $f$ copies of the unshifted sum}. On an edge
+the determinant is one, so $s,t$ are respectively $c_i x/n,-c_{i-1}x/n$ modulo one. In the
+shifted sums the product term totals $-D(c_{i-1},c_i)/n$. Indeed at an integral coordinate the
+other is nonintegral, and its contributions cancel between $x$ and $-x$. The unshifted product
+is $-1/4$. The weighted product terms over all edges therefore give $-Y/n+k f/4$.
+
+Put $h(c)=\sum_{x\text{ unit}}B_2(\{cx/n\})$. The weighted $B_2$ terms at either outer vertex
+vanish since $h(0)=h(C)=f/6$. Those at each interior vertex give $b_i(h(c_i)-f/6)/2$ by the
+identity for $u_{i-1}+u_{i+1}$.
+
+In the whole cone the parallelogram coordinates are $t=j/C$, $s\equiv x/n-aj/C\pmod1$ for $0\le
+j<C$. The $B_2$ contributions cancel between shifted and unshifted sums since $n\mid C$ and $a$
+is coprime to $C$. In the product term a single integral coordinate makes zero net contribution
+after pairing $(x,j)$ with $(-x,-j)$ in the respective residue classes. The only double
+integral case is $x=j=0$ for the unshifted sum. Thus the unshifted sum of products is
+$-s(a,C)-1/4$. The sum of products over unit shifts is $-S(a,C)$ since
+\[
+\sum_{x\text{ unit}}((aj/C-x/n))=\sum_{r\mid n}\mu(n/r)((raj/C)),
+\]
+and summing $((j/C))((raj/C))$ over $j$ gives $s(a,C/r)$ by grouping modulo $C/r$.
+
+Equating the two calculations gives
+\[
+Y=n(S(a,C)-f s(a,C))+nf(k-1)/4+
+\sum_{i=1}^{k-1} b_i\frac n2\left(h(c_i)-f/6\right).
+\]
+
+For $g=\gcd(c,n)$ the Bernoulli multiplication formula gives $nh(c)=f\mu(n/g)g/6$, by summing
+over the units modulo $n/g$ with equal multiplicities. Thus each last factor is
+$f(\mu(n/g)g-n)/12$.
+
+For $\omega(n)\ge2$, if $8\mid f$ the parenthesis is even, as
+needed. Otherwise both prime factors are $3$ modulo four and
+$\mu(n/g)g\equiv n\equiv1\pmod4$, again sufficient.
+At prime level $n=p\equiv\pm1\pmod8$ the factor is zero if $p\mid c$
+and $-(p^2-1)/12$ otherwise, also zero modulo four. Thus
+\eqref{eq:path} holds in both settings. At prime level it reads
+\[
+Y\equiv p\big(s(a,C/p)-p s(a,C)\big)+p(p-1)(k-1)/4\pmod4.
+\]
+The last term may be nonintegral at two. It cancels exactly in
+the comparison of paths of the same length.
+
+\subsection{Halving the path}
+
+At composite level suppose $j_T$ vanishes everywhere. At prime level
+suppose $J_p$ is constant on units modulo four, necessarily $0$ or
+$2$ as above. Take $M=\left(\begin{smallmatrix}a&b\\
+C&d\end{smallmatrix}\right)\in\Gamma(2n)$ with $C>0$. The matrix name $M$ is local to this
+section. In the path above subdivide each edge with two odd numerators by inserting the vector
+sum. Both new determinants equal one. Adjacent numerators now have opposite parity, so the edge
+count is even since the first and last numerators are odd. Divide every fraction by two, using
+$(a_i/2,c_i)$ for even numerators and $(a_i,2c_i)$ for odd numerators. The new path still has
+all determinants one and goes to $a/(2C)$.
+
+Exactly one denominator doubles on each edge. At composite level its contribution to the change in $Y$ is twice
+the Section~\ref{sec:4} correction $j_D+j_T$ modulo four, by symmetry. For each prime $p\mid
+n$, adjacent denominators $u,v$ cannot both vanish modulo $p$. Thus $[p\nmid uv]\equiv1+[p\mid
+u]+[p\mid v]\pmod2$. On summing along the path every interior denominator occurs twice, both
+endpoints are divisible by $p$, and the length is even. The corrections therefore sum to zero.
+At prime level each edge contributes the common residue if both
+denominators are units and zero otherwise. The number of edges
+with both denominators units is even, by the same incidence count.
+Thus here also the total change vanishes. In either case the two
+values of $Y$ agree modulo four.
+
+Write $M'=\left(\begin{smallmatrix}a&b/2\\2C&d\end{smallmatrix}\right)$, and for $r\mid n$ put
+$M_r=\left(\begin{smallmatrix}a&rb\\C/r&d\end{smallmatrix}\right)$ and likewise $M'_r$. For
+matrices with positive lower left entry use
+\[
+\Phi(M)=(a+d)/C-12s(a,C),\qquad
+R(M)=\sum_{r\mid n}\mu(n/r)\Phi(M_r)-f\Phi(M).
+\]
+
+Since $\sum_{r\mid n}\mu(n/r)r=f$, we have $R(M)=-12(S(a,C)-f s(a,C))$.
+At prime level this is $\Phi(M_p)-p\Phi(M)$. The path lengths agree
+and $n$ is odd. Multiplying the difference in \eqref{eq:path} by
+$-12/n$ therefore gives
+
+\begin{equation}\label{eq:eta}
+R(M)-R(M')\equiv0\pmod {16}.
+\end{equation}
+
+The $\Phi$ values are integers by the classical Dedekind eta transformation formula (or the
+integrality of the Rademacher function)~\cite{RG,Lag}.
+
+\subsection{A contradiction at infinity}
+
+Use the Dedekind eta function and put
+\[
+V(z)=\left(\frac{\eta(z/2)}{\eta(z)}\right)^f
+\prod_{r\mid n}\left(\frac{\eta(rz)}{\eta(rz/2)}\right)^{\mu(n/r)}.
+\]
+
+Use the canonical logarithm $\log\eta(z)=\pi i z/12+\sum_{j\ge1}\log(1-e^{2\pi i jz})$ on the
+upper half-plane. In the \textbf{logarithmic} Dedekind transformation formula
+\cite[Eq.~(1.1)]{Lag} the additive term for $M$ with $C>0$ is $\pi i\Phi(M)/12$ in addition to
+$\tfrac12\log((Cz+d)/i)$. The latter cancels between each numerator and denominator since
+$M'_r$ acts on $rz/2$ as $rM(z)/2$. Thus
+\[
+\log V(Mz)-\log V(z)=\frac{\pi i}{12}(R(M)-R(M')) .
+\]
+
+By \eqref{eq:eta}, $W=\exp(\tfrac32\log V)$ is invariant under $M$. This also covers $C<0$ by
+inversion. For $C=0$ in $\Gamma(2n)$ the action is translation by a multiple of $2n$, and the
+eta exponents give zero net change since $\sum_{r\mid n}\mu(n/r)r=f$. Thus $W$ is invariant
+under $\Gamma(2n)$. It is holomorphic on the upper half-plane and meromorphic at the cusps. For
+the latter, $W^{16}=V^{24}$ is a quotient of products of the modular discriminant at rational
+dilations, hence meromorphic at every cusp, and $W$ is single-valued on punctured cusp
+neighborhoods by invariance.
+
+More explicitly, for a positive rational dilation $t$ and cusp matrix $\gamma$, choose
+$\rho\in\mathrm{SL}_2(\mathbb Z)$ with $\rho\infty=t\gamma\infty$. Then
+$\rho^{-1}\operatorname{diag}(t,1)\gamma$ is upper triangular with positive rational slope, so
+$\Delta(tz)$ transformed at the cusp in weight 12 is a constant times $\Delta(uz+v)$ for
+rational $u>0,v$. This gives a Laurent expansion with finite principal part for the quotient in
+fractional powers of the local variable. Invariance of $W$ makes it single-valued there, and
+$W^{16}$ of finite pole order gives a polynomial growth bound for $W$. The same argument for
+the inverse makes $W$ a modular unit.
+
+Put $N_0=2n$. By the integral basis theorem for congruence cusp forms of
+Shimura~\cite[Thm.~3.52]{Shimura}, as applied in~\cite[Lemma~6.1]{Lag}, the rational expansion
+of $W$ in $e^{2\pi i z/N_0}$ must have bounded denominators. Indeed multiply by a sufficiently
+high power of $\Delta$ to obtain a cusp form, solve a nonsingular finite coefficient minor in
+an integral basis, then divide back by that power of $\Delta$, whose inverse has integral
+Laurent coefficients. The rational expansion and its contradiction follow directly.
+
+Take $X=e^{\pi i z}=(e^{2\pi i z/N_0})^n$. The eta product gives $V\in 1+X\mathbb Z[[X]]$ with
+linear coefficient $\mu(n)-f$, which is odd. Indeed the ratio at $r$ contributes
+$\prod_{j\ge1}(1+X^{rj})$ after its leading power, and all leading powers cancel. Thus
+at prime level $V=\prod_{j\ge1}(1+X^{pj})/(1+X^j)^p$
+with linear coefficient $-p$. At every level $W^2=V^3$ has odd linear coefficient and $W$ has rational coefficients with constant term one.
+In the binomial series of $(1+(V^3-1))^{1/2}$ the term of degree index $j$ has strictly smaller
+coefficient valuation at two than all earlier binomial terms in degree $j$, because the
+successive binomial valuations decrease by $1+v_2(j)$ and the linear coefficient is odd.
+Consequently the coefficient of $X^j$ in $W$ has valuation $-j-v_2(j!)$, unbounded below. This
+contradicts bounded denominators and proves Lemma~\ref{lem:nz}.\qed
+
+\begin{thebibliography}{9}
+\bibitem{Lag}
+A. L\"ageler, \emph{The values of Dedekind sums: a proof of Girstmair's
+conjecture}, preprint, \href{https://arxiv.org/abs/2612.03767v1}{arXiv:2612.03767v1} [math.NT] (2026).
+
+\bibitem{Ogg}
+A. P. Ogg, \emph{Diophantine equations and modular forms},
+Bull. Amer. Math. Soc. \textbf{81} (1975), 14--27.
+
+\bibitem{RG}
+H. Rademacher and E. Grosswald, \emph{Dedekind Sums},
+Carus Mathematical Monographs 16, Mathematical Association of America,
+Washington, DC, 1972.
+
+\bibitem{Shimura}
+G. Shimura, \emph{Introduction to the Arithmetic Theory of Automorphic
+Functions}, Publications of the Mathematical Society of Japan 11,
+Iwanami Shoten, Tokyo, and Princeton University Press, Princeton, NJ, 1971.
+\end{thebibliography}\end{document}
