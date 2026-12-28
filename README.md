@@ -92,6 +92,20 @@ Multiply the two side lengths printed on each piece. The largest area exceeds th
 
 ### 10. Domino counting formulas
 
+**[Read the 12-page manuscript](dominoes/manuscript.pdf)** · [Text and proof](dominoes/manuscript.md) · [Run all ten checks](dominoes/check-manuscript.py)
+
+How long is the shortest counting rule? Can the original polynomial be split into smaller rational pieces? The [square-relation test](dominoes/label-orbits.md) addresses the second question at any one width. The [Lucas and Paley extension](dominoes/lucas-paley.md) tests a separate arithmetic obstruction and sharpens the proposed estimate for rare primes. Each argument still needs independent review.
+
+~~~text
+Board width    Terms    Distinct rates    Degrees of rational factors
+      6          8             8          1 + 1 + 3 + 3
+      9         32            32          32
+     13        128           112          16 twice, 48, 48
+
+Eight Lucas sequences  →  15 prime candidates  →  0 after period checks
+Prime limit 2³², with every positive exponent tested by periodicity
+~~~
+
 [Research package, reading order and reproducibility guide](dominoes/README.md#initial-research-package)
 
 **Three new research drafts.** The [Pell square investigation](dominoes/pell-result.md) studies the arithmetic behind repeated roots. The [weighted domino proof](dominoes/local-two.md) and [its extension](dominoes/local-two-more.md) propose two infinite families with full recurrence order at every width. The [forest calculation](dominoes/forest-five.md) uses a different argument at positive rational weights. Each needs independent review.

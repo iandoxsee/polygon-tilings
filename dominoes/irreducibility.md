@@ -1,5 +1,7 @@
 # When is Stanley's explicit polynomial irreducible?
 
+**Further result.** The [square-relation test](label-orbits.md) gives a proposed exact criterion at a single width without the norm hypothesis. This note gives a simpler rule when that hypothesis holds.
+
 **Proposed criterion for independent review.** The new point is to permit a prime dividing the norm of one mode to divide the board parameter as well. The argument below does not need the uniform denominator reduction. It does require a stated norm condition. Extensive AI assistance from Astra was used.
 
 **Further checks.** The [segmented computation](pell-prime.md#5-independent-sweep-and-prime-powers) extends the local arithmetic check below through $2^{32}-1$. The [prime-power multiplier draft](pell-result.md) also applies the criterion to infinite families and gives the exceptional even-parameter table. The Galois argument here remains a separate dependency.

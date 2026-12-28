@@ -1,5 +1,13 @@
 # Review of the domino drafts
 
+## Replay of the integrated manuscript
+
+The [manuscript](manuscript.md) now includes the mathematical reductions. We reran the original and alternate lift enumerations, both Pell-based divisor checks, the subset check and the direct board calculations. A [third implementation](cyclo-check.cpp) independently represents a divisor by its radical and quotient, and computes the leading characters of cyclotomic polynomials at split primes. This changes the arithmetic and the way zeros are handled. It shares the mathematical reduction, the modulus and the multiplier criterion with the first two programs.
+
+The first exploratory run of the C++ program stopped at a coverage assertion. The expected generating polynomial still counted the empty support, while the enumeration started at the first nonempty subset. Removing its constant term from the expected histogram fixed the comparison. The full rerun passed, with 247,726,076 orders and 6,093 additional tests. The largest prime completing an order in that run was 3,761.
+
+To repeat the ten computations in the manuscript run `python3 dominoes/check-manuscript.py` with Node.js and GNU C++17. The [output file](manuscript-output.json) provides targets for reproducibility. The older auxiliary subset calculation can be run with `node dominoes/orders.js`. We used Python 3.12.14, Node.js 24.22.3 and GCC 14.2. The finite computations do not verify the mathematical completeness of the reductions. This was an internal audit with Astra. No external referee or proof assistant has certified it.
+
 ## Adversarial review of the all-width argument
 
 The target was [revision a524908](https://github.com/iandoxsee/polygon-tilings/tree/a5249084aa0ff72f1b150beb8784f236e973afec/dominoes). We looked for counterexamples, missing cases and places where a weakened implementation could accept an invalid proof. These checks were carried out with Astra using a JavaScript V8 runtime. They are internal checks of a proposed proof. Independent mathematical review is still needed.

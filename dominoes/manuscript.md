@@ -1,6 +1,6 @@
 # Multiplicative relations and minimum recurrences for domino tilings of rectangles and cylinders
 
-**Working manuscript for independent review.** Computer-assisted proof proposal, developed with extensive use of Astra for the mathematics, programming and exposition. The finite reduction still uses linked technical appendices. This version has not been refereed.
+**Research manuscript for independent review.** Computer-assisted proof proposal, developed with extensive use of Astra for the mathematics, programming and exposition. This version has not been refereed.
 
 ## Abstract
 
@@ -43,7 +43,7 @@ These are pointwise powers, counting ordered lists of tilings with repetitions a
 
 ## 2. The part requiring finite verification
 
-We specify the exact input from the [technical proof and programs](all-widths.md). It suffices to prove that **any integer relation is supported on reduced denominators in**
+We give the finite reduction here, with links to the [earlier proof and programs](all-widths.md) for cross-checking. It suffices to prove that **any integer relation is supported on reduced denominators in**
 
 $$
 \{3,4,5,6,7,8,10,12,30\}.
@@ -76,9 +76,109 @@ B=2^{15}3^6 5^4 7^3 11^3 13^3 17^3 19^2 23^2 29^2
 \cdot31\cdot37\cdot41\cdot43\cdot47\cdot53.
 $$
 
-Indeed, the [integral lift](lift.md) uses the partner property to obtain $Y\equiv A_iA_j\pmod 2$ and bounds the number of nonzero coefficients by averaging squared absolute values. A small determinant preserves equalities of pairwise sums of exponents when lifting to Laurent polynomials. The lift would force the two factors in the square to have the same nonzero roots, contradicting $d_i\ne d_j$. The [path argument](lift317.md) gives the exponent limits at primes through 29. The [large-prime enumeration](lift97.md) excludes primes above 97. Finally the [coefficient tests](lift53.md) exclude first powers from 59 through 97 and all higher powers from 31 through 97. Each appendix after the partner step takes only $N,i,j,Y$ as input. In particular none assumes a bound on the coefficients of the original multiplicative relation.
+Suppose $p^a\Vert N$ exceeds its allowance. Some supported $i$ is prime to $p$, by the definition of $N$. Fix a partner $j$ from Section 2.1. Write $z_t=\zeta_{2N}^t$. The square root $Y$ is a totally real algebraic integer and
+$Y\equiv A_i A_j\pmod 2$. Indeed $(Y-A_iA_j)(Y+A_iA_j)$ is divisible by 4. If the first factor had valuation below that of 2 at any prime above 2, the second would have the same valuation, a contradiction.
 
-Every prime dividing the actual $N$ occurs to its full exponent in at least one reduced denominator. Thus the index needed for that prime exists by Section 2.1. This gives a single modulus for all prime sets. Earlier work in [S1478](priority.md) treats arbitrary integer exponents for a fixed finite set of primes with a modulus depending on that set.
+**Coordinates.** Use a root $\xi$ of order the full $p$-part of $2N$ and the following modulus $M$.
+
+* At 2 take $M=2^a$ with $a\ge16$.
+* At odd $p\le29$ take $M=p^{a-1}>317$.
+* At $p\ge31$ take $M=p$. Here $a\ge2$ or $p\ge59$.
+
+For odd primes put $F=\mathbb Q(\zeta_{2N/M})$, and at 2 put $F=\mathbb Q(\zeta_{N/M})$. Splitting the coprime parts gives $z_t=u_t\xi^{h_t}$ with $u_t$ a root of unity in $F$ and $p\nmid h_i$. We have $\xi^M\in F$. Expand $Y=\sum_{s=0}^{M-1} y_s\xi^s$ with $y_s$ integral in $F$. This uses the cyclotomic integer ring $\mathbb Z[\zeta_{2N}]$. By degrees the powers form a basis except for odd $p$ with $a=1$, when their only relation is their sum. Call residues modulo $M$ slots. We include the factor $\xi^s$ in a term when comparing products in the same slot, so carries cause no change of magnitude or divisibility.
+
+We may assume both $2h_i,2h_j$ are nonzero modulo $M$. Otherwise $d_j\in F$. Choose $\sigma$ fixing $F$ with exponent on $\xi$ equal to 3 at 2, to 2 at odd first powers, and to $1+p^a/M$ otherwise. Then
+$(Y\sigma(Y)/d_j)^2=d_i\sigma(d_i)$.
+The exponent is neither $1$ nor $-1$ modulo the order of the $p$-part of $z_i^2$. Thus the second radicand is distinct and gives an active replacement for $j$ after taking the representative in the half interval. The new square root has the same integrality and congruence properties.
+
+**Size.** Put $A=h_i+h_j$, $B'=h_i-h_j$ in the slot group. The main slots $C=\{\pm A,\pm B'\}$ come from $A_iA_j$. At odd primes their number $c$ is four or three, with $d=4$ or $2$ nonzero slots respectively. Let $\mathcal M$ denote mean squared absolute value over embeddings. Every nonzero algebraic integer costs at least one in this mean by its norm. Set $S=\sum_s\mathcal M(y_s)$ and $T=\mathcal M(Y)$. The trace of $d_i d_j$ gives
+
+$$
+T=36+12(C_i+C_j)+2(C_{i+j}+C_{i-j}),\qquad
+C_t=\mu(m_t)/\varphi(m_t),\quad m_t=\operatorname{ord}(\zeta_N^t).
+$$
+
+Indeed $C_t$ averages the primitive roots of order $m_t$ by Möbius inversion. All four orders exceed one, giving $C_t\le1/2$. For $2h_t\ne0$ the order is divisible by $p^2$ in the basis cases, giving zero, and by $p$ otherwise. Orthogonality over extensions of each embedding of $F$ gives $S=T\le38$ in the basis cases. At odd first powers the omitted image $\xi=1$ gives instead
+
+$$
+W=(p-1)T=\sum_{s<t}\mathcal M(y_s-y_t)\le
+U=\begin{cases}36p-8&c=4,\\37p-11&c=3.\end{cases}
+$$
+
+Here $|C_t|\le1/(p-1)$ for an active index, and at most one of $i\pm j$ is inactive.
+
+At first powers subtract a most frequent coefficient outside $C$ from every coefficient. Expanding $(Y-A_iA_j)/2$ shows coefficientwise congruence modulo 2, since the common ambiguity is zero modulo 2 at a normalized off-main zero. In the basis cases the congruence follows immediately. Each nonzero main slot at odd primes therefore has coefficient congruent to a root of unity. An occupied slot outside $C$ is an **extra**, with coefficient $2u$ for integral $u$.
+
+At first powers write $k'=p-c$ and let $x$ count extras. The largest off-main multiplicity is $k'-x$. At least $k'x/2$ off-main pairs differ, and at least $x(k'-x)$ differ by comparison with zeros. Every nonzero main differs from every off-main coefficient. Hence
+
+$$
+\max(2k'x,4x(k'-x))+dk'\le U,\qquad
+(k'-x)S\le U,\qquad S\ge 4x+d .
+$$
+
+Since $U<(k')^2$ for $p\ge59$, we have $2x<k'$, making normalization unique. Opposite terms are now conjugate by reality, also true directly in the basis cases.
+
+**Separate coefficient equality.** Group $Y^2-P$, $P=d_i d_j$, by slot. In the basis cases every group vanishes. At first powers all coefficients equal some $\delta$. For $p\ge101$ the bounds give $c+x\le13$ by substituting $x=14-c$ on the increasing half of $x(k'-x)$. Thus at most $\binom{14}2+9=100$ groups are used and $\delta=0$.
+
+For the remaining first powers $59\le p\le97$ use [ambiguity.js](ambiguity.js). A direction is a nonzero slot up to sign. The only possible nonzero targets in $P$ are
+
+$$
+2A,\quad 2B',\quad A+B',\quad A-B'
+$$
+
+up to sign and omitting zero. If $\delta\ne0$, every nonzero off-target slot needs a representation. Modulo 8 only extra diagonals $4u^2$ and extra-main terms $4uy_s$ can contribute there. Call these hits, allowing the central main term even if empty. Distinct extras paired together contribute multiples of 8.
+
+* If $\delta$ is nonzero modulo 8, every off-target slot needs a hit.
+* Otherwise a unique hit must vanish modulo 8. For a nonzero main slot this forces $2\mid u$, charging at least 12 more in $S$. For a diagonal, integrality of $u^2/2$ forces $\mathcal M(u)\ge2$ by the norm, charging eight more for the opposite pair. Apply these exclusions only when the increased minimum exceeds $U/(k'-x)$. Impose no such charge for a central main slot.
+
+Loop over all $x$ satisfying the bounds, requiring even $x$ when $c=3$. There are at most eight signed targets (four if $c=3$), $(c+1)x$ hits and $\binom{x}2-\lfloor x/2\rfloor$ distinct extra pairs away from zero. Skip if their sum is below $p-1$. Scale one nonzero main direction to 1. For $c=4$ try each other direction up to inversion by swapping mains. Try every subset of $\lfloor x/2\rfloor$ other directions with a central extra exactly for odd $x$. Neither possibility for a nonzero discrepancy survives. The [second enumeration](audit-ambiguity.js) also excludes it.
+
+**Integer weights.** With separate equality the constant group, averaged over embeddings, gives $S=36$ for four odd-prime main slots and $S\le38$ for three, since the latter permits one additional conjugate pair of unit terms in $P$. Retain the nonzero main directions and all occupied nonzero directions. Each additional pair costs eight. For odd $p$ there are at most six directions, and six requires four main slots and empty center. At 2 include even unoccupied main directions and allow one extra self-opposite slot $M/2$. There are at most seven directions.
+
+Give the $r$ retained directions integer variables $w_s$, with $w_{-s}=-w_s$ and $2w_{M/2}=0$ when applicable. Include slot zero with weight zero except in the six-direction odd case. Impose all equations $w_s+w_t=w_u+w_v$ when $s+t=u+v\bmod M$ among the allowed slots. The actual residues solve this system modulo $M$.
+
+The matrix must have full rational column rank. Otherwise choose a nonzero integer solution, let $H(X)=\sum_{y_s\ne0}y_s\xi^s X^{w_s}$, $u=w_A+w_{B'}$, $v=w_A-w_{B'}$. Separate equality gives
+
+$$
+H(X)^2=(6+z_i^2X^u+z_i^{-2}X^{-u})
+        (6+z_j^2X^v+z_j^{-2}X^{-v}).
+$$
+
+Every term uses the same weight as the other terms in its slot, with constants represented by opposite slots. For $u\ne0$ the first factor has $2|u|$ simple nonzero roots from $z_i^2 X^u=-3\pm\sqrt8$. They must all be shared and conversely. Thus $|u|=|v|$ and the two factors agree by their middle coefficient 6, contradicting $d_i\ne d_j$ at 1. Interchange the factors if needed. If $u=v=0$ both main weights vanish and $H$ is constant. Any remaining nonzero weight occurs on occupied slots whose terms cannot sum to zero, by the basis property or independence of a proper subset at first powers. This proves full rank.
+
+Choose $r$ independent rows with determinant $\Delta$. By the adjugate, $\Delta$ kills the residues, hence $M\mid 2h_i\Delta$. Each row has absolute sum at most four. At 2 this gives $2^{15}\le M/2\le|\Delta|\le4^7$, impossible. For odd $p$, $M\mid\Delta$ and in rank six $2M\mid\Delta$ since all row sums are even. Rows of type $4e_i$ or $\pm2e_i\pm2e_j$ contradict distinct nonzero directions. Thus squared lengths are at most ten.
+
+**Excluding $M>317$ at small odd primes and $p\ge101$ at large ones.** For small odd primes Hadamard first forces rank six since $10^{5/2}<317$. Hence $2M\le1000$, leaving $M=343,361$ (the only powers of primes through 29 in this interval). In either range 3 is now invertible, ruling out a lone entry of magnitude three. Rows of squared length above six must therefore be $\pm3e_i\pm e_j$. Draw an arrow $i\to j$. There is at most one incoming and one outgoing arrow at each vertex, by independence and distinctness up to sign. A cycle of length $b\le6$ forces the underlying prime to divide $3^b\pm1$. The pairs are
+
+$$
+(2,4),\ (8,10),\ (26,28),\ (80,82),\ (242,244),\ (728,730).
+$$
+
+Only 343 remains possible for a cycle, with $b=3$ or 6. Its rows use only cycle columns and have subdeterminant of magnitude $3^b\pm1$, divisible by 7 at most once. The complementary determinant would be a nonzero multiple of 49 yet at most $10^{(6-b)/2}<49$. Thus the arrows form paths, including isolated vertices.
+
+For $M=343,361$ there must be at least five arrows, since otherwise $|\Delta|\le10^2\cdot6=600$. A single path of five arrows leaves, after signs and reordering, the last row dotted with $(1,3,9,27,81,243)$ as determinant up to sign, by unit pivots. This is bounded by $2\cdot243+81+27=594$ since the row has squared length at most six. This contradiction finishes the small primes.
+
+For $p\ge101$ we need $r=5,6$, and the number $b$ of arrows satisfies
+
+$$
+10^b6^{r-b}\ge \begin{cases}p^2&r=5,\\4p^2&r=6.\end{cases}
+$$
+
+Since $b\le r-1$ it suffices to check primes through 389. Use [directions.js](directions.js). Retain the least allowed number of arrows and partition $r$ into $r-b$ path lengths in vertices. Order longest first, scale the first start to 1 and try all remaining starts, sorting those of equal length after the first. Follow multiplication by three up to sign, requiring distinct directions.
+
+For any support count unordered representations of each nonzero slot as a sum of two occupied slots, allowing repetition. Try both center occupancies for $r=5$. A singleton representation gives a nonzero square or twice a nonzero product, so its slot must be a target. Try all main directions from the support, also allowing one zero. Finally, if a nonzero multiplier takes the directions into $(-p/4,p/4)$ in centered residues, those representatives give nonzero integer weights, since any difference of two pair sums has magnitude below $p$. This contradicts full rank. The program allows extra label choices, including repeated main directions. Among 12,269,823 path assignments, 423 reach this last test and all are excluded. See also the [rooted enumeration](audit-paths.js).
+
+**Excluding $31\le p\le97$ when separate equality is known.** Use [separate.js](separate.js) for $1\le r\le6$. Scale any occupied direction to 1, enumerate remaining directions in increasing order and allow either center occupancy below rank six. Try two distinct main directions, or one nonzero main and one zero below rank six. Apply the singleton and multiplier tests above. Only ranks five and six require further exclusions.
+
+For rank five with three main slots write the terms of $A_i A_j$ as $w,\bar w$ at $\pm A$ and $D=v+v^{-1}$ at zero, where $w,v$ are roots of unity. Here $v$ is $z_i z_j$ or $z_i/z_j$ up to inversion, so $v\ne\pm1$. The target coefficient including its root of unity at $A$ is $6wD$. It cannot have a singleton representation. This is immediate if $D=0$. Otherwise $D/2$ is nonintegral since all its conjugates have magnitude strictly below one. With empty center a singleton contribution is divisible by 4, impossible. With occupied center the pair must be $A,0$. Its product has magnitude $3|D|$ in each embedding, costing at least six in total mean squares by the norm and arithmetic-geometric mean inequality. The opposite main costs at least one and four extra pairs cost 32, exceeding 38.
+
+For four main slots let $w,v$ be the prescribed roots at $A,B'$ and write the actual terms as $\lambda w,\nu v$ with $\lambda,\nu\equiv1\bmod2$. The target diagonals are $w^2,v^2$ and the crosses $6wv,6w/v$, adding contributions on coincidences.
+
+* In rank five a singleton cross forces $\lambda\nu=3$ or $\lambda\bar\nu=3$. Thus $|\lambda|^2+|\nu|^2\ge6$ in every embedding. Three extra pairs cost 24, forcing equality throughout, no center and both magnitudes $\sqrt3$. A second singleton is impossible. A singleton diagonal requires magnitude one, while two singleton crosses force $\nu$ real with $\nu^2=3$, contradicting $\nu^2\equiv1\bmod4$.
+* In rank five with empty center any extra $2u$ has $\mathcal M(u)\le2$, since the other pairs cost at least 20 of 36. Thus $2\nmid u$. Away from targets and doubles of occupied slots, exactly one extra-main representation is impossible modulo 8.
+* In rank six all costs are minimal. Each main and halved extra is a unit of magnitude one in every embedding. In fact $\lambda,\nu=\pm1$, since an integral $(1-\lambda)/2$ has conjugates of magnitude at most one and if nonzero must have equality everywhere. Subtract $P$. The main diagonals cancel. Both residual crosses have magnitude four or both eight according to $\lambda\nu$. Extra diagonals and extra-main terms have magnitude four, distinct extra pairs eight. Each is the specified integer times a unit. At any nonzero slot a lone four cannot cancel modulo 8, and with no fours a lone eight cannot cancel. Try both common cross magnitudes.
+
+No configuration survives, also by the [second implementation](audit-separate.js). This proves the modulus lemma. The calculations use only the partner property and do not bound the original integer exponents. Earlier work in [S1478](priority.md) treats a fixed finite set of primes with a modulus depending on that set.
 
 ### 2.3. Finite norm and orbit tests
 
@@ -90,11 +190,26 @@ L_m=N_{F_m/\mathbb Q}(6+\zeta_m+\zeta_m^{-1})
 P(v)=\frac{\alpha^v-\beta^v}{\alpha-\beta}.
 $$
 
-The [divisor computation](all-widths.md#3-certify-the-finite-list) certifies that some odd prime outside $m$ occurs to odd valuation in $L_m$ for every divisor of $B$ except $1,2,7,30$. It uses negative quadratic characters without factoring $L_m$. There are 247,726,076 such tests and 6,093 additional multiplier tests. The [local argument](support.md#4-certifying-all-exponents-at-once) explains why the multipliers suffice. No assertion about all Sylvester–Pell factors is required.
+Here $L_m=\Phi_m(\alpha,\beta)$ in homogeneous notation, since $(\alpha-\beta z)(\alpha-\beta/z)=6+z+z^{-1}$. Put $r=\operatorname{rad}(m)$ and $v=m/r$. Then $L_m=\Phi_r(\alpha^v,\beta^v)$. We require an odd prime outside $m$ to odd valuation for each $m\mid B$, $m>2$, except 7 and 30.
+
+First $v_2(P(j))=v_2(j)$ by the recurrence modulo two and $P(2j)=2X_jP(j)$ with $X_j=(\alpha^j+\beta^j)/2$ always odd by recurrence. Möbius inversion gives odd $L_m$ unless $m$ is a power of two, when its valuation is one. If an odd $q\mid m$ divides $L_m$, reduction of $\Phi_r$ modulo $q$ gives $\Phi_{r/q}^{q-1}$ by the quotient identity for adding a prime. Thus $(\alpha/\beta)^v$ has order $r/q$. Frobenius fixes or interchanges the roots, so $r/q\mid q\pm1$. In particular $q$ is the largest prime of $r$. For $r=q$ an odd prime, order one is impossible since $v$ is a power of $q$ and $\alpha-\beta$ is nonzero modulo $q$.
+
+It therefore suffices to disprove squareness of $D L_m$ for $D=2$ at powers of two and $D=1$ elsewhere, and additionally $D=q$ for mixed supports with $r/q\mid q\pm1$. Five or more distinct primes cannot require the extra test since $2\cdot3\cdot5\cdot7>54$. Enumerate every nonempty subset of primes of $B$, then take exponents in $v$ from zero through one less than their exponents in $B$. Omit exactly $2,7,30$. The count is $\prod_{p\mid B}(1+v_p(B))-4=247{,}726{,}076$, with 6,093 extra tests.
+
+**Three implementations.** Each test ends with a negative quadratic character at an odd prime, which excludes a square. [verify53.js](verify53.js) and [replay53.js](replay53.js) use the Möbius product, requiring all Pell terms used at a witness to be nonzero. Inverses have unchanged quadratic character. Pell residues repeat from the starting pair since the transition is invertible. See the [implementation details](all-widths.md).
+
+The third program [cyclo-check.cpp](cyclo-check.cpp) avoids Pell numbers. At split primes $\ell>53$ below 4000, choose a square root of 2 and put $g=\alpha/\beta$ modulo $\ell$. We need just the character of $\Phi_r(g^v)$ since $\beta^{\varphi(m)}$ is a nonzero square. For each $x$ in the subgroup generated by $g$ tabulate the order $d_x$ and the quadratic character $s_x$ of the leading coefficient in $\Phi_r(x(1+T))$. Begin with $r=1$, the polynomial $X-1$. On adjoining a new prime $p$ use $\Phi_{rp}(X)=\Phi_r(X^p)/\Phi_r(X)$, giving
+
+$$
+d'_x=d_{x^p}-d_x,\qquad
+s'_x=s_{x^p}s_x\left(\frac p\ell\right)^{d_{x^p}} .
+$$
+
+Indeed $(1+T)^p-1$ starts with $pT$. All orders are zero or one by separability. This also handles intermediate zeros without division by zero. Accept only order zero and negative sign after multiplying by the character of $D$. The program checks the number of orders separately at each support size against the coefficients of $\prod_{p\mid B}(1+v_p(B)X)$ with exclusions. The radical fits in 65 bits, $v$ in 71, and $m$ itself need never be formed. All three computations succeeded. No general Sylvester–Pell hypothesis enters.
 
 Here is why an odd valuation can be used even when its prime ramifies in $K$. If $a\in F\subseteq K$ is nonzero with a square root in $K$, then $\sigma(\sqrt a)/\sqrt a\in F$ for every $\sigma$ in the abelian Galois group of $K/\mathbb Q$. Each automorphism fixing $F$ acts by the same sign on both numerator and denominator. Thus the parities of valuations of $a$ in $F$ are constant on conjugate primes.
 
-For an order $m$ passing the test and $[F_m:\mathbb Q]\ge3$, a prime ideal of odd valuation on one conjugate of $d_j$ divides no other conjugate. Indeed reduction preserves the order of the roots of unity and $u+u^{-1}=v+v^{-1}$ gives $u=v^{\pm1}$. The quotient of two different conjugates has odd valuation there and valuation zero at a prime for a third conjugate. Therefore their square classes in $K$ differ. Their class stabilizers fix exactly $F_m$. The [comparison between orders](support.md#2-a-test-local-to-each-reduced-denominator) then gives disjoint orbits. Equal real fields for distinct such orders could only arise for $m$ and $2m$ with $m$ odd, and the same reduction distinguishes the orders in that case.
+For an order $m$ passing the test and $[F_m:\mathbb Q]\ge3$, a prime ideal of odd valuation on one conjugate of $d_j$ divides no other conjugate. Indeed reduction preserves the order of the roots of unity and $u+u^{-1}=v+v^{-1}$ gives $u=v^{\pm1}$. The quotient of two different conjugates has odd valuation there and valuation zero at a prime for a third conjugate. Therefore their square classes in $K$ differ. Their class stabilizers fix exactly $F_m$. If classes from two such orders $m,h$ coincide we must have $F_m=F_h$. Put $g=\gcd(m,h)$. Each unit modulo $m$ congruent to 1 modulo $g$ lifts to a unit modulo $2N$ equal to 1 modulo $h$, so must be $\pm1$ modulo $m$. If $g\le2$ this contradicts the degree. Otherwise only $+1$ works. Surjectivity of reduction gives $\varphi(m)=\varphi(g)=\varphi(h)$, allowing distinct orders only for $g,2g$ with $g$ odd. The same odd witness misses both orders, so in the common field the reduction separates both lists simultaneously. A quotient across the two lists again has unequal valuation parities at conjugate primes.
 
 The remaining small orders $3,4,5,6,8,10,12$ have orbits of size at most two. Orders 7 and 30 have orbits of size one by the three displayed identities. In a three-term identity Section 2.1 would give a singleton term unless all three classes agree. This proves the support claim.
 
@@ -122,7 +237,7 @@ The second expression is positive since $A_a>\sqrt2$ and $0<A_b<1$. Hence $A_a$ 
 
 ### 3.2. Removing the two-element orbits
 
-At each of $5,8,10,12$ only two factors occur. The [exceptional-order valuation argument](orders.md#2-the-exceptional-orders) separates these orders from one another and from the remaining orders, using respectively $29,17,41,11$. So we can work with each pair alone. A Galois automorphism exchanging its two underlying cosine squares sends their positive logarithms $U,V$, after taking absolute values of conjugate factors and then logarithms, to $\pm V,\pm U$. Indeed the factors solve $T-T^{-1}=2\cos(\pi u)$ and the conjugate cosine may change sign. An integer relation would imply both $|a|U=|b|V$ and $|a|V=|b|U$. Because $U,V$ are positive and different, both coefficients vanish.
+At each of $5,8,10,12$ only two factors occur. The [exceptional-order valuation argument](orders.md#2-the-exceptional-orders) separates these orders from one another and from the remaining orders, using respectively $29,17,41,11$. Indeed their norms are $29,34,41,33$ respectively. Each indicated prime occurs once, divides no exceptional order and divides none of the other norms (the remaining norms are $5,6,7,169,961$). It stays unramified in the compositum of the exceptional real fields. A quotient across orders has odd valuation at a prime detecting the chosen position and zero at a conjugate detecting its mate. Section 2.3 applies. So we can work with each pair alone. A Galois automorphism exchanging its two underlying cosine squares sends their positive logarithms $U,V$, after taking absolute values of conjugate factors and then logarithms, to $\pm V,\pm U$. Indeed the factors solve $T-T^{-1}=2\cos(\pi u)$ and the conjugate cosine may change sign. An integer relation would imply both $|a|U=|b|V$ and $|a|V=|b|U$. Because $U,V$ are positive and different, both coefficients vanish.
 
 ### 3.3. Splitting the remaining fields
 
@@ -169,7 +284,9 @@ p_l(w)=\frac{r}{r+r^{-1}}r^l+
         \frac{r^{-1}}{r+r^{-1}}(-1/r)^l.
 $$
 
-The [classical rectangle formula](stanley.md) gives $D_k(l)=\prod_{u\in I_n}p_l(2\cos\pi u)$ with a further factor $(1+(-1)^l)/2$ if $k$ is odd. In particular every exponential term has positive weight. The same holds after raising the sequence pointwise to a positive integer power. The minimum order is the number of distinct bases, because each contributes a distinct simple pole after equal bases are combined. This also gives the rational recurrence order, since the sequence is rational and matrix ranks over $\mathbb Q$ agree with those over $\mathbb C$.
+The [classical rectangle formula](stanley.md) gives $D_k(l)=\prod_{u\in I_n}p_l(2\cos\pi u)$ with a further factor $(1+(-1)^l)/2$ if $k$ is odd. To see the specialization, put $w=2\cos(\pi j/n)$. The tridiagonal matrix with diagonal $w$ and both neighboring diagonals $\mathrm i=\sqrt{-1}$ has determinant $p_l(w)$. Pairing its eigenvalues $w+2\mathrm i\cos(\pi a/(l+1))$ at $a,l+1-a$ yields the factors $w^2+4\cos^2(\pi a/(l+1))$ of the Kasteleyn and Temperley–Fisher product. For odd $l$ and even $k$ the unpaired factors have product one by the determinant of the even path adjacency matrix, of absolute value one. Interchanging the axes handles odd $k$ and even $l$ in the same product. Odd area is impossible.
+
+In particular every exponential term has positive weight. The same holds after raising the sequence pointwise to a positive integer power. The minimum order is the number of distinct bases, because each contributes a distinct simple pole after equal bases are combined. This also gives the rational recurrence order, since the sequence is rational and matrix ranks over $\mathbb Q$ agree with those over $\mathbb C$.
 
 In $t$ copies each index supplies a count $a$ of positive choices between zero and $t$. Its resulting base is $(-1)^{t-a}c(u)^{2a-t}$. If $n$ is even there is an independent overall sign, counted once, as the parity factor is idempotent. Two absolute products agree precisely when the difference of their count vectors is a relation from Theorem A.
 
@@ -220,15 +337,26 @@ For $m=15$ and $t=1$ the order is $2^3(16-1)=120$, as reported by Perepechko [OE
 
 ## 6. Reproduction and limits
 
-Use the [finite proof check list](all-widths.md#reproduce-the-computation). The bounded exponent test in `orders.js` gives an independent check on the last step for subsets. Section 3 replaces that step for arbitrary powers. The [audit](audit.md) records tests and corrections. No formal proof or external review is claimed.
+Run `python3 dominoes/check-manuscript.py` from the repository root to compile the third checker from source and replay all ten computations below. The [driver](check-manuscript.py) compares the output to the [recorded transcript](manuscript-output.json), ignoring whitespace. This checks reproducibility. Mathematical review must also check that every necessary case enters the searches. See the [earlier checklist](all-widths.md#reproduce-the-computation). The bounded exponent test in `orders.js` gives an independent check on the last step for subsets. Section 3 replaces that step for arbitrary powers. The [audit](audit.md) records tests and corrections. No formal proof or external review is claimed.
 
-Run the following additional command from the repository root with Node.js 18 or newer.
+Both the driver and the individual commands use Node.js 18 or newer and GNU C++17. To run the programs separately, start at the repository root and check each exit status and the survivor columns.
 
 ```sh
-node dominoes/moments.js
+cd dominoes
+node directions.js
+node audit-paths.js
+node ambiguity.js
+node audit-ambiguity.js
+node separate.js
+node audit-separate.js
+node verify53.js
+node replay53.js
+g++ -O3 -std=c++17 cyclo-check.cpp -o cyclo-check
+./cyclo-check
+node moments.js
 ```
 
-The [program](moments.js) builds the board counts directly by recording occupied cells on the frontier between successive columns. For cylinders it considers every edge of the cycle in turn and then complements the occupied set. Its rank calculation uses the Hankel matrix $(a_{i+j})_{0\le i,j<d}$ modulo the prime 1,000,003. A nonzero minor proves a lower bound in characteristic zero. The known identities give the matching upper bounds in these examples without relying on the full exclusion argument.
+The [last program](moments.js) builds the board counts directly by recording occupied cells on the frontier between successive columns. For cylinders it considers every edge of the cycle in turn and then complements the occupied set. Its rank calculation uses the Hankel matrix $(a_{i+j})_{0\le i,j<d}$ modulo the prime 1,000,003. A nonzero minor proves a lower bound in characteristic zero. The known identities give the matching upper bounds in these examples without relying on the full exclusion argument.
 
 | Board | Power | Observed rank |
 |---|---:|---:|
@@ -246,4 +374,4 @@ The thirtieth block is also checked by direct enumeration of five counts for $1\
 * S. Perepechko, [comment on OEIS A028486](https://oeis.org/A028486), 28 April 2015. The entry cites A. M. Karavaev and S. N. Perepechko, [Dimer problem on cylinders: recurrences and generating functions](https://www.mathnet.ru/eng/mm3533), 2014. We have not inspected that paper.
 * [October 2026 discussion of square classes](https://github.com/the-omega-institute/trureturing/issues/22892#issuecomment-6456230338) and [December 2026 fixed-support draft S1478](https://github.com/aadrianvv/kiwi-math-slopdrop/blob/bb866afeefe7afbbde7af0769469b76014a8c250/results/algebra-and-coding/s1478-stanley-dimer-prime-support/PROOF.md). These are online research notes. See the [literature comparison](priority.md) for limitations and related calculations.
 
-Before submission, integrate the technical appendices, obtain an outside mathematical and computational review, inspect the primary literature on cylinders, and check current versions of related work. No claim of priority is made here.
+The proof and computational specifications are integrated here. Outside mathematical and computational review, inspection of the primary cylinder literature and a current check for related work remain pending. No claim of priority is made here.

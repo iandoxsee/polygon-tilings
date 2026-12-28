@@ -4,9 +4,25 @@
 
 ![The tests for repeated terms at four sample widths](widths.svg)
 
-[Beginner’s guide](../WALKTHROUGH.md) · [Working manuscript](manuscript.md) · [Prior work](priority.md) · [Adversarial review](audit.md)
+[Beginner’s guide](../WALKTHROUGH.md) · [Manuscript PDF](manuscript.pdf) · [Text](manuscript.md) · [Replay all ten computations](check-manuscript.py) · [Prior work](priority.md) · [Adversarial review](audit.md)
 
 **Two distinct questions.** The [all-width recurrence proposal](all-widths.md) uses a fixed finite list of orders. It does not assume the general Pell square conjecture. The [irreducibility problem](stanley-density.md) has a separate proof and its exact density remains open.
+
+## Integrated manuscript and extensions
+
+~~~text
+Width 6       8 choices   →    8 distinct roots   →    4 rational factors
+Width 9      32 choices   →   32 distinct roots   →    1 rational factor
+Width 13    128 choices   →  112 distinct roots   →    3 distinct factors
+~~~
+
+* [Minimum recurrences](manuscript.md) integrates the lift and all finite tests. Run `python3 dominoes/check-manuscript.py` from the repository root with Node.js and GNU C++17. See the [internal audit](audit.md) and [expected output](manuscript-output.json). To rebuild the PDF, run `python3 typeset.py` inside this directory with Pandoc and XeLaTeX.
+* [Irreducibility via square relations](label-orbits.md) gives two exact tests at a given width without assuming a Pell conjecture. The two tests agree through width 63. Direct rational factorization covers widths 1 through 14.
+* [Lucas and Paley](lucas-paley.md) extends the prime search to eight sequences and uses the Burgess bound for a sharper estimate. The diagram counts pairs of sequence and prime with rank above two.
+
+~~~text
+8 sequences × 50,817,342 primes   →   15 candidates   →   0 after cycling
+~~~
 
 ## New research drafts
 

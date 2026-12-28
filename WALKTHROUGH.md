@@ -141,6 +141,12 @@ As both board dimensions grow, how low can the best score repeatedly get? The pr
 
 ![Four example widths with prime factors and tests for repeated roots.](dominoes/widths.svg)
 
+**What does the new work tell us?** Imagine making a list of the terms in the counting formula. At width 13 there are 128 entries but only 112 different values. Each repeated value lets us shorten the rule. The [manuscript](dominoes/manuscript.pdf) explains why we think we can predict that saving at every width. We used three different programs to check the large arithmetic step.
+
+There is another way to group the list. Some entries have to travel together if we want each group to give a polynomial with rational coefficients. At width 6 all eight values are different, yet they can be grouped into two singles and two triples. At width 9 all 32 have to stay together. The [irreducibility test](dominoes/label-orbits.md) tracks the sign choices in the formula to find these groups when the roots are distinct.
+
+The [Lucas and Paley work](dominoes/lucas-paley.md) comes in when we try to recognize those groups more quickly. The relevant numbers come from a recurrence like the Fibonacci rule. For dominoes, start with 0 and 1 and double the latest number before adding the preceding one. We test whether multiplying a particular factor by a prime could make it a square. The new search covers that sequence and seven relatives. It leaves open whether the factor alone can be a square at any new index.
+
 For widths above two the counting rules get complicated. One way to package them uses a fraction made from polynomials. A *root* is a number that makes a polynomial zero. The denominator can contain the same root twice, just as $(x-2)^2$ does.
 
 This project studies Stanley’s explicit denominator before cancelling factors. Add one to the width. Multiply together the distinct primes in that number, using each once. For width 55, adding one gives 56. Removing repeated factors gives 2 × 7 = 14, which signals a repeated root. For width 11 we get 12, then 2 × 3 = 6, which gives simple roots.

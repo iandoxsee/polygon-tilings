@@ -1,5 +1,7 @@
 # One prime sieve for all index sizes
 
+**Extension.** The [Lucas sieve and Burgess estimate](lucas-paley.md) extend the calculation to eight parameters and double the threshold for the proposed exponential saving below.
+
 **Proposed theorem, subject to review of the [rank argument](paley-rank.md) and the computation below.** Suppose $q$ is an odd prime divisor of $m$ and $q L_m$ is square. Then $q>2^{32}-1$. This leaves $m$ completely unrestricted.
 
 For a mixed index $m$ all of whose prime factors are below $2^{32}$, it follows that $L_m$ has an odd prime outside $m$ of odd valuation **if and only if $L_m$ is nonsquare**. Indeed $L_m$ is odd and only the largest prime factor of $m$ could divide $L_m$ among index primes. See the [order calculation](pell-result.md#assembling-all-powers).
