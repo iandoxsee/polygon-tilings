@@ -1,4 +1,4 @@
 Excluded 20 compiler-generated unsafe recursion helpers
 Reused 2 same-name, same-type theorems already in dependencies
-Replaying 3042 declarations from 140 modules including the umbrella
+Replaying 3133 declarations from 145 modules including the umbrella
 Kernel replay passed, including FirstPrimes.Unrestricted.target

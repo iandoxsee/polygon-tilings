@@ -14,9 +14,29 @@ An old prime can occur again. A new prime with an odd exponent cannot be cancell
 | [Comparing signs](../lean/FirstPrimes/MovingLaw.lean) for trace norms at odd conductor $m>3$ | The Jacobi symbol has an exact correction for every real place where the linear form is negative. | Lean |
 | [All coefficient types](heights.md), either sign of discriminant | Uniform finiteness for a fixed finite prime set. A separate effective result permits a growing radical. | Written proof using Faltings and a published height bound in separate arguments |
 | [Odd $P$, $Q=s^2$, $s\equiv2\pmod4$](four/split.md), $\lvert P\rvert>2s$, $s>0$ | Every $n\ge5$, with sharp threshold. | Written proof using Granville’s parity witnesses |
-| [$4\mid P$, $Q=H^2$ odd](even/all-odd.md), $\lvert P\rvert>2\lvert H\rvert$ | Every odd $n\ge5$. The proof uses the earlier paper’s weighted paths. | Written proof. [Two symbol identities](../lean/FirstPrimes/QuarterLaw.lean) checked in Lean |
+| [Quarter-interval obstruction](../lean/FirstPrimes/QuarterObstruction.lean) | A single multiplier can distinguish two inputs of equal gcd at every odd squarefree composite level. | Lean |
+| $4\mid P$, $Q=H^2$ odd, $\lvert P\rvert>2\lvert H\rvert$ | Every $n\ge4$ by the [odd](even/all-odd.md) and [even](even-indices.md) arguments. | Proof drafts |
+| $4\mid P$, $Q=h^2D$ odd, $D>1$ squarefree, $D\equiv1\bmod4$, $P^2>4Q$ | Every multiple $n>5$ of $D$, [odd](quadratic.md) or [even](even-quadratic.md). | Proof drafts |
+| [Complex roots](sieve/prime-sieve.md), fixed sequence and fixed positive $M$ | Among primes $p\le X$, at most $O_{P,Q,M,A}(X/(\log X)^A)$ failures at $Mp$ for any fixed $A>0$. For $M$ a power of two, including 1, the bound improves to $O_{P,Q,M}(\sqrt X\log X)$. | Proof draft |
+| [Threshold search](threshold/README.md) | 18 failures in 140,068,747,776 tests. None above 30. | Finite calculation |
 
 These are research drafts. No claim of priority or of a solution in general. Ian Doxsee used **Astra 6.3 extensively**, including for mathematical discovery, proof attempts, code and exposition. ChatGPT and Codex assisted with further mathematical exploration, formal proofs, testing and writing.
+
+## Why the quarter matters
+
+A real conjugate of a cyclotomic trace $2\cos(2\pi j/k)$ is negative precisely on the upper quarter of our representatives, $k/4<j<k/2$. Sum $\lfloor jx/k\rfloor$ there over $j$ coprime to $k$. At level 15 we add just two floors. Multiplying by 7 changes the parity for one input but leaves it alone for another, even though both are coprime to 15.
+
+![At level 15 multiplication by seven changes the sum from zero to four at one and from four to thirty-five at seven.](quarter.svg)
+
+The [Lean theorem](../lean/FirstPrimes/QuarterObstruction.lean) proves such a disagreement exists at **every odd squarefree level with at least two prime factors**. The two inputs must have the same gcd with the level, which need not be one. This gives us a target for the arithmetic. If a missing witness would make every change depend only on the multiplier and the gcd, we have a contradiction. With nonsquare $Q$ there is an extra sign. Comparing two inputs cancels it in the conductor range of the drafts.
+
+| Example | Indices illustrating the scope |
+|---|---|
+| $P=4,Q=1$ | $4,5,6,7,8,\ldots$ including powers of two |
+| $P=8,Q=5$ | $10,15,20,25,30,\ldots$ with no claim here at 5 or between multiples |
+| $P=1,Q=2$ | At $M=1$ count failures along $2,3,5,7,11,\ldots$. At $M=6$ count them along $12,18,30,42,66,\ldots$. The bounds allow individual exceptions, including 30. |
+
+The [review notes](review/README.md) record attempts to break the proofs, including a false dyadic substitution and a false norm assertion at a reduced conductor. The current drafts incorporate repairs. The main open issue is a uniform argument for arbitrary coefficients and indices. In particular the prime-index estimates allow infinitely many exceptions and their constants can depend on the multiplier.
 
 ## Four examples to keep in mind
 
@@ -35,7 +55,7 @@ Put $\xi_j=2\cos(2\pi j/m)$ for $0<j<m/2$ coprime to $m$. The old comparison use
 
 ## What happens at small indices?
 
-A [search](scan.py) across **48,924** sequences with $1\le P\le200$ and $1\le |Q|\le200$ found **13 exceptions** at indices 13 through 150, all at 13, 14, 16, 18 or 30. There were no exceptions between 31 and 150 in this box. See the [full counts](scan.txt). This does not establish a universal threshold.
+The [larger search and sieve proof](threshold/README.md) cover $1\le P,\lvert Q\rvert\le 30000$ through index 140 starting at 13. An earlier [search](scan.py) across **48,924** sequences with $1\le P\le200$ and $1\le |Q|\le200$ found **13 exceptions** at indices 13 through 150, all at 13, 14, 16, 18 or 30. There were no exceptions between 31 and 150 in this box. See the [full counts](scan.txt). This does not establish a universal threshold.
 
 For instance $P=1,Q=8$ gives
 $$

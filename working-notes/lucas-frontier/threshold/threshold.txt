@@ -1,0 +1,17 @@
+n=18 P=1 Q=-4 new=361
+n=13 P=1 Q=2 new=1
+n=18 P=1 Q=2 new=1
+n=30 P=1 Q=2 new=1
+n=16 P=1 Q=5 new=289
+n=30 P=1 Q=8 new=841
+n=30 P=2 Q=-1 new=961
+n=14 P=3 Q=5 new=169
+n=18 P=4 Q=-323 new=116618401
+n=14 P=4 Q=-39 new=829921
+n=14 P=5 Q=33 new=841
+n=18 P=5 Q=42 new=32761
+n=18 P=7 Q=30 new=1369
+n=18 P=19 Q=-136 new=221027689
+n=14 P=39 Q=344 new=182871529
+n=14 P=107 Q=4741 new=7406151481
+B=5000 pairs=30401828 tests=3891433984 survivors=22 failures=16

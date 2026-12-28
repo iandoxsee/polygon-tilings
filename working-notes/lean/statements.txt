@@ -3245,3 +3245,127 @@ FirstPrimes.QuarterLaw.upper_law {m D : ℕ} {t P h x u : ℤ} (hm : 3 < m) (o :
   (e : P + h * t ≡ 0 [ZMOD ↑D]) (nx : ¬↑m ∣ x) (ou : Odd u) (cu : u.natAbs.Coprime m) :
   jacobiSym (FirstPrimes.TraceUnits.E t x u) D =
     FirstPrimes.TraceUnits.sign (FirstPrimes.QuarterLaw.upper m (x * u) + FirstPrimes.QuarterLaw.upper m x)
+FirstPrimes.QuarterFloor.mask (v i : ℕ) (odd : Odd v) (lt : i < v) :
+  2 * FirstPrimes.Centered.u (↑i / ↑v) - FirstPrimes.Centered.u (2 * (↑i / ↑v)) =
+    (if FirstPrimes.QuarterFloor.window v i then 1 else 0) - if FirstPrimes.QuarterFloor.window v (v - i) then 1 else 0
+FirstPrimes.QuarterFloor.single (v : ℕ) (odd : Odd v) (x : ℤ) :
+  FirstPrimes.Centered.delta v x 2 - 2 * FirstPrimes.Centered.delta v x 1 =
+    2 * ↑v * ∑ i ∈ Finset.range v, FirstPrimes.QuarterFloor.strip v x i
+FirstPrimes.QuarterFloor.split_prime (p v : ℕ) (ps : List ℕ) (hp : Nat.Prime p) (co : ps.prod.Coprime p) (x : ℤ) :
+  FirstPrimes.QuarterFloor.sift (p * v) (p :: ps) x =
+    FirstPrimes.QuarterFloor.sift (p * v) ps x - FirstPrimes.QuarterFloor.sift v ps x
+FirstPrimes.QuarterFloor.exact_sum {k : ℕ} {ps : List ℕ} {x : ℤ} (hk : 0 < k) (odd : Odd k)
+  (h : FirstPrimes.LeafParity.Prim k x 2) (hp : ∀ p ∈ ps, Nat.Prime p) (nd : ps.Nodup) (v : ℕ) (z : ℤ)
+  (eq : ↑k = z * ↑v) (dvd : ps.prod ∣ v) :
+  ↑(FirstPrimes.SieveInterval.total k ps x 2 z - 2 * FirstPrimes.SieveInterval.total k ps x 1 z) =
+    2 * ↑k ^ 2 * FirstPrimes.QuarterFloor.sift v ps x
+FirstPrimes.QuarterFloor.prim_two {k : ℕ} {ps : List ℕ} (l : FirstPrimes.TransferBits.Level k ps) (a : ℤ) :
+  FirstPrimes.LeafParity.Prim k a 2
+FirstPrimes.QuarterFloor.exact_weight {k : ℕ} {ps : List ℕ} (l : FirstPrimes.TransferBits.Level k ps) (x : ℤ) :
+  ↑(FirstPrimes.QuarterFloor.weight k ps x) = FirstPrimes.TransferBits.w k ps x 2 ∧
+    ↑(FirstPrimes.QuarterFloor.weight k ps x) = ↑k ^ 2 * FirstPrimes.QuarterFloor.sift k ps x
+FirstPrimes.QuarterFloor.units {k : ℕ} {ps : List ℕ} (l : FirstPrimes.TransferBits.Level k ps)
+  (full : FirstPrimes.FloorBoundary.Full k ps) (x : ℤ) :
+  FirstPrimes.QuarterFloor.sift k ps x = ∑ i ∈ FirstPrimes.QuarterFloor.indices k, FirstPrimes.IntervalSum.val k x i
+FirstPrimes.QuarterFloor.at_one {k : ℕ} (hk : 0 < k) (i : ℕ) (hi : i ∈ FirstPrimes.QuarterFloor.indices k) :
+  FirstPrimes.IntervalSum.val k 1 i = ↑i / ↑k - 1 / 2
+FirstPrimes.QuarterFloor.formula {k : ℕ} {ps : List ℕ} {x : ℤ} (l : FirstPrimes.TransferBits.Level k ps)
+  (full : FirstPrimes.FloorBoundary.Full k ps) (odd : Odd x) (nd : ¬↑k ∣ x) :
+  FirstPrimes.TransferBits.w k ps x 2 = FirstPrimes.QuarterFloor.J k x + FirstPrimes.TransferBits.w k ps 1 2
+FirstPrimes.QuarterFloor.delta_bit {k : ℕ} {ps : List ℕ} {x : ℤ} (l : FirstPrimes.TransferBits.Level k ps)
+  (full : FirstPrimes.FloorBoundary.Full k ps) {y : ℤ} (ox : Odd x) (oy : Odd y) (hx : ¬↑k ∣ x) (hy : ¬↑k ∣ y)
+  (eq : x.natAbs.gcd k = y.natAbs.gcd k) :
+  FirstPrimes.VanishingBridge.extendJ k ps x 2 + FirstPrimes.VanishingBridge.extendJ k ps y 2 =
+    FirstPrimes.QuarterFloor.J k x + FirstPrimes.QuarterFloor.J k y
+FirstPrimes.QuarterPeriod.edges {k : ℕ} {ps : List ℕ} (l : FirstPrimes.TransferBits.Level k ps)
+  (zz : ∀ (x y : ℤ), FirstPrimes.VanishingBridge.extendJ k ps x y = 0) (f : Bool) (a : ℤ) (bs : List ℤ)
+  (ok : FirstPrimes.PathCancel.Valid k a bs) : ∃ w, ↑k * FirstPrimes.PathEight.diff k ps f a bs = 4 * ↑w
+FirstPrimes.QuarterPeriod.point {k : ℕ} {ps : List ℕ} (l : FirstPrimes.TransferBits.Level k ps)
+  (z : ∀ (x y : ℤ), FirstPrimes.VanishingBridge.extendJ k ps x y = 0) {a : FirstPrimes.ColumnPath.Col} (ha : 0 < a.2)
+  (odd : Odd a.1) (cop : a.1.natAbs.Coprime a.2.toNat) (dv : ↑k ∣ a.2) :
+  ∃ z, FirstPrimes.PeriodBridge.period k ps a = 16 * ↑z
+FirstPrimes.QuarterPeriod.van {n k : ℕ} {ps : List ℕ} [NeZero n] [Nontrivial (ZMod n)]
+  (l : FirstPrimes.TransferBits.Level k ps) (z : ∀ (x y : ℤ), FirstPrimes.VanishingBridge.extendJ k ps x y = 0)
+  (o : Odd n) (hn : k.Coprime n) (x : ZMod n) (hx : IsUnit x) :
+  FirstPrimes.BinaryPeriod.cube ps (FirstPrimes.BinaryPeriod.corr n) x = 0
+FirstPrimes.QuarterPeriod.impossible {k : ℕ} {ps : List ℕ} (l : FirstPrimes.TransferBits.Level k ps)
+  (z : ∀ (x y : ℤ), FirstPrimes.VanishingBridge.extendJ k ps x y = 0) : False
+FirstPrimes.QuarterCRT.local_choice {x y : ℤ} (p : ℕ) (hp : 2 < p) (e : p = 3 → x ≡ y [ZMOD 3]) :
+  ∃ a, ¬↑p ∣ ↑a ∧ ¬↑p ∣ x * ↑a + 1 ∧ ¬↑p ∣ y * ↑a + 1
+FirstPrimes.QuarterCRT.choose_scale {k : ℕ} {x y : ℤ} (hk : 0 < k) (o : Odd k) (e : 3 ∣ k → x ≡ y [ZMOD 3]) :
+  ∃ a, a.Coprime k ∧ (x * ↑a + 1).natAbs.Coprime k ∧ (y * ↑a + 1).natAbs.Coprime k
+FirstPrimes.QuarterOrbit.invert {k : ℕ} {ps : List ℕ} {y : ℤ} (l : FirstPrimes.TransferBits.Level k ps)
+  (cy : y.natAbs.Coprime k) :
+  ∃ u,
+    u.Coprime k ∧
+      ∀ (a : ℤ), FirstPrimes.VanishingBridge.extendJ k ps a y = FirstPrimes.VanishingBridge.extendJ k ps (↑u * a) 1
+FirstPrimes.QuarterOrbit.defect {k : ℕ} {ps : List ℕ} {y : ℤ} (l : FirstPrimes.TransferBits.Level k ps)
+  (s : FirstPrimes.QuarterOrbit.Same k ps) (cy : y.natAbs.Coprime k) {u : ℤ} (cu : u.natAbs.Coprime k) (a : ℤ) :
+  FirstPrimes.VanishingBridge.extendJ k ps (u * a) y + FirstPrimes.VanishingBridge.extendJ k ps a y =
+    FirstPrimes.VanishingBridge.extendJ k ps (u * a) 1 + FirstPrimes.VanishingBridge.extendJ k ps a 1
+FirstPrimes.QuarterOrbit.unit_product {k : ℕ} {ps : List ℕ} {x y : ℤ} (l : FirstPrimes.TransferBits.Level k ps)
+  (s : FirstPrimes.QuarterOrbit.Same k ps) (cx : x.natAbs.Coprime k) (cy : y.natAbs.Coprime k) :
+  FirstPrimes.VanishingBridge.extendJ k ps x y =
+    FirstPrimes.VanishingBridge.extendJ k ps x 1 + FirstPrimes.VanishingBridge.extendJ k ps 1 y
+FirstPrimes.QuarterOrbit.unit_next {k : ℕ} {ps : List ℕ} {x : ℤ} (l : FirstPrimes.TransferBits.Level k ps)
+  (s : FirstPrimes.QuarterOrbit.Same k ps) (cx : x.natAbs.Coprime k) (cy : (x + 1).natAbs.Coprime k) :
+  FirstPrimes.VanishingBridge.extendJ k ps x 1 = 0
+FirstPrimes.QuarterOrbit.next {k : ℕ} {ps : List ℕ} {x : ℤ} (l : FirstPrimes.TransferBits.Level k ps)
+  (s : FirstPrimes.QuarterOrbit.Same k ps) (cy : (x + 1).natAbs.Coprime k) :
+  FirstPrimes.VanishingBridge.extendJ k ps x 1 = FirstPrimes.VanishingBridge.extendJ k ps 1 (x + 1)
+FirstPrimes.QuarterOrbit.match_scale {k : ℕ} {ps : List ℕ} (l : FirstPrimes.TransferBits.Level k ps)
+  (s : FirstPrimes.QuarterOrbit.Same k ps) {u : ℤ} (cu : u.natAbs.Coprime k) (a : ℤ)
+  (h :
+    ∀ (b : ℤ),
+      b.natAbs.gcd k = a.natAbs.gcd k → (b + 1).natAbs.Coprime k → FirstPrimes.VanishingBridge.extendJ k ps b 1 = 0) :
+  FirstPrimes.VanishingBridge.extendJ k ps (u * a) 1 = FirstPrimes.VanishingBridge.extendJ k ps a 1
+FirstPrimes.QuarterOrbit.row_units {k : ℕ} {ps : List ℕ} {x : ℤ} (l : FirstPrimes.TransferBits.Level k ps)
+  (s : FirstPrimes.QuarterOrbit.Same k ps) (cx : x.natAbs.Coprime k) : FirstPrimes.VanishingBridge.extendJ k ps x 1 = 0
+FirstPrimes.QuarterOrbit.row_invariant {k : ℕ} {ps : List ℕ} {x : ℤ} (l : FirstPrimes.TransferBits.Level k ps)
+  (s : FirstPrimes.QuarterOrbit.Same k ps) (cx : x.natAbs.Coprime k) (a : ℤ) :
+  FirstPrimes.VanishingBridge.extendJ k ps (x * a) 1 = FirstPrimes.VanishingBridge.extendJ k ps a 1
+FirstPrimes.QuarterOrbit.row_zero {k : ℕ} {ps : List ℕ} (l : FirstPrimes.TransferBits.Level k ps)
+  (s : FirstPrimes.QuarterOrbit.Same k ps) (a : ℤ) : FirstPrimes.VanishingBridge.extendJ k ps a 1 = 0
+FirstPrimes.QuarterOrbit.reduce_pair {k : ℕ} {ps : List ℕ} (l : FirstPrimes.TransferBits.Level k ps)
+  (full : FirstPrimes.FloorBoundary.Full k ps) (sf : Squarefree k) (s : FirstPrimes.QuarterOrbit.Same k ps) (a b : ℤ) :
+  FirstPrimes.VanishingBridge.extendJ k ps a b = 0
+FirstPrimes.QuarterOrbit.obstruction {k : ℕ} {ps : List ℕ} (l : FirstPrimes.TransferBits.Level k ps)
+  (full : FirstPrimes.FloorBoundary.Full k ps) (sf : Squarefree k) : ¬FirstPrimes.QuarterOrbit.Same k ps
+FirstPrimes.QuarterObstruction.identify {k : ℕ} (hk : 0 < k) (x : ℤ) :
+  FirstPrimes.QuarterLaw.upper k x = FirstPrimes.QuarterFloor.J k x
+FirstPrimes.QuarterObstruction.pair {k : ℕ} {ps : List ℕ} (l : FirstPrimes.TransferBits.Level k ps)
+  (full : FirstPrimes.FloorBoundary.Full k ps) (u a : ℤ) (ou : Odd u) (cu : u.natAbs.Coprime k) (oa : Odd a)
+  (na : ¬↑k ∣ a) :
+  FirstPrimes.VanishingBridge.extendJ k ps (u * a) 2 + FirstPrimes.VanishingBridge.extendJ k ps a 2 =
+    FirstPrimes.QuarterLaw.upper k (u * a) + FirstPrimes.QuarterLaw.upper k a
+FirstPrimes.QuarterObstruction.lift_odd {k : ℕ} (o : Odd k) (u : ℤ) : ∃ v, Odd v ∧ v ≡ u [ZMOD ↑k]
+FirstPrimes.QuarterObstruction.shifted {k : ℕ} {ps : List ℕ} (l : FirstPrimes.TransferBits.Level k ps)
+  (full : FirstPrimes.FloorBoundary.Full k ps) (u a : ℤ) (ou : Odd u) (cu : u.natAbs.Coprime k) (na : ¬↑k ∣ a) :
+  have b := 2 * a + ↑k;
+  Odd b ∧
+    ¬↑k ∣ b ∧
+      b.natAbs.gcd k = a.natAbs.gcd k ∧
+        FirstPrimes.VanishingBridge.extendJ k ps (u * a) 1 + FirstPrimes.VanishingBridge.extendJ k ps a 1 =
+          FirstPrimes.QuarterLaw.upper k (u * b) + FirstPrimes.QuarterLaw.upper k b
+FirstPrimes.QuarterObstruction.impossible {k : ℕ} (hk : 0 < k) (o : Odd k) (sf : Squarefree k)
+  (size : 2 ≤ k.primeFactors.card) : ¬FirstPrimes.QuarterObstruction.Flat k
+FirstPrimes.QuarterObstruction.witness {k : ℕ} (hk : 0 < k) (o : Odd k) (sf : Squarefree k)
+  (size : 2 ≤ k.primeFactors.card) :
+  ∃ u a b,
+    Odd u ∧
+      u.natAbs.Coprime k ∧
+        Odd a ∧
+          Odd b ∧
+            ¬↑k ∣ a ∧
+              ¬↑k ∣ b ∧
+                a.natAbs.gcd k = b.natAbs.gcd k ∧
+                  FirstPrimes.QuarterLaw.upper k (u * a) + FirstPrimes.QuarterLaw.upper k a ≠
+                    FirstPrimes.QuarterLaw.upper k (u * b) + FirstPrimes.QuarterLaw.upper k b
+FirstPrimes.QuarterObstruction.no_twist {k : ℕ} (hk : 0 < k) (o : Odd k) (sf : Squarefree k)
+  (size : 2 ≤ k.primeFactors.card) (d : ℕ) (dv : d ∣ k) (f : ℤ → FirstPrimes.Adjacent.Bit) :
+  ¬∀ (u x : ℤ),
+      Odd u →
+        u.natAbs.Coprime k →
+          Odd x →
+            ¬↑k ∣ x →
+              FirstPrimes.QuarterLaw.upper k (x * u) + FirstPrimes.QuarterLaw.upper k x = if ↑d ∣ x then f u else 0

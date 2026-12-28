@@ -4,7 +4,7 @@
 
 **[Read the standalone paper](fibonacci/unrestricted.pdf)** · [Beginner’s guide](reader-guide.md) · [Checks and review priorities](fibonacci/README.md) · [Lean proof](lean/README.md)
 
-**[Beyond odd coefficients and real roots](lucas-frontier/README.md)** · [Uniform finiteness and effective bounds](lucas-frontier/heights.md) · [Sampling in Lean](lean/FirstPrimes/Stride.lean)
+**[Beyond odd coefficients and real roots](lucas-frontier/README.md)** · [Uniform finiteness and effective bounds](lucas-frontier/heights.md) · [Quarter intervals in Lean](lean/FirstPrimes/QuarterObstruction.lean) · [Threshold search](lucas-frontier/threshold/README.md)
 
 ## The complete proof in Lean
 

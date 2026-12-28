@@ -1,0 +1,14 @@
+# Adversarial checks
+
+These are separate AI-assisted reviews of working drafts, preserved to show where the arguments were challenged. They share mathematical inputs and are not external referee reports. The drafts incorporate the corrections described below. None of these checks establishes priority.
+
+| Review | Main check |
+|---|---|
+| [Two square-coefficient proofs](squares.md) | Signed four-term identity, prime-level paths, Frobenius shift and extra prime |
+| [Even indices](even.md) | A counterexample at conductor 16 to an integrality claim, [Hensel repair](../even-indices.md) and signed paths |
+| [Nonsquare odd multiples](quadratic.md) | Separate the vanishing residue before using Frobenius. Compute the norm sign by a permutation. |
+| [Nonsquare even multiples](../even-quadratic.md) | The reduced unit can have negative norm at a pure power of two. The valuation is even in that case. This review is incorporated in the proof. |
+| [Heights and Fourier sums](heights.md) | Degree dependence and fixed prime sets |
+| [Prime-index sieve](sieve.md) | Distribution, excluded residue classes and the large sieve |
+
+The Python checks here use Python 3.10+, SymPy and mpmath. Run individual files from this directory. The even-index tests in [even-tests](even-tests/) use local imports. Run those scripts from that subdirectory. The files named in the reviews are supporting experiments, some with sampled inputs. The proof drafts give the mathematical arguments. See the [Lean project](../../lean/README.md) for the exact machine-checked claims.

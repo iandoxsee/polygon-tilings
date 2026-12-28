@@ -1,0 +1,2 @@
+Exceptions confirmed [(13, 1), (14, 5), (16, 1), (18, 8), (30, 3)]
+Nonsquare-coefficient tests passed {'even': 3814, 'odd': 3934}
