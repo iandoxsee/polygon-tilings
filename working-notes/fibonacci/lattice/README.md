@@ -2,7 +2,7 @@
 
 **[Six-page draft](comparison.pdf)** · [Text](comparison.md) · [Exact checks](verify.py) · [Output](check.txt) · [Formal implication](../../lean/FirstPrimes/LatticeBridge.lean)
 
-This is a proposed written proof for independent review. It addresses the remaining hypothesis in [the unrestricted Lean theorem](../../lean/comparison.md) using ordinary one-dimensional Gauss sums. The original manuscript uses Hilbert reciprocity. Both routes aim at exactly the same Jacobi-symbol identity.
+This is a proposed written proof for independent review. It addresses the sign identity in [the unrestricted Lean theorem](../../lean/comparison.md) using ordinary one-dimensional Gauss sums. The original manuscript uses Hilbert reciprocity. Both routes aim at exactly the same Jacobi-symbol identity.
 
 ![A calculation at Fibonacci index 30 where the conjugate reverses the answer](illustration.svg)
 
@@ -15,7 +15,11 @@ A square test on a possibly very large integer can be compared with signs of rea
 
 The result is the parity of a concrete sum of floors. When a second unit is needed, it is a conjugate of the first. The two have the same value in the reference quotient, making their product a square there. At the real places they leave precisely the interval required by the Lucas proof.
 
-## What Lean checks
+## The completed formal proof
+
+The [proof guide](../../lean/proof.md) explains how Lean proves the norm, action of the trace in the quotient, local symbol and global comparison using integer matrices. The resulting [unconditional theorem](../../lean/FirstPrimes/Unrestricted.lean) has no Gauss-sum hypothesis. The table below describes only the alternative proof in this note.
+
+## What Lean checks for the Gauss-sum approach
 
 | Part | Verified statements | Still needed for a complete construction |
 |---|---|---|
@@ -24,7 +28,7 @@ The result is the parity of a concrete sum of floors. When a second unit is need
 | Local symbols | [OddGauss](../../lean/FirstPrimes/OddGauss.lean) proves the Jacobi multiplier and nonvanishing for primitive cyclic characters of every odd modulus, including repeated prime factors. | Transport the discriminant pairing to those characters with the required coprimality. |
 | Global comparison | [OddIndex](../../lean/FirstPrimes/OddIndex.lean) proves finite cancellation and integral orthogonalization with explicit inputs. [PhaseComparison](../../lean/FirstPrimes/PhaseComparison.lean) and [LatticeBridge](../../lean/FirstPrimes/LatticeBridge.lean) prove the phase cancellation and interval recovery, then invoke the original target. | Prove the lattice evaluation, including its rank-one normalization, and construct the four phase evaluations for these specific forms. |
 
-The exact checked chain is `LatticeInput → Reciprocity → Target`. The first premise specifies four Gauss sums with compatible phases and normalizations. It remains substantial. The separate algebra and lattice lemmas are supporting results, and Lean does not yet use them to construct this premise. Read the [types](../../lean/statements.txt) alongside the [axiom audit](../../lean/axioms.txt) and [kernel replay](../../lean/replay.txt).
+The checked chain on this alternative route is `LatticeInput → Reciprocity → Target`. The first premise specifies four Gauss sums with compatible phases and normalizations. It remains substantial. The separate algebra and lattice lemmas are supporting results, and Lean does not yet use them to construct this premise. Read the [types](../../lean/statements.txt) alongside the [axiom audit](../../lean/axioms.txt) and [kernel replay](../../lean/replay.txt).
 
 ## Reproduction and pressure tests
 

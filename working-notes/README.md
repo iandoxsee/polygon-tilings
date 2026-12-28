@@ -1,26 +1,20 @@
 # Working notes
 
-## A proposed proof for every Fibonacci index
+## New prime divisors of Fibonacci and Lucas numbers
 
-**[Read the standalone paper](fibonacci/unrestricted.pdf)** · [Beginner’s guide](reader-guide.md) · [Checks and review priorities](fibonacci/README.md) · [Partial Lean proofs](lean/README.md)
+**[Read the standalone paper](fibonacci/unrestricted.pdf)** · [Beginner’s guide](reader-guide.md) · [Checks and review priorities](fibonacci/README.md) · [Lean proof](lean/README.md)
 
-## A lattice proof for review
+## The complete proof in Lean
 
-**[Read the six-page note](fibonacci/lattice/comparison.pdf)** · [Four parts and their verification status](fibonacci/lattice/README.md) · [Formal implication](lean/FirstPrimes/LatticeBridge.lean)
+**[Guide to the argument](lean/proof.md)** · [Final theorem](lean/FirstPrimes/Unrestricted.lean) · [Scope check](lean/CheckScope.lean) · [Kernel replay](lean/replay.txt) · [Axioms](lean/axioms.txt)
 
-The new argument uses integral quadratic forms to derive the remaining sign identity on paper. Lean checks the conclusion from four specified Gauss-sum evaluations. Constructing those evaluations in Lean remains open.
+For coprime odd integers $P,Q$ with $P^2>4Q$, let $W_0=0$, $W_1=1$ and $W_{n+2}=P W_{n+1}-Q W_n$. At every $n\ge 13$, some prime first appears at $n$, avoids the discriminant and has odd exponent in $W_n$. The proof allows either sign of $P$ and every factorization of $n$. For Fibonacci numbers it also classifies all finite sets of distinct positive indices with square product.
 
-![Where the conjugate changes the answer at Fibonacci index 30](fibonacci/lattice/illustration.svg)
+The final theorem `FirstPrimes.Unrestricted.target` has type `FirstPrimes.LucasTarget.Target`. The [matrix reciprocity proof](lean/FirstPrimes/IntegralQR.lean) establishes the [Jacobi identity](lean/comparison.md) needed to reach this result. The [Gauss-sum paper](fibonacci/lattice/README.md) describes a separate route. Older PDFs record earlier stages of the work.
 
-## One open identity in the Lean proof
+![The conjugate changes the answer at Fibonacci index 30](fibonacci/lattice/illustration.svg)
 
-**[Conditional theorem and worked example](lean/comparison.md)** · [Exact remaining hypothesis](lean/FirstPrimes/ExplicitComparison.lean) · [Kernel replay](lean/replay.txt)
-
-Lean proves the full index range from one Jacobi-symbol identity. Proving that identity in general is still open in this formalization. The powers of two and three times powers of two above the cutoff are unconditional. Earlier drafts and audit PDFs describe previous stages of verification.
-
-![Two signs at Fibonacci index 15](lean/comparison.svg)
-
-**[Which theorem is being proved?](fibonacci/target-audit/README.md)** · [Formal target](lean/FirstPrimes/LucasTarget.lean) · [Equivalent tests and remaining gaps](fibonacci/target-audit/audit.pdf)
+**[Which theorem is being proved?](fibonacci/target-audit/README.md)** · [Formal target](lean/FirstPrimes/LucasTarget.lean) · [Earlier audit of equivalent tests](fibonacci/target-audit/audit.pdf)
 
 **[Finite contradiction at every reduced level](fibonacci/auxiliary.pdf)** · [Lean exclusions](lean/FirstPrimes/NoReducedSigns.lean) · [Example at numerator 13](fibonacci/auxiliary.svg)
 
@@ -30,7 +24,7 @@ Lean proves the full index range from one Jacobi-symbol identity. Proving that i
 
 [Three adversarial checks and two corrections](fibonacci/adversarial/README.md) · [New Lean results and their hypotheses](lean/README.md#local-steps-in-the-unrestricted-argument)
 
-The proposed argument covers arbitrary factorizations of the index. It would give a new prime of odd multiplicity at every Fibonacci index above 2 except 6 and 12, counting the prime 5 at index 5. It also treats a family of Lucas sequences with two odd coefficients and positive discriminant. The paper is open for independent review.
+The theorem covers arbitrary factorizations of the index. It gives a new prime of odd multiplicity at every Fibonacci index above 2 except 6 and 12, counting the prime 5 at index 5. It also treats a family of Lucas sequences with two odd coefficients and positive discriminant. The paper is open for independent review.
 
 ![How the auxiliary factor of 3 puts the two cases into the same proof](fibonacci/unrestricted.svg)
 

@@ -2588,3 +2588,500 @@ def FirstPrimes.LatticeBridge.LatticeInput : Prop :=
                         have both := decide (FirstPrimes.ExplicitComparison.coeff C a % 4 = 3);
                         FirstPrimes.LatticeBridge.FourSums (FirstPrimes.RankFactors.part P C (2 ^ a * m)) m x u
                           (FirstPrimes.TraceUnits.eval t m both x u) both
+FirstPrimes.SignedQR.signed (b d : ℤ) (hb : Odd b) (hd : Odd d) :
+  jacobiSym b d.natAbs = FirstPrimes.SignedQR.twist b d * FirstPrimes.SignedQR.jump b d * jacobiSym (-d) b.natAbs
+FirstPrimes.Border.block {ι κ : Type} [Fintype ι] [DecidableEq ι] [Fintype κ] [DecidableEq κ] (H : Matrix ι ι ℤ)
+  (A : Matrix κ κ ℤ) (B : Matrix κ ι ℤ) (C : Matrix ι κ ℤ) :
+  (Matrix.fromBlocks A B C H).det * H.det ^ Fintype.card κ = (H.det • A - B * H.adjugate * C).det * H.det
+FirstPrimes.Border.entry {ι κ : Type} [Fintype ι] [DecidableEq ι] (H : Matrix ι ι ℤ) (B : Matrix κ ι ℤ) (i j : κ) :
+  (B * H.adjugate * B.transpose) i j = B i ⬝ᵥ H.adjugate.mulVec (B j)
+FirstPrimes.Border.single {ι : Type} [Fintype ι] [DecidableEq ι] (H : Matrix ι ι ℤ) (hd : H.det ≠ 0) (a : ℤ)
+  (w : ι → ℤ) :
+  (Matrix.fromBlocks (Matrix.of fun x x => a) (Matrix.replicateRow Unit w) (Matrix.replicateCol Unit w) H).det =
+    H.det * a - FirstPrimes.Border.Q H w
+FirstPrimes.Border.pairing {ι : Type} [Fintype ι] [DecidableEq ι] (H : Matrix ι ι ℤ) (hs : H.transpose = H)
+  (hd : H.det ≠ 0) (x y : ι → ℤ) :
+  FirstPrimes.Border.Q H x * FirstPrimes.Border.Q H y ≡ (x ⬝ᵥ H.adjugate.mulVec y) ^ 2 [ZMOD H.det]
+FirstPrimes.Border.jac_eq {a b d : ℤ} (e : a ≡ b [ZMOD d]) : jacobiSym a d.natAbs = jacobiSym b d.natAbs
+FirstPrimes.Border.square {a d : ℤ} (h : IsCoprime a d) : jacobiSym a d.natAbs ^ 2 = 1
+FirstPrimes.Border.independent {ι : Type} [Fintype ι] [DecidableEq ι] (H : Matrix ι ι ℤ) (hs : H.transpose = H)
+  (hd : H.det ≠ 0) (x y : ι → ℤ) (hx : IsCoprime (FirstPrimes.Border.Q H x) H.det)
+  (hy : IsCoprime (FirstPrimes.Border.Q H y) H.det) :
+  jacobiSym (FirstPrimes.Border.Q H x) H.det.natAbs = jacobiSym (FirstPrimes.Border.Q H y) H.det.natAbs
+FirstPrimes.Border.expand {ι : Type} [Fintype ι] [DecidableEq ι] (H : Matrix ι ι ℤ) (hs : H.transpose = H) (x y : ι → ℤ)
+  (a b : ℤ) :
+  FirstPrimes.Border.Q H (a • x + b • y) =
+    a ^ 2 * FirstPrimes.Border.Q H x + 2 * a * b * x ⬝ᵥ H.adjugate.mulVec y + b ^ 2 * FirstPrimes.Border.Q H y
+FirstPrimes.Border.lift {ι : Type} [Fintype ι] [DecidableEq ι] (H : Matrix ι ι ℤ) (hs : H.transpose = H)
+  (hd : Odd H.det) (x z : ι → ℤ) (hz : IsCoprime (FirstPrimes.Border.Q H z) H.det) (i : ι) (hi : x i = 1) :
+  ∃ y, y i = 1 ∧ (∀ (j : ι), y j ≡ x j [ZMOD 4]) ∧ IsCoprime (FirstPrimes.Border.Q H y) H.det
+FirstPrimes.Normal.even_sum {ι : Type} [Fintype ι] [DecidableEq ι] (H : Matrix ι ι ℤ) (hs : H.transpose = H)
+  (he : ∀ (i : ι), ¬Odd (H.adjugate i i)) (x : ι → ℤ) : Even (FirstPrimes.Border.Q H x)
+FirstPrimes.Normal.diag {ι : Type} [Fintype ι] [DecidableEq ι] (H : Matrix ι ι ℤ) (hs : H.transpose = H)
+  (hd : Odd H.det) (j : ι) (hj : Odd (H j j)) : ∃ i, Odd (H.adjugate i i)
+FirstPrimes.Normal.choose {ι : Type} [Fintype ι] [DecidableEq ι] [Nonempty ι] (H : Matrix ι ι ℤ) (hs : H.transpose = H)
+  (hd : Odd H.det) (hl : FirstPrimes.Normal.Live H) : ∃ i x, FirstPrimes.Normal.Good H i x
+FirstPrimes.Normal.reQ {ι κ : Type} [Fintype ι] [DecidableEq ι] [Fintype κ] [DecidableEq κ] (H : Matrix ι ι ℤ)
+  (x : ι → ℤ) (e : κ ≃ ι) : FirstPrimes.Border.Q (H.submatrix ⇑e ⇑e) (x ∘ ⇑e) = FirstPrimes.Border.Q H x
+FirstPrimes.Shear.detS {κ : Type} [Fintype κ] [DecidableEq κ] (x : FirstPrimes.Shear.big κ → ℤ) :
+  Matrix.det (FirstPrimes.Shear.S x) = 1
+FirstPrimes.Shear.invS {κ : Type} [Fintype κ] [DecidableEq κ] (x : FirstPrimes.Shear.big κ → ℤ) :
+  Matrix.adjugate (FirstPrimes.Shear.S (-x)) = FirstPrimes.Shear.S x
+FirstPrimes.Shear.cofactor {κ : Type} [Fintype κ] [DecidableEq κ] (H : FirstPrimes.Shear.Mat κ) :
+  Matrix.adjugate H FirstPrimes.Shear.o FirstPrimes.Shear.o = (Matrix.toBlocks₂₂ H).det
+FirstPrimes.Shear.detShift {ι κ : Type} [Fintype ι] [DecidableEq ι] [Fintype κ] [DecidableEq κ] (H : Matrix ι ι ℤ)
+  (e : FirstPrimes.Shear.big κ ≃ ι) (x : ι → ℤ) : Matrix.det (FirstPrimes.Shear.shift H e x) = H.det
+FirstPrimes.Shear.symShift {ι κ : Type} [Fintype κ] [DecidableEq κ] (H : Matrix ι ι ℤ) (hs : H.transpose = H)
+  (e : FirstPrimes.Shear.big κ ≃ ι) (x : ι → ℤ) :
+  Matrix.transpose (FirstPrimes.Shear.shift H e x) = FirstPrimes.Shear.shift H e x
+FirstPrimes.Shear.detCut {ι κ : Type} [Fintype ι] [DecidableEq ι] [Fintype κ] [DecidableEq κ] (H : Matrix ι ι ℤ)
+  (e : FirstPrimes.Shear.big κ ≃ ι) (x : ι → ℤ) (hx : x (e FirstPrimes.Shear.o) = 1) :
+  (Matrix.toBlocks₂₂ (FirstPrimes.Shear.shift H e x)).det = FirstPrimes.Border.Q H x
+FirstPrimes.Shear.diagCut {ι κ : Type} [Fintype κ] [DecidableEq κ] (H : Matrix ι ι ℤ) (hs : H.transpose = H)
+  (e : FirstPrimes.Shear.big κ ≃ ι) (x : ι → ℤ) (j : κ) :
+  Matrix.toBlocks₂₂ (FirstPrimes.Shear.shift H e x) j j =
+    H (e (FirstPrimes.Shear.r j)) (e (FirstPrimes.Shear.r j)) -
+        2 * x (e (FirstPrimes.Shear.r j)) * H (e FirstPrimes.Shear.o) (e (FirstPrimes.Shear.r j)) +
+      x (e (FirstPrimes.Shear.r j)) ^ 2 * H (e FirstPrimes.Shear.o) (e FirstPrimes.Shear.o)
+FirstPrimes.Shear.sameDet {ι : Type} [Fintype ι] [DecidableEq ι] {H K : Matrix ι ι ℤ} (h : FirstPrimes.Shear.Same H K) :
+  H.det ≡ K.det [ZMOD 4]
+FirstPrimes.Shear.sameEntry {ι : Type} [Fintype ι] [DecidableEq ι] {H K : Matrix ι ι ℤ} (h : FirstPrimes.Shear.Same H K)
+  (i j : ι) : H i j ≡ K i j [ZMOD 4]
+FirstPrimes.Shear.sameLive {ι : Type} [Fintype ι] [DecidableEq ι] {H K : Matrix ι ι ℤ} (h : FirstPrimes.Shear.Same H K)
+  (l : FirstPrimes.Normal.Live H) : FirstPrimes.Normal.Live K
+FirstPrimes.Shear.sameCut {ι κ : Type} [Fintype ι] [DecidableEq ι] [Fintype κ] [DecidableEq κ] {H K : Matrix ι ι ℤ}
+  (h : FirstPrimes.Shear.Same H K) (e : FirstPrimes.Shear.big κ ≃ ι) {x y : ι → ℤ}
+  (xy : ∀ (j : ι), x j ≡ y j [ZMOD 4]) :
+  FirstPrimes.Shear.Same (Matrix.toBlocks₂₂ (FirstPrimes.Shear.shift H e x))
+    (Matrix.toBlocks₂₂ (FirstPrimes.Shear.shift K e y))
+FirstPrimes.Shear.goodCut {ι κ : Type} [Fintype ι] [DecidableEq ι] [Fintype κ] [DecidableEq κ] (H : Matrix ι ι ℤ)
+  (hs : H.transpose = H) (e : FirstPrimes.Shear.big κ ≃ ι) (x : ι → ℤ)
+  (g : FirstPrimes.Normal.Good H (e FirstPrimes.Shear.o) x) :
+  FirstPrimes.Normal.Live (Matrix.toBlocks₂₂ (FirstPrimes.Shear.shift H e x)) ∧
+    Odd (Matrix.toBlocks₂₂ (FirstPrimes.Shear.shift H e x)).det
+FirstPrimes.Inertia.count_eq {ι : Type} [Fintype ι] (c : ι → ℝ) :
+  FirstPrimes.Inertia.count c = Fintype.card { i // c i < 0 }
+FirstPrimes.Inertia.restrict_le {ι κ : Type} [Fintype ι] [DecidableEq ι] [Fintype κ] [DecidableEq κ] (c : κ → ℝ)
+  (d : ι → ℝ) (A : Matrix ι κ ℝ) (hc : ∀ (k : κ), c k < 0)
+  (he : Matrix.diagonal c = A.transpose * Matrix.diagonal d * A) : Fintype.card κ ≤ FirstPrimes.Inertia.count d
+FirstPrimes.Inertia.compare {ι : Type} [Fintype ι] [DecidableEq ι] (c d : ι → ℝ) (T : Matrix ι ι ℝ)
+  (he : Matrix.diagonal c = T.transpose * Matrix.diagonal d * T) :
+  FirstPrimes.Inertia.count c ≤ FirstPrimes.Inertia.count d
+FirstPrimes.Inertia.le {ι : Type} [Fintype ι] [DecidableEq ι] {H : Matrix ι ι ℤ} (hd : H.det ≠ 0) {n m : ℕ}
+  (h : FirstPrimes.Inertia.Cert H n) (k : FirstPrimes.Inertia.Cert H m) : n ≤ m
+FirstPrimes.Inertia.unique {ι : Type} [Fintype ι] [DecidableEq ι] {H : Matrix ι ι ℤ} (hd : H.det ≠ 0) {n m : ℕ}
+  (h : FirstPrimes.Inertia.Cert H n) (k : FirstPrimes.Inertia.Cert H m) : n = m
+FirstPrimes.Inertia.transport {ι : Type} [Fintype ι] [DecidableEq ι] {H K : Matrix ι ι ℤ} {n : ℕ}
+  (h : FirstPrimes.Inertia.Cert K n) (T : Matrix ι ι ℝ)
+  (e : FirstPrimes.Inertia.cast.mapMatrix H = T.transpose * FirstPrimes.Inertia.cast.mapMatrix K * T) :
+  FirstPrimes.Inertia.Cert H n
+FirstPrimes.Inertia.reindex {ι κ : Type} [Fintype ι] [DecidableEq ι] [Fintype κ] [DecidableEq κ] {H : Matrix ι ι ℤ}
+  {n : ℕ} (e : κ ≃ ι) (h : FirstPrimes.Inertia.Cert H n) : FirstPrimes.Inertia.Cert (H.submatrix ⇑e ⇑e) n
+FirstPrimes.Inertia.unshift {ι κ : Type} [Fintype ι] [DecidableEq ι] [Fintype κ] [DecidableEq κ] {H : Matrix ι ι ℤ}
+  {n : ℕ} (e : FirstPrimes.Shear.big κ ≃ ι) (x : ι → ℤ)
+  (h : FirstPrimes.Inertia.Cert (FirstPrimes.Shear.shift H e x) n) : FirstPrimes.Inertia.Cert H n
+FirstPrimes.Inertia.extra {κ : Type} [Fintype κ] [DecidableEq κ] {H : FirstPrimes.Shear.Mat κ} {n : ℕ}
+  (h : FirstPrimes.Inertia.Cert (Matrix.toBlocks₂₂ H) n) (A : Matrix Unit Unit ℝ)
+  (T : Matrix (FirstPrimes.Shear.big κ) (FirstPrimes.Shear.big κ) ℝ)
+  (e :
+    FirstPrimes.Inertia.cast.mapMatrix H =
+      T.transpose * Matrix.fromBlocks A 0 0 (FirstPrimes.Inertia.cast.mapMatrix (Matrix.toBlocks₂₂ H)) * T) :
+  FirstPrimes.Inertia.Cert H (n + if A.det < 0 then 1 else 0)
+FirstPrimes.Inertia.up {κ : Type} [Fintype κ] [DecidableEq κ] (H : FirstPrimes.Shear.Mat κ)
+  (hs : Matrix.transpose H = H) (hb : (Matrix.toBlocks₂₂ H).det ≠ 0) {n : ℕ}
+  (h : FirstPrimes.Inertia.Cert (Matrix.toBlocks₂₂ H) n) :
+  FirstPrimes.Inertia.Cert H (n + if Matrix.det H * (Matrix.toBlocks₂₂ H).det < 0 then 1 else 0)
+FirstPrimes.IntegralQR.nz {a : ℤ} (h : Odd a) : a ≠ 0
+FirstPrimes.IntegralQR.parity {n : ℕ} {b d : ℤ} (hb : Odd b) (hd : Odd d) (s : b < 0 ↔ n % 2 = 1) :
+  have m := n + if d * b < 0 then 1 else 0;
+  (d < 0 ↔ m % 2 = 1) ∧ FirstPrimes.SignedQR.jump b d * FirstPrimes.IntegralQR.half m = FirstPrimes.IntegralQR.half n
+FirstPrimes.IntegralQR.descend {κ : Type} [Fintype κ] [DecidableEq κ] (A : FirstPrimes.Shear.Mat κ)
+  (hs : Matrix.transpose A = A) (ha : Odd (Matrix.det A)) (hb : Odd (Matrix.toBlocks₂₂ A).det)
+  (hc : IsCoprime (Matrix.toBlocks₂₂ A).det (Matrix.det A)) :
+  ∃ w,
+    FirstPrimes.IntegralQR.Data (Matrix.toBlocks₂₂ A) w ∧
+      ∀ (n : ℕ),
+        FirstPrimes.IntegralQR.Valid (Matrix.toBlocks₂₂ A) n →
+          ∃ m,
+            FirstPrimes.IntegralQR.Valid A m ∧
+              jacobiSym (Matrix.toBlocks₂₂ A).det (Matrix.det A).natAbs * FirstPrimes.IntegralQR.half m =
+                FirstPrimes.SignedQR.twist (Matrix.toBlocks₂₂ A).det (Matrix.det A) *
+                  FirstPrimes.IntegralQR.ch (Matrix.toBlocks₂₂ A) w n
+FirstPrimes.IntegralQR.reduce {ι κ : Type} [Fintype ι] [DecidableEq ι] [Fintype κ] [DecidableEq κ] (H : Matrix ι ι ℤ)
+  (z : ι → ℤ) (h : FirstPrimes.IntegralQR.Data H z) (e : FirstPrimes.Shear.big κ ≃ ι) (x : ι → ℤ)
+  (hx : x (e FirstPrimes.Shear.o) = 1) (ho : Odd (Matrix.toBlocks₂₂ (FirstPrimes.Shear.shift H e x)).det) :
+  ∃ L w,
+    FirstPrimes.Shear.Same (Matrix.toBlocks₂₂ (FirstPrimes.Shear.shift H e x)) L ∧
+      FirstPrimes.IntegralQR.Data L w ∧
+        ∀ (n : ℕ),
+          FirstPrimes.IntegralQR.Valid L n →
+            ∃ m,
+              FirstPrimes.IntegralQR.Valid H m ∧
+                FirstPrimes.IntegralQR.ch H z m =
+                  FirstPrimes.SignedQR.twist L.det H.det * FirstPrimes.IntegralQR.ch L w n
+FirstPrimes.IntegralQR.sameOdd {ι : Type} [Fintype ι] [DecidableEq ι] {H K : Matrix ι ι ℤ}
+  (h : FirstPrimes.Shear.Same H K) (ho : Odd H.det) : Odd K.det
+FirstPrimes.IntegralQR.induction (l : ℕ) (ι : Type) [Fintype ι] [DecidableEq ι] (hl : Fintype.card ι = l)
+  (H K : Matrix ι ι ℤ) (z v : ι → ℤ) (h : FirstPrimes.IntegralQR.Data H z) (k : FirstPrimes.IntegralQR.Data K v)
+  (s : FirstPrimes.Shear.Same H K) (t : FirstPrimes.Normal.Live H) :
+  ∃ n m,
+    FirstPrimes.IntegralQR.Valid H n ∧
+      FirstPrimes.IntegralQR.Valid K m ∧ FirstPrimes.IntegralQR.ch H z n = FirstPrimes.IntegralQR.ch K v m
+FirstPrimes.IntegralQR.detAug {ι : Type} [Fintype ι] [DecidableEq ι] (H : Matrix ι ι ℤ) :
+  Matrix.det (FirstPrimes.IntegralQR.aug H) = H.det
+FirstPrimes.IntegralQR.extQ {ι : Type} [Fintype ι] [DecidableEq ι] (H : Matrix ι ι ℤ) (x : ι → ℤ) (h : H.det ≠ 0) :
+  FirstPrimes.Border.Q (FirstPrimes.IntegralQR.aug H) (FirstPrimes.IntegralQR.extZero x) = FirstPrimes.Border.Q H x
+FirstPrimes.IntegralQR.augData {ι : Type} [Fintype ι] [DecidableEq ι] {H : Matrix ι ι ℤ} {z : ι → ℤ}
+  (h : FirstPrimes.IntegralQR.Data H z) :
+  FirstPrimes.IntegralQR.Data (FirstPrimes.IntegralQR.aug H) (FirstPrimes.IntegralQR.extZero z)
+FirstPrimes.IntegralQR.augCert {ι : Type} [Fintype ι] [DecidableEq ι] {H : Matrix ι ι ℤ} {n : ℕ}
+  (h : FirstPrimes.Inertia.Cert H n) : FirstPrimes.Inertia.Cert (FirstPrimes.IntegralQR.aug H) n
+FirstPrimes.IntegralQR.compare {ι : Type} [Fintype ι] [DecidableEq ι] {H K : Matrix ι ι ℤ} {z v : ι → ℤ} {n m : ℕ}
+  (h : FirstPrimes.IntegralQR.Data H z) (k : FirstPrimes.IntegralQR.Data K v) (s : FirstPrimes.Shear.Same H K)
+  (a : FirstPrimes.Inertia.Cert H n) (b : FirstPrimes.Inertia.Cert K m) :
+  FirstPrimes.IntegralQR.ch H z n = FirstPrimes.IntegralQR.ch K v m ∧ (H.det < 0 ↔ n % 2 = 1) ∧ (K.det < 0 ↔ m % 2 = 1)
+FirstPrimes.PowerBasis.eval_left {ι : Type} [Fintype ι] [DecidableEq ι] {R : Type} [CommRing R]
+  (T : FirstPrimes.PowerBasis.Z ι) (U : Matrix ι ι R) (θ : ι → R)
+  (h : U * FirstPrimes.PowerBasis.liftR T = Matrix.diagonal θ * U) (p : Polynomial ℤ) :
+  U * FirstPrimes.PowerBasis.liftR ((Polynomial.aeval T) p) = (Matrix.diagonal fun i => (Polynomial.aeval (θ i)) p) * U
+FirstPrimes.PowerBasis.eval_right {ι : Type} [Fintype ι] [DecidableEq ι] {R : Type} [CommRing R]
+  (T : FirstPrimes.PowerBasis.Z ι) (U : Matrix ι ι R) (t : R) (h : FirstPrimes.PowerBasis.liftR T * U = t • U)
+  (p : Polynomial ℤ) : FirstPrimes.PowerBasis.liftR ((Polynomial.aeval T) p) * U = (Polynomial.aeval t) p • U
+FirstPrimes.PowerBasis.invert {k : ℕ} {θ : FirstPrimes.PowerBasis.Idx k → ℝ}
+  {T : FirstPrimes.PowerBasis.Z (FirstPrimes.PowerBasis.Idx k)} (h : FirstPrimes.PowerBasis.Model θ T) :
+  IsUnit (FirstPrimes.PowerBasis.U θ).det
+FirstPrimes.PowerBasis.eigen {k : ℕ} {θ : FirstPrimes.PowerBasis.Idx k → ℝ}
+  {T : FirstPrimes.PowerBasis.Z (FirstPrimes.PowerBasis.Idx k)} (h : FirstPrimes.PowerBasis.Model θ T) (n : ℕ) :
+  FirstPrimes.PowerBasis.U θ * FirstPrimes.Inertia.cast.mapMatrix (T ^ n) =
+    (Matrix.diagonal fun i => θ i ^ n) * FirstPrimes.PowerBasis.U θ
+FirstPrimes.PowerBasis.row {k : ℕ} {θ : FirstPrimes.PowerBasis.Idx k → ℝ}
+  {T : FirstPrimes.PowerBasis.Z (FirstPrimes.PowerBasis.Idx k)} (h : FirstPrimes.PowerBasis.Model θ T) (n : ℕ)
+  (j : FirstPrimes.PowerBasis.Idx k) :
+  ↑((T ^ n) (FirstPrimes.PowerBasis.last k) j) = ∑ i, FirstPrimes.PowerBasis.weights θ i * θ i ^ n * θ i ^ ↑j
+FirstPrimes.PowerBasis.gram {k : ℕ} {θ : FirstPrimes.PowerBasis.Idx k → ℝ}
+  {T : FirstPrimes.PowerBasis.Z (FirstPrimes.PowerBasis.Idx k)} (h : FirstPrimes.PowerBasis.Model θ T) :
+  FirstPrimes.Inertia.cast.mapMatrix (FirstPrimes.PowerBasis.W T) =
+    (FirstPrimes.PowerBasis.U θ).transpose * Matrix.diagonal (FirstPrimes.PowerBasis.weights θ) *
+      FirstPrimes.PowerBasis.U θ
+FirstPrimes.PowerBasis.initial {k : ℕ} {θ : FirstPrimes.PowerBasis.Idx k → ℝ}
+  {T : FirstPrimes.PowerBasis.Z (FirstPrimes.PowerBasis.Idx k)} (h : FirstPrimes.PowerBasis.Model θ T) (n : ℕ)
+  (j : FirstPrimes.PowerBasis.Idx k) (b : n + ↑j ≤ k) :
+  (T ^ n) (FirstPrimes.PowerBasis.last k) j = if n + ↑j = k then 1 else 0
+FirstPrimes.PowerBasis.anti {n : ℕ} (H : FirstPrimes.PowerBasis.Z (Fin n)) (v : ℤ)
+  (e : ∀ (i j : Fin n), ↑i + ↑j < n → H i j = if ↑i + ↑j + 1 = n then v else 0) : Associated (Matrix.det H) (v ^ n)
+FirstPrimes.PowerBasis.unitW {k : ℕ} {θ : FirstPrimes.PowerBasis.Idx k → ℝ}
+  {T : FirstPrimes.PowerBasis.Z (FirstPrimes.PowerBasis.Idx k)} (h : FirstPrimes.PowerBasis.Model θ T) :
+  IsUnit (Matrix.det (FirstPrimes.PowerBasis.W T))
+FirstPrimes.PowerBasis.qvalue {k : ℕ} {θ : FirstPrimes.PowerBasis.Idx k → ℝ}
+  {T : FirstPrimes.PowerBasis.Z (FirstPrimes.PowerBasis.Idx k)} (h : FirstPrimes.PowerBasis.Model θ T) (b v : ℤ) :
+  Associated (FirstPrimes.Border.Q (FirstPrimes.PowerBasis.H T b v) (FirstPrimes.PowerBasis.z k)) (v ^ k)
+FirstPrimes.PowerBasis.action {k : ℕ} {θ : FirstPrimes.PowerBasis.Idx k → ℝ}
+  {T : FirstPrimes.PowerBasis.Z (FirstPrimes.PowerBasis.Idx k)} (h : FirstPrimes.PowerBasis.Model θ T) (b v : ℤ) :
+  FirstPrimes.PowerBasis.U θ * FirstPrimes.Inertia.cast.mapMatrix (FirstPrimes.PowerBasis.A T b v) =
+    (Matrix.diagonal fun i => ↑b + ↑v * θ i) * FirstPrimes.PowerBasis.U θ
+FirstPrimes.PowerBasis.detEigen {k : ℕ} {θ : FirstPrimes.PowerBasis.Idx k → ℝ}
+  {T : FirstPrimes.PowerBasis.Z (FirstPrimes.PowerBasis.Idx k)} (h : FirstPrimes.PowerBasis.Model θ T)
+  {M : FirstPrimes.PowerBasis.Z (FirstPrimes.PowerBasis.Idx k)} {f : FirstPrimes.PowerBasis.Idx k → ℝ}
+  (e :
+    FirstPrimes.PowerBasis.U θ * FirstPrimes.Inertia.cast.mapMatrix M =
+      Matrix.diagonal f * FirstPrimes.PowerBasis.U θ) :
+  ↑(Matrix.det M) = ∏ i, f i
+FirstPrimes.AdjSymbol.cast_smul {ι : Type} [Fintype ι] [DecidableEq ι] {R : Type} [CommRing R] (a : ℤ)
+  (L : FirstPrimes.PowerBasis.Z ι) : FirstPrimes.PowerBasis.liftR (a • L) = ↑a • FirstPrimes.PowerBasis.liftR L
+FirstPrimes.AdjSymbol.unit_cast {d : ℤ} (a : ℤ) (h : IsCoprime a d) : IsUnit ↑a
+FirstPrimes.AdjSymbol.kernel {d b v t : ℤ} {k : ℕ} {θ : FirstPrimes.PowerBasis.Idx k → ℝ}
+  {T : FirstPrimes.PowerBasis.Z (FirstPrimes.PowerBasis.Idx k)} (h : FirstPrimes.PowerBasis.Model θ T)
+  (hd : (FirstPrimes.PowerBasis.H T b v).det = d) (hv : IsCoprime v d) (e : b + v * t ≡ 0 [ZMOD d]) :
+  have L := FirstPrimes.PowerBasis.liftR (FirstPrimes.PowerBasis.H T b v).adjugate;
+  FirstPrimes.PowerBasis.liftR T * L = ↑t • L
+FirstPrimes.AdjSymbol.changeQ {d b v t : ℤ} {k : ℕ} {θ : FirstPrimes.PowerBasis.Idx k → ℝ}
+  {T : FirstPrimes.PowerBasis.Z (FirstPrimes.PowerBasis.Idx k)} (h : FirstPrimes.PowerBasis.Model θ T)
+  (hd : (FirstPrimes.PowerBasis.H T b v).det = d) (hv : IsCoprime v d) (e : b + v * t ≡ 0 [ZMOD d]) (p : Polynomial ℤ) :
+  have F := (Polynomial.aeval T) p;
+  (Polynomial.aeval t) p * FirstPrimes.Border.Q (FirstPrimes.PowerBasis.H T b v * F) (FirstPrimes.PowerBasis.z k) ≡
+    Matrix.det F * FirstPrimes.Border.Q (FirstPrimes.PowerBasis.H T b v) (FirstPrimes.PowerBasis.z k) [ZMOD d]
+FirstPrimes.AdjSymbol.transfer {a c d : ℤ} (e : a ≡ c [ZMOD d]) (hc : IsCoprime c d) : IsCoprime a d
+FirstPrimes.AdjSymbol.abs_unit {u : ℤ} (hu : IsUnit u) (d : ℤ) : (d * u).natAbs = d.natAbs
+FirstPrimes.AdjSymbol.localLaw {d b v t : ℤ} {k : ℕ} {θ : FirstPrimes.PowerBasis.Idx k → ℝ}
+  {T : FirstPrimes.PowerBasis.Z (FirstPrimes.PowerBasis.Idx k)} (h : FirstPrimes.PowerBasis.Model θ T)
+  (hd : (FirstPrimes.PowerBasis.H T b v).det = d) (hv : IsCoprime v d) (e : b + v * t ≡ 0 [ZMOD d]) (p : Polynomial ℤ)
+  (fu : IsUnit (Matrix.det ((Polynomial.aeval T) p))) :
+  have F := (Polynomial.aeval T) p;
+  have L := FirstPrimes.PowerBasis.H T b v;
+  IsCoprime (FirstPrimes.Border.Q L (FirstPrimes.PowerBasis.z k)) d ∧
+    IsCoprime (FirstPrimes.Border.Q (L * F) (FirstPrimes.PowerBasis.z k)) (L * F).det ∧
+      IsCoprime ((Polynomial.aeval t) p) d ∧
+        jacobiSym ((Polynomial.aeval t) p) d.natAbs *
+            jacobiSym (FirstPrimes.Border.Q (L * F) (FirstPrimes.PowerBasis.z k)) d.natAbs =
+          jacobiSym (Matrix.det F) d.natAbs * jacobiSym (FirstPrimes.Border.Q L (FirstPrimes.PowerBasis.z k)) d.natAbs
+FirstPrimes.PhaseLaw.phase {n l : ℕ} {d u : ℤ} (hd : Odd d) (hu : IsUnit u) (a : d < 0 ↔ n % 2 = 1)
+  (b : d * u < 0 ↔ l % 2 = 1) :
+  jacobiSym u d.natAbs * FirstPrimes.IntegralQR.half n * FirstPrimes.IntegralQR.half l =
+    FirstPrimes.PhaseLaw.base d u * FirstPrimes.PhaseLaw.wave (↑l - ↑n)
+FirstPrimes.PhaseLaw.wave_diff (a b c : ℤ) (h : (a - b - 2 * c) % 4 = 0) :
+  FirstPrimes.PhaseLaw.wave a * FirstPrimes.PhaseLaw.wave b = FirstPrimes.TraceUnits.sign ↑c
+FirstPrimes.PhaseLaw.half_sq (n : ℕ) : FirstPrimes.IntegralQR.half n ^ 2 = 1
+FirstPrimes.PhaseLaw.combine {x y X Y a b c d : ℤ} {n m l r : ℕ} (yy : y ^ 2 = 1) (xx' : X ^ 2 = 1) (yy' : Y ^ 2 = 1)
+  (e : x * FirstPrimes.IntegralQR.half n = y * FirstPrimes.IntegralQR.half m)
+  (f : X * FirstPrimes.IntegralQR.half l = Y * FirstPrimes.IntegralQR.half r) (g : a * X = c * x) (h : b * Y = d * y) :
+  a * b =
+    c * FirstPrimes.IntegralQR.half n * FirstPrimes.IntegralQR.half l *
+      (d * FirstPrimes.IntegralQR.half m * FirstPrimes.IntegralQR.half r)
+FirstPrimes.PhaseLaw.cast_count {ι : Type} [Fintype ι] (c : ι → ℝ) :
+  ↑(FirstPrimes.Inertia.count c) = ∑ i, FirstPrimes.PhaseLaw.neg (c i)
+FirstPrimes.PhaseLaw.point (w a b f : ℝ) (hw : w ≠ 0) (ha : 0 < a) (hb : b ≠ 0) (hf : f ≠ 0) :
+  4 ∣
+    FirstPrimes.PhaseLaw.neg (w * a * f) - FirstPrimes.PhaseLaw.neg (w * a) -
+        (FirstPrimes.PhaseLaw.neg (w * b * f) - FirstPrimes.PhaseLaw.neg (w * b)) -
+      2 * (FirstPrimes.PhaseLaw.neg b * FirstPrimes.PhaseLaw.neg f)
+FirstPrimes.PhaseLaw.compare_waves {ι : Type} [Fintype ι] (w a b f : ι → ℝ) (hw : ∀ (i : ι), w i ≠ 0)
+  (ha : ∀ (i : ι), 0 < a i) (hb : ∀ (i : ι), b i ≠ 0) (hf : ∀ (i : ι), f i ≠ 0) :
+  FirstPrimes.PhaseLaw.wave
+        (↑(FirstPrimes.Inertia.count fun i => w i * a i * f i) - ↑(FirstPrimes.Inertia.count fun i => w i * a i)) *
+      FirstPrimes.PhaseLaw.wave
+        (↑(FirstPrimes.Inertia.count fun i => w i * b i * f i) - ↑(FirstPrimes.Inertia.count fun i => w i * b i)) =
+    FirstPrimes.TraceUnits.sign (∑ i, ↑(FirstPrimes.PhaseLaw.neg (b i)) * ↑(FirstPrimes.PhaseLaw.neg (f i)))
+FirstPrimes.GlobalQR.nonzero {k : ℕ} {θ : FirstPrimes.PowerBasis.Idx k → ℝ}
+  {T : FirstPrimes.PowerBasis.Z (FirstPrimes.PowerBasis.Idx k)} (h : FirstPrimes.PowerBasis.Model θ T)
+  (i : FirstPrimes.PowerBasis.Idx k) : FirstPrimes.PowerBasis.weights θ i ≠ 0
+FirstPrimes.GlobalQR.shape {ι : Type} [Fintype ι] [DecidableEq ι] {L : FirstPrimes.PowerBasis.Z ι} {X : Matrix ι ι ℝ}
+  {c : ι → ℝ} (a : FirstPrimes.Inertia.cast.mapMatrix L = X.transpose * Matrix.diagonal c * X) :
+  Matrix.transpose L = L ∧ FirstPrimes.Inertia.Cert L (FirstPrimes.Inertia.count c)
+FirstPrimes.GlobalQR.form {k : ℕ} {θ : FirstPrimes.PowerBasis.Idx k → ℝ}
+  {T : FirstPrimes.PowerBasis.Z (FirstPrimes.PowerBasis.Idx k)} (h : FirstPrimes.PowerBasis.Model θ T) (b v : ℤ) :
+  FirstPrimes.Inertia.cast.mapMatrix (FirstPrimes.PowerBasis.H T b v) =
+    ((FirstPrimes.PowerBasis.U θ).transpose *
+        Matrix.diagonal fun i => FirstPrimes.PowerBasis.weights θ i * FirstPrimes.GlobalQR.value θ b v i) *
+      FirstPrimes.PowerBasis.U θ
+FirstPrimes.GlobalQR.twisted {k : ℕ} {θ : FirstPrimes.PowerBasis.Idx k → ℝ}
+  {T : FirstPrimes.PowerBasis.Z (FirstPrimes.PowerBasis.Idx k)} (h : FirstPrimes.PowerBasis.Model θ T) (b v : ℤ)
+  (p : Polynomial ℤ) :
+  FirstPrimes.Inertia.cast.mapMatrix (FirstPrimes.PowerBasis.H T b v * (Polynomial.aeval T) p) =
+    ((FirstPrimes.PowerBasis.U θ).transpose *
+        Matrix.diagonal fun i =>
+          FirstPrimes.PowerBasis.weights θ i * FirstPrimes.GlobalQR.value θ b v i * (Polynomial.aeval (θ i)) p) *
+      FirstPrimes.PowerBasis.U θ
+FirstPrimes.GlobalQR.residue {k : ℕ} (T : FirstPrimes.PowerBasis.Z (FirstPrimes.PowerBasis.Idx k)) {b v c u : ℤ}
+  (hb : b ≡ c [ZMOD 4]) (hv : v ≡ u [ZMOD 4]) :
+  FirstPrimes.Shear.Same (FirstPrimes.PowerBasis.H T b v) (FirstPrimes.PowerBasis.H T c u)
+FirstPrimes.GlobalQR.ratio {ι : Type} [Fintype ι] [DecidableEq ι] {L M F : FirstPrimes.PowerBasis.Z ι} {z : ι → ℤ}
+  {x y : ℤ} {n m l r : ℕ} (u : IsUnit (Matrix.det F)) (s : FirstPrimes.Shear.Same L M)
+  (a : FirstPrimes.IntegralQR.Data L z) (b : FirstPrimes.IntegralQR.Data M z)
+  (c : FirstPrimes.IntegralQR.Data (L * F) z) (d : FirstPrimes.IntegralQR.Data (M * F) z)
+  (g : FirstPrimes.Inertia.Cert L n) (h : FirstPrimes.Inertia.Cert M m) (i : FirstPrimes.Inertia.Cert (L * F) l)
+  (j : FirstPrimes.Inertia.Cert (M * F) r)
+  (v :
+    jacobiSym x (Matrix.det L).natAbs * jacobiSym (FirstPrimes.Border.Q (L * F) z) (Matrix.det L).natAbs =
+      jacobiSym (Matrix.det F) (Matrix.det L).natAbs * jacobiSym (FirstPrimes.Border.Q L z) (Matrix.det L).natAbs)
+  (w :
+    jacobiSym y (Matrix.det M).natAbs * jacobiSym (FirstPrimes.Border.Q (M * F) z) (Matrix.det M).natAbs =
+      jacobiSym (Matrix.det F) (Matrix.det M).natAbs * jacobiSym (FirstPrimes.Border.Q M z) (Matrix.det M).natAbs) :
+  jacobiSym x (Matrix.det L).natAbs * jacobiSym y (Matrix.det M).natAbs =
+    FirstPrimes.PhaseLaw.wave (↑l - ↑n) * FirstPrimes.PhaseLaw.wave (↑r - ↑m)
+FirstPrimes.GlobalQR.odd_mul {a v : ℤ} (o : Odd a) (u : IsUnit v) : Odd (a * v)
+FirstPrimes.GlobalQR.global {k : ℕ} {θ : FirstPrimes.PowerBasis.Idx k → ℝ}
+  {T : FirstPrimes.PowerBasis.Z (FirstPrimes.PowerBasis.Idx k)} (h : FirstPrimes.PowerBasis.Model θ T)
+  (b v c u t t' : ℤ) (p : Polynomial ℤ)
+  (pos : ∀ (i : FirstPrimes.PowerBasis.Idx k), 0 < FirstPrimes.GlobalQR.value θ b v i)
+  (cn : ∀ (i : FirstPrimes.PowerBasis.Idx k), FirstPrimes.GlobalQR.value θ c u i ≠ 0) (hb : b ≡ c [ZMOD 4])
+  (hv : v ≡ u [ZMOD 4]) (o : Odd (FirstPrimes.PowerBasis.H T b v).det)
+  (cv : IsCoprime v (FirstPrimes.PowerBasis.H T b v).det) (cu : IsCoprime u (FirstPrimes.PowerBasis.H T c u).det)
+  (e : b + v * t ≡ 0 [ZMOD (FirstPrimes.PowerBasis.H T b v).det])
+  (j : c + u * t' ≡ 0 [ZMOD (FirstPrimes.PowerBasis.H T c u).det]) (fu : IsUnit (Matrix.det ((Polynomial.aeval T) p))) :
+  jacobiSym ((Polynomial.aeval t) p) (FirstPrimes.PowerBasis.H T b v).det.natAbs *
+        jacobiSym ((Polynomial.aeval t') p) (FirstPrimes.PowerBasis.H T c u).det.natAbs =
+      FirstPrimes.TraceUnits.sign
+        (∑ i,
+          ↑(FirstPrimes.PhaseLaw.neg (FirstPrimes.GlobalQR.value θ c u i)) *
+            ↑(FirstPrimes.PhaseLaw.neg ((Polynomial.aeval (θ i)) p))) ∧
+    IsCoprime ((Polynomial.aeval t') p) (FirstPrimes.PowerBasis.H T c u).det
+FirstPrimes.TraceDegree.inv {m : ℕ} {ζ : ℂ} (hm : 0 < m) (h : IsPrimitiveRoot ζ m) : ζ ^ (m - 1) = ζ⁻¹
+FirstPrimes.TraceDegree.transport {m : ℕ} {ζ η : ℂ} (hm : 0 < m) (h : IsPrimitiveRoot ζ m) (g : IsPrimitiveRoot η m)
+  {p : Polynomial ℤ} (e : (Polynomial.aeval (ζ + ζ⁻¹)) p = 0) : (Polynomial.aeval (η + η⁻¹)) p = 0
+FirstPrimes.TraceDegree.bound {m : ℕ} {ζ : ℂ} (hm : 2 < m) (h : IsPrimitiveRoot ζ m) (cj : (starRingEnd ℂ) ζ = ζ⁻¹)
+  (x : ℝ) (hx : ↑x = ζ + ζ⁻¹) : 2 * (minpoly ℤ (ζ + ζ⁻¹)).natDegree ≤ m.totient
+FirstPrimes.TraceDegree.lastCol {k : ℕ} (p : Polynomial ℤ) (hp : p.Monic) (hd : p.natDegree = k + 1) (x : ℝ)
+  (hx : (Polynomial.aeval x) p = 0) : ∑ i, x ^ ↑i * ↑(-p.coeff ↑i) = x * x ^ k
+FirstPrimes.TraceDegree.model {m k : ℕ} (hm : 2 < m) (θ : FirstPrimes.PowerBasis.Idx k → ℝ) (inj : Function.Injective θ)
+  (card : m.totient = 2 * (k + 1))
+  (roots :
+    ∀ (i : FirstPrimes.PowerBasis.Idx k), ∃ z, IsPrimitiveRoot z m ∧ (starRingEnd ℂ) z = z⁻¹ ∧ ↑(θ i) = z + z⁻¹) :
+  ∃ T, FirstPrimes.PowerBasis.Model θ T
+FirstPrimes.TracePlaces.split (m : ℕ) :
+  {j ∈ FirstPrimes.TracePlaces.low m | 2 * j < m} = FirstPrimes.LatticeBridge.places m
+FirstPrimes.TracePlaces.info {m j : ℕ} (hm : 3 < m) (hj : j ∈ FirstPrimes.TracePlaces.low m) :
+  0 < j ∧ j < m ∧ m.Coprime j
+FirstPrimes.TracePlaces.reverse {m j : ℕ} (hm : 3 < m) (hj : j ∈ FirstPrimes.TracePlaces.low m) :
+  m - j ∈ FirstPrimes.TracePlaces.low m
+FirstPrimes.TracePlaces.rev_low {m j : ℕ} (hm : 3 < m) (hj : j ∈ FirstPrimes.LatticeBridge.places m) :
+  m - j ∈ FirstPrimes.TracePlaces.high m
+FirstPrimes.TracePlaces.rev_high {m j : ℕ} (hm : 3 < m) (o : Odd m) (hj : j ∈ FirstPrimes.TracePlaces.high m) :
+  m - j ∈ FirstPrimes.LatticeBridge.places m
+FirstPrimes.TracePlaces.card {m : ℕ} (hm : 3 < m) (o : Odd m) :
+  m.totient = 2 * (FirstPrimes.LatticeBridge.places m).card
+FirstPrimes.TracePlaces.prim {m : ℕ} (hm : 3 < m) : IsPrimitiveRoot (FirstPrimes.TracePlaces.root m) m
+FirstPrimes.TracePlaces.spell (m j : ℕ) :
+  FirstPrimes.TracePlaces.root m ^ j = Complex.exp (↑(2 * FirstPrimes.TracePlaces.ang m j) * Complex.I)
+FirstPrimes.TracePlaces.pair (m j : ℕ) :
+  (starRingEnd ℂ) (FirstPrimes.TracePlaces.root m ^ j) = (FirstPrimes.TracePlaces.root m ^ j)⁻¹ ∧
+    ↑(FirstPrimes.TracePlaces.trace m j) = FirstPrimes.TracePlaces.root m ^ j + (FirstPrimes.TracePlaces.root m ^ j)⁻¹
+FirstPrimes.TracePlaces.fold {m : ℕ} (hm : 3 < m) (o : Odd m) (g : ℂ → ℂ) :
+  ∏ z ∈ primitiveRoots m ℂ, g (z + z⁻¹) =
+    (∏ j ∈ FirstPrimes.LatticeBridge.places m, g ↑(FirstPrimes.TracePlaces.trace m j)) ^ 2
+FirstPrimes.TracePlaces.ang_lt {m j : ℕ} (hm : 3 < m) (hj : j ∈ FirstPrimes.LatticeBridge.places m) :
+  0 ≤ 2 * FirstPrimes.TracePlaces.ang m j ∧ 2 * FirstPrimes.TracePlaces.ang m j < Real.pi
+FirstPrimes.TracePlaces.mono {m j : ℕ} (hm : 3 < m) {i : ℕ} (hi : i ∈ FirstPrimes.LatticeBridge.places m)
+  (hj : j ∈ FirstPrimes.LatticeBridge.places m) (l : i < j) :
+  FirstPrimes.TracePlaces.trace m j < FirstPrimes.TracePlaces.trace m i
+FirstPrimes.TracePlaces.model {m : ℕ} (hm : 3 < m) (o : Odd m) {k : ℕ}
+  (s : FirstPrimes.PowerBasis.Idx k ≃ { x // x ∈ FirstPrimes.LatticeBridge.places m }) :
+  ∃ T, FirstPrimes.PowerBasis.Model (fun i => FirstPrimes.TracePlaces.trace m ↑(s i)) T
+FirstPrimes.TracePlaces.sides {m j : ℕ} (hm : 3 < m) (o : Odd m) (hj : j ∈ FirstPrimes.LatticeBridge.places m) :
+  (FirstPrimes.TracePlaces.trace m j < 1 ∧ m < 6 * j ∨ 1 < FirstPrimes.TracePlaces.trace m j ∧ 6 * j < m) ∧
+    (-1 < FirstPrimes.TracePlaces.trace m j ∧ 3 * j < m ∨ FirstPrimes.TracePlaces.trace m j < -1 ∧ m < 3 * j)
+FirstPrimes.SineUnit.cosine (a : ℝ) (n : ℕ) : FirstPrimes.Lucas.V (2 * Real.cos a) (-1) n = 2 * Real.cos (↑n * a)
+FirstPrimes.SineUnit.sum_sin (a : ℝ) (n : ℕ) :
+  (1 + ∑ j ∈ Finset.range n, 2 * Real.cos (2 * (↑j + 1) * a)) * Real.sin a = Real.sin ((2 * ↑n + 1) * a)
+FirstPrimes.SineUnit.scalar (a : ℝ) (x : ℤ) (n : ℕ) :
+  FirstPrimes.Lucas.V (2 * Real.cos (2 * a)) (-1) (x.natAbs * (n + 1)) = 2 * Real.cos (2 * (↑n + 1) * (↑x * a))
+FirstPrimes.SineUnit.identity {u : ℤ} (m j : ℕ) (x : ℤ) (o : Odd u) :
+  FirstPrimes.TraceQuotient.value (FirstPrimes.TracePlaces.trace m j) x u * FirstPrimes.SineUnit.S m j x =
+    FirstPrimes.SineUnit.S m j (x * u)
+FirstPrimes.SineUnit.tone_mul {a b : ℝ} (ha : a ≠ 0) (hb : b ≠ 0) :
+  FirstPrimes.SineUnit.tone (a * b) = FirstPrimes.SineUnit.tone a + FirstPrimes.SineUnit.tone b
+FirstPrimes.SineUnit.sine {m j : ℕ} {x : ℤ} (hm : 3 < m) (hj : j ∈ FirstPrimes.LatticeBridge.places m) (nx : ¬↑m ∣ x) :
+  FirstPrimes.SineUnit.S m j x ≠ 0 ∧
+    FirstPrimes.SineUnit.tone (FirstPrimes.SineUnit.S m j x) = FirstPrimes.DropThree.term m x j
+FirstPrimes.SineUnit.cop {m : ℕ} {u : ℤ} (h : u.natAbs.Coprime m) : IsCoprime u ↑m
+FirstPrimes.SineUnit.nondiv {m : ℕ} {x u : ℤ} (nx : ¬↑m ∣ x) (cu : u.natAbs.Coprime m) : ¬↑m ∣ x * u
+FirstPrimes.SineUnit.half_nondiv {m : ℕ} {x : ℤ} (nx : ¬↑m ∣ x) (o : Odd m) : ¬↑m ∣ x * ↑((m + 1) / 2)
+FirstPrimes.SineUnit.signs {m j : ℕ} {x u : ℤ} (hm : 3 < m) (hj : j ∈ FirstPrimes.LatticeBridge.places m) (nx : ¬↑m ∣ x)
+  (ou : Odd u) (cu : u.natAbs.Coprime m) :
+  FirstPrimes.TraceQuotient.value (FirstPrimes.TracePlaces.trace m j) x u ≠ 0 ∧
+    FirstPrimes.SineUnit.tone (FirstPrimes.TraceQuotient.value (FirstPrimes.TracePlaces.trace m j) x u) =
+      FirstPrimes.LatticeBridge.unitBit m x u j
+FirstPrimes.SineUnit.inverse {m : ℕ} {u : ℤ} (ou : Odd u) (cu : u.natAbs.Coprime m) :
+  ∃ v, Odd v ∧ ∃ a, u * v = 1 + 2 * ↑m * a
+FirstPrimes.SineUnit.inv_value {m j : ℕ} {x u : ℤ} (hm : 3 < m) (hj : j ∈ FirstPrimes.LatticeBridge.places m)
+  (nx : ¬↑m ∣ x) (ou : Odd u) {v a : ℤ} (ov : Odd v) (e : u * v = 1 + 2 * ↑m * a) :
+  FirstPrimes.TraceQuotient.value (FirstPrimes.TracePlaces.trace m j) x u *
+      FirstPrimes.TraceQuotient.value (FirstPrimes.TracePlaces.trace m j) (x * u) v =
+    1
+FirstPrimes.UnitPoly.apply_value {R : Type} [CommRing R] (t : R) (x u : ℤ) :
+  (Polynomial.aeval t) (FirstPrimes.TraceQuotient.value Polynomial.X x u) = FirstPrimes.TraceQuotient.value t x u
+FirstPrimes.UnitPoly.apply_int (m : ℕ) (both : Bool) (x u t : ℤ) :
+  (Polynomial.aeval t) (FirstPrimes.UnitPoly.poly m both x u) = FirstPrimes.TraceUnits.eval t m both x u
+FirstPrimes.UnitPoly.apply_sign {m j : ℕ} {x u : ℤ} (hm : 3 < m) (o : Odd m)
+  (hj : j ∈ FirstPrimes.LatticeBridge.places m) (nx : ¬↑m ∣ x) (ou : Odd u) (cu : u.natAbs.Coprime m) (both : Bool) :
+  FirstPrimes.SineUnit.tone
+      ((Polynomial.aeval (FirstPrimes.TracePlaces.trace m j)) (FirstPrimes.UnitPoly.poly m both x u)) =
+    FirstPrimes.LatticeBridge.bits m x u both j
+FirstPrimes.UnitPoly.det_value {m k : ℕ}
+  {s : FirstPrimes.PowerBasis.Idx k ≃ { x // x ∈ FirstPrimes.LatticeBridge.places m }}
+  {T : FirstPrimes.PowerBasis.Z (FirstPrimes.PowerBasis.Idx k)}
+  (h : FirstPrimes.PowerBasis.Model (FirstPrimes.UnitPoly.θ s) T) (x u : ℤ) :
+  ↑(Matrix.det ((Polynomial.aeval T) (FirstPrimes.TraceQuotient.value Polynomial.X x u))) =
+    ∏ i, FirstPrimes.TraceQuotient.value (FirstPrimes.UnitPoly.θ s i) x u
+FirstPrimes.UnitPoly.unit {m k : ℕ} {x u : ℤ}
+  {s : FirstPrimes.PowerBasis.Idx k ≃ { x // x ∈ FirstPrimes.LatticeBridge.places m }}
+  {T : FirstPrimes.PowerBasis.Z (FirstPrimes.PowerBasis.Idx k)} (hm : 3 < m)
+  (h : FirstPrimes.PowerBasis.Model (FirstPrimes.UnitPoly.θ s) T) (nx : ¬↑m ∣ x) (ou : Odd u)
+  (cu : u.natAbs.Coprime m) :
+  IsUnit (Matrix.det ((Polynomial.aeval T) (FirstPrimes.TraceQuotient.value Polynomial.X x u)))
+FirstPrimes.UnitPoly.unit_poly {m k : ℕ} {x u : ℤ}
+  {s : FirstPrimes.PowerBasis.Idx k ≃ { x // x ∈ FirstPrimes.LatticeBridge.places m }}
+  {T : FirstPrimes.PowerBasis.Z (FirstPrimes.PowerBasis.Idx k)} (hm : 3 < m) (o : Odd m)
+  (h : FirstPrimes.PowerBasis.Model (FirstPrimes.UnitPoly.θ s) T) (nx : ¬↑m ∣ x) (ou : Odd u) (cu : u.natAbs.Coprime m)
+  (both : Bool) : IsUnit (Matrix.det ((Polynomial.aeval T) (FirstPrimes.UnitPoly.poly m both x u)))
+FirstPrimes.UnitPoly.three (w : ℕ) (hw : w % 3 = 2) : FirstPrimes.Lucas.V (-1) (-1) w = -1
+FirstPrimes.UnitPoly.ref_square {m : ℕ} (o : Odd m) (d : 3 ∣ m) (x u : ℤ) :
+  (Polynomial.aeval (-1)) (FirstPrimes.UnitPoly.poly m true x u) = FirstPrimes.TraceUnits.E (-1) x u ^ 2
+FirstPrimes.RefNorm.prod_perm {m : ℕ} (o : Odd m) (g : ℕ → ℝ) :
+  ∏ j ∈ FirstPrimes.LatticeBridge.places m, g j =
+    ∏ j ∈ FirstPrimes.LatticeBridge.places m, g (FirstPrimes.LatticeBridge.dbl m j)
+FirstPrimes.RefNorm.doub {m j : ℕ} (hm : 3 < m) (hj : j ∈ FirstPrimes.LatticeBridge.places m) :
+  FirstPrimes.TracePlaces.trace m (FirstPrimes.LatticeBridge.dbl m j) = FirstPrimes.TracePlaces.trace m j ^ 2 - 2
+FirstPrimes.RefNorm.left_unit {m : ℕ} (hm : 3 < m) (o : Odd m) :
+  ∏ j ∈ FirstPrimes.LatticeBridge.places m, (-1 + FirstPrimes.TracePlaces.trace m j) = 1
+FirstPrimes.RefNorm.prod_places {m k : ℕ} {R : Type} [CommMonoid R]
+  (s : FirstPrimes.PowerBasis.Idx k ≃ { x // x ∈ FirstPrimes.LatticeBridge.places m }) (f : ℕ → R) :
+  ∏ i, f ↑(s i) = ∏ j ∈ FirstPrimes.LatticeBridge.places m, f j
+FirstPrimes.RefNorm.sum_places {m k : ℕ} {R : Type} [AddCommMonoid R]
+  (s : FirstPrimes.PowerBasis.Idx k ≃ { x // x ∈ FirstPrimes.LatticeBridge.places m }) (f : ℕ → R) :
+  ∑ i, f ↑(s i) = ∑ j ∈ FirstPrimes.LatticeBridge.places m, f j
+FirstPrimes.RefNorm.norm {m k : ℕ} {s : FirstPrimes.PowerBasis.Idx k ≃ { x // x ∈ FirstPrimes.LatticeBridge.places m }}
+  {T : FirstPrimes.PowerBasis.Z (FirstPrimes.PowerBasis.Idx k)}
+  (h : FirstPrimes.PowerBasis.Model (FirstPrimes.UnitPoly.θ s) T) (b v : ℤ) :
+  ↑(Matrix.det (FirstPrimes.PowerBasis.A T b v)) =
+    ∏ j ∈ FirstPrimes.LatticeBridge.places m, (↑b + ↑v * FirstPrimes.TracePlaces.trace m j)
+FirstPrimes.RefNorm.abs_det {m k : ℕ}
+  {s : FirstPrimes.PowerBasis.Idx k ≃ { x // x ∈ FirstPrimes.LatticeBridge.places m }}
+  {T : FirstPrimes.PowerBasis.Z (FirstPrimes.PowerBasis.Idx k)}
+  (h : FirstPrimes.PowerBasis.Model (FirstPrimes.UnitPoly.θ s) T) (b v : ℤ) :
+  (FirstPrimes.PowerBasis.H T b v).det.natAbs = (Matrix.det (FirstPrimes.PowerBasis.A T b v)).natAbs
+FirstPrimes.RefNorm.left_abs {m k : ℕ}
+  {s : FirstPrimes.PowerBasis.Idx k ≃ { x // x ∈ FirstPrimes.LatticeBridge.places m }}
+  {T : FirstPrimes.PowerBasis.Z (FirstPrimes.PowerBasis.Idx k)} (hm : 3 < m) (o : Odd m)
+  (h : FirstPrimes.PowerBasis.Model (FirstPrimes.UnitPoly.θ s) T) : (FirstPrimes.PowerBasis.H T (-1) 1).det.natAbs = 1
+FirstPrimes.RefNorm.right_abs {m k : ℕ}
+  {s : FirstPrimes.PowerBasis.Idx k ≃ { x // x ∈ FirstPrimes.LatticeBridge.places m }}
+  {T : FirstPrimes.PowerBasis.Z (FirstPrimes.PowerBasis.Idx k)} (hm : 3 < m)
+  (h : FirstPrimes.PowerBasis.Model (FirstPrimes.UnitPoly.θ s) T) (d : ¬3 ∣ m) :
+  (FirstPrimes.PowerBasis.H T (-1) (-1)).det.natAbs = 1
+FirstPrimes.RefNorm.jacobi {m k : ℕ} {x u : ℤ}
+  {s : FirstPrimes.PowerBasis.Idx k ≃ { x // x ∈ FirstPrimes.LatticeBridge.places m }}
+  {T : FirstPrimes.PowerBasis.Z (FirstPrimes.PowerBasis.Idx k)} (hm : 3 < m) (o : Odd m)
+  (h : FirstPrimes.PowerBasis.Model (FirstPrimes.UnitPoly.θ s) T) (both : Bool)
+  (q :
+    IsCoprime ((Polynomial.aeval (FirstPrimes.RefNorm.slope both)) (FirstPrimes.UnitPoly.poly m both x u))
+      (FirstPrimes.PowerBasis.H T (-1) (FirstPrimes.RefNorm.slope both)).det) :
+  jacobiSym ((Polynomial.aeval (FirstPrimes.RefNorm.slope both)) (FirstPrimes.UnitPoly.poly m both x u))
+      (FirstPrimes.PowerBasis.H T (-1) (FirstPrimes.RefNorm.slope both)).det.natAbs =
+    1
+FirstPrimes.LucasNorm.right {P C : ℤ} (h : FirstPrimes.LucasTarget.Admissible P C) (a : ℕ) :
+  0 < FirstPrimes.ExplicitComparison.B P C a - 2 * FirstPrimes.ExplicitComparison.coeff C a
+FirstPrimes.LucasNorm.positive {P C : ℤ} (h : FirstPrimes.LucasTarget.Admissible P C) (a m j : ℕ) :
+  0 <
+    ↑(FirstPrimes.ExplicitComparison.B P C a) +
+      ↑(FirstPrimes.ExplicitComparison.coeff C a) * FirstPrimes.TracePlaces.trace m j
+FirstPrimes.LucasNorm.absolute {P C : ℤ} {m k : ℕ}
+  {s : FirstPrimes.PowerBasis.Idx k ≃ { x // x ∈ FirstPrimes.LatticeBridge.places m }}
+  {T : FirstPrimes.PowerBasis.Z (FirstPrimes.PowerBasis.Idx k)} (h : FirstPrimes.LucasTarget.Admissible P C) (a : ℕ)
+  (hm : 3 < m) (o : Odd m) (g : FirstPrimes.PowerBasis.Model (FirstPrimes.UnitPoly.θ s) T) :
+  (FirstPrimes.PowerBasis.H T (FirstPrimes.ExplicitComparison.B P C a)
+          (FirstPrimes.ExplicitComparison.coeff C a)).det.natAbs =
+    FirstPrimes.RankFactors.part P C (2 ^ a * m)
+FirstPrimes.LucasNorm.signed_abs {d : ℤ} {l : ℕ} (e : d.natAbs = l) : d = ↑l ∨ d = -↑l
+FirstPrimes.LucasNorm.input {P C : ℤ} {m k : ℕ}
+  {s : FirstPrimes.PowerBasis.Idx k ≃ { x // x ∈ FirstPrimes.LatticeBridge.places m }}
+  {T : FirstPrimes.PowerBasis.Z (FirstPrimes.PowerBasis.Idx k)} (h : FirstPrimes.LucasTarget.Admissible P C) (a : ℕ)
+  (hm : 3 < m) (o : Odd m) (g : FirstPrimes.PowerBasis.Model (FirstPrimes.UnitPoly.θ s) T) (t : ℤ)
+  (e :
+    FirstPrimes.ExplicitComparison.B P C a + FirstPrimes.ExplicitComparison.coeff C a * t ≡ 0 [ZMOD
+      FirstPrimes.RankFactors.A P C (2 ^ a * m)]) :
+  have d :=
+    (FirstPrimes.PowerBasis.H T (FirstPrimes.ExplicitComparison.B P C a)
+        (FirstPrimes.ExplicitComparison.coeff C a)).det;
+  Odd d ∧
+    IsCoprime (FirstPrimes.ExplicitComparison.coeff C a) d ∧
+      FirstPrimes.ExplicitComparison.B P C a + FirstPrimes.ExplicitComparison.coeff C a * t ≡ 0 [ZMOD d]
+FirstPrimes.LucasNorm.ref_sign {m j : ℕ} (hm : 3 < m) (o : Odd m) (hj : j ∈ FirstPrimes.LatticeBridge.places m)
+  (both : Bool) :
+  have r := ↑(-1) + ↑(FirstPrimes.RefNorm.slope both) * FirstPrimes.TracePlaces.trace m j;
+  r ≠ 0 ∧ FirstPrimes.SineUnit.tone r = FirstPrimes.LatticeBridge.ref m both j
+FirstPrimes.Unrestricted.reciprocity : FirstPrimes.ExplicitComparison.Reciprocity
+FirstPrimes.Unrestricted.target : FirstPrimes.LucasTarget.Target
+FirstPrimes.Unrestricted.rank (P C : ℤ) (h : FirstPrimes.LucasTarget.Admissible P C) (n : ℕ) (hn : 13 ≤ n) :
+  ∃ p, FirstPrimes.LucasTarget.RankForm P C p n
+FirstPrimes.Unrestricted.minus_target : FirstPrimes.TargetEquivalence.MinusTarget
+FirstPrimes.Unrestricted.maximal_test (P C : ℤ) (h : FirstPrimes.LucasTarget.Admissible P C) (n : ℕ) (hn : 13 ≤ n) :
+  FirstPrimes.LucasTarget.Test P C n (FirstPrimes.LucasTarget.maximal n)
+FirstPrimes.Unrestricted.fibonacci (s : Finset ℕ) (h : ∀ i ∈ s, 0 < i) :
+  IsSquare (∏ i ∈ s, Nat.fib i) ↔ s ⊆ {1, 2, 3, 6, 12} ∧ (3 ∈ s ↔ 6 ∈ s)
+FirstPrimes.Unrestricted.primitive_odd (P Q : ℤ) (co : P.gcd Q = 1) (op : Odd P) (oq : Odd Q) (hd : 4 * Q < P ^ 2)
+  (n : ℕ) (hn : 12 < n) :
+  ∃ p,
+    Nat.Prime p ∧
+      ¬p ∣ (P ^ 2 - 4 * Q).natAbs ∧
+        (∀ (j : ℕ), p ∣ (FirstPrimes.TargetEquivalence.W P Q j).natAbs ↔ n ∣ j) ∧
+          Odd ((FirstPrimes.TargetEquivalence.W P Q n).natAbs.factorization p)

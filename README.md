@@ -14,9 +14,9 @@ Can two tilings of the same board be trapped forever, with no way to move from o
 
 **Robinson’s primitive Pell squares** · [Dedicated repository](https://github.com/iandoxsee/primitive-pell-squares) · [Current paper (PDF)](https://github.com/iandoxsee/primitive-pell-squares/blob/main/primitive-pell-squares.pdf) · [Verification programs](https://github.com/iandoxsee/primitive-pell-squares/tree/main/paper/anc) · [Earlier working draft](dominoes/pell-manuscript.md)
 
-**[A proposed proof for every Fibonacci index](working-notes/fibonacci/unrestricted.pdf)** · [Read the argument and reproduce the checks](working-notes/fibonacci/README.md) · [What Lean verifies](working-notes/lean/README.md)
+**[Lucas and Fibonacci theorem in Lean](working-notes/lean/proof.md)** · [Formal proof](working-notes/lean/FirstPrimes/Unrestricted.lean) · [Research draft](working-notes/fibonacci/unrestricted.pdf) · [Read the argument and reproduce the checks](working-notes/fibonacci/README.md) · [What Lean verifies](working-notes/lean/README.md)
 
-Which Fibonacci numbers introduce a prime an odd number of times? The draft gives a classification with no restriction on how the index factors and extends to a family of Lucas sequences. Independent review is pending.
+At every Fibonacci index from 13 onward, some prime appears for the first time with odd exponent. The Lean proof covers every index in a family of Lucas sequences with coprime odd coefficients and positive discriminant. The [kernel replay](working-notes/lean/replay.txt) includes the final theorem. Independent review is pending.
 
 ![Two example indices lead to one parity contradiction](working-notes/fibonacci/unrestricted.svg)
 

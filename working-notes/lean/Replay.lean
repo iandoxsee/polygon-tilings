@@ -46,7 +46,7 @@ def main : IO Unit := do
       decls := decls.erase n
       shared := shared + 1
   IO.println s!"Reused {shared} same-name, same-type theorems already in dependencies"
-  let key := `FirstPrimes.LatticeBridge.target
+  let key := `FirstPrimes.Unrestricted.target
   if base.contains key || !decls.contains key then
     throw <| IO.userError "Unexpected base or missing theorem"
   IO.println s!"Replaying {decls.size} declarations from {count} modules including the umbrella"

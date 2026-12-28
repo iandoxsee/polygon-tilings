@@ -4,29 +4,23 @@
 
 ## Start here for the unrestricted argument
 
-**[Standalone draft for independent review](unrestricted.pdf)** · [Source](unrestricted.md) · [Exact checks](unrestricted.py) · [Output](unrestricted-checks.txt) · [Partial Lean proofs](../lean/README.md)
+**[Standalone draft for independent review](unrestricted.pdf)** · [Source](unrestricted.md) · [Exact checks](unrestricted.py) · [Output](unrestricted-checks.txt) · [Lean proof](../lean/README.md)
 
-## A lattice proof for review
+## The complete proof in Lean
 
-**[Read the six-page note](lattice/comparison.pdf)** · [Four parts and their verification status](lattice/README.md) · [Formal implication](../lean/FirstPrimes/LatticeBridge.lean)
+**[Guide to the argument](../lean/proof.md)** · [Final theorem](../lean/FirstPrimes/Unrestricted.lean) · [Scope check](../lean/CheckScope.lean) · [Kernel replay](../lean/replay.txt) · [Axioms](../lean/axioms.txt)
 
-The new argument uses integral quadratic forms to derive the remaining sign identity on paper. Lean checks the conclusion from four specified Gauss-sum evaluations. Constructing those evaluations in Lean remains open.
+For coprime odd integers $P,Q$ with $P^2>4Q$, let $W_0=0$, $W_1=1$ and $W_{n+2}=P W_{n+1}-Q W_n$. At every $n\ge 13$, some prime first appears at $n$, avoids the discriminant and has odd exponent in $W_n$. The proof allows either sign of $P$ and every factorization of $n$. For Fibonacci numbers it also classifies all finite sets of distinct positive indices with square product.
 
-![Where the conjugate changes the answer at Fibonacci index 30](lattice/illustration.svg)
+The final theorem `FirstPrimes.Unrestricted.target` has type `FirstPrimes.LucasTarget.Target`. The [matrix reciprocity proof](../lean/FirstPrimes/IntegralQR.lean) establishes the [Jacobi identity](../lean/comparison.md) needed to reach this result. The [Gauss-sum paper](lattice/README.md) describes a separate route. Older PDFs record earlier stages of the work.
 
-## One open identity in the Lean proof
-
-**[Conditional theorem and worked example](../lean/comparison.md)** · [Exact remaining hypothesis](../lean/FirstPrimes/ExplicitComparison.lean) · [Kernel replay](../lean/replay.txt)
-
-Lean proves the full index range from one Jacobi-symbol identity. Proving that identity in general is still open in this formalization. The powers of two and three times powers of two above the cutoff are unconditional. Earlier drafts and audit PDFs describe previous stages of verification.
-
-![Two signs at Fibonacci index 15](../lean/comparison.svg)
+![The conjugate changes the answer at Fibonacci index 30](lattice/illustration.svg)
 
 ### Does the theorem say exactly what we mean?
 
 **[Four-page audit](target-audit/audit.pdf)** · [Reproducible tests](target-audit/README.md) · [Formal target](../lean/FirstPrimes/LucasTarget.lean) · [Equivalent minus-sign formulation](../lean/FirstPrimes/TargetEquivalence.lean)
 
-A single prime must pass all three tests. In this example 13 and 421 both appear for the first time and avoid the discriminant, but only 421 has odd multiplicity. The equivalence with the nonsquare test is formalized. The full theorem is still a research proposal.
+A single prime must pass all three tests. In this example 13 and 421 both appear for the first time and avoid the discriminant, but only 421 has odd multiplicity. The equivalence with the nonsquare test is formalized. The theorem now has an end-to-end Lean proof.
 
 ![The primitive part of term 14 is 13 squared times 421](target-audit/target.svg)
 
@@ -81,9 +75,9 @@ Run `python3 finite-path.py` with Python 3.10 or newer and assertions enabled. T
 
 **[Adversarial review and corrections](adversarial/README.md)** · [Replay log](adversarial/audit-log.txt). The revised paper requires a positive interval multiplier in §2 and separates even factors before identifying the first odd degree in §7. The theorem statement is unchanged. The formalization now includes the signed factor move, the exceptional character contradiction, the vanishing deductions and the corrected coefficient argument, each with explicit hypotheses.
 
-The proposed theorem gives a prime that occurs for the first time, outside the discriminant, to an odd exponent at **every index from 13 onward**. The index can have any number of prime factors, of any size and multiplicity. This covers Fibonacci and the Lucas recurrence $U_{j+2}=P U_{j+1}+C U_j$ starting at 0 and 1 for coprime odd integers $P,C$ with $P>0$ and $P^2+4C>0$. Granville's conjecture for all nonperiodic Lucas sequences is broader.
+The formal theorem gives a prime that occurs for the first time, outside the discriminant, to an odd exponent at **every index from 13 onward**. The index can have any number of prime factors, of any size and multiplicity. This covers Fibonacci and the Lucas recurrence $U_{j+2}=P U_{j+1}+C U_j$ starting at 0 and 1 for coprime odd integers $P,C$ with $P>0$ and $P^2+4C>0$. Granville's conjecture for all nonperiodic Lucas sequences is broader.
 
-For Fibonacci, allowing the prime 5 at index 5 leaves exactly 6 and 12 as exceptions above index 2. A square needs an even number of copies of every prime. At the largest remaining index a new prime of odd multiplicity cannot be paired off by earlier terms. Thus the proposed theorem would give exactly sixteen finite sets of distinct positive indices with square product, including the empty set. Section 1 gives the short argument.
+For Fibonacci, allowing the prime 5 at index 5 leaves exactly 6 and 12 as exceptions above index 2. A square needs an even number of copies of every prime. At the largest remaining index a new prime of odd multiplicity cannot be paired off by earlier terms. Thus the theorem gives exactly sixteen finite sets of distinct positive indices with square product, including the empty set. Section 1 gives the short argument.
 
 ![The odd part 35 uses level 105 and the odd part 45 uses levels 45 and 15](unrestricted.svg)
 

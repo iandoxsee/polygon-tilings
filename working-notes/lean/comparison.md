@@ -1,23 +1,23 @@
-# The last open step in the Lucas proof
+# The sign comparison in the Lucas proof
 
-**Status** · Lean checks a conditional theorem. The proof for arbitrary indices still depends on one explicit identity from §2 of the [research draft](../fibonacci/unrestricted.pdf).
+**Proved in Lean.** [Unrestricted.reciprocity](FirstPrimes/Unrestricted.lean) supplies the premise of the following implication. Read the [proof guide](proof.md) for the direct matrix argument.
 
 ```lean
 FirstPrimes.ExplicitComparison.target :
   FirstPrimes.ExplicitComparison.Reciprocity → FirstPrimes.LucasTarget.Target
 ```
 
-The [input](FirstPrimes/ExplicitComparison.lean) is an equality of two signs. The [conclusion](FirstPrimes/LucasTarget.lean) asks for a single prime with three properties. It first divides the sequence at the requested index, avoids the discriminant, and divides the term to an odd power. This holds conditionally for all $n\ge13$ when $P,C$ are odd and coprime, $P>0$, and $P^2+4C>0$. There is no limit on the number or multiplicities of the primes in $n$.
+The [input](FirstPrimes/ExplicitComparison.lean) is an equality of two signs. The [conclusion](FirstPrimes/LucasTarget.lean) asks for a single prime with three properties. It first divides the sequence at the requested index, avoids the discriminant, and divides the term to an odd power. This holds for all $n\ge13$ when $P,C$ are odd and coprime, $P>0$, and $P^2+4C>0$. There is no limit on the number or multiplicities of the primes in $n$.
 
 ![Two signs computed independently at Fibonacci index 15](comparison.svg)
 
-Why does comparing signs help? A square denominator cannot give a negative Jacobi symbol. A prime times a square permits a negative sign, but only in a pattern governed by the prime. The floor sums violate both patterns at the required levels. The missing identity would let us apply this obstruction to the actual Lucas factors.
+Why does comparing signs help? A square denominator cannot give a negative Jacobi symbol. A prime times a square permits a negative sign, but only in a pattern governed by the prime. The floor sums violate both patterns at the required levels. The identity lets us apply this obstruction to the actual Lucas factors.
 
 ## A second route
 
-The [lattice proof](../fibonacci/lattice/README.md) proposes a derivation of the same identity using ordinary quadratic Gauss sums. Lean now verifies the implication from the [four specified phase evaluations](FirstPrimes/LatticeBridge.lean) to the identity and the target. Constructing those data is still a proof obligation.
+The [lattice proof](../fibonacci/lattice/README.md) proposes a derivation of the same identity using ordinary quadratic Gauss sums. Lean now verifies the implication from the [four specified phase evaluations](FirstPrimes/LatticeBridge.lean) to the identity and the target. Those additional evaluations are specific to the Gauss-sum approach. The completed proof bypasses them.
 
-## Precisely what remains
+## The exact identity
 
 Use $U_0=0,U_1=1$ and $V_0=2,V_1=P$, with the same recursion $X_{j+2}=P X_{j+1}+C X_j$. Put $n=2^a m$ with $m>3$ odd. Write $A_n$ for the positive last factor in $U_n=\prod_{d\mid n,\ d>1} A_d$. The Lean construction assigns each prime power to the first term it divides.
 
@@ -29,14 +29,14 @@ $$
 E(x,u)=\operatorname{sgn}(u)\left(1+\sum_{j=1}^{\lfloor |u|/2\rfloor}V_{|x|j}(t,-1)\right).
 $$
 
-Take $Z=E(x,u)$ if $v\equiv1\pmod4$. If $v\equiv3\pmod4$, multiply this by $E(x(m+1)/2,u)$. The remaining goal is exactly
+Take $Z=E(x,u)$ if $v\equiv1\pmod4$. If $v\equiv3\pmod4$, multiply this by $E(x(m+1)/2,u)$. The proved identity is
 
 $$
 \left(\frac{Z}{A_n}\right)=(-1)^{J_m(xu)+J_m(x)},\qquad
 J_m(h)=\sum_{\substack{m/6<j<m/2\\(j,m)=1}}\left\lfloor\frac{hj}{m}\right\rfloor\pmod2.
 $$
 
-The symbol on the left is the ordinary Jacobi symbol. No square-class assumption, sign law, or assertion about primitive primes occurs in this identity. The manuscript proposes to obtain it by recognizing $A_n$ as a real cyclotomic norm, evaluating the unit in its cyclic quotient and comparing local symbols by Hilbert reciprocity. These arguments still require formal proof. The single Lean premise represents substantial mathematics.
+The symbol on the left is the ordinary Jacobi symbol. No square-class assumption, sign law, or assertion about primitive primes occurs in this identity. The manuscript proposes to obtain it by recognizing $A_n$ as a real cyclotomic norm, evaluating the unit in its cyclic quotient and comparing local symbols by Hilbert reciprocity. The Lean proof evaluates the norm and quotient action directly and uses [integer matrix reciprocity](FirstPrimes/IntegralQR.lean) for the comparison. The manuscript’s Hilbert-symbol calculation lies outside this proof.
 
 ## Follow the checked argument
 
@@ -63,10 +63,10 @@ cd ../fibonacci/target-audit
 python3 signed.py
 ```
 
-[CheckScope.lean](CheckScope.lean) checks the conditional conclusion again in terms of exact ranks and the minus-sign convention. It calls the two unconditional families directly and verifies both the illustrated sign comparison and the prime witness 61 at Fibonacci index 15.
+[CheckScope.lean](CheckScope.lean) checks the unconditional conclusion again in terms of exact ranks and the minus-sign convention. It calls the two unconditional families directly and verifies both the illustrated sign comparison and the prime witness 61 at Fibonacci index 15.
 
 [Replay.lean](Replay.lean) loads the external dependencies, then asks Lean's kernel to recheck the project declarations. It excludes compiler-generated unsafe recursion helpers and reuses same-name theorems of the same type already present in dependencies. See the [replay output](replay.txt), [axiom audit](axioms.txt), and [printed types and definitions](statements.txt). A hypothesis in a theorem's type does not appear in its axiom list. Always read the type.
 
-The [signed test](../fibonacci/target-audit/signed.py) uses matrix powers and inclusion-exclusion to calculate the factor independently of the Lean construction. It checks three trace representatives per case. The [241,440 comparisons](../fibonacci/target-audit/signed-log.txt) include repeated residue classes. They provide a finite check of the remaining formula.
+The [signed test](../fibonacci/target-audit/signed.py) uses matrix powers and inclusion-exclusion to calculate the factor independently of the Lean construction. It checks three trace representatives per case. The [241,440 comparisons](../fibonacci/target-audit/signed-log.txt) include repeated residue classes. They provide a finite check of the formula.
 
 Ian Doxsee used Astra 6.3 extensively in this research. ChatGPT and Codex assisted with the arguments, formalization, tests and writing.
