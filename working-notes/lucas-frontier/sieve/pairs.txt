@@ -1,0 +1,1 @@
+{'odd': 43920, 'Jacobi row': 7092, 'one exclusion': 31843, 'even': 19908}

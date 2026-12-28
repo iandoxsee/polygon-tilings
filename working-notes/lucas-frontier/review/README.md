@@ -9,7 +9,12 @@ These are separate AI-assisted reviews of working drafts, preserved to show wher
 | [Nonsquare odd multiples](quadratic.md) | Separate the vanishing residue before using Frobenius. Compute the norm sign by a permutation. |
 | [Nonsquare even multiples](../even-quadratic.md) | The reduced unit can have negative norm at a pure power of two. The valuation is even in that case. This review is incorporated in the proof. |
 | [Larger step](../four-d.md) | The two signs cancel at prime odd part. The first transformed term remains unique. See [tests](even-tests/four_d.py). |
+| [One missing odd prime](../missing.md) | Check coset signs and old-prime shifts, then [test the two types of periods](../missing.py). |
+| [Missing factor of four](../missing-two.md) | For the sine permutation quotient identify $j$ with $(4m-1)j$, since negating $j$ negates the sine. Check the [prime correction and jumps](../missing-two.py). |
+| [Paired tests and density](../sieve/uniform.md) | Check the even lifts, uniform estimates in growing progressions and final density sum. [Compare residuals directly](../sieve/check_pairs.py). |
 | [Heights and Fourier sums](heights.md) | Degree dependence and fixed prime sets |
 | [Prime-index sieve](sieve.md) | Distribution, excluded residue classes and the large sieve |
 
 The Python checks here use Python 3.10+, SymPy and mpmath. Run individual files from this directory. The even-index tests in [even-tests](even-tests/) use local imports. Run those scripts from that subdirectory. The files named in the reviews are supporting experiments, some with sampled inputs. The proof drafts give the mathematical arguments. See the [Lean project](../../lean/README.md) for the exact machine-checked claims.
+
+The later independent AI checks covered the uniform sieve argument and composite missing-prime reductions. The single-prime branches added after these reviews have had a separate numerical check but still warrant independent mathematical review.

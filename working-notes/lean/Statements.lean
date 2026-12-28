@@ -1058,3 +1058,8 @@ import FirstPrimes
 #check FirstPrimes.QuarterObstruction.impossible
 #check FirstPrimes.QuarterObstruction.witness
 #check FirstPrimes.QuarterObstruction.no_twist
+#check FirstPrimes.QuarterTransport.scale
+#check FirstPrimes.QuarterTransport.iterate
+#check FirstPrimes.QuarterTransport.boundary_eq
+#check FirstPrimes.QuarterTransport.transport
+#check FirstPrimes.QuarterTransport.no_period

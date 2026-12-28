@@ -3369,3 +3369,23 @@ FirstPrimes.QuarterObstruction.no_twist {k : ℕ} (hk : 0 < k) (o : Odd k) (sf :
           Odd x →
             ¬↑k ∣ x →
               FirstPrimes.QuarterLaw.upper k (x * u) + FirstPrimes.QuarterLaw.upper k x = if ↑d ∣ x then f u else 0
+FirstPrimes.QuarterTransport.scale {k : ℕ} {ps : List ℕ} {x u t : ℤ} (l : FirstPrimes.TransferBits.Level k ps)
+  (full : FirstPrimes.FloorBoundary.Full k ps) (ot : Odd t) (ct : t.natAbs.Coprime k)
+  (period : FirstPrimes.QuarterTransport.Period k t) (ou : Odd u) (cu : u.natAbs.Coprime k) (nx : ¬↑k ∣ x) :
+  FirstPrimes.QuarterTransport.changeAt k ps u (t * x) = FirstPrimes.QuarterTransport.changeAt k ps u x
+FirstPrimes.QuarterTransport.iterate {k : ℕ} {ps : List ℕ} {x u t : ℤ} (l : FirstPrimes.TransferBits.Level k ps)
+  (full : FirstPrimes.FloorBoundary.Full k ps) (ot : Odd t) (ct : t.natAbs.Coprime k)
+  (period : FirstPrimes.QuarterTransport.Period k t) (ou : Odd u) (cu : u.natAbs.Coprime k) (nx : ¬↑k ∣ x) (n : ℕ) :
+  FirstPrimes.QuarterTransport.changeAt k ps u (t ^ n * x) = FirstPrimes.QuarterTransport.changeAt k ps u x
+FirstPrimes.QuarterTransport.boundary_eq {k : ℕ} {ps : List ℕ} {x : ℤ} (l : FirstPrimes.TransferBits.Level k ps)
+  (no : ¬3 ∣ k) (hx : x % 3 ≠ 0) :
+  FirstPrimes.VanishingBridge.boundary k ps x =
+    FirstPrimes.VanishingBridge.extendJ k ps x 1 + FirstPrimes.VanishingBridge.extendJ k ps x 3
+FirstPrimes.QuarterTransport.transport {k : ℕ} {ps : List ℕ} {t : ℤ} (l : FirstPrimes.TransferBits.Level k ps)
+  (full : FirstPrimes.FloorBoundary.Full k ps) (no : ¬3 ∣ k) (ot : Odd t) (ct : t.natAbs.Coprime k)
+  (period : FirstPrimes.QuarterTransport.Period k t) (n : ℕ) (p : t ^ n ≡ 3 [ZMOD ↑k] ∨ t ^ n ≡ -3 [ZMOD ↑k]) :
+  FirstPrimes.UnitOrbit.Invariant k
+FirstPrimes.QuarterTransport.no_period {t : ℤ} {m d q : ℕ} [Fact (Nat.Prime q)] (o : Odd m) (no : ¬3 ∣ m)
+  (eq : m = d * q) (big : 1 < d) (hq : 7 ≤ q) (sf : ∀ (p : ℕ), Nat.Prime p → ¬p * p ∣ m) (ot : Odd t)
+  (ct : t.natAbs.Coprime m) (n : ℕ) (p : t ^ n ≡ 3 [ZMOD ↑m] ∨ t ^ n ≡ -3 [ZMOD ↑m]) :
+  ¬FirstPrimes.QuarterTransport.Period m t

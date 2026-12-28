@@ -18,10 +18,21 @@ An old prime can occur again. A new prime with an odd exponent cannot be cancell
 | $4\mid P$, $Q=H^2$ odd, $\lvert P\rvert>2\lvert H\rvert$ | Every $n\ge4$ by the [odd](even/all-odd.md) and [even](even-indices.md) arguments. | Proof drafts |
 | $4\mid P$, $Q=h^2D$ odd, $D>1$ squarefree, $D\equiv1\bmod4$, $P^2>4Q$ | Every multiple $n>5$ of $D$, [odd](quadratic.md) or [even](even-quadratic.md). | Proof drafts |
 | [All positive odd $Q=h^2D$](four-d.md) with $D$ squarefree, $4\mid P$, $P^2>4Q$ | Every multiple of $8D$. The new case uses the quadratic character of conductor $4D$ for $D\equiv3\bmod4$. | Proof draft |
-| [Complex roots](sieve/prime-sieve.md), fixed sequence and fixed positive $M$ | Among primes $p\le X$, at most $O_{P,Q,M,A}(X/(\log X)^A)$ failures at $Mp$ for any fixed $A>0$. For $M$ a power of two, including 1, the bound improves to $O_{P,Q,M}(\sqrt X\log X)$. | Proof draft |
+| [One missing odd prime](missing.md), $4\mid P$, $P^2>4Q$, $Q=h^2D$ odd, $D$ squarefree and $1\bmod4$ | For odd $n$ with $m=\operatorname{rad}(n)\ge5$, if $D/\gcd(D,m)=\ell$ is prime and powers of $\ell$ reach $\pm2$ or $\pm3$ modulo $m$. | Proof draft with [composite period obstruction for 3 in Lean](../lean/FirstPrimes/QuarterTransport.lean) |
+| [Missing factor of four](missing-two.md), same coefficient assumptions except $D\equiv3\bmod4$ | Every odd multiple of $D$. | Proof draft |
+| [Complex roots, fixed multiplier](sieve/pairs.md) | At most $O_{P,Q,M}(\sqrt X(\log X)^2)$ exceptions among indices $Mp$ with $p\le X$ prime. For powers of two including 1, [one log suffices](sieve/prime-sieve.md). | Proof draft |
+| [Complex roots, growing multipliers](sieve/uniform.md) | For each fixed sequence and sufficiently small $\varepsilon>0$, almost every index with a prime factor greater than $n^{1-\varepsilon}$ has a witness. This gives a positive lower density of successful indices. | Proof draft |
 | [Threshold search](threshold/README.md) | 18 failures in 140,068,747,776 tests. None above 30. | Finite calculation |
 
 These are research drafts. No claim of priority or of a solution in general. Ian Doxsee used **Astra 6.3 extensively**, including for mathematical discovery, proof attempts, code and exposition. ChatGPT and Codex assisted with further mathematical exploration, formal proofs, testing and writing.
+
+## What the new arguments cover
+
+![For P=16 and Q=21, every odd multiple of 7 in the range is covered. Only those divisible by 21 were in the earlier progression.](missing.svg)
+
+For real roots, the [new argument](missing.md) enlarges the number field while keeping the original index. The extra embeddings compare two quarter intervals. A failure would force the sign changes to repeat after multiplying the input by the missing prime. [Lean rules out this repetition](../lean/FirstPrimes/QuarterTransport.lean) when the squarefree level has at least two primes, is coprime to 6 and a power of the multiplier reaches 3 or its negative. The field reduction, other periods and prime-level reasoning remain written mathematics.
+
+For complex roots, [two test primes](sieve/pairs.md) can be chosen to disagree on a residue. Counting these disagreements gives a stronger sieve. The [uniform argument](sieve/uniform.md) lets the multiplier grow. For each sufficiently small fixed $\varepsilon>0$, the successful indices **within the indicated large-prime-factor range** have natural density $\log(1/(1-\varepsilon))$ among all integers. The proof can require a very small $\varepsilon$. It allows infinitely many exceptions. A [square-product corollary](sieve/uniform.md#5-square-products) gives a linearly growing set of terms whose nonempty products of absolute values are never squares.
 
 ## Why the quarter matters
 
@@ -34,8 +45,8 @@ The [Lean theorem](../lean/FirstPrimes/QuarterObstruction.lean) proves such a di
 | Example | Indices illustrating the scope |
 |---|---|
 | $P=4,Q=1$ | $4,5,6,7,8,\ldots$ including powers of two |
-| $P=8,Q=5$ | $10,15,20,25,30,\ldots$ with no claim here at 5 or between multiples |
-| $P=4,Q=3$ | $24,48,72,96,\ldots$ from the larger step in the path argument |
+| $P=8,Q=5$ | $10,15,20,25,30,\ldots$ from the conductor-divisibility argument |
+| $P=4,Q=3$ | $3,9,15,21,\ldots$ and $24,48,72,96,\ldots$ from two different proofs |
 | $P=1,Q=2$ | At $M=1$ count failures along $2,3,5,7,11,\ldots$. At $M=6$ count them along $12,18,30,42,66,\ldots$. The bounds allow individual exceptions, including 30. |
 
 The [review notes](review/README.md) record attempts to break the proofs, including a false dyadic substitution and a false norm assertion at a reduced conductor. The current drafts incorporate repairs. The main open issue is a uniform argument for arbitrary coefficients and indices. In particular the prime-index estimates allow infinitely many exceptions and their constants can depend on the multiplier.

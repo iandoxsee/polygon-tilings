@@ -1,0 +1,1 @@
+{'fiber signs': 43410, 'character signs': 687, 'other missing prime': 79368, 'one prime in index': 40752, 'index divisible by three': 25112, 'nonsquarefree index': 14899, 'missing 3': 1753, 'prime periods excluded': 26, 'prime coset': 6734}

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 864 216" role="img" aria-labelledby="t d">
+<title id="t">Odd multiples of seven when P is 16 and Q is 21</title>
+<desc id="d">The earlier progression covered 21, 63 and 105. Adjoining the missing prime 3 also covers 7, 35, 49, 77, 91 and 119.</desc>
+<rect width="864" height="216" rx="12" fill="#f3f7fb"/>
+<g font-family="DejaVu Sans,sans-serif" fill="#173350">
+<text x="25" y="35" font-size="22" font-weight="bold">Odd multiples of 7</text>
+<text x="839" y="35" font-size="17" text-anchor="end">P = 16, Q = 21</text>
+<path d="M54 99H804" stroke="#9ab0c3" stroke-width="3"/>
+<circle cx="60" cy="99" r="30" fill="#006a60"/><text x="60" y="106" fill="#fff" font-size="20" text-anchor="middle">7</text>
+<circle cx="153" cy="99" r="30" fill="#2b527d"/><text x="153" y="106" fill="#fff" font-size="20" text-anchor="middle">21</text>
+<circle cx="246" cy="99" r="30" fill="#006a60"/><text x="246" y="106" fill="#fff" font-size="20" text-anchor="middle">35</text>
+<circle cx="339" cy="99" r="30" fill="#006a60"/><text x="339" y="106" fill="#fff" font-size="20" text-anchor="middle">49</text>
+<circle cx="432" cy="99" r="30" fill="#2b527d"/><text x="432" y="106" fill="#fff" font-size="20" text-anchor="middle">63</text>
+<circle cx="525" cy="99" r="30" fill="#006a60"/><text x="525" y="106" fill="#fff" font-size="20" text-anchor="middle">77</text>
+<circle cx="618" cy="99" r="30" fill="#006a60"/><text x="618" y="106" fill="#fff" font-size="20" text-anchor="middle">91</text>
+<circle cx="711" cy="99" r="30" fill="#2b527d"/><text x="711" y="106" fill="#fff" font-size="20" text-anchor="middle">105</text>
+<circle cx="804" cy="99" r="30" fill="#006a60"/><text x="804" y="106" fill="#fff" font-size="20" text-anchor="middle">119</text>
+<circle cx="36" cy="170" r="9" fill="#2b527d"/><text x="55" y="176" font-size="17">Previously covered by 21 dividing the index</text>
+<circle cx="462" cy="170" r="9" fill="#006a60"/><text x="482" y="176" font-size="17">New cases where 3 is missing</text></g></svg>

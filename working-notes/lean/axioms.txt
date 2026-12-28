@@ -976,3 +976,8 @@
 'FirstPrimes.QuarterObstruction.impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
 'FirstPrimes.QuarterObstruction.witness' depends on axioms: [propext, Classical.choice, Quot.sound]
 'FirstPrimes.QuarterObstruction.no_twist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.QuarterTransport.scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.QuarterTransport.iterate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.QuarterTransport.boundary_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.QuarterTransport.transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.QuarterTransport.no_period' depends on axioms: [propext, Classical.choice, Quot.sound]

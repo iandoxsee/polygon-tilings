@@ -1,0 +1,1 @@
+{'character': 4005, 'fibers': 163242, 'isolated jumps': 301, 'prime power': 1640, 'composite radical': 19461, 'prime correction': 12990, 'prime periods excluded': 28}

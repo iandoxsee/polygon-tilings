@@ -993,3 +993,8 @@ import FirstPrimes
 #print axioms FirstPrimes.QuarterObstruction.impossible
 #print axioms FirstPrimes.QuarterObstruction.witness
 #print axioms FirstPrimes.QuarterObstruction.no_twist
+#print axioms FirstPrimes.QuarterTransport.scale
+#print axioms FirstPrimes.QuarterTransport.iterate
+#print axioms FirstPrimes.QuarterTransport.boundary_eq
+#print axioms FirstPrimes.QuarterTransport.transport
+#print axioms FirstPrimes.QuarterTransport.no_period

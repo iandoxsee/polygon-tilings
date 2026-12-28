@@ -1,12 +1,14 @@
 # Lean checks for first appearances of primes
 
-**Lucas theorem proved in Lean 4.24.0 with Mathlib v4.24.0.** This package includes 144 modules covering the main theorem and supporting work on other problems. Ian Doxsee used Astra 6.3 extensively in the underlying research. ChatGPT and Codex assisted with the mathematics, code, formal proofs, tests and exposition.
+**Lucas theorem proved in Lean 4.24.0 with Mathlib v4.24.0.** This package includes 145 modules covering the main theorem and supporting work on other problems. Ian Doxsee used Astra 6.3 extensively in the underlying research. ChatGPT and Codex assisted with the mathematics, code, formal proofs, tests and exposition.
 
 **[Extensions beyond the original hypotheses](../lucas-frontier/README.md)** · [Sampling and square products](FirstPrimes/Stride.lean) · [Mixed signs](FirstPrimes/MovingLaw.lean) · [Quarter intervals](FirstPrimes/QuarterLaw.lean)
 
 **[Quarter-interval obstruction](FirstPrimes/QuarterObstruction.lean)** · [Floors and centered sums](FirstPrimes/QuarterFloor.lean) · [Periods](FirstPrimes/QuarterPeriod.lean) · [CRT](FirstPrimes/QuarterCRT.lean) · [Orbits](FirstPrimes/QuarterOrbit.lean)
 
 At an odd squarefree composite level there is a unit multiplier giving different changes in the upper-quarter floor parity at two arguments of the same gcd. This is the finite obstruction used in [the nonsquare draft](../lucas-frontier/quadratic.md). Additional number-field and prime-power steps in that draft remain on paper.
+
+**[QuarterTransport.no_period](FirstPrimes/QuarterTransport.lean)** rules out a fixed multiplicative period of the upper-quarter changes whenever a power of the period is congruent to 3 or its negative modulo an odd squarefree composite level coprime to 3. The proof transfers this assumption to the previously verified sixth-interval obstruction. See [the arithmetic application](../lucas-frontier/missing.md) for remaining written steps.
 
 ## The complete proof in Lean
 
@@ -210,6 +212,6 @@ lake env lean Audit.lean > local-axioms.txt
 diff -u axioms.txt local-axioms.txt
 ~~~
 
-[Audit.lean](Audit.lean) requests axiom dependencies for 978 declarations. [The saved output](axioms.txt) contains only `propext`, `Classical.choice` and `Quot.sound` or subsets thereof. The project uses no proof placeholders or native decision procedure. A successful build checks the precise statements in the files. It cannot certify that a manuscript supplies the hypotheses of those statements.
+[Audit.lean](Audit.lean) requests axiom dependencies for 983 declarations. [The saved output](axioms.txt) contains only `propext`, `Classical.choice` and `Quot.sound` or subsets thereof. The project uses no proof placeholders or native decision procedure. A successful build checks the precise statements in the files. It cannot certify that a manuscript supplies the hypotheses of those statements.
 
 **Remaining issue for the original route.** The principal ideal property for this ring is still assumed in Lean. The [new reciprocity argument](../reciprocity/README.md) avoids this hypothesis for odd coefficients on paper. It has not been formalized. The paper proposes an integral basis, a discriminant computation, a Minkowski bound, and generators for the small prime ideals. None of these is supplied by a clean axiom report. See [the statements](statements.txt) to distinguish premises from conclusions.
