@@ -6,6 +6,16 @@
 
 **[Standalone draft for independent review](unrestricted.pdf)** · [Source](unrestricted.md) · [Exact checks](unrestricted.py) · [Output](unrestricted-checks.txt) · [Partial Lean proofs](../lean/README.md)
 
+### A finite proof for both reduced sign laws
+
+**[Four-page explanation](auxiliary.pdf)** · [Source](auxiliary.md) · [Lean proof map](../lean/README.md#a-finite-contradiction-for-both-reduced-branches) · [Final theorems](../lean/FirstPrimes/NoReducedSigns.lean) · [Checks](auxiliary.py) · [Output](auxiliary-log.txt)
+
+A hypothetical failure would force a certain number to be divisible by 16 for **every** allowed fraction. Fix the numerator at 13 and double the denominator. The top row shows the period for level 105, the bottom row the difference of the periods for 45 and 15. A remainder of 8 in either column already rules out the required pattern for that row.
+
+![At numerator 13 the adjoined period has remainders 8 and 0, the paired difference has 0 and 8](auxiliary.svg)
+
+The numerator 13 is just an example. Section 7 proves that some fraction must work for every required level. Lean checks the contradiction from the reduced sign tests in both branches. The derivation of those inputs and the other index cases in §§2–3 still require formalization. Run `python3 auxiliary.py` to compare the four displayed numbers by direct summation and reciprocity, check 15,912 denominator pairs and test the projection on eight prime powers.
+
 ### From interval signs to path cancellation
 
 **[Four-page guide](finite-laws.pdf)** · [Source](finite-laws.md) · [Lean proof map](../lean/README.md#from-interval-signs-to-equation-8) · [Endpoint theorems](../lean/FirstPrimes/SignPeriod.lean)
@@ -53,9 +63,9 @@ For Fibonacci, allowing the prime 5 at index 5 leaves exactly 6 and 12 as except
 
 ![The odd part 35 uses level 105 and the odd part 45 uses levels 45 and 15](unrestricted.svg)
 
-**How the argument works.** A hypothetical failure would force a rigid pattern in the parity of a sum of floors. Introducing a factor of 3 when needed makes the different cases obey one cancellation rule. A weighted sum along a path then forces a power series to be a square modulo 2. Its first odd-degree term rules this out.
+**How the argument works.** A hypothetical failure would force a rigid pattern in the parity of a sum of floors. Introducing a factor of 3 when needed makes the different cases obey one cancellation rule. The path calculation then forces divisibility by 16. Comparing two denominators gives a parity relation, and finite differences isolate a single term that cannot cancel.
 
-**What to review first.** Check the possible old prime in §2, the change of modulus and signs in (6)–(7), and the weights and divisibility in (9)–(11). Section 7 uses the bounded-denominator theorem for modular functions on congruence subgroups. This draft supplies its own arguments in place of the dependencies on earlier project drafts. It has no end-to-end Lean verification or independent peer review.
+**What to review first.** Check the possible old prime in §2, the change of modulus and signs in (6)–(7), and the weights and divisibility in (9)–(11). Section 7 gives the finite contradiction. Appendix A retains an alternative proof using the bounded-denominator theorem for modular functions on congruence subgroups. This draft supplies its own arguments in place of the dependencies on earlier project drafts. It has no end-to-end Lean verification or independent peer review.
 
 Run `python3 unrestricted.py` here with Python 3.10 or later and compare the output to the log. The script checks selected finite identities and paths, then evaluates explicit matrices for ten levels. The two examples at the end of §7 come from this list. The computations alone cannot establish the general theorem.
 

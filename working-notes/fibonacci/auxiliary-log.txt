@@ -1,0 +1,13 @@
+level   endpoint pairs   nonzero parity differences
+  105             2608                          1212
+   45             2992                          1432
+  315             2608                          1348
+ 3645             2992                          1432
+15015             2356                          1080
+45045             2356                          1156
+Projected correlation checks 1484
+Numerator 13, direct and recursive period evaluations
+L = 105 C = 105 period = -133368 mod 16 = 8
+L = 105 C = 210 period = -191136 mod 16 = 0
+L = 45 C = 45 period = -15072 mod 16 = 0
+L = 45 C = 90 period = -648 mod 16 = 8

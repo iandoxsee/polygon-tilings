@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="386" viewBox="0 0 920 386" role="img" aria-labelledby="title desc">
+<title id="title">Doubling the denominator at numerator 13</title>
+<desc id="desc">At level 105 the period changes from minus 133368 to minus 191136. At level 45 the paired difference changes from minus 15072 to minus 648. Each row has a remainder of eight once, contradicting divisibility by sixteen.</desc>
+<rect width="920" height="386" rx="15" fill="#f1f5f7"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#122d43">
+<text x="28" y="45" font-size="28" font-weight="bold">One numerator, two denominators</text>
+<text x="29" y="78" font-size="18">Fix the numerator at 13. The sign law predicts a remainder of 0 in every cell.</text>
+<g font-size="16" font-weight="bold" fill="#416374"><text x="30" y="123">BRANCH</text><text x="280" y="123">DENOMINATOR  L</text><text x="624" y="123">DENOMINATOR  2L</text></g>
+<g transform="translate(0 139)"><text x="30" y="33" font-size="22" font-weight="bold">Adjoined</text><text x="30" y="60" font-size="17" fill="#416374">Level 105</text>
+<path d="M518 40h29m-7 -7 7 7-7 7" fill="none" stroke="#587483" stroke-width="3"/><g transform="translate(210 0)"><rect width="302" height="80" rx="9" fill="#fff"/>
+<text x="17" y="27" font-size="16" fill="#416374">C = 105</text>
+<text x="15" y="60" font-size="23" font-weight="bold">−133,368</text>
+<rect x="184" y="17" width="102" height="46" rx="8" fill="#94350c"/>
+<text x="235" y="47" text-anchor="middle" font-weight="bold" font-size="17" fill="white">8 mod 16</text></g><g transform="translate(554 0)"><rect width="302" height="80" rx="9" fill="#fff"/>
+<text x="17" y="27" font-size="16" fill="#416374">C = 210</text>
+<text x="15" y="60" font-size="23" font-weight="bold">−191,136</text>
+<rect x="184" y="17" width="102" height="46" rx="8" fill="#e1f2ef"/>
+<text x="235" y="47" text-anchor="middle" font-weight="bold" font-size="17" fill="#15584e">0 mod 16</text></g></g>
+<g transform="translate(0 234)"><text x="30" y="33" font-size="22" font-weight="bold">Paired</text><text x="30" y="60" font-size="17" fill="#416374">Levels 45 and 15</text>
+<path d="M518 40h29m-7 -7 7 7-7 7" fill="none" stroke="#587483" stroke-width="3"/><g transform="translate(210 0)"><rect width="302" height="80" rx="9" fill="#fff"/>
+<text x="17" y="27" font-size="16" fill="#416374">C = 45</text>
+<text x="15" y="60" font-size="23" font-weight="bold">−15,072</text>
+<rect x="184" y="17" width="102" height="46" rx="8" fill="#e1f2ef"/>
+<text x="235" y="47" text-anchor="middle" font-weight="bold" font-size="17" fill="#15584e">0 mod 16</text></g><g transform="translate(554 0)"><rect width="302" height="80" rx="9" fill="#fff"/>
+<text x="17" y="27" font-size="16" fill="#416374">C = 90</text>
+<text x="15" y="60" font-size="23" font-weight="bold">−648</text>
+<rect x="184" y="17" width="102" height="46" rx="8" fill="#94350c"/>
+<text x="235" y="47" text-anchor="middle" font-weight="bold" font-size="17" fill="white">8 mod 16</text></g></g>
+<text x="29" y="359" font-size="18" font-weight="bold">Each row has one remainder of 8. That single fraction rules out the sign law.</text>
+</g></svg>

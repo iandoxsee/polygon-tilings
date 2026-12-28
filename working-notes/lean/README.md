@@ -1,10 +1,10 @@
 # Lean checks for first appearances of primes
 
-**Partial formalization · Lean 4.24.0 and Mathlib v4.24.0.** This package contains 80 modules checking parts of the [working notes](../README.md). The full Pell, Fibonacci and Lucas classifications remain research proposals. Ian Doxsee used Astra 6.3 extensively in the underlying research. ChatGPT and Codex assisted with the mathematics, code, formal proofs, tests and exposition.
+**Partial formalization · Lean 4.24.0 and Mathlib v4.24.0.** This package contains 91 modules checking parts of the [working notes](../README.md). The full Pell, Fibonacci and Lucas classifications remain research proposals. Ian Doxsee used Astra 6.3 extensively in the underlying research. ChatGPT and Codex assisted with the mathematics, code, formal proofs, tests and exposition.
 
-**[Current endpoint](FirstPrimes/SignPeriod.lean)** · [Proof of (10)](FirstPrimes/PathTen.lean) · [Two complete sign obstructions](FirstPrimes/PeriodExamples.lean)
+**[Two general exclusions](FirstPrimes/NoReducedSigns.lean)** · [From signs to (11)](FirstPrimes/SignPeriod.lean) · [Proof of (10)](FirstPrimes/PathTen.lean) · [Two numerical examples](FirstPrimes/PeriodExamples.lean)
 
-The sign and level assumptions of the two branches now imply the congruence (11) at every admissible endpoint. Equation (10) is proved for both paths. The two sample levels also have explicit contradictions verified in Lean.
+The sign and level assumptions of the two branches now imply the congruence (11) at every admissible endpoint. Equation (10) is proved for both paths. Both sign laws are now excluded at every level meeting the corresponding hypotheses. The remaining work for the full theorem concerns the steps before those sign laws.
 
 ## From interval signs to equation (8)
 
@@ -33,7 +33,23 @@ Start with **[SignPeriod.adjoined and SignPeriod.paired](FirstPrimes/SignPeriod.
 * [DedekindMod](FirstPrimes/DedekindMod.lean) proves the congruence for $M_n=12n s(a,n)$ at every positive modulus and odd unit numerator. [IntegerPeriod](FirstPrimes/IntegerPeriod.lean) proves the periods integral and removes the multiplier. These steps use only finite sums.
 * [DedekindEval](FirstPrimes/DedekindEval.lean) proves an evaluation algorithm by Euclidean division from three-term reciprocity. [PeriodExamples](FirstPrimes/PeriodExamples.lean) uses the Lean kernel to evaluate the two periods. They equal 58,632 and −648. Both are 8 modulo 16, so the sign assumptions fail at 35 and 45, respectively. The relevant period levels are 105 and 45. The two exclusions have no sign or path hypotheses.
 
-**Remaining scope.** The general argument still needs the passage from a hypothetical Lucas counterexample to the sign tests at the reduced levels and a contradiction for all required levels. The analytic eta transformation, cusp behavior and bounded-denominator argument are outside these finite calculations.
+### A finite contradiction for both reduced branches
+
+**[Four-page guide](../fibonacci/auxiliary.pdf)** · [Main paper, §7](../fibonacci/unrestricted.pdf) · [Theorems and types](statements.txt) · [Axiom dependencies](axioms.txt)
+
+Start at [NoReducedSigns](FirstPrimes/NoReducedSigns.lean). The two final theorems assume only the indicated arithmetic conditions on the levels. The sign tests are their **negated conclusions**. In these statements `ps` is a list of primes, `Level` requires at least two distinct odd primes with product dividing the positive odd level, `Full` requires all its primes to occur and `Covers` rules out repeated factors away from three.
+
+* `adjoined` rules out both `Invariant k` and `Twist k d q` for $k=dq$ prime to three, $d>1$, $q$ prime at least seven and $(d,q)=1$, with the listed level conditions at $k$ and $3k$.
+* `paired` rules out `Invariant (3*k)` with $3\mid k$ and the listed level conditions at $k$ and $3k$. In the application, the old-prime term vanishes on the arguments in this test because $3\mid d$.
+
+The main steps can be checked separately.
+
+1. [DoubleCorr](FirstPrimes/DoubleCorr.lean), [PeriodDifference](FirstPrimes/PeriodDifference.lean) and [BinaryPeriod](FirstPrimes/BinaryPeriod.lean) compare denominators $C$ and $2C$ and derive the vanishing binary correlation. The code keeps the Jordan term as an integer multiple of 64. Repeated factors cancel by symmetric difference in [NoReducedSigns](FirstPrimes/NoReducedSigns.lean). The product 1 survives every step.
+2. [PrimeInversion](FirstPrimes/PrimeInversion.lean) finds a suitable auxiliary prime and lifts the inversion exponent. [UnitPeel](FirstPrimes/UnitPeel.lean) removes the nonunits and applies [FiberCorrelation](FirstPrimes/FiberCorrelation.lean). The latter sums over sign representatives into the group algebra using the power map. A repeated Frobenius fixes the projected sum, so nilpotence forces zero even when a fiber has even size.
+3. [KernelLifts](FirstPrimes/KernelLifts.lean) constructs the roots above the residues $1,\ldots,(p-1)/2$, checks projection between powers, and extends the forced relation to nonunits. [ParityObstruction](FirstPrimes/ParityObstruction.lean) verifies separation even after the modulus is divided by a small divisor.
+4. [ShortShifts](FirstPrimes/ShortShifts.lean) uses $m^m$ boxes for $m$ multipliers, allowing the difference of two indices to share a factor with the modulus. [ParityIsolation](FirstPrimes/ParityIsolation.lean) applies finite differences at zero and at the negative of the smallest shift.
+
+**Remaining scope.** A complete formalization still requires the general passage from a hypothetical Lucas failure to the sign law, the reduction to these levels, and the other index cases in §§2–3. The alternative analytic appendix is outside the formal proof and is unnecessary for these two theorems.
 
 ## From the recurrence to the local sums
 
@@ -168,6 +184,6 @@ lake env lean Audit.lean > local-axioms.txt
 diff -u axioms.txt local-axioms.txt
 ~~~
 
-[Audit.lean](Audit.lean) requests axiom dependencies for 519 declarations. [The saved output](axioms.txt) contains only `propext`, `Classical.choice` and `Quot.sound` or subsets thereof. The project uses no proof placeholders or native decision procedure. A successful build checks the precise statements in the files. It cannot certify that a manuscript supplies the hypotheses of those statements.
+[Audit.lean](Audit.lean) requests axiom dependencies for 587 declarations. [The saved output](axioms.txt) contains only `propext`, `Classical.choice` and `Quot.sound` or subsets thereof. The project uses no proof placeholders or native decision procedure. A successful build checks the precise statements in the files. It cannot certify that a manuscript supplies the hypotheses of those statements.
 
 **Remaining issue for the original route.** The principal ideal property for this ring is still assumed in Lean. The [new reciprocity argument](../reciprocity/README.md) avoids this hypothesis for odd coefficients on paper. It has not been formalized. The paper proposes an integral basis, a discriminant computation, a Minkowski bound, and generators for the small prime ideals. None of these is supplied by a clean axiom report. See [the statements](statements.txt) to distinguish premises from conclusions.

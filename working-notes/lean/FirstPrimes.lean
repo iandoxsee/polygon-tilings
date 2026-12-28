@@ -78,3 +78,14 @@ import FirstPrimes.PathTen
 import FirstPrimes.SignPeriod
 import FirstPrimes.DedekindEval
 import FirstPrimes.PeriodExamples
+import FirstPrimes.DoubleCorr
+import FirstPrimes.PeriodDifference
+import FirstPrimes.BinaryPeriod
+import FirstPrimes.ParityIsolation
+import FirstPrimes.ShortShifts
+import FirstPrimes.FiberCorrelation
+import FirstPrimes.PrimeInversion
+import FirstPrimes.UnitPeel
+import FirstPrimes.KernelLifts
+import FirstPrimes.ParityObstruction
+import FirstPrimes.NoReducedSigns

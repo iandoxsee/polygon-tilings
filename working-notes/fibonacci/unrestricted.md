@@ -32,7 +32,7 @@ Take the largest selected index outside these blocks if one exists. Its new prim
 
 * §§2–3 use Hilbert reciprocity to turn a possible failure into a pattern of parities of floor sums. The pattern allows for one old prime.
 * §§4–5 turn the pattern into a statement about pairs of residues. When 3 is absent we **adjoin** it to the modulus. When 9 divides the modulus we compare two adjacent powers of 3. This gives the same local cancellation in both cases.
-* §§6–7 sum along one path and its half. A weighted sum makes the local calculation agree directly with the periods of an eta quotient. The alleged pattern would force a rational square root with bounded denominators, contradicted by a single odd-degree coefficient modulo two.
+* §§6–7 sum along one path and its half. A comparison of the resulting Dedekind sums forces a binary correlation identity at every power of an auxiliary prime. Projection to a group of odd order and finite differences give the contradiction. Appendix A retains a separate modular proof.
 
 The proof uses standard results listed below. It requires no numerical bound, search certificate or conjecture from an earlier project note. Its correctness remains open to independent review.
 
@@ -226,7 +226,7 @@ The reverse orientation $H(d,c)=H(2c,d)$ is invariant under $d\mapsto d+2c$ and 
 
 # 6. The weighted path identity
 
-Take $G=\left(\begin{smallmatrix}a&b\\ C&d\end{smallmatrix}\right)$ in the principal congruence subgroup $\Gamma(2L)$ with $C>0$. The local variable $C$ now denotes the lower left entry. Take a path of columns $u_i=(a_i,c_i)$ from $(1,0)$ to $(a,C)$ with each consecutive determinant one and $c_i>0$ after the start. The fractions decrease. For existence take the previous denominator $0<C'<C$ with $aC'\equiv-1\bmod C$ and numerator $(aC'+1)/C$, recursing until denominator one. Insert the vector sum on each edge whose two numerators are odd. Hence consecutive numerators have opposite parity. Denote the final number of edges by $h$. Dividing the fractions by two in lowest terms doubles exactly the denominator at the odd numerator on each edge, preserving determinants and length.
+Take $G=\left(\begin{smallmatrix}a&b\\ C&d\end{smallmatrix}\right)$ in $\mathrm{SL}_2(\mathbb Z)$ with $C>0$, $L\mid C$, $a$ odd and $b$ even. Every coprime pair $(a,C)$ with the indicated parity and divisibility is available. Complete the first column by Bézout and add it to the second column if needed to make $b$ even. Only the first column enters the path calculation. The local variable $C$ now denotes the lower left entry. Take a path of columns $u_i=(a_i,c_i)$ from $(1,0)$ to $(a,C)$ with each consecutive determinant one and $c_i>0$ after the start. The fractions decrease. For existence take the previous denominator $0<C'<C$ with $aC'\equiv-1\bmod C$ and numerator $(aC'+1)/C$, recursing until denominator one. Insert the vector sum on each edge whose two numerators are odd. Hence consecutive numerators have opposite parity. Denote the final number of edges by $h$. Dividing the fractions by two in lowest terms doubles exactly the denominator at the odd numerator on each edge, preserving determinants and length.
 
 For $k=L$ and also $k=l$ in the paired case set
 $$
@@ -281,7 +281,105 @@ $$
  R_L(G)-R_L(G')-\delta(R_l(G)-R_l(G'))\equiv0\pmod{16}.            \tag{11}
 $$
 
-# 7. Contradiction at infinity
+# 7. A finite contradiction
+
+We may vary the numerator and denominator independently subject to the conditions in §6. Use $n$ locally for the positive odd numerator $a$ and write
+$$
+ P_k(n,C)=R_k(G)-R_k(G')=R_k(n,C)-R_k(n,2C).
+$$
+Thus (11) asserts $P_L(n,C)-\delta P_l(n,C)\in 16\mathbb Z$ whenever $(n,C)=1$ and $L\mid C$. We shall contradict this even with $n$ restricted to powers of one odd prime $p\nmid L$ for which $2^b\equiv-1\bmod p$ for some positive $b$. Such a prime always exists. Take a prime divisor of $2^b+1$ with $b$ a common multiple of $r-1$ for all prime divisors $r$ of $L$. Fermat's theorem excludes each such $r$.
+
+## 7.1. Comparing two denominators
+
+For odd $n>1$, put $r_n(x)=2nA(x/n)$ and $h_n(x)=(r_n(2x)-r_n(x))/2$. The latter is integral. With $[x]_n$ the least nonnegative residue and $b_n(x)=[x]_n\bmod 2$,
+$$
+ h_n(x)\equiv b_n(2x)+b_n(x)\pmod2,\qquad h_n(-x)=-h_n(x).
+$$
+For a unit $u$ define $B_n(u)=\sum_{1\le x\le(n-1)/2}h_n(x)h_n(ux)$. Both factors are odd functions, so the full sum is $2B_n(u)$. Set $Q_n(u)=12n^2s(u,n)=3\sum_{x\bmod n}r_n(x)r_n(ux)$. Since doubling permutes the residues, expansion gives
+$$
+ Q_n(m)-2Q_n(2m)+Q_n(4m)=-24 B_n(2m).
+$$
+Ordinary Dedekind reciprocity [5] now gives, for $m>0$ coprime to $n$,
+$$
+ 12n^2\big(s(n,m)-2s(n,2m)+s(n,4m)\big)
+ =\frac{n(n^2+1)}{4m}+nm+24 B_n(2m).
+$$
+For $k$ with at least two distinct prime factors, substitute $m=C/v$ in the definition of $P_k$. The reciprocal terms cancel, and $\sum_{v\mid k}\mu(k/v)=0$. This leaves the exact identity
+$$
+\begin{aligned}
+ n^2(P_k(n,C)-P_k(n,2C))
+ ={}& J_2(k)\big(nC+24 B_n(2C)\big)\\
+ &-24\sum_{z\mid k}\mu(z)(k/z)B_n(2zC/k).                    \end{aligned}\tag{12}
+$$
+Here $64\mid J_2(k)$ because each distinct odd prime supplies a factor divisible by eight.
+
+Equation (11) holds for every $n=p^e$, $e\ge1$, and every allowed denominator. Set $C=Lu$ and compare the two denominators in (12). Divide by eight, then work in $\mathbb F_2$. Since all $k/z$ are odd, the weights disappear. Write $T_d f(x)=f(dx)$. Since $2u$ ranges over all units and $L,L/3$ have the same prime support in the paired case, we have
+$$
+ \mathcal D B_n=0,\qquad
+ \mathcal D=(1+T_3)^\delta\prod_{r\mid L,\ r\ {\rm prime}}(1+T_r). \tag{13}
+$$
+The extra factor comes from $C/(L/3)=3u$. In particular the paired branch contains **two** factors at three. No squarefree assumption on $L$ entered.
+
+
+
+## 7.2. Turning a correlation into a linear relation
+
+All coefficients below are in $\mathbb F_2$. Let $G_n=(\mathbb Z/n)^\times/\{\pm1\}$, and let $H_n$ be $h_n\bmod2$ on this group. The nonunits in $B_{p^e}$ contribute $B_{p^{e-1}}$ modulo two, since $h_{p^e}(px)=p h_{p^{e-1}}(x)$. Use $B_1=0$. Thus (13) also holds for
+$$
+ C_n(u)=\sum_{x\in G_n}H_n(x)H_n(ux).
+$$
+
+Let $K_e$ be the kernel on $G_n$ of raising to $p-1$. Before quotienting by signs, the equation $t^{p-1}=1$ has one root above each nonzero residue modulo $p$, by the simple-root lifting lemma. Explicitly the root above $i$ is $i^{p^{e-1}}$ by Euler and Fermat. Two congruent inputs modulo $p$ give the same lift since raising to $p$ increases the precision by at least one power. Every root is fixed by this exponent. There are no extra solutions with $t^{p-1}=-1$, by reduction modulo $p$. Thus $|K_e|=(p-1)/2$, and reduction to any smaller positive power identifies the kernels bijectively. The quotient $D_e=G_n/K_e$ has order $p^{e-1}$.
+
+For a function on $G_n$ denote by a bar its sum along each fiber of $G_n\to D_e$. This operation commutes with translations, now taken on the quotient. In the group algebra $\mathbb F_2[D_e]$ write $F=\sum_y\overline H_n(y)[y]$ and let $*$ send $[y]$ to $[y^{-1}]$. Then $\overline C_n$ corresponds to $F^*F$, by counting pairs with a fixed quotient. Here we sum values along fibers, with **no division** by $|K_e|$.
+
+Write $A$ for the group algebra operator inducing $\mathcal D$ on coefficients, with $T_r$ represented by $[r^{-1}]$. Equation (13) gives $AF^*F=0$. Multiplying by $A^*$ gives $(AF)^*(AF)=0$. Now $2^b\equiv-1\bmod p$ for some $b$, and raising to $p$ lifts this congruence one power at a time by the binomial theorem. For a suitable $j$, $2^j\equiv-1\bmod p^e$. Hence $Y^*=Y^{2^j}$ in this algebra. Squaring is injective since it permutes the basis of this odd order group. There are no nonzero nilpotents, so $AF=0$.
+
+Pulling back to $G_n$ gives $\sum_{t\in K_e}(\mathcal D H_n)(tx)=0$. Choose one lift of each $t$ to a unit modulo $n$. Replacing $H_n$ by $(1+T_2)b_n$ gives
+$$
+ \sum_{t\in K_e}\sum_{d\in S} b_n(dtx)=0,\qquad x\in\mathbb Z/n,       \tag{14}
+$$
+where $S$ consists of the distinct subset products of $2$ and the primes of $L$, with the factor 3 **replaced by 9** for $\delta=1$, since $(1+T_3)^2=1+T_9$. The formula extends to nonunits by kernel compatibility and $b_{p^e}(px)=b_{p^{e-1}}(x)$. Changing a lift's sign does not affect the paired expression. At zero every term vanishes.
+
+
+
+## 7.3. The parity relation cannot persist
+
+Put $m=|S|(p-1)/2$, the number of terms in (14), independent of $e$. In particular $m\ge2$. Write $a_i=dt$ for the multipliers and $u_i=a_i^{-1}\bmod n$. Set $B=m^m$. Choose $e$ so large that
+$$
+ n=p^e>B\max_{d\in S} d^{p-1}.
+$$
+For any divisor $g\mid n$ with $1\le g\le B$, the multipliers remain distinct up to sign modulo $n/g$. Indeed equality up to sign implies $d^{p-1}\equiv d'^{p-1}\bmod n/g$. The bound forces equality of the positive integers $d,d'$. Kernel compatibility then identifies the same $t$ modulo signs.
+
+Consider the $B+1$ points $([ju_i]_n/n)_{i=1}^m$ for $0\le j\le B$ in the unit cube. Split each axis into $m$ equal half-open intervals. A repeated box gives $1\le T\le B$ and signed integers $v_i\equiv Tu_i\bmod n$ with $|v_i|<n/m$. We **allow** $p\mid T$. Put $g=\gcd(T,n)$, $N=n/g$, $T'=T/g$. Then $T'$ is a unit modulo $N$ and $v_i/g\equiv T'u_i\bmod N$. Their absolute values $w_i=|v_i|/g$ are distinct, positive, and sum to less than $N$.
+
+In (14) use $x=g(T')^{-1}y$ with the inverse taken modulo $N$. Because $g$ is odd, the relation reduces to modulus $N$. The new multipliers have inverses $\pm w_i$. Replace negative inverses by positive ones. Since $b_N(-x)=b_N(x)+[x\ne0]$, we have, for some $c\in\mathbb F_2$,
+$$
+ \sum_i b_N(w_i^{-1} y)=c[y\ne0]\quad(y\bmod N).
+$$
+Write $D_w f(y)=f(y+w)+f(y)$. Adding one toggles parity except at the wrap, so $D_w b_N(w^{-1}y)=1+[y=-w]$. Apply all $m$ commuting differences to the relation. Each constant is killed by a remaining difference. With $\delta_z(y)=[y=z]$, we obtain
+$$
+ \sum_i\left(\prod_{j\ne i}D_{w_j}\right)\delta_{-w_i}
+   =c\left(\prod_jD_{w_j}\right)\delta_0.
+$$
+At zero the left side vanishes and the right side equals $c$, since no positive subset sum reaches $N$. At $-\min_i w_i$ the left side is one, because only the singleton containing the unique smallest weight can contribute. This contradicts $c=0$, finishing the proof.
+
+
+In particular the reduced sign laws of §5 cannot hold. Together with §§2–3 this completes the proposed proof.
+
+**Two examples for checking signs.** For the odd part 35, adjoin 3 and take $L=105$. For the odd part 45 take $L=45$ and $l=15$. Using the matrices below, the last column gives the left side of (11), evaluated by the defining Dedekind sums without assuming failure.
+$$
+\begin{array}{c|rrrr|r}
+L&a&b&C&d&\text{period}\\ \hline
+105&211&16590&1680&132091&58632\\
+45&271&20790&630&48331&-648
+\end{array}
+$$
+Each period is 8 modulo 16. The matrices belong to $\Gamma(2L)$. Thus in each of these two examples a single path already contradicts (11). Section 7 supplies the general contradiction without a search.
+
+# Appendix A. A second contradiction at infinity
+
+For this independent ending restrict (11) to the principal congruence subgroup $\Gamma(2L)$, starting with $C>0$. The finite argument in §7 does not require the analytic inputs in this appendix.
 
 Put
 $$
@@ -321,19 +419,9 @@ A square modulo two has no odd-degree coefficients. But $Z^3$ does. Work in $\ma
 
 In the remaining product, when $L=3n$ is squarefree the $v=1$ factor gives coefficient one at $X$. In the paired case $L=3^b n$, the smallest divisor with nonzero weight at the denominator level is $v_0=3^{b-2}$, with odd weight $v_0\mu(3n)$. The smallest such divisor at the numerator level is $3v_0$. Taking the reciprocal and cubing preserve the first coefficient after one modulo two. Thus the first odd degree is $v_0$. Earlier even terms in the full series are harmless. For example at $L=3645$ the factor $V_L$ has a term of degree 64, while the first odd term of $Z^3$ has degree 81. Since $X=x^L$ with $L$ odd, either branch gives an odd degree in $x$. This contradicts (11) and proves the proposed theorem.
 
-**Two examples for checking signs.** For the odd part 35, adjoin 3 and take $L=105$. For the odd part 45 take $L=45$ and $l=15$. Using the matrices below, the last column gives the left side of (11), evaluated by the defining Dedekind sums without assuming failure.
-$$
-\begin{array}{c|rrrr|r}
-L&a&b&C&d&\text{period}\\ \hline
-105&211&16590&1680&132091&58632\\
-45&271&20790&630&48331&-648
-\end{array}
-$$
-Each period is 8 modulo 16. The matrices belong to $\Gamma(2L)$. Thus in each of these two examples a single path already contradicts (11). The modular argument supplies the contradiction at every required level without searching for a matrix.
-
 # Review and references
 
-The [adversarial checks and revision notes](https://github.com/iandoxsee/polygon-tilings/tree/main/working-notes/fibonacci/adversarial) document two corrections and the scope of the partial Lean verification. The essential review points are the treatment of the possible extra ideal in §2, the effect of adjoining 3 in (6)–(7), and the weights and integral periods in (9)–(11). The accompanying exact-arithmetic checks test examples only. Individual finite deductions are formalized in Lean. There is no end-to-end formal proof or claim of priority.
+The [adversarial checks and revision notes](https://github.com/iandoxsee/polygon-tilings/tree/main/working-notes/fibonacci/adversarial) document two corrections and the scope of the partial Lean verification. The essential review points are the treatment of the possible extra ideal in §2, the effect of adjoining 3 in (6)–(7), and the weights and integral periods in (9)–(11). The accompanying exact-arithmetic checks test examples only. The [Lean development](https://github.com/iandoxsee/polygon-tilings/tree/main/working-notes/lean) proves the impossibility of the reduced sign laws under explicit level conditions, including the finite argument of §7. The general derivation of these inputs from a hypothetical failure in §§2–3 remains to be formalized. The formal proof works directly with the stronger endpoint statement in §6. It uses a finite reciprocity calculation for (10) in place of the cone calculation. There is no end-to-end formal proof or claim of priority.
 
 1. A. Granville, *Primitive prime factors in second-order linear recurrence sequences*, Acta Arith. 155 (2012), §7. [DOI](https://doi.org/10.4064/aa155-4-7).
 2. Y. Bilu, G. Hanrot and P. M. Voutier, *Existence of primitive divisors of Lucas and Lehmer numbers*, J. reine angew. Math. 539 (2001), 75–122.

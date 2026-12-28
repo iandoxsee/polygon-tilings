@@ -1715,3 +1715,209 @@ FirstPrimes.PeriodExamples.period45 :
 FirstPrimes.PeriodExamples.excludes45 : ¬FirstPrimes.UnitOrbit.Invariant 45
 FirstPrimes.PeriodExamples.excludes35 :
   ¬(FirstPrimes.UnitOrbit.Invariant 35 ∨ FirstPrimes.ExceptionalOrbit.Twist 35 5 7)
+FirstPrimes.DoubleCorr.two {n : ℕ} (o : Odd n) : IsUnit 2
+FirstPrimes.DoubleCorr.displacement {n : ℕ} [NeZero n] (o : Odd n) (x : ZMod n) :
+  ↑(FirstPrimes.DoubleCorr.H x) = ↑n * (FirstPrimes.LeafParity.a (2 * x) - FirstPrimes.LeafParity.a x)
+FirstPrimes.DoubleCorr.negative {n : ℕ} [NeZero n] (o : Odd n) (x : ZMod n) :
+  FirstPrimes.DoubleCorr.H (-x) = -FirstPrimes.DoubleCorr.H x
+FirstPrimes.DoubleCorr.pair {n : ℕ} [NeZero n] (o : Odd n) (u : ZMod n) :
+  ∑ x, FirstPrimes.DoubleCorr.H x * FirstPrimes.DoubleCorr.H (u * x) = 2 * FirstPrimes.DoubleCorr.B n u
+FirstPrimes.DoubleCorr.unroll {n : ℕ} [NeZero n] (m : ℕ) :
+  FirstPrimes.PeriodBridge.ded (↑m) n = ∑ x, FirstPrimes.LeafParity.a x * FirstPrimes.LeafParity.a (↑m * x)
+FirstPrimes.DoubleCorr.second {n : ℕ} [NeZero n] (o : Odd n) (m : ℕ) :
+  12 * ↑n ^ 2 *
+      (FirstPrimes.PeriodBridge.ded (↑m) n - 2 * FirstPrimes.PeriodBridge.ded (↑(2 * m)) n +
+        FirstPrimes.PeriodBridge.ded (↑(4 * m)) n) =
+    -24 * ↑(FirstPrimes.DoubleCorr.B n (2 * ↑m))
+FirstPrimes.PeriodDifference.copTwo {n : ℕ} (o : Odd n) : Nat.Coprime 2 n
+FirstPrimes.PeriodDifference.inverted {n : ℕ} [NeZero n] (o : Odd n) (m : ℕ) (hm : 0 < m) (co : m.Coprime n) :
+  12 * ↑n ^ 2 *
+      (FirstPrimes.PeriodBridge.ded (↑n) m - 2 * FirstPrimes.PeriodBridge.ded (↑n) (2 * m) +
+        FirstPrimes.PeriodBridge.ded (↑n) (4 * m)) =
+    ↑n * (↑n ^ 2 + 1) / (4 * ↑m) + ↑n * ↑m + 24 * ↑(FirstPrimes.DoubleCorr.B n (2 * ↑m))
+FirstPrimes.PeriodDifference.local_diff {n c : ℕ} [NeZero n] (o : Odd n) (hc : 0 < c) (co : c.Coprime n) (v : ℕ)
+  (hv : 0 < v) (dv : v ∣ c) :
+  -12 * ↑n ^ 2 *
+      (FirstPrimes.PeriodBridge.endpoint (↑n, ↑c) v - 2 * FirstPrimes.PeriodBridge.endpoint (↑n, ↑(2 * c)) v +
+        FirstPrimes.PeriodBridge.endpoint (↑n, ↑(4 * c)) v) =
+    ↑v ^ 2 * (↑n * ↑c + 24 * ↑(FirstPrimes.DoubleCorr.B n (2 * ↑c))) - ↑n * ↑c -
+      24 * ↑(FirstPrimes.PeriodDifference.leaf n c v)
+FirstPrimes.PeriodDifference.constant_zero {k : ℕ} {ps : List ℕ} (l : FirstPrimes.TransferBits.Level k ps) (a : ℚ) :
+  (FirstPrimes.WeightPath.mob k ps fun x => a) = 0
+FirstPrimes.PeriodDifference.difference {n k c : ℕ} [NeZero n] {ps : List ℕ} (l : FirstPrimes.TransferBits.Level k ps)
+  (o : Odd n) (hc : 0 < c) (co : c.Coprime n) (dv : k ∣ c) :
+  ∃ z,
+    ↑n ^ 2 * (FirstPrimes.PeriodBridge.period k ps (↑n, ↑c) - FirstPrimes.PeriodBridge.period k ps (↑n, ↑(2 * c))) =
+      64 * ↑z - 24 * ↑(FirstPrimes.PeriodDifference.E k ps n c)
+FirstPrimes.BinaryPeriod.castE {n k : ℕ} [NeZero n] {ps : List ℕ} (l : FirstPrimes.TransferBits.Level k ps) (u : ℕ) :
+  ↑(FirstPrimes.PeriodDifference.E k ps n (k * u)) =
+    FirstPrimes.BinaryPeriod.cube ps (FirstPrimes.BinaryPeriod.corr n) (2 * ↑u)
+FirstPrimes.BinaryPeriod.parity {n : ℕ} {P Q : ℚ} {e : ℤ} (a : ∃ z, P = 16 * ↑z) (b : ∃ z, Q = 16 * ↑z)
+  (d : ∃ z, ↑n ^ 2 * (P - Q) = 64 * ↑z - 24 * ↑e) : ↑e = 0
+FirstPrimes.BinaryPeriod.represent {n : ℕ} [NeZero n] [Nontrivial (ZMod n)] (o : Odd n) (x : ZMod n) (h : IsUnit x) :
+  ∃ u, 0 < u ∧ u.Coprime n ∧ x = 2 * ↑u
+FirstPrimes.BinaryPeriod.adjoined {n k : ℕ} [NeZero n] {ps : List ℕ} [Nontrivial (ZMod n)] {d q : ℕ}
+  [Fact (Nat.Prime q)] (l : FirstPrimes.TransferBits.Level k ps) (up : FirstPrimes.TransferBits.Level (3 * k) (3 :: ps))
+  (no : ¬3 ∣ k) (full : FirstPrimes.FloorBoundary.Full k ps) (cover : FirstPrimes.ResidueMoves.Covers (3 * k) (3 :: ps))
+  (eq : k = d * q) (co : d.Coprime q) (big : 1 < d) (hq : 7 ≤ q)
+  (sign : FirstPrimes.UnitOrbit.Invariant k ∨ FirstPrimes.ExceptionalOrbit.Twist k d q) (o : Odd n)
+  (hn : (3 * k).Coprime n) (x : ZMod n) (hx : IsUnit x) :
+  FirstPrimes.BinaryPeriod.cube (3 :: ps) (FirstPrimes.BinaryPeriod.corr n) x = 0
+FirstPrimes.BinaryPeriod.paired {n k : ℕ} [NeZero n] {ps : List ℕ} [Nontrivial (ZMod n)]
+  (l : FirstPrimes.TransferBits.Level k ps) (up : FirstPrimes.TransferBits.Level (3 * k) ps) (div : 3 ∣ k)
+  (cover : FirstPrimes.ResidueMoves.Covers (3 * k) ps) (full : FirstPrimes.FloorBoundary.Full (3 * k) ps)
+  (sign : FirstPrimes.UnitOrbit.Invariant (3 * k)) (o : Odd n) (hn : (3 * k).Coprime n) (x : ZMod n) (hx : IsUnit x) :
+  FirstPrimes.BinaryPeriod.cube (3 :: ps) (FirstPrimes.BinaryPeriod.corr n) x = 0
+FirstPrimes.ParityIsolation.natBit {n : ℕ} (o : Odd n) : ↑n = 1
+FirstPrimes.ParityIsolation.step {n : ℕ} [NeZero n] [Fact (1 < n)] (o : Odd n) (x : ZMod n) :
+  FirstPrimes.ParityIsolation.bit x + FirstPrimes.ParityIsolation.bit (x + 1) =
+    1 + FirstPrimes.ParityIsolation.spike (x + 1)
+FirstPrimes.ParityIsolation.reverse {n : ℕ} [NeZero n] (o : Odd n) (x : ZMod n) :
+  FirstPrimes.ParityIsolation.bit (-x) = FirstPrimes.ParityIsolation.bit x + (1 + FirstPrimes.ParityIsolation.spike x)
+FirstPrimes.ParityIsolation.split {n : ℕ} {ι : Type} [DecidableEq ι] (w : ι → ℕ) {s : Finset ι} {i : ι} (hi : i ∉ s)
+  (f : ZMod n → FirstPrimes.BinaryPeriod.F) (x : ZMod n) :
+  FirstPrimes.ParityIsolation.diff w (insert i s) f x =
+    FirstPrimes.ParityIsolation.diff w s (fun y => f y + f (y + ↑(w i))) x
+FirstPrimes.ParityIsolation.kill {n : ℕ} {ι : Type} [DecidableEq ι] (w : ι → ℕ) {s : Finset ι} (hs : s.Nonempty)
+  (a : FirstPrimes.BinaryPeriod.F) (x : ZMod n) : FirstPrimes.ParityIsolation.diff w s (fun x => a) x = 0
+FirstPrimes.ParityIsolation.no_wrap {n : ℕ} {ι : Type} (w : ι → ℕ) (pos : ∀ (i : ι), 0 < w i) (s : Finset ι) (a : ℕ)
+  (lt : a + ∑ i ∈ s, w i < n) :
+  FirstPrimes.ParityIsolation.diff w s FirstPrimes.ParityIsolation.spike ↑a = if a = 0 then 1 else 0
+FirstPrimes.ParityIsolation.total {n : ℕ} {ι : Type} (w : ι → ℕ) (s : Finset ι)
+  (f : ι → ZMod n → FirstPrimes.BinaryPeriod.F) (x : ZMod n) :
+  FirstPrimes.ParityIsolation.diff w s (fun y => ∑ i ∈ s, f i y) x =
+    ∑ i ∈ s, FirstPrimes.ParityIsolation.diff w s (f i) x
+FirstPrimes.ParityIsolation.contribution {n : ℕ} {ι : Type} [DecidableEq ι] (w : ι → ℕ) (pos : ∀ (i : ι), 0 < w i)
+  {s : Finset ι} (size : 1 < s.card) (lt : ∑ i ∈ s, w i < n) (i : ι) (hi : i ∈ s)
+  (f : ZMod n → FirstPrimes.BinaryPeriod.F)
+  (h : ∀ (x : ZMod n), f x + f (x + ↑(w i)) = 1 + FirstPrimes.ParityIsolation.spike (x + ↑(w i))) (a : ℕ)
+  (ha : a ≤ w i) : FirstPrimes.ParityIsolation.diff w s f (-↑a) = if a = w i then 1 else 0
+FirstPrimes.ParityIsolation.impossible {n : ℕ} {ι : Type} [DecidableEq ι] (w : ι → ℕ) (pos : ∀ (i : ι), 0 < w i)
+  (inj : Function.Injective w) (s : Finset ι) (size : 1 < s.card) (lt : ∑ i ∈ s, w i < n)
+  (f : ι → ZMod n → FirstPrimes.BinaryPeriod.F)
+  (h : ∀ (i : ι) (x : ZMod n), f i x + f i (x + ↑(w i)) = 1 + FirstPrimes.ParityIsolation.spike (x + ↑(w i)))
+  (c : FirstPrimes.BinaryPeriod.F)
+  (rel : ∀ (x : ZMod n), ∑ i ∈ s, f i x = c * (1 + FirstPrimes.ParityIsolation.spike x)) : False
+FirstPrimes.ParityIsolation.signed {n : ℕ} [NeZero n] {ι : Type} [DecidableEq ι] [Fact (1 < n)] (o : Odd n) (w : ι → ℕ)
+  (pos : ∀ (i : ι), 0 < w i) (inj : Function.Injective w) (s : Finset ι) (size : 1 < s.card) (lt : ∑ i ∈ s, w i < n)
+  (a : ι → ZMod n) (inv : ∀ (i : ι), a i * ↑(w i) = 1 ∨ a i * ↑(w i) = -1)
+  (rel : ∀ (x : ZMod n), ∑ i ∈ s, FirstPrimes.ParityIsolation.bit (a i * x) = 0) : False
+FirstPrimes.ShortShifts.close {n : ℕ} [NeZero n] (a b d : ℕ) (h : d * a / n = d * b / n) (_ab : a ≤ b) : d * (b - a) < n
+FirstPrimes.ShortShifts.choose_shift {n : ℕ} [NeZero n] {ι : Type} [Fintype ι] [DecidableEq ι] (u : ι → ZMod n)
+  (m : 1 < Fintype.card ι) :
+  ∃ T,
+    0 < T ∧
+      T ≤ FirstPrimes.ShortShifts.bound ι ∧ ∀ (i : ι), ∃ v, Fintype.card ι * v < n ∧ (↑v = ↑T * u i ∨ ↑v = -(↑T * u i))
+FirstPrimes.ShortShifts.cancel {n g N v b : ℕ} (hg : 0 < g) (eq : g * N = n) (h : ↑v = ↑(g * b) ∨ ↑v = -↑(g * b)) :
+  ∃ w, g * w = v ∧ (↑w = ↑b ∨ ↑w = -↑b)
+FirstPrimes.ShortShifts.scale {n : ℕ} [NeZero n] {g N : ℕ} [NeZero N] (eq : g * N = n) (o : Odd g) (b : ℕ) :
+  FirstPrimes.ParityIsolation.bit ↑(g * b) = FirstPrimes.ParityIsolation.bit ↑b
+FirstPrimes.ShortShifts.independent {n : ℕ} [NeZero n] {ι : Type} [Fintype ι] [DecidableEq ι] (a : ι → ℕ)
+  (m : 1 < Fintype.card ι) (o : Odd n) (big : FirstPrimes.ShortShifts.bound ι < n) (units : ∀ (i : ι), (a i).Coprime n)
+  (sep :
+    ∀ (g N : ℕ),
+      g * N = n → g ≤ FirstPrimes.ShortShifts.bound ι → ∀ (i j : ι), ↑(a i) = ↑(a j) ∨ ↑(a i) = -↑(a j) → i = j) :
+  ¬∀ (x : ZMod n), ∑ i, FirstPrimes.ParityIsolation.bit (↑(a i) * x) = 0
+FirstPrimes.FiberCorrelation.add_sum {G : Type} [CommGroup G] {ι : Type} (t : Finset ι) (s : Finset G) (d : ℕ)
+  (f : ι → G → FirstPrimes.BinaryPeriod.F) :
+  (FirstPrimes.FiberCorrelation.push s d fun x => ∑ i ∈ t, f i x) = ∑ i ∈ t, FirstPrimes.FiberCorrelation.push s d (f i)
+FirstPrimes.FiberCorrelation.power {G : Type} [CommGroup G] (s : Finset G) (d j : ℕ)
+  (inv : ∀ (x : G), (x ^ d) ^ 2 ^ j = (x ^ d)⁻¹) (f : G → FirstPrimes.BinaryPeriod.F) :
+  FirstPrimes.FiberCorrelation.push s d f ^ 2 ^ j = ∑ x ∈ s, MonoidAlgebra.single (x ^ d)⁻¹ (f x)
+FirstPrimes.FiberCorrelation.cross {G : Type} [CommGroup G] (s : Finset G) (d j : ℕ)
+  (inv : ∀ (x : G), (x ^ d) ^ 2 ^ j = (x ^ d)⁻¹) (f g : G → FirstPrimes.BinaryPeriod.F)
+  (st : FirstPrimes.FiberCorrelation.Stable s d g) (eq : ∀ (a : G), ∑ x ∈ s, f x * g (a * x) = 0) :
+  FirstPrimes.FiberCorrelation.push s d f ^ 2 ^ j * FirstPrimes.FiberCorrelation.push s d g = 0
+FirstPrimes.FiberCorrelation.vanish {G : Type} [CommGroup G] {ι : Type} (s : Finset G) (d j : ℕ) (hj : 0 < j)
+  (inv : ∀ (x : G), (x ^ d) ^ 2 ^ j = (x ^ d)⁻¹) (t : Finset ι) (a : ι → G) (f : G → FirstPrimes.BinaryPeriod.F)
+  (st : FirstPrimes.FiberCorrelation.Stable s d f) (eq : ∀ (y : G), ∑ i ∈ t, ∑ x ∈ s, f x * f (a i * y * x) = 0) :
+  (FirstPrimes.FiberCorrelation.push s d fun x => ∑ i ∈ t, f (a i * x)) = 0
+FirstPrimes.FiberCorrelation.translate {G : Type} [CommGroup G] [DecidableEq G] [HasDistribNeg G] {s : Finset G}
+  {M : Type} [AddCommMonoid M] (hs : ∀ (x : G), -x ∈ s ↔ x ∉ s) (f : G → M) (sym : ∀ (x : G), f (-x) = f x) (a : G) :
+  ∑ x ∈ s, f (a * x) = ∑ x ∈ s, f x
+FirstPrimes.FiberCorrelation.stable {G : Type} [CommGroup G] [DecidableEq G] [HasDistribNeg G] {s : Finset G} {d : ℕ}
+  (hs : ∀ (x : G), -x ∈ s ↔ x ∉ s) (hd : Even d) (f : G → FirstPrimes.BinaryPeriod.F) (sym : ∀ (x : G), f (-x) = f x) :
+  FirstPrimes.FiberCorrelation.Stable s d f
+FirstPrimes.FiberCorrelation.fibers {G : Type} [CommGroup G] [DecidableEq G] [HasDistribNeg G] {s : Finset G} {d : ℕ}
+  (hs : ∀ (x : G), -x ∈ s ↔ x ∉ s) (hd : Even d) (f : G → FirstPrimes.BinaryPeriod.F) (sym : ∀ (x : G), f (-x) = f x)
+  (z : FirstPrimes.FiberCorrelation.push s d f = 0) (a : G) : ∑ x ∈ s with x ^ d = 1, f (a * x) = 0
+FirstPrimes.PrimeInversion.lift_power (p : ℕ) (a b : ℤ) (h : ↑a = ↑b) (e : ℕ) : ↑a ^ p ^ e = ↑b ^ p ^ e
+FirstPrimes.PrimeInversion.auxiliary (L : ℕ) (o : Odd L) : ∃ p b, Nat.Prime p ∧ Odd p ∧ p.Coprime L ∧ 0 < b ∧ 2 ^ b = -1
+FirstPrimes.PrimeInversion.invert {p b : ℕ} (hp : Nat.Prime p) (op : Odd p) (h : 2 ^ b = -1) (e : ℕ)
+  (x : (ZMod (p ^ (e + 1)))ˣ) : (x ^ (p - 1)) ^ 2 ^ (b * p ^ e) = (x ^ (p - 1))⁻¹
+FirstPrimes.UnitPeel.bits {n : ℕ} (x : ZMod n) :
+  FirstPrimes.UnitPeel.h x = FirstPrimes.ParityIsolation.bit (2 * x) + FirstPrimes.ParityIsolation.bit x
+FirstPrimes.UnitPeel.opp {n : ℕ} [NeZero n] [Nontrivial (ZMod n)] (o : Odd n) (x : (ZMod n)ˣ) :
+  -x ∈ FirstPrimes.UnitPeel.reps n ↔ x ∉ FirstPrimes.UnitPeel.reps n
+FirstPrimes.UnitPeel.sym {n : ℕ} [NeZero n] (o : Odd n) (x : (ZMod n)ˣ) :
+  FirstPrimes.UnitPeel.h ↑(-x) = FirstPrimes.UnitPeel.h ↑x
+FirstPrimes.UnitPeel.scaled {n : ℕ} [NeZero n] {p N : ℕ} [NeZero N] (op : Odd p) (eq : p * N = n) (y : ℕ) :
+  FirstPrimes.UnitPeel.h ↑(p * y) = FirstPrimes.UnitPeel.h ↑y
+FirstPrimes.UnitPeel.sumlow {n : ℕ} [NeZero n] (a : ZMod n) :
+  FirstPrimes.BinaryPeriod.corr n a =
+    ∑ x ∈ FirstPrimes.UnitPeel.low n, FirstPrimes.UnitPeel.h x * FirstPrimes.UnitPeel.h (a * x)
+FirstPrimes.UnitPeel.peel {p e : ℕ} [Fact (Nat.Prime p)] (op : Odd p) (a : ℕ) :
+  FirstPrimes.BinaryPeriod.corr (p ^ (e + 1)) ↑a =
+    ∑ x ∈ FirstPrimes.UnitPeel.reps (p ^ (e + 1)), FirstPrimes.UnitPeel.h ↑x * FirstPrimes.UnitPeel.h (↑a * ↑x) +
+      FirstPrimes.BinaryPeriod.corr (p ^ e) ↑a
+FirstPrimes.UnitPeel.linear {p b : ℕ} [Fact (Nat.Prime p)] {ds : Finset ℕ} (op : Odd p) (hb : 0 < b) (iv : 2 ^ b = -1)
+  (ud : ∀ i ∈ ds, i.Coprime p) (law : FirstPrimes.UnitPeel.Law p ds) (e y : ℕ) (hy : y.Coprime p) :
+  ∑ t ∈ FirstPrimes.UnitPeel.ker p e, ∑ i ∈ ds, FirstPrimes.UnitPeel.h (↑i * (↑y * ↑t)) = 0
+FirstPrimes.KernelLifts.small {p : ℕ} (i : Fin (p / 2)) : ↑i + 1 < p
+FirstPrimes.KernelLifts.good {p : ℕ} [Fact (Nat.Prime p)] (i : Fin (p / 2)) : (↑i + 1).Coprime p
+FirstPrimes.KernelLifts.fixed {p : ℕ} [Fact (Nat.Prime p)] {M : Type} [Monoid M] (x : M) (e : ℕ)
+  (hx : x ^ (p - 1) = 1) : x ^ p ^ e = x
+FirstPrimes.KernelLifts.residue {p : ℕ} [Fact (Nat.Prime p)] (i : Fin (p / 2)) (e : ℕ) :
+  ↑(FirstPrimes.KernelLifts.tau e i) = ↑(↑i + 1)
+FirstPrimes.KernelLifts.root {p : ℕ} [Fact (Nat.Prime p)] (i : Fin (p / 2)) (e : ℕ) :
+  ↑(FirstPrimes.KernelLifts.tau e i) ^ (p - 1) = 1
+FirstPrimes.KernelLifts.reduce {p : ℕ} [Fact (Nat.Prime p)] (i : Fin (p / 2)) (e : ℕ) :
+  ↑(FirstPrimes.KernelLifts.tau (e + 1) i) = ↑(FirstPrimes.KernelLifts.tau e i)
+FirstPrimes.KernelLifts.separate {p : ℕ} [Fact (Nat.Prime p)] (op : Odd p) {i j : Fin (p / 2)} {e : ℕ}
+  (eq :
+    ↑(FirstPrimes.KernelLifts.tau e i) = ↑(FirstPrimes.KernelLifts.tau e j) ∨
+      ↑(FirstPrimes.KernelLifts.tau e i) = -↑(FirstPrimes.KernelLifts.tau e j)) :
+  i = j
+FirstPrimes.KernelLifts.cover {p : ℕ} [Fact (Nat.Prime p)] (op : Odd p) (e : ℕ) (x : (ZMod (p ^ (e + 1)))ˣ)
+  (hx : x ^ (p - 1) = 1) : ∃ i, ↑(FirstPrimes.KernelLifts.tau e i) = ↑x ∨ ↑(FirstPrimes.KernelLifts.tau e i) = -↑x
+FirstPrimes.KernelLifts.reindex {p : ℕ} [Fact (Nat.Prime p)] (op : Odd p) (e : ℕ)
+  (f : ZMod (p ^ (e + 1)) → FirstPrimes.BinaryPeriod.F) (symm : ∀ (x : ZMod (p ^ (e + 1))), f (-x) = f x) :
+  ∑ i, f ↑(FirstPrimes.KernelLifts.tau e i) = ∑ x ∈ FirstPrimes.UnitPeel.ker p e, f ↑x
+FirstPrimes.KernelLifts.all_residues {p : ℕ} [Fact (Nat.Prime p)] {ds : Finset ℕ} {b : ℕ} (op : Odd p) (hb : 0 < b)
+  (iv : 2 ^ b = -1) (ud : ∀ i ∈ ds, i.Coprime p) (law : FirstPrimes.UnitPeel.Law p ds) (e y : ℕ) :
+  ∑ i, ∑ j ∈ ds, FirstPrimes.UnitPeel.h ↑(FirstPrimes.KernelLifts.tau e i * j * y) = 0
+FirstPrimes.ParityObstruction.inj {ds : Finset ℕ} (od : ∀ d ∈ ds, Odd d) :
+  Function.Injective FirstPrimes.ParityObstruction.D
+FirstPrimes.ParityObstruction.cop {p : ℕ} {ds : Finset ℕ} (op : Odd p) (ud : ∀ d ∈ ds, d.Coprime p)
+  (j : { x // x ∈ ds } × Bool) : (FirstPrimes.ParityObstruction.D j).Coprime p
+FirstPrimes.ParityObstruction.distinct {p : ℕ} [Fact (Nat.Prime p)] {ds : Finset ℕ} (op : Odd p) (od : ∀ d ∈ ds, Odd d)
+  (ud : ∀ d ∈ ds, d.Coprime p) (e N : ℕ) (dv : N ∣ p ^ (e + 1)) (hn : 1 < N)
+  (large : ∀ (j : { x // x ∈ ds } × Bool), FirstPrimes.ParityObstruction.D j ^ (p - 1) < N)
+  (i j : Fin (p / 2) × { x // x ∈ ds } × Bool)
+  (eq :
+    ↑(FirstPrimes.ParityObstruction.A e i) = ↑(FirstPrimes.ParityObstruction.A e j) ∨
+      ↑(FirstPrimes.ParityObstruction.A e i) = -↑(FirstPrimes.ParityObstruction.A e j)) :
+  i = j
+FirstPrimes.ParityObstruction.obstruction {p b : ℕ} [Fact (Nat.Prime p)] {ds : Finset ℕ} (op : Odd p) (hb : 0 < b)
+  (iv : 2 ^ b = -1) (od : ∀ d ∈ ds, Odd d) (ud : ∀ d ∈ ds, d.Coprime p) (ne : ds.Nonempty) :
+  ¬FirstPrimes.UnitPeel.Law p ds
+FirstPrimes.NoReducedSigns.included (rs : List ℕ) (big : ∀ r ∈ rs, 1 < r) : 1 ∈ FirstPrimes.NoReducedSigns.support rs
+FirstPrimes.NoReducedSigns.divides (rs : List ℕ) (a : ℕ) : a ∈ FirstPrimes.NoReducedSigns.support rs → a ∣ rs.prod
+FirstPrimes.NoReducedSigns.expansion {n : ℕ} (rs : List ℕ) (big : ∀ r ∈ rs, 1 < r)
+  (f : ZMod n → FirstPrimes.BinaryPeriod.F) (x : ZMod n) :
+  FirstPrimes.BinaryPeriod.cube rs f x = ∑ i ∈ FirstPrimes.NoReducedSigns.support rs, f (↑i * x)
+FirstPrimes.NoReducedSigns.exclude {k : ℕ} {ps : List ℕ} (l : FirstPrimes.TransferBits.Level k ps)
+  (van :
+    ∀ (n : ℕ) [inst : NeZero n] [Nontrivial (ZMod n)],
+      Odd n →
+        (3 * k).Coprime n →
+          ∀ (x : ZMod n), IsUnit x → FirstPrimes.BinaryPeriod.cube (3 :: ps) (FirstPrimes.BinaryPeriod.corr n) x = 0) :
+  False
+FirstPrimes.NoReducedSigns.adjoined {k : ℕ} {ps : List ℕ} {d q : ℕ} [Fact (Nat.Prime q)]
+  (l : FirstPrimes.TransferBits.Level k ps) (up : FirstPrimes.TransferBits.Level (3 * k) (3 :: ps)) (no : ¬3 ∣ k)
+  (full : FirstPrimes.FloorBoundary.Full k ps) (cover : FirstPrimes.ResidueMoves.Covers (3 * k) (3 :: ps))
+  (eq : k = d * q) (co : d.Coprime q) (big : 1 < d) (hq : 7 ≤ q) :
+  ¬(FirstPrimes.UnitOrbit.Invariant k ∨ FirstPrimes.ExceptionalOrbit.Twist k d q)
+FirstPrimes.NoReducedSigns.paired {k : ℕ} {ps : List ℕ} (l : FirstPrimes.TransferBits.Level k ps)
+  (up : FirstPrimes.TransferBits.Level (3 * k) ps) (div : 3 ∣ k) (cover : FirstPrimes.ResidueMoves.Covers (3 * k) ps)
+  (full : FirstPrimes.FloorBoundary.Full (3 * k) ps) : ¬FirstPrimes.UnitOrbit.Invariant (3 * k)
