@@ -10,6 +10,9 @@
 
 | Question | Proposed answer | Checks and dependencies |
 |---|---|---|
+| Does the Pell density argument generalize? | [Lucas and Lehmer sequences](lucas-density.md), including Fibonacci, for powers growing up to any fixed power of the logarithm | [Local checks](lucas-check.py), character sums and the divisor estimate |
+| What about twin primes? | [Both would exceed $10^{100600}$](pell-twins.md). The [midpoint reflection](lucas-gaps.md) also bounds the count for each prescribed gap | [Congruence computation](pell-twins.cpp) and a separate analytic proof |
+| What about large repeated prime factors? | [Quadratic bound](pell-next.md), including nonsquareness for $p q^3$ with $q\ge10001$ and $p$ a different odd prime | [Paired trace checks](pell-next-test.py) |
 | Which [primitive Pell factors](pell-result.md) are squares? | Only indices 7 and 30 in the finite range through $2^{32}-1$ and in the family $ap^b$ for $1\le a\le100$ | [First exponent](pell-prime.md), [second exponent](pell-second.md), [32-bit check](pell-32.cpp) |
 | Can a pair of primes give a Pell square? | The [larger prime would exceed $10^{85}$](pell-pairs.md), and gaps 4 to 220 are excluded at all sizes | [Standalone modular checker](pell-pairs.cpp) |
 | What if both primes vary? | A [power saving for pairs](pell-box.md), including comparable primes | [Local checker](pell-box-test.py), character sums and an estimate for boxes of primes |

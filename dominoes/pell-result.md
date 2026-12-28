@@ -23,6 +23,12 @@ A [refinement for very unequal factors](pell-unbalanced.md) also excludes $m=ap$
 
 The [finite congruence proof](pell-pairs.md) proposes that for $p<q$ distinct primes, a square $L_{pq}$ requires $q>10^{85}$. It also rules out every gap from 4 through 220 at **any size**. The [standalone verifier](pell-pairs.cpp) takes about a minute on the development machine. This result concerns squares. The counting argument below also handles failures involving a prime times a square.
 
+**Gap two.** The [midpoint calculation](pell-twins.md) requires both primes in a twin pair giving a square to exceed $10^{100600}$. The [reflection argument](lucas-gaps.md) bounds their count by $O(X\exp(-c\log X/\log\log X))$ up to midpoint $X$, for an unspecified positive constant $c$. The two results are independent.
+
+**Repeated primes.** The [paired trace argument](pell-next.md) excludes $p q^3$ for every prime $q\ge10001$ and every other odd prime $p$. Combined with the one-extra-prime theorem, it gives effective finiteness at $p^a q^b$ with $a,b\ge1$ and $a+b\ge4$. The remaining two-prime patterns for finiteness are $pq$ and $p^2 q$.
+
+**Beyond Pell.** The [Lucas and Lehmer theorem](lucas-density.md) generalizes the density argument to new prime multiplicities. It allows both the parameters and the exponent being tested to grow with the index.
+
 ### Counting possible exceptions
 
 Three proposed arguments reach beyond the fixed-prime setting.

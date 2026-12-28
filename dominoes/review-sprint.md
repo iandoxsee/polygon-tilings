@@ -11,6 +11,13 @@ These are working results developed with extensive assistance from Astra. The co
 5. In the [second proof at 2](local-two-more.md) check the choice of truncation length when one denominator is a nonunit and the argument grouping eight roots modulo 2. The last elimination requires a gcd of all cyclotomic coordinates.
 6. In the [forest calculation](forest-five.md), check the bound on the derivative variation, the nonvanishing of the Laurent polynomial under an angular shift, and the passage from a square in a larger abelian field to a square of a quotient in a smaller one. The two finite-field programs exclude orders and then test arguments. The large test must produce **empty standard output and six completion lines on standard error**.
 
+## Lucas, twins and paired traces
+
+1. Check [uniformity in the modulus](lucas-density.md#2-uniform-supply-of-auxiliary-primes) before allowing sequences and power exponents to vary. The alternating product over shifts must keep the Möbius signs. The prime witnessing a failure to be a power can depend on the exponent.
+2. For [midpoint reflection](lucas-gaps.md) verify that the two sets of roots are disjoint and that the count of split primes is uniform in the growing Kummer field. The stronger fixed-prime-divisor argument uses a fixed field only after selecting a large enough level. The [local code](lucas-check.py) checked 24,000 shifts and 19,044 reflections.
+3. For the [twin-prime verifier](pell-twins.md), check the starting sign, the two shifted recurrences and the allowed prime factors in each lifting multiplier. The finite argument uses no analytic estimates.
+4. In the [paired trace calculation](pell-next.md), verify that one differential operator acts on both expansions, at zero and infinity, with the same integral coefficients. The coefficient at infinity must be identical for two different retained shifts. The [exact regression](pell-next-test.py) passed ten small cases.
+
 ## Two-prime square test
 
 The [pair verifier](pell-pairs.md) passed all 47 fixed primes, 43 additional primes and 903 pairs of additional primes. The two key checks are completeness of the equal-residue case with square 1 and the order of the loop using earlier primes. A separate calculation using direct Pell numbers found a negative character at an auxiliary prime at most 83 for each of the 1,081 pairs up to 211. An additional build of the C++ checker passed with the following flags.

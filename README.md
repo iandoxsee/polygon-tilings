@@ -107,8 +107,18 @@ Five rows of forests       rational weight > 0 → 32 terms
 **Two primes.** The [proposed congruence proof](dominoes/pell-pairs.md) and [standalone verifier](dominoes/pell-pairs.cpp) rule out a square at index $pq$ for distinct primes up to $10^{85}$. Some gaps between the primes can be ruled out at every size.
 
 ~~~text
-Prime gap              2           4 through 220          222
-Gap test           unresolved         excluded         unresolved
+Prime gap                2               4 through 220        222
+Pell square       both primes would       excluded          unresolved
+                   exceed 10^100600
+~~~
+
+The [twin-prime calculation](dominoes/pell-twins.md) tests remainders of the midpoint. A [separate estimate](dominoes/lucas-gaps.md) counts possible exceptions at any prescribed even gap. The [paired trace method](dominoes/pell-next.md) treats repeated prime factors.
+
+**Beyond Pell.** For [Lucas and Lehmer sequences](dominoes/lucas-density.md), the new draft studies how many times a prime divides the first term where it appears. The proof would give a new prime of odd multiplicity at almost every index, including in the Fibonacci and Pell sequences.
+
+~~~text
+Pell term 7     169 = 13²       new prime, even multiplicity
+Pell term 13    33461 prime     new prime, odd multiplicity
 ~~~
 
 **How often can the Pell test fail?** A [two-prime estimate](dominoes/pell-box.md) leads to a [proposed density-zero result for all indices](dominoes/pell-tail.md). The [consequence for dominoes](dominoes/stanley-density.md) concerns irreducibility of the original polynomial. Its exact density remains open.
