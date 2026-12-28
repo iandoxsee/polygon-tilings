@@ -1,0 +1,5 @@
+P odd 1..159, C = 3 mod 4 in [-197,399], n=3..160
+Plus C=-1, odd P=161..999, n=3..512. Only coprime pairs with D>0.
+{'sequences': 9761, 'terms': 1690078, 'at 25,50,125,250': 29703}
+Failures by index {3: 197, 6: 52, 10: 2}
+First examples (P,C,new part) {3: (99, -197, 9604), 6: (75, -193, 841), 10: (5, 19, 961)}

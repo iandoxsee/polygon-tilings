@@ -4,6 +4,8 @@
 
 **28 December 2026 · Proposed proof awaiting independent review.** Ian Doxsee used Astra 6.3 extensively in this project. ChatGPT and Codex also assisted with this extension. No claim of priority is made.
 
+**Revision after [the adversarial audit](audit/audit.md).** Section 4 now includes the character of the extra factor 2 and makes the parity of the test parameter explicit. Section 7 limits the higher-power substitution to odd C. For even C congruent to 2 modulo 4 the audit proposes a separate proof at the full conductor. The original main claim uses odd C throughout. [Selected Lean checks](../lean/README.md) cover the local argument and the reason for the restriction.
+
 ## Change the rule, keep the question
 
 Start with 0 and 1. Multiply the last term by P and the one before it by C, then add. With P = C = 1 this gives Fibonacci numbers. The companion sequence uses the same rule and starts with 2 and P. When P = C = 1 it gives the ordinary Lucas numbers.
@@ -33,7 +35,7 @@ The companion sequence has the analogous threshold 7 because its nth term divide
 
 1. Sections 2–4 compare Jacobi symbols at two parameter choices. Check the powers of two in the trace at multiples of three and the cancellations when an index has several prime factors.
 2. Section 5 uses the projective identities from the Fibonacci draft and a point count on an elliptic curve. The earlier draft still needs independent mathematical review.
-3. **Section 7 can be reviewed separately.** It treats powers of 5 from 25 onward for every odd positive P and every C not divisible by 4, retaining coprimality and positive discriminant. Check the passage from a norm to an ideal square, the unit signatures, and the obstruction modulo four. The finite arithmetic uses exact integers.
+3. **Section 7 can be reviewed separately.** It treats 25 for odd positive P and C not divisible by 4, retaining coprimality and positive discriminant. For odd C it extends to every higher power of 5. Check the passage from a norm to an ideal square, the unit signatures, and the obstruction modulo four. The finite arithmetic uses exact integers.
 4. A historical comparison for this particular parameter range is still needed. See also the earlier [density argument](../../dominoes/lucas-density.md), which has different hypotheses and quantifiers.
 
 ## Reproduce the checks

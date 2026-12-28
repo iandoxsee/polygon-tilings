@@ -1,0 +1,6 @@
+Signed parameters (-1, 7, -5) chi -1 dyadic exponent 5
+Signed parameters (23, 7, -17) chi -1 dyadic exponent 1
+Signed parameters (-7, 17, 13) chi 1 dyadic exponent 5
+Signed parameters (-17, 7, -13) chi -1 dyadic exponent 5
+Signed parameters (-31, 49, 41) chi 1 dyadic exponent 1
+{'all': 12224, 'negative': 5592, 'negative correction': 6288}

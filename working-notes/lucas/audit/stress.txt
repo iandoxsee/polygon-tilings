@@ -1,0 +1,11 @@
+3 divides D 14
+exception 12 3
+exception 6 17
+full comparisons 5564
+higher at 32 or 64 178
+higher tests 2080
+negative C 29
+odd tests 1381
+sequences 52
+twice tests 2496
+The factor 2 changes the comparison on the d=5 layer as claimed

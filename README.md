@@ -14,7 +14,7 @@ Can two tilings of the same board be trapped forever, with no way to move from o
 
 **Robinson’s primitive Pell squares** · [Dedicated repository](https://github.com/iandoxsee/primitive-pell-squares) · [Current paper (PDF)](https://github.com/iandoxsee/primitive-pell-squares/blob/main/primitive-pell-squares.pdf) · [Verification programs](https://github.com/iandoxsee/primitive-pell-squares/tree/main/paper/anc) · [Earlier working draft](dominoes/pell-manuscript.md)
 
-**[Working notes · Fibonacci, Pell and Lucas](working-notes/README.md)** · [Fibonacci draft](working-notes/fibonacci/Fibonacci.pdf) · [Pell extension](working-notes/pell/main.pdf) · [Lucas extension](working-notes/lucas/README.md) · Proposed proofs, audit notes and reproducible checks.
+**[Working notes · Fibonacci, Pell and Lucas](working-notes/README.md)** · [Fibonacci draft](working-notes/fibonacci/Fibonacci.pdf) · [Pell extension](working-notes/pell/main.pdf) · [Lucas extension](working-notes/lucas/README.md) · [Lean proofs of selected steps](working-notes/lean/README.md) · Proposed proofs, audit notes and reproducible checks.
 
 [Main results](#main-results) · [Six explorations](#six-explorations) · [Run the checks](#reproduce-the-checks)
 

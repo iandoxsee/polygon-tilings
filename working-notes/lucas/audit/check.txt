@@ -1,0 +1,6 @@
+Minimal polynomial, discriminant, unit norms and symbolic atom identity passed
+Frobenius orders and generator norms: [5, 49, 101, 149, 151, 199, 251]
+All 1,024 signature combinations and both short negative intersections passed
+Both sets of 1,024 mod-four squares and all residual masks passed
+Frobenius formulas passed coefficientwise
+Even-C transfer failure and replacement trace checks passed at j=2 through 5

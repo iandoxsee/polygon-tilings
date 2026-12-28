@@ -1,0 +1,5 @@
+P,C 14 289 t,H,s 7 17 13
+Index 30 prime 257 orbit [15, 51, 52, 76, 181, 205, 206, 242] values [101, 106, 149, 154]
+Small-radical and power-of-two tests passed
+First four progression pairs checked through 160
+Conic pairs with t,H below 350: 89 observed failures by index {7: 1, 30: 1}

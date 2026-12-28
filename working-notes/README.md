@@ -2,6 +2,22 @@
 
 Early results from the [polygon tilings project](../README.md). Each update records what we can prove or test so far, including corrections and questions that still need review. Ian Doxsee used **Astra 6.3** extensively for mathematical exploration, proofs, code, checks and writing.
 
+## 28 December 2026 · Formal proofs and two more Lucas families
+
+**[Lean package and proof guide](lean/README.md)** · [Axiom report](lean/axioms.txt) · [Corrections to the first Lucas draft](lucas/audit/audit.md)
+
+The first seven Lean modules check selected arguments for Pell, Fibonacci and Lucas sequences. The full classifications still depend on unformalized steps. One audit finding changed the draft. If $C=2$, replacing it by $C^5=32$ loses a hypothesis needed at index 25. The [revised paper](lucas/lucas.pdf) restricts that substitution. A separate argument for even $C$ is under review.
+
+| Recurrence coefficients | Proposed result | What to read |
+| --- | --- | --- |
+| Odd $P$, $C\equiv1\pmod4$ | Only 6 and 12 can fail above 2 | [Corrected draft](lucas/README.md) |
+| Odd $P$, $C\equiv3\pmod4$ | Only 3, 6 and 10 can fail above 2 | [New draft and examples](lucas-three/README.md) |
+| $P=2t$, $C=H^2$, $t^2+H^2=2s^2$ | An infinite subfamily has no failures above 2, including $P=14$, $C=289$ | [Pell comparison and remaining cases](lucas-even/README.md) |
+
+Here a failure means no new prime occurs to odd multiplicity. In the first two rows $P>0$, the coefficients are coprime and $P^2+4C>0$. The last row uses positive coprime $t,H$ and also excludes primes dividing the discriminant. The [even-parameter draft](lucas-even/README.md) gives the additional congruences for its subfamily.
+
+![Modulo 257 the eight possible residues form a cycle. All eight outputs are nonsquares.](lucas-even/cycle.svg)
+
 ## 28 December 2026 · From Fibonacci to Lucas sequences
 
 **[Read the two-parameter extension](lucas/README.md)** · [Nine-page draft](lucas/lucas.pdf) · [Direct tests](lucas/direct.txt)

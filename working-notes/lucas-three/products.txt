@@ -1,0 +1,1 @@
+{'trace quotient': 937, 'even trace': 1116, 'higher': 2232, 'nonunit test positions': 396}
