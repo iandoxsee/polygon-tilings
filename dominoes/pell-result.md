@@ -34,6 +34,10 @@ The [modulo-seven proof](pell-seven.md) proposes that for every $n\ge2$ with $49
 
 The [modulo-13 proof](pell-thirteen.md) treats odd indices with at least two distinct primes, all congruent to $\pm2,\pm3,\pm4,\pm6\bmod13$, with an even number of distinct prime factors congruent to $\pm2,\pm6$. Every positive exponent is allowed. The proof also treats these indices multiplied by 13 once. See the [sign table check](pell-thirteen.py).
 
+### A uniform reduction for arbitrary prime pairs
+
+The [sign-list proof](pell-symmetry.md) proposes a necessary condition at every odd index depending only on its distinct prime factors. For two primes, a square at any exponents would force the multiplier from each prime to preserve the entire sign list of the other. A conjecture about a single prime would exclude all pairs. See the [scaling verification and experiments](pell-symmetry.py). The conjecture remains open.
+
 ### Two-prime square test
 
 **Combined result.** For distinct primes $p,q>7$, the [level comparison](pell-levels.md) proposes nonsquareness at $p^e q^f$ for every positive $e,f$ whenever the valuations $v_2(p^2-1)$ and $v_2(q^2-1)$ differ by at most ten. This condition covers a limiting proportion of $1535/1536$ of prime pairs. See the [verifier](pell-levels.py), [local calculation](pell-levels-local.py) and [counts](pell-levels-counts.txt).

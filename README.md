@@ -180,6 +180,15 @@ Prime     Neighbor          Level
 12289  12288 = 2¹² × 3       12   ┘
 ~~~
 
+**What would settle arbitrary prime pairs?** The [sign-list reduction](dominoes/pell-symmetry.md) removes the exponents from a necessary condition for a square at any odd index. For two primes it gives a question about the symmetries of a single list. The general symmetry claim remains conjectural. [Proof check and experiments](dominoes/pell-symmetry.py)
+
+~~~text
+Candidate index 17ᵃ × 41ᵇ     Position in the list for 17
+                             1  ── multiply by 41 mod 17 ──►  7
+Required for a square        same sign at both positions
+Actual signs                 +                                −
+~~~
+
 **One more than a power of two.** The [weight rule](dominoes/pell-weights.md) proposes a nonsquare at both an odd index and its double when the distinct odd prime weights add to one more than a power of two of size at least two. For each prime, take the largest power of two dividing its square minus one and divide by eight. [Check the rule](dominoes/pell-weights.py).
 
 ~~~text
