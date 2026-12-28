@@ -39,6 +39,12 @@ At fixed width, list the answers for lengths 0, 1, 2 and so on, including a zero
 
 A shorter recurrence means that some exponential contributions become indistinguishable. The bulk response remains smooth. There is no evidence here for a phase transition or for a new material effect.
 
+## What if the dimers are quantum?
+
+For a specific quantum dimer ground state, a measurement of the total vertical count alone captures all the quantum Fisher information about the log weight. The same variance describes the best local sensitivity to that parameter. [Read the derivation and small-board tests](quantum.md).
+
+![Amplitudes and probabilities for a local quantum dimer flip](flip.svg)
+
 ## Reproduce the checks
 
 Use Python 3, PARI/GP 2.17 and a C++17 compiler with assertions enabled.

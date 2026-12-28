@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 294" width="980" height="294" role="img" aria-labelledby="title desc">
+<title id="title">A quantum dimer flip</title><desc id="desc">Turning both horizontal dominoes vertical adds two to the count. The amplitude is multiplied by x and the probability by x squared.</desc>
+<rect x="0" y="0" width="980" height="294" rx="18" fill="#f8fbfc"/>
+<text x="30" y="45" font-family="DejaVu Sans" font-weight="bold" font-size="29" text-anchor="start" fill="#102e44">What changes when two dominoes turn?</text>
+<rect x="70" y="79" width="168" height="82" rx="10" fill="#00675f"/>
+<rect x="740" y="79" width="82" height="168" rx="10" fill="#3656a0"/>
+<rect x="70" y="165" width="168" height="82" rx="10" fill="#00675f"/>
+<rect x="826" y="79" width="82" height="168" rx="10" fill="#3656a0"/>
+<text x="154" y="202" font-family="DejaVu Sans" font-weight="normal" font-size="15" text-anchor="start" fill="#102e44"></text>
+<text x="490" y="111" font-family="DejaVu Sans" font-weight="bold" font-size="24" text-anchor="middle" fill="#102e44">Vertical count   +2</text>
+<text x="490" y="163" font-family="DejaVu Sans" font-weight="bold" font-size="24" text-anchor="middle" fill="#00675f">Amplitude   × x</text>
+<text x="490" y="215" font-family="DejaVu Sans" font-weight="bold" font-size="24" text-anchor="middle" fill="#3656a0">Probability   × x²</text>
+<text x="154" y="277" font-family="DejaVu Sans" font-weight="bold" font-size="18" text-anchor="middle" fill="#35576c">Horizontal</text>
+<text x="824" y="277" font-family="DejaVu Sans" font-weight="bold" font-size="18" text-anchor="middle" fill="#35576c">Vertical</text>
+</svg>
