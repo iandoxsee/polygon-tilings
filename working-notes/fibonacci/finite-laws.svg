@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 365" width="860" height="365" role="img" aria-labelledby="title desc">
+<title id="title">Four pairs at level 21</title>
+<desc id="desc">For c equal to three and d equal to one, halving the four integer sums gives 63, 42, minus 168, and minus 63. Just two are odd.</desc>
+<rect width="860" height="365" rx="14" fill="#f3f6f7"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#15354c">
+<text x="30" y="43" font-size="25" font-weight="bold">The four-term law at level 21</text>
+<text x="30" y="74" font-size="18">Start with (3, 1). The difference of the two coordinates is 2.</text>
+<path d="M30 134H830M30 221H830" stroke="#bbccd4" stroke-width="1.5"/>
+<g font-size="17" font-weight="bold"><text x="30" y="118">Pair</text><text x="30" y="165">Integer sum F</text><text x="30" y="204">Half of F</text><text x="30" y="263">Parity bit</text></g>
+<g text-anchor="middle" font-size="21">
+<g transform="translate(270 0)"><text y="118" font-weight="bold">(3, 1)</text><text y="165">126</text><text y="204">63</text><rect x="-42" y="233" width="84" height="43" rx="10" fill="#09685d"/><text y="263" font-size="23" font-weight="bold" fill="white">1</text></g>
+<g transform="translate(430 0)"><text y="118" font-weight="bold">(1, 3)</text><text y="165">84</text><text y="204">42</text><rect x="-42" y="233" width="84" height="43" rx="10" fill="#dbe6eb"/><text y="263" font-size="23" font-weight="bold" fill="#15354c">0</text></g>
+<g transform="translate(590 0)"><text y="118" font-weight="bold">(2, 1)</text><text y="165">−336</text><text y="204">−168</text><rect x="-42" y="233" width="84" height="43" rx="10" fill="#dbe6eb"/><text y="263" font-size="23" font-weight="bold" fill="#15354c">0</text></g>
+<g transform="translate(750 0)"><text y="118" font-weight="bold">(2, 3)</text><text y="165">−126</text><text y="204">−63</text><rect x="-42" y="233" width="84" height="43" rx="10" fill="#09685d"/><text y="263" font-size="23" font-weight="bold" fill="white">1</text></g>
+</g><rect x="30" y="295" width="800" height="49" rx="9" fill="#15354c"/>
+<text x="430" y="327" font-size="20" font-weight="bold" text-anchor="middle" fill="white">Two odd values cancel.  1 + 0 + 0 + 1 ≡ 0  (mod 2)</text>
+</g></svg>

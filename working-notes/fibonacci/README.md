@@ -6,6 +6,16 @@
 
 **[Standalone draft for independent review](unrestricted.pdf)** · [Source](unrestricted.md) · [Exact checks](unrestricted.py) · [Output](unrestricted-checks.txt) · [Partial Lean proofs](../lean/README.md)
 
+### From interval signs to path cancellation
+
+**[Three-page guide](finite-laws.pdf)** · [Source](finite-laws.md) · [Lean proof map](../lean/README.md#from-interval-signs-to-equation-8) · [Endpoint theorems](../lean/FirstPrimes/BuildPath.lean)
+
+The four sums below have an even number of odd halves. An elementary identity explains why this always works at the levels used in the proof. Lean now connects the required sign tests from (1) to both versions of (8), including the construction of a path. The sign tests and level conditions are inputs. The unrestricted theorem remains open to verification.
+
+![At level 21 the two odd halves 63 and minus 63 cancel modulo two](finite-laws.svg)
+
+[Exact checks](finite-laws.py) · [Output](finite-laws-log.txt). Run `python3 finite-laws.py` with Python 3.10 or newer and assertions enabled. The script checks every residue pair at odd levels through 75 and tests the floor comparison with both positive and negative lifts.
+
 ### Two shorter arguments
 
 **[Moving a prime by pairing divisors](factor-move.pdf)** · [Source](factor-move.md) · [Lean theorems](../lean/FirstPrimes/LeafParity.lean)

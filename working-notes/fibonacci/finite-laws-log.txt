@@ -1,0 +1,5 @@
+F at level 21 [126, 84, -336, -126]
+Odd levels through 75
+Exact four-term identities including nonprimitive pairs 73150
+Primitive pairs at levels with at least two primes 30336
+Odd signed floor-sum comparisons in the two branches 344

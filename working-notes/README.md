@@ -4,6 +4,8 @@
 
 **[Read the standalone paper](fibonacci/unrestricted.pdf)** · [Beginner’s guide](reader-guide.md) · [Checks and review priorities](fibonacci/README.md) · [Partial Lean proofs](lean/README.md)
 
+[From interval signs to path cancellation](fibonacci/finite-laws.pdf) · [What Lean assumes and proves through equation (8)](lean/README.md#from-interval-signs-to-equation-8) · [Worked example](fibonacci/finite-laws.svg)
+
 [Moving a prime by pairing divisors](fibonacci/factor-move.pdf) · [Independent finite proof of the path identity](fibonacci/finite-path.pdf) · [What Lean verifies in Sections 2, 4, 5 and 6](lean/README.md#from-the-recurrence-to-the-local-sums)
 
 [Three adversarial checks and two corrections](fibonacci/adversarial/README.md) · [New Lean results and their hypotheses](lean/README.md#local-steps-in-the-unrestricted-argument)
