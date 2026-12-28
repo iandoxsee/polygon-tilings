@@ -12,7 +12,7 @@ Can two tilings of the same board be trapped forever, with no way to move from o
 
 **Drafts for independent review.** We make no claim of priority. Each note identifies the source problem and what the computation checks. The mathematical arguments have not been peer reviewed or formally verified.
 
-**Proposed solution to Robinson’s Sylvester–Pell question** · [18-page PDF](dominoes/pell-manuscript.pdf) · [Manuscript](dominoes/pell-manuscript.md) · [Audit and replay](dominoes/pell-audit.md) · [Prior results](dominoes/pell-literature.md)
+**Robinson’s primitive Pell squares** · [Dedicated repository](https://github.com/iandoxsee/primitive-pell-squares) · [Current paper (PDF)](https://github.com/iandoxsee/primitive-pell-squares/blob/main/primitive-pell-squares.pdf) · [Verification programs](https://github.com/iandoxsee/primitive-pell-squares/tree/main/paper/anc) · [Earlier working draft](dominoes/pell-manuscript.md)
 
 [Main results](#main-results) · [Six explorations](#six-explorations) · [Run the checks](#reproduce-the-checks)
 

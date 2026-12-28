@@ -1,5 +1,7 @@
 # Squares among the primitive factors of the Pell sequence
 
+**Project moved.** The [primitive Pell squares repository](https://github.com/iandoxsee/primitive-pell-squares) now hosts the [current paper](https://github.com/iandoxsee/primitive-pell-squares/blob/main/primitive-pell-squares.pdf), its source, verification programs and internal audit. Earlier Pell notes remain here for stable links.
+
 **Ian Doxsee · Working draft for independent review**
 
 **Abstract.** We propose a computer-assisted proof that the only square primitive Pell factors at indices greater than one occur at 7 and 30. A quadratic symbol removes repeated odd prime factors from a necessary condition. We express its sign by Dedekind sums and compare the effect of doubling on two projective sums. A short system of equations forces either a local contradiction or the vanishing of all the doubling differences modulo four. The latter conclusion would make a fractional power of an eta quotient modular on a congruence subgroup, contrary to its Fourier denominators. Two finite computations enter this version, one for a floor identity and one for associated Pell quotients.

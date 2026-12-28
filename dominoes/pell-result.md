@@ -1,5 +1,7 @@
 # Robinson's primitive Pell squares and a consequence for dominoes
 
+**Project moved.** The [primitive Pell squares repository](https://github.com/iandoxsee/primitive-pell-squares) now hosts the [current paper](https://github.com/iandoxsee/primitive-pell-squares/blob/main/primitive-pell-squares.pdf), its source, verification programs and internal audit. Earlier Pell notes remain here for stable links.
+
 [Consolidated manuscript](pell-manuscript.md) · [PDF](pell-manuscript.pdf) · [Audit and replay](pell-audit.md) · [Prior results](pell-literature.md)
 
 **Proposed results for independent review.** Let $P_0=0,P_1=1,P_{n+2}=2P_{n+1}+P_n$. Remove from $P_m$ the factors already accounted for at proper divisors, once each. This gives the primitive factors $L_1=1,\ L_m=P_m/\prod_{d\mid m,\ d<m}L_d$. They form [OEIS A008555](https://oeis.org/A008555), where T. D. Noe records a test through 10,000. The nontrivial known squares are $L_7=13^2$ and $L_{30}=31^2$. Raphael Robinson asked whether any others occur.

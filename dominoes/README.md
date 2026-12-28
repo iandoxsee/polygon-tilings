@@ -1,5 +1,7 @@
 # Domino tilings of rectangles and cylinders
 
+**Pell research.** The [primitive Pell squares repository](https://github.com/iandoxsee/primitive-pell-squares) now hosts the [current paper](https://github.com/iandoxsee/primitive-pell-squares/blob/main/primitive-pell-squares.pdf), its source, verification programs and internal audit. Earlier Pell notes remain here for stable links.
+
 **Research drafts for independent review.** How many earlier counts determine the next one? For width 13 the classical formula has 128 terms. Combining terms with the same rate of growth leaves 112. Guo and Tao already gave this example. The central question is whether their four proposed primitive identities account for every coincidence.
 
 ![The tests for repeated terms at four sample widths](widths.svg)
