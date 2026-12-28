@@ -4,6 +4,10 @@
 
 The notes below were developed by Ian Doxsee with extensive use of Astra for derivation, exploration, program design, checking and writing. The arguments have not received independent review. We make no priority or computational record claim.
 
+## Proposed classification at every index
+
+The [proof map](pell-classification.md) proposes that the list above is complete for indices greater than one. See the [shorter proof for prime pairs](pell-pair-short.md), the cases of [twice an odd number with two](pell-double-pair.md) or [more odd primes](pell-double-odd.md), [four times an odd number](pell-four.md) and [multiples of eight](pell-high.md). The [combined checker](check-pell-classification.py) runs finite computations. The mathematical deductions require independent review.
+
 ## Main proposed classification for odd indices and two primes
 
 The [two-prime argument](pell-bridge.md) proposes a nonsquare at every $p^a q^b$ with distinct primes and positive exponents, including 2. It uses the [Dedekind eta obstruction](pell-doubling.md) for the remaining odd pairs. The [many-prime extension](pell-many.md) treats every odd index with at least three distinct prime factors. Together with the [prime and prime-power results](README.md#2-a-nonsquare-estimate-for-every-higher-odd-prime-power), this would leave **7 as the only odd index above 1** with a square primitive factor. These proofs use finite calculations. The general sign symmetry question and the separate prime-times-square question remain open.
@@ -86,7 +90,7 @@ These proposed arguments reach beyond the fixed-prime setting.
 | [All integers](pell-tail.md) | The proportion with even one exceptional divisor above $B$ tends uniformly to zero as $B$ grows |
 | [All domino widths](stanley-density.md) | Irreducibility of Stanley's explicit polynomial has a natural density strictly above zero and at most $29/35$ |
 
-Here an exceptional index lacks an odd prime outside the index occurring to odd valuation in its primitive factor. The second estimate implies density zero for squares of the primitive factor among all indices. It leaves open whether any further squares exist. The third result uses the second one and a separate argument on Galois orbits.
+Here an exceptional index lacks an odd prime outside the index occurring to odd valuation in its primitive factor. The second estimate implies density zero for squares of the primitive factor among all indices. The estimate by itself leaves the exact list open. The newer classification draft above uses other methods. The third result uses the second one and a separate argument on Galois orbits.
 
 ### Reading order
 

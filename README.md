@@ -12,6 +12,8 @@ Can two tilings of the same board be trapped forever, with no way to move from o
 
 **Drafts for independent review.** We make no claim of priority. Each note identifies the source problem and what the computation checks. The mathematical arguments have not been peer reviewed or formally verified.
 
+**New research draft** · [A proposed answer to Robinson’s Sylvester–Pell square question at every index](dominoes/pell-classification.md) · [Run the proof calculations](dominoes/check-pell-classification.py)
+
 [Main results](#main-results) · [Six explorations](#six-explorations) · [Run the checks](#reproduce-the-checks)
 
 ## Main results
@@ -142,6 +144,17 @@ For mixed m with largest prime q below 2³²
 
 Index p²q with q very large     earlier bound on log q     new bound
 If L_(p²q) is a square         order p² log p             order p²
+~~~
+
+**Which primitive Pell factors are squares?** Our [proposed classification](dominoes/pell-classification.md) gives only 7 and 30 among indices above 1. It includes [a shorter proof for every prime pair](dominoes/pell-pair-short.md). The argument uses finite proofs and still needs independent mathematical review. [Replay the checks](dominoes/check-pell-classification.py).
+
+~~~text
+Split the index into a power of two and an odd part M
+Odd primes in M       None       One             Two or more
+M alone               1          only 7          five equations → no squares
+2 × M                 none       none            period ten or local test → only 30
+4 × M                 none       none            opposite positions → none
+8, 16, 32, … × M      none       none            paired lifts → none
 ~~~
 
 **All prime pairs, and all odd indices.** Our [new two-prime proof](dominoes/pell-bridge.md) proposes that the primitive Pell factor is nonsquare at every $p^a q^b$ for distinct primes and positive exponents. The [extension to three or more odd primes](dominoes/pell-many.md) and [prime-power argument](dominoes/README.md#2-a-nonsquare-estimate-for-every-higher-odd-prime-power) together with the pair result leave only 7 among odd indices above 1. This is a computer-assisted research draft awaiting independent review. See the [Dedekind eta argument](dominoes/pell-doubling.md) and the [overview](dominoes/pell-result.md).
