@@ -73,3 +73,71 @@ print("Odd levels through 75")
 print("Exact four-term identities including nonprimitive pairs", raw)
 print("Primitive pairs at levels with at least two primes", pairs)
 print("Odd signed floor-sum comparisons in the two branches", floors)
+
+
+# Check (10), the weighted correction and the period directly on the
+# two paper examples. Neither example assumes the conditional sign tests.
+@cache
+def D(v, c, d):
+    return Fraction(sum(saw(v, c*i)*saw(v, d*i) for i in range(v)), 4*v)
+
+
+def det(p, q):
+    return p[0]*q[1] - p[1]*q[0]
+
+
+def chain(a, c):
+    cols = [(a, c)]
+    while c > 1:
+        t = -pow(a, -1, c) % c
+        a, c = (a*t+1)//c, t
+        cols.append((a, c))
+    cols.append((1, 0))
+    cols.reverse()
+    out = [cols[0]]
+    for p, q in zip(cols, cols[1:]):
+        if p[0] % 2 and q[0] % 2:
+            out.append((p[0]+q[0], p[1]+q[1]))
+        out.append(q)
+    return out
+
+
+def check_path(k, cols):
+    a, c = cols[-1]
+    edges = list(zip(cols, cols[1:]))
+    assert all(det(p, q) == 1 for p, q in edges)
+    Y = R = 0
+    for v, mu in divisors(k):
+        m = c//v
+        assert m*v == c
+        # M(n) = 12 n s(a,n)
+        big, small = 12*D(c, a, 1), 12*D(m, a, 1)
+        for n, M in [(c, big), (m, small)]:
+            assert M.denominator == 1 and (a*M - a*a-1) % n == 0
+        term = v*(big-small)/m
+        assert term.denominator == 1
+        raw = sum(D(v, p[1], q[1]) for p, q in edges)
+        mid = sum(det(p, r)*(gcd(v, q[1])**2-v*v)
+                  for p, q, r in zip(cols, cols[1:], cols[2:]))
+        assert 12*raw == -term + 3*v*(v-1)*(len(edges)-1) + mid
+        R += mu*term
+        Y += mu*raw
+    return R, Y
+
+
+def change(k, cols):
+    R, Y = check_path(k, cols)
+    r, y = check_path(k, [(a, 2*c) if a % 2 else (a//2, c) for a, c in cols])
+    assert (R-r+12*(Y-y)) % 64 == 0
+    return R-r, Y-y
+
+
+for L, a, C, expected in [(105, 211, 1680, 58632), (45, 271, 630, -648)]:
+    cols = chain(a, C)
+    period, diff = change(L, cols)
+    if L % 9 == 0:
+        r, y = change(L//3, cols)
+        period -= r
+        diff -= y
+    assert period == expected and period % 16 == 8 and (L*diff) % 4 == 2
+    print("Level", L, "edges", len(cols)-1, "period", period, "mod 16", period % 16)

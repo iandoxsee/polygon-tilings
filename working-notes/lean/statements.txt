@@ -50,6 +50,22 @@ fun k ps bs =>
   FirstPrimes.ColumnPath.Y k ps FirstPrimes.BuildPath.start bs -
     FirstPrimes.ColumnPath.Y k ps (FirstPrimes.ColumnPath.half FirstPrimes.BuildPath.start)
       (List.map FirstPrimes.ColumnPath.half bs)
+def FirstPrimes.PeriodBridge.Ten : ℕ → FirstPrimes.ColumnPath.Col → List FirstPrimes.ColumnPath.Col → Prop :=
+fun k a pre =>
+  ∀ (v : ℕ),
+    0 < v →
+      v ∣ k →
+        12 * FirstPrimes.WeightPath.raw v FirstPrimes.BuildPath.start (pre ++ [a]) =
+          12 * FirstPrimes.PeriodBridge.endpoint a v + 3 * ↑v * (↑v - 1) * ↑pre.length +
+            FirstPrimes.WeightPath.interior FirstPrimes.BuildPath.start (pre ++ [a]) v
+def FirstPrimes.PeriodBridge.R : ℕ → List ℕ → FirstPrimes.ColumnPath.Col → ℚ :=
+fun k ps a => -12 * FirstPrimes.WeightPath.mob k ps (FirstPrimes.PeriodBridge.endpoint a)
+def FirstPrimes.PeriodBridge.period : ℕ → List ℕ → FirstPrimes.ColumnPath.Col → ℚ :=
+fun k ps a => FirstPrimes.PeriodBridge.R k ps a - FirstPrimes.PeriodBridge.R k ps (FirstPrimes.ColumnPath.half a)
+def FirstPrimes.PeriodBridge.endpoint : FirstPrimes.ColumnPath.Col → ℕ → ℚ :=
+fun a v => ↑v * FirstPrimes.PeriodBridge.ded a.1 (a.2.toNat / v) - ↑v ^ 2 * FirstPrimes.PeriodBridge.ded a.1 a.2.toNat
+def FirstPrimes.PeriodBridge.ded : ℤ → ℕ → ℚ :=
+fun a c => FirstPrimes.TripleLift.D c a 1 / ↑c
 def FirstPrimes.Paired.Excludes : Bool → Prop :=
 fun b =>
   ∀ (P C : ℤ), FirstPrimes.Lucas.Regular P C → ¬FirstPrimes.Lucas.SquareClass 7 (FirstPrimes.Paired.atom b P C).natAbs
@@ -1475,3 +1491,94 @@ FirstPrimes.BuildPath.adjoined {k d q : ℕ} [Fact (Nat.Prime q)] {ps : List ℕ
   ∃ pre,
     FirstPrimes.ColumnPath.Chain (3 * k) FirstPrimes.BuildPath.start (pre ++ [a]) ∧
       ∃ w, ↑(3 * k) * FirstPrimes.BuildPath.changeY (3 * k) (3 :: ps) (pre ++ [a]) = 4 * ↑w
+FirstPrimes.WeightPath.combine (k : ℕ) (ps : List ℕ) (a b : ℚ) (f g : ℕ → ℚ) :
+  (FirstPrimes.WeightPath.mob k ps fun v => a * f v + b * g v) =
+    a * FirstPrimes.WeightPath.mob k ps f + b * FirstPrimes.WeightPath.mob k ps g
+FirstPrimes.WeightPath.plus (k : ℕ) (ps : List ℕ) (f g : ℕ → ℚ) :
+  (FirstPrimes.WeightPath.mob k ps fun v => f v + g v) =
+    FirstPrimes.WeightPath.mob k ps f + FirstPrimes.WeightPath.mob k ps g
+FirstPrimes.WeightPath.times (k : ℕ) (ps : List ℕ) (a : ℚ) (f : ℕ → ℚ) :
+  (FirstPrimes.WeightPath.mob k ps fun v => a * f v) = a * FirstPrimes.WeightPath.mob k ps f
+FirstPrimes.WeightPath.agree {k : ℕ} {ps : List ℕ} (l : FirstPrimes.TransferBits.Level k ps) {f g : ℕ → ℚ}
+  (e : ∀ (v : ℕ), 0 < v → v ∣ k → f v = g v) : FirstPrimes.WeightPath.mob k ps f = FirstPrimes.WeightPath.mob k ps g
+FirstPrimes.WeightPath.moment {k : ℕ} {ps : List ℕ} (l : FirstPrimes.TransferBits.Level k ps) (n : ℕ) :
+  ∃ z, (FirstPrimes.WeightPath.mob k ps fun v => ↑(v.gcd n) ^ 2) = 64 * ↑z
+FirstPrimes.WeightPath.correction64 {k : ℕ} {ps : List ℕ} (l : FirstPrimes.TransferBits.Level k ps)
+  (a : FirstPrimes.ColumnPath.Col) (bs : List FirstPrimes.ColumnPath.Col) :
+  ∃ z, FirstPrimes.WeightPath.mob k ps (FirstPrimes.WeightPath.interior a bs) = 64 * ↑z
+FirstPrimes.WeightPath.total (k : ℕ) (ps : List ℕ) (a : FirstPrimes.ColumnPath.Col)
+  (bs : List FirstPrimes.ColumnPath.Col) :
+  (FirstPrimes.WeightPath.mob k ps fun v => FirstPrimes.WeightPath.raw v a bs) = FirstPrimes.ColumnPath.Y k ps a bs
+FirstPrimes.PeriodBridge.nine {k : ℕ} {ps : List ℕ} {a : FirstPrimes.ColumnPath.Col}
+  {pre : List FirstPrimes.ColumnPath.Col} (l : FirstPrimes.TransferBits.Level k ps)
+  (h : FirstPrimes.PeriodBridge.Ten k a pre)
+  (g : FirstPrimes.PeriodBridge.Ten k (FirstPrimes.ColumnPath.half a) (List.map FirstPrimes.ColumnPath.half pre)) :
+  ∃ z, FirstPrimes.PeriodBridge.period k ps a + 12 * FirstPrimes.BuildPath.changeY k ps (pre ++ [a]) = 64 * ↑z
+FirstPrimes.PeriodBridge.adjoined {k : ℕ} {ps : List ℕ} {a : FirstPrimes.ColumnPath.Col} {d q : ℕ} [Fact (Nat.Prime q)]
+  (l : FirstPrimes.TransferBits.Level k ps) (up : FirstPrimes.TransferBits.Level (3 * k) (3 :: ps)) (no : ¬3 ∣ k)
+  (full : FirstPrimes.FloorBoundary.Full k ps) (cover : FirstPrimes.ResidueMoves.Covers (3 * k) (3 :: ps))
+  (eq : k = d * q) (co : d.Coprime q) (big : 1 < d) (hq : 7 ≤ q)
+  (sign : FirstPrimes.UnitOrbit.Invariant k ∨ FirstPrimes.ExceptionalOrbit.Twist k d q) (ha : 0 < a.2)
+  (cop : a.1.natAbs.Coprime a.2.toNat) (dv : ↑(3 * k) ∣ a.2)
+  (ten :
+    ∀ (pre : List FirstPrimes.ColumnPath.Col),
+      FirstPrimes.ColumnPath.Chain (3 * k) FirstPrimes.BuildPath.start (pre ++ [a]) →
+        FirstPrimes.PeriodBridge.Ten (3 * k) a pre ∧
+          FirstPrimes.PeriodBridge.Ten (3 * k) (FirstPrimes.ColumnPath.half a)
+            (List.map FirstPrimes.ColumnPath.half pre)) :
+  ∃ z, ↑(3 * k) * FirstPrimes.PeriodBridge.period (3 * k) (3 :: ps) a = 16 * ↑z
+FirstPrimes.PeriodBridge.paired {k : ℕ} {ps : List ℕ} {a : FirstPrimes.ColumnPath.Col}
+  (l : FirstPrimes.TransferBits.Level k ps) (up : FirstPrimes.TransferBits.Level (3 * k) ps) (div : 3 ∣ k)
+  (cover : FirstPrimes.ResidueMoves.Covers (3 * k) ps) (full : FirstPrimes.FloorBoundary.Full (3 * k) ps)
+  (sign : FirstPrimes.UnitOrbit.Invariant (3 * k)) (ha : 0 < a.2) (cop : a.1.natAbs.Coprime a.2.toNat)
+  (dv : ↑(3 * k) ∣ a.2)
+  (ten :
+    ∀ (pre : List FirstPrimes.ColumnPath.Col),
+      FirstPrimes.ColumnPath.Chain (3 * k) FirstPrimes.BuildPath.start (pre ++ [a]) →
+        FirstPrimes.PeriodBridge.Ten (3 * k) a pre ∧
+          FirstPrimes.PeriodBridge.Ten (3 * k) (FirstPrimes.ColumnPath.half a)
+            (List.map FirstPrimes.ColumnPath.half pre)) :
+  ∃ z, ↑(3 * k) * (FirstPrimes.PeriodBridge.period (3 * k) ps a - FirstPrimes.PeriodBridge.period k ps a) = 16 * ↑z
+FirstPrimes.PeriodBridge.remove_odd {k : ℕ} (odd : Odd k) (n : ℤ) (h : ∃ z, ↑k * ↑n = 16 * ↑z) : 16 ∣ n
+FirstPrimes.DedekindMod.diagonal (n : ℕ) [NeZero n] : 12 * FirstPrimes.TripleLift.D n 1 1 = ↑n ^ 2 - 3 * ↑n + 2
+FirstPrimes.DedekindMod.displacement {n : ℕ} [NeZero n] (c : ℤ) (odd : Odd c) (unit : IsUnit ↑c) (i : ZMod n) :
+  ∃ z w,
+    ↑c * FirstPrimes.LeafParity.a i - FirstPrimes.LeafParity.a (↑c * i) = ↑z ∧ 2 * ↑n * FirstPrimes.LeafParity.a i = ↑w
+FirstPrimes.DedekindMod.congruence {n : ℕ} [NeZero n] (c : ℤ) (odd : Odd c) (unit : IsUnit ↑c) :
+  ∃ m, 12 * FirstPrimes.TripleLift.D n c 1 = ↑m ∧ ↑n ∣ c * m - (c ^ 2 + 1)
+FirstPrimes.IntegerPeriod.term {a : FirstPrimes.ColumnPath.Col} (ha : 0 < a.2) (o : Odd a.1)
+  (co : a.1.natAbs.Coprime a.2.toNat) (v : ℕ) (hv : 0 < v) (dv : v ∣ a.2.toNat) :
+  ∃ z, -12 * FirstPrimes.PeriodBridge.endpoint a v = ↑z
+FirstPrimes.IntegerPeriod.integral {k : ℕ} {ps : List ℕ} {a : FirstPrimes.ColumnPath.Col}
+  (l : FirstPrimes.TransferBits.Level k ps) (ha : 0 < a.2) (o : Odd a.1) (co : a.1.natAbs.Coprime a.2.toNat)
+  (dv : ↑k ∣ a.2) : ∃ z, FirstPrimes.PeriodBridge.R k ps a = ↑z
+FirstPrimes.IntegerPeriod.period_int {k : ℕ} {ps : List ℕ} {a : FirstPrimes.ColumnPath.Col}
+  (l : FirstPrimes.TransferBits.Level k ps) (ha : 0 < a.2) (o : Odd a.1) (co : a.1.natAbs.Coprime a.2.toNat)
+  (dv : ↑k ∣ a.2) : ∃ z, FirstPrimes.PeriodBridge.period k ps a = ↑z
+FirstPrimes.IntegerPeriod.conclude {k : ℕ} (odd : Odd k) {r : ℚ} (int : ∃ n, r = ↑n) (h : ∃ z, ↑k * r = 16 * ↑z) :
+  ∃ z, r = 16 * ↑z
+FirstPrimes.Eleven.adjoined {k : ℕ} {ps : List ℕ} {a : FirstPrimes.ColumnPath.Col} {d q : ℕ} [Fact (Nat.Prime q)]
+  (l : FirstPrimes.TransferBits.Level k ps) (up : FirstPrimes.TransferBits.Level (3 * k) (3 :: ps)) (no : ¬3 ∣ k)
+  (full : FirstPrimes.FloorBoundary.Full k ps) (cover : FirstPrimes.ResidueMoves.Covers (3 * k) (3 :: ps))
+  (eq : k = d * q) (co : d.Coprime q) (big : 1 < d) (hq : 7 ≤ q)
+  (sign : FirstPrimes.UnitOrbit.Invariant k ∨ FirstPrimes.ExceptionalOrbit.Twist k d q) (ha : 0 < a.2) (odd : Odd a.1)
+  (cop : a.1.natAbs.Coprime a.2.toNat) (dv : ↑(3 * k) ∣ a.2)
+  (ten :
+    ∀ (pre : List FirstPrimes.ColumnPath.Col),
+      FirstPrimes.ColumnPath.Chain (3 * k) FirstPrimes.BuildPath.start (pre ++ [a]) →
+        FirstPrimes.PeriodBridge.Ten (3 * k) a pre ∧
+          FirstPrimes.PeriodBridge.Ten (3 * k) (FirstPrimes.ColumnPath.half a)
+            (List.map FirstPrimes.ColumnPath.half pre)) :
+  ∃ z, FirstPrimes.PeriodBridge.period (3 * k) (3 :: ps) a = 16 * ↑z
+FirstPrimes.Eleven.paired {k : ℕ} {ps : List ℕ} {a : FirstPrimes.ColumnPath.Col}
+  (l : FirstPrimes.TransferBits.Level k ps) (up : FirstPrimes.TransferBits.Level (3 * k) ps) (div : 3 ∣ k)
+  (cover : FirstPrimes.ResidueMoves.Covers (3 * k) ps) (full : FirstPrimes.FloorBoundary.Full (3 * k) ps)
+  (sign : FirstPrimes.UnitOrbit.Invariant (3 * k)) (ha : 0 < a.2) (odd : Odd a.1) (cop : a.1.natAbs.Coprime a.2.toNat)
+  (dv : ↑(3 * k) ∣ a.2)
+  (ten :
+    ∀ (pre : List FirstPrimes.ColumnPath.Col),
+      FirstPrimes.ColumnPath.Chain (3 * k) FirstPrimes.BuildPath.start (pre ++ [a]) →
+        FirstPrimes.PeriodBridge.Ten (3 * k) a pre ∧
+          FirstPrimes.PeriodBridge.Ten (3 * k) (FirstPrimes.ColumnPath.half a)
+            (List.map FirstPrimes.ColumnPath.half pre)) :
+  ∃ z, FirstPrimes.PeriodBridge.period (3 * k) ps a - FirstPrimes.PeriodBridge.period k ps a = 16 * ↑z

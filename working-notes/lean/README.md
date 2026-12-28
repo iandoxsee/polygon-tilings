@@ -1,10 +1,10 @@
 # Lean checks for first appearances of primes
 
-**Partial formalization · Lean 4.24.0 and Mathlib v4.24.0.** This package contains 67 modules checking parts of the [working notes](../README.md). The full Pell, Fibonacci and Lucas classifications remain research proposals. Ian Doxsee used Astra 6.3 extensively in the underlying research. ChatGPT and Codex assisted with the mathematics, code, formal proofs, tests and exposition.
+**Partial formalization · Lean 4.24.0 and Mathlib v4.24.0.** This package contains 72 modules checking parts of the [working notes](../README.md). The full Pell, Fibonacci and Lucas classifications remain research proposals. Ian Doxsee used Astra 6.3 extensively in the underlying research. ChatGPT and Codex assisted with the mathematics, code, formal proofs, tests and exposition.
 
 ## From interval signs to equation (8)
 
-**[Three-page guide](../fibonacci/finite-laws.pdf)** · [Source](../fibonacci/finite-laws.md) · [Exact checks](../fibonacci/finite-laws.py) · [Statements](statements.txt) · [Axiom report](axioms.txt)
+**[Four-page guide](../fibonacci/finite-laws.pdf)** · [Source](../fibonacci/finite-laws.md) · [Exact checks](../fibonacci/finite-laws.py) · [Statements](statements.txt) · [Axiom report](axioms.txt)
 
 Start with **[BuildPath.adjoined and BuildPath.paired](FirstPrimes/BuildPath.lean)**. For a reduced endpoint with positive denominator divisible by $L=3k$, each theorem constructs a path and proves the appropriate congruence (8) after multiplying through by the odd number $L$. The path starts at $(1,0)$ and has positive subsequent denominators, adjacent determinant one and alternating numerator parity. The theorems use actual rational sums on the original and halved columns.
 
@@ -18,7 +18,13 @@ Start with **[BuildPath.adjoined and BuildPath.paired](FirstPrimes/BuildPath.lea
 4. [ClassReduction](FirstPrimes/ClassReduction.lean), [AdjoinedClasses](FirstPrimes/AdjoinedClasses.lean) and [UnitOrbit](FirstPrimes/UnitOrbit.lean) handle gcd classes. [ExceptionalOrbit](FirstPrimes/ExceptionalOrbit.lean), [ExceptionalScale](FirstPrimes/ExceptionalScale.lean) and [ExceptionalEnd](FirstPrimes/ExceptionalEnd.lean) derive the finite-field obstruction from the twisted floor sums and eliminate the exceptional alternative.
 5. [PathCancel](FirstPrimes/PathCancel.lean) cancels contributions in both orientations. [PathEight](FirstPrimes/PathEight.lean) converts this to (8) for denominator lists. [ColumnPath](FirstPrimes/ColumnPath.lean) supplies the determinant and halving calculations. [BuildPath](FirstPrimes/BuildPath.lean) constructs the path by descent and connects the results.
 
-The steps relating (8) to (9)–(11), the subsequent modular argument and the final unrestricted prime theorem remain outside this chain.
+### From the single-level formula to the periods
+
+[Eleven.adjoined and Eleven.paired](FirstPrimes/Eleven.lean) now give (11) under the same sign and level conditions plus an odd numerator and the **additional input (10)** for the relevant paths and their halved images. See [Ten](FirstPrimes/PeriodBridge.lean) and the first lines of the [statement log](statements.txt) for the precise formula. Equation (8) has no such input.
+
+* [WeightPath](FirstPrimes/WeightPath.lean) weights the interior corrections by inclusion–exclusion. [PeriodBridge](FirstPrimes/PeriodBridge.lean) derives (9) with a multiple of 64 as the error term, then proves (11) after multiplication by the odd level.
+* [DedekindMod](FirstPrimes/DedekindMod.lean) proves the congruence for $M_n=12n s(a,n)$ at every positive modulus and odd unit numerator. [IntegerPeriod](FirstPrimes/IntegerPeriod.lean) proves the periods integral and removes the multiplier. These steps use only finite sums.
+* The concrete proof of (10), the analytic eta transformation, cusp behavior, bounded denominators and final application to unrestricted indices are still incomplete in Lean. The previous [finite path supplement](../fibonacci/finite-path.pdf) gives a paper proof of (10).
 
 ## From the recurrence to the local sums
 
@@ -56,7 +62,7 @@ Four modules accompany the [adversarial review](../fibonacci/adversarial/README.
 
 [AuxiliaryThree](FirstPrimes/AuxiliaryThree.lean) checks four deductions from [§§4–5 of the standalone draft](../fibonacci/unrestricted.pdf). The theorem `cotangent_algebra` checks a field identity. The theorem `two_equations` combines two instances of the four-term relation used in (7). The theorems `symmetry` and `shear` verify the indicated consequences of vanishing and symmetry. The hypotheses are explicit in [the statements](statements.txt).
 
-The elementary proof above bypasses the Fourier calculation. The global reciprocity input, completion of the weighted path formula beyond (8) and modular transformation still require work. The [prime test](FirstPrimes/PrimeParity.lean) and [power series argument](FirstPrimes/Denominators.lean) cover other pieces. The [general product classification](FirstPrimes/FibProducts.lean) takes the large-index result as a hypothesis.
+The elementary proof above bypasses the Fourier calculation. The global reciprocity input, the arithmetic specialization of (10) and modular transformation still require work. The [prime test](FirstPrimes/PrimeParity.lean) and [power series argument](FirstPrimes/Denominators.lean) cover other pieces. The [general product classification](FirstPrimes/FibProducts.lean) takes the large-index result as a hypothesis.
 
 ## Prime parity and cancellation
 
@@ -153,6 +159,6 @@ lake env lean Audit.lean > local-axioms.txt
 diff -u axioms.txt local-axioms.txt
 ~~~
 
-[Audit.lean](Audit.lean) requests axiom dependencies for 462 declarations. [The saved output](axioms.txt) contains only `propext`, `Classical.choice` and `Quot.sound` or subsets thereof. The project uses no proof placeholders or native decision procedure. A successful build checks the precise statements in the files. It cannot certify that a manuscript supplies the hypotheses of those statements.
+[Audit.lean](Audit.lean) requests axiom dependencies for 482 declarations. [The saved output](axioms.txt) contains only `propext`, `Classical.choice` and `Quot.sound` or subsets thereof. The project uses no proof placeholders or native decision procedure. A successful build checks the precise statements in the files. It cannot certify that a manuscript supplies the hypotheses of those statements.
 
 **Remaining issue for the original route.** The principal ideal property for this ring is still assumed in Lean. The [new reciprocity argument](../reciprocity/README.md) avoids this hypothesis for odd coefficients on paper. It has not been formalized. The paper proposes an integral basis, a discriminant computation, a Minkowski bound, and generators for the small prime ideals. None of these is supplied by a clean axiom report. See [the statements](statements.txt) to distinguish premises from conclusions.

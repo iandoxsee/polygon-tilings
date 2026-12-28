@@ -65,3 +65,8 @@ import FirstPrimes.PathCancel
 import FirstPrimes.PathEight
 import FirstPrimes.ColumnPath
 import FirstPrimes.BuildPath
+import FirstPrimes.WeightPath
+import FirstPrimes.PeriodBridge
+import FirstPrimes.DedekindMod
+import FirstPrimes.IntegerPeriod
+import FirstPrimes.Eleven

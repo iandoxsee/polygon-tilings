@@ -3,3 +3,5 @@ Odd levels through 75
 Exact four-term identities including nonprimitive pairs 73150
 Primitive pairs at levels with at least two primes 30336
 Odd signed floor-sum comparisons in the two branches 344
+Level 105 edges 42 period 58632 mod 16 8
+Level 45 edges 20 period -648 mod 16 8

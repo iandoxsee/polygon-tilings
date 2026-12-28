@@ -100,4 +100,38 @@ The cancellation is local. Edges away from multiples of three have zero combined
 
 This is (8) with an odd denominator cleared. See `BuildPath.adjoined` and `BuildPath.paired`. The sign input from reciprocity, passage to these levels, and subsequent modular argument still require separate proofs. The unrestricted Lucas theorem remains a research proposal.
 
+\newpage
+
+# 4. The additional input needed for (11)
+
+The next implication assumes (10) on a path and its halved image at all divisors of $L$. For a path of $h$ edges to $a/C$, the single-level formula in question is
+$$
+\begin{aligned}
+12\sum_i D_v(c_{i-1},c_i)={}&
+ 12\big[v s(a,C/v)-v^2s(a,C)\big]+3v(v-1)(h-1)\\
+ &+\sum_{i=1}^{h-1} b_i\big[\gcd(v,c_i)^2-v^2\big],
+\end{aligned}
+$$
+where $s(a,n)=D_n(a,1)/n$ and $b_i$ is the determinant of the two columns flanking column $i$, taken in order. This determinant gives $c_{i-1}+c_{i+1}=b_i c_i$. The finite proof of (10) is a separate project. Its full arithmetic specialization remains unverified in Lean.
+
+Write $R_k(a,C)$ for $-12$ times the sum of the first bracket over $v\mid k$ with weights $\mu(k/v)$. For odd $a$, let $P_k=R_k(a,C)-R_k(a,2C)$. The two paths have the same length. Each weighted interior correction is divisible by 64 by the argument on page two, using $n=0$ for the $v^2$ term. Subtracting gives
+$$
+ P_k+12X_k\in64\mathbb Z.
+$$
+Thus (8) gives $LP_L\in16\mathbb Z$ or $L(P_L-P_k)\in16\mathbb Z$. To cancel $L$ it suffices to know integrality.
+
+**A finite integrality check.** Let $n>0$, $a$ odd and $\gcd(a,n)=1$. Set $A_i=A(i/n)$ and $z_i=a A_i-A_{ai}$. Both $z_i$ and $2nA_i$ are integers, including at $i=0$. From the quadratic moment on page one, or a sum of squares, $12D_n(1,1)=(n-1)(n-2)$. Consequently
+$$
+ M_n=12D_n(a,1)=a(n-1)(n-2)-6\sum_i z_i(2nA_i)
+$$
+is integral. Squaring $z_i$ and summing, using the permutation $i\mapsto ai$, gives
+$$
+ 2(aM_n-a^2-1)=n\left[(a^2+1)(n-3)-12\sum_i z_i^2\right].
+$$
+The bracket is even because $a$ is odd. Hence $aM_n\equiv a^2+1\bmod n$, including even $n$. For $m=C/v$, subtraction gives $m\mid M_C-M_m$ by coprimality. Each summand of $R_k$ before the Möbius weight is $v(M_C-M_m)/m$, an integer. The same holds at $2C$. Since $L$ is odd, we conclude (11).
+
+The Lean theorems in `Eleven` assume (10) for the indicated paths in addition to the inputs on page three. Their arithmetic proof of integrality is independent of the eta transformation law.
+
+**Check without the sign assumption.** At $(L,a,C)=(105,211,1680)$ the script constructs 42 edges and finds $P_L=58632$. At $(45,271,630)$ it constructs 20 edges and finds $P_L-P_{15}=-648$. Both give 8 modulo 16. The script verifies (10) at every required divisor for these paths and their halved images. These examples demonstrate the obstruction at two levels. They do not replace a uniform argument.
+
 Ian Doxsee used Astra 6.3 extensively. ChatGPT and Codex assisted with mathematics, exposition, code and Lean proofs.

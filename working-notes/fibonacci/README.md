@@ -8,13 +8,22 @@
 
 ### From interval signs to path cancellation
 
-**[Three-page guide](finite-laws.pdf)** · [Source](finite-laws.md) · [Lean proof map](../lean/README.md#from-interval-signs-to-equation-8) · [Endpoint theorems](../lean/FirstPrimes/BuildPath.lean)
+**[Four-page guide](finite-laws.pdf)** · [Source](finite-laws.md) · [Lean proof map](../lean/README.md#from-interval-signs-to-equation-8) · [Endpoint theorems](../lean/FirstPrimes/BuildPath.lean)
 
 The four sums below have an even number of odd halves. An elementary identity explains why this always works at the levels used in the proof. Lean now connects the required sign tests from (1) to both versions of (8), including the construction of a path. The sign tests and level conditions are inputs. The unrestricted theorem remains open to verification.
 
 ![At level 21 the two odd halves 63 and minus 63 cancel modulo two](finite-laws.svg)
 
 [Exact checks](finite-laws.py) · [Output](finite-laws-log.txt). Run `python3 finite-laws.py` with Python 3.10 or newer and assertions enabled. The script checks every residue pair at odd levels through 75 and tests the floor comparison with both positive and negative lifts.
+
+**[The conditional congruence (11)](../lean/FirstPrimes/Eleven.lean)** · [What remains to check](../lean/README.md#from-the-single-level-formula-to-the-periods)
+
+The second stage adds (10) as a hypothesis. Lean then proves (11), including integrality of the periods. The exact script verifies (10) directly for the two examples from the draft, along with their halved paths. The last column shows why the sign tests would give a contradiction in these examples.
+
+| Level | Endpoint | Edges | Computed period | Modulo 16, computed / forced by (11) |
+|---:|---:|---:|---:|---:|
+| 105 | 211/1680 | 42 | 58,632 | **8** / 0 |
+| 45 | 271/630 | 20 | −648 | **8** / 0 |
 
 ### Two shorter arguments
 

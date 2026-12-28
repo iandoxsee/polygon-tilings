@@ -13,6 +13,11 @@ import FirstPrimes
 #print FirstPrimes.ThreeCharacter.bit
 #print FirstPrimes.PathEight.T
 #print FirstPrimes.BuildPath.changeY
+#print FirstPrimes.PeriodBridge.Ten
+#print FirstPrimes.PeriodBridge.R
+#print FirstPrimes.PeriodBridge.period
+#print FirstPrimes.PeriodBridge.endpoint
+#print FirstPrimes.PeriodBridge.ded
 #print FirstPrimes.Paired.Excludes
 
 -- All public statements listed in Audit.lean, in the same order.
@@ -494,3 +499,23 @@ import FirstPrimes
 #check FirstPrimes.BuildPath.exists_chain
 #check FirstPrimes.BuildPath.paired
 #check FirstPrimes.BuildPath.adjoined
+#check FirstPrimes.WeightPath.combine
+#check FirstPrimes.WeightPath.plus
+#check FirstPrimes.WeightPath.times
+#check FirstPrimes.WeightPath.agree
+#check FirstPrimes.WeightPath.moment
+#check FirstPrimes.WeightPath.correction64
+#check FirstPrimes.WeightPath.total
+#check FirstPrimes.PeriodBridge.nine
+#check FirstPrimes.PeriodBridge.adjoined
+#check FirstPrimes.PeriodBridge.paired
+#check FirstPrimes.PeriodBridge.remove_odd
+#check FirstPrimes.DedekindMod.diagonal
+#check FirstPrimes.DedekindMod.displacement
+#check FirstPrimes.DedekindMod.congruence
+#check FirstPrimes.IntegerPeriod.term
+#check FirstPrimes.IntegerPeriod.integral
+#check FirstPrimes.IntegerPeriod.period_int
+#check FirstPrimes.IntegerPeriod.conclude
+#check FirstPrimes.Eleven.adjoined
+#check FirstPrimes.Eleven.paired
