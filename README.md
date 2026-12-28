@@ -161,6 +161,16 @@ Method             reciprocity      congruences
 17 and 47 work, as do 17 and every prime q ≠ 17 with q ≡ ±15 (mod 32).
 ~~~
 
+**More prime factors.** The [eight-position test](dominoes/pell-eight.md) proposes four infinite families for odd indices and their doubles. Each line allows all positive exponents on the odd primes. A prime's level counts the factors of two in its even neighbor divisible by four. Together with the equal-level theorem, the two-prime rules cover a limiting two-thirds of squarefree prime pairs. See the [calculator](dominoes/pell-eight.py) and [second implementation](dominoes/pell-eight-replay.cpp).
+
+~~~text
+Levels of distinct odd primes        Example of an odd index
+a, a+2                               7 × 31
+a, a+1, a+1                          3 × 7 × 23
+a, a, a, a+1                         3 × 5 × 11 × 7
+a, a, a, a, a                        3 × 5 × 11 × 13 × 19
+~~~
+
 **Beyond Pell.** For [Lucas and Lehmer sequences](dominoes/lucas-density.md), the new draft studies how many times a prime divides the first term where it appears. The proof would give a new prime of odd multiplicity at almost every index, including in the Fibonacci and Pell sequences.
 
 ~~~text
