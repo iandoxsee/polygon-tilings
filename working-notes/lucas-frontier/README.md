@@ -17,6 +17,7 @@ An old prime can occur again. A new prime with an odd exponent cannot be cancell
 | [Quarter-interval obstruction](../lean/FirstPrimes/QuarterObstruction.lean) | A single multiplier can distinguish two inputs of equal gcd at every odd squarefree composite level. | Lean |
 | $4\mid P$, $Q=H^2$ odd, $\lvert P\rvert>2\lvert H\rvert$ | Every $n\ge4$ by the [odd](even/all-odd.md) and [even](even-indices.md) arguments. | Proof drafts |
 | $4\mid P$, $Q=h^2D$ odd, $D>1$ squarefree, $D\equiv1\bmod4$, $P^2>4Q$ | Every multiple $n>5$ of $D$, [odd](quadratic.md) or [even](even-quadratic.md). | Proof drafts |
+| [All positive odd $Q=h^2D$](four-d.md) with $D$ squarefree, $4\mid P$, $P^2>4Q$ | Every multiple of $8D$. The new case uses the quadratic character of conductor $4D$ for $D\equiv3\bmod4$. | Proof draft |
 | [Complex roots](sieve/prime-sieve.md), fixed sequence and fixed positive $M$ | Among primes $p\le X$, at most $O_{P,Q,M,A}(X/(\log X)^A)$ failures at $Mp$ for any fixed $A>0$. For $M$ a power of two, including 1, the bound improves to $O_{P,Q,M}(\sqrt X\log X)$. | Proof draft |
 | [Threshold search](threshold/README.md) | 18 failures in 140,068,747,776 tests. None above 30. | Finite calculation |
 
@@ -34,6 +35,7 @@ The [Lean theorem](../lean/FirstPrimes/QuarterObstruction.lean) proves such a di
 |---|---|
 | $P=4,Q=1$ | $4,5,6,7,8,\ldots$ including powers of two |
 | $P=8,Q=5$ | $10,15,20,25,30,\ldots$ with no claim here at 5 or between multiples |
+| $P=4,Q=3$ | $24,48,72,96,\ldots$ from the larger step in the path argument |
 | $P=1,Q=2$ | At $M=1$ count failures along $2,3,5,7,11,\ldots$. At $M=6$ count them along $12,18,30,42,66,\ldots$. The bounds allow individual exceptions, including 30. |
 
 The [review notes](review/README.md) record attempts to break the proofs, including a false dyadic substitution and a false norm assertion at a reduced conductor. The current drafts incorporate repairs. The main open issue is a uniform argument for arbitrary coefficients and indices. In particular the prime-index estimates allow infinitely many exceptions and their constants can depend on the multiplier.

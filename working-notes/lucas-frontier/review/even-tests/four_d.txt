@@ -1,0 +1,2 @@
+Nonsquare-coefficient tests passed {'even': 3446}
+Sign tests passed 21056

@@ -8,6 +8,7 @@ These are separate AI-assisted reviews of working drafts, preserved to show wher
 | [Even indices](even.md) | A counterexample at conductor 16 to an integrality claim, [Hensel repair](../even-indices.md) and signed paths |
 | [Nonsquare odd multiples](quadratic.md) | Separate the vanishing residue before using Frobenius. Compute the norm sign by a permutation. |
 | [Nonsquare even multiples](../even-quadratic.md) | The reduced unit can have negative norm at a pure power of two. The valuation is even in that case. This review is incorporated in the proof. |
+| [Larger step](../four-d.md) | The two signs cancel at prime odd part. The first transformed term remains unique. See [tests](even-tests/four_d.py). |
 | [Heights and Fourier sums](heights.md) | Degree dependence and fixed prime sets |
 | [Prime-index sieve](sieve.md) | Distribution, excluded residue classes and the large sieve |
 
