@@ -190,7 +190,7 @@ Squarefree part   1   3   7   17   41   11   239   577
                                     99 = 9 × 11
 ~~~
 
-**Two prime factors, one of them 2.** The [prime-2 proof](dominoes/pell-two.md) proposes that $L_{2^a q^b}$ is never square for any odd prime $q$ and any positive exponents. It also treats a broader quotient of associated Pell numbers. See the [finite checks](dominoes/pell-two.py).
+**Two prime factors, one of them 2.** The [prime-2 proof](dominoes/pell-two.md) proposes that $L_{2^a q^b}$ is never square for any odd prime $q$ and any positive exponents. It also treats a broader quotient of associated Pell numbers. See the [finite checks](dominoes/pell-two.py). A separate [internal audit](dominoes/pell-two-audit.md) includes a [standalone verifier](dominoes/pell-two-audit.cpp).
 
 ~~~text
 Index 2⁴ × 3²       v = 2³ × 3 = 24        primitive factor X₇₂ / X₂₄
@@ -229,6 +229,15 @@ Testing symmetries        Order 3 is excluded at 31. Order 4 is excluded at 17.
 13³ = 36 × 61 + 1           61³ = 17,460 × 13 + 1
         ↓                             ↓
 Both remainders are 1. All indices 13ᵃ × 61ᵇ with a,b ≥ 1 qualify.
+~~~
+
+**Can a power of two rule out every unwanted shuffle?** The [reciprocal-root proof](dominoes/pell-reciprocal.md) proposes a solution whenever a power of two is minus one modulo the odd part of $(q-1)/2$, where $q$ is the larger prime. [Check the estimates](dominoes/pell-reciprocal.py).
+
+~~~text
+Larger prime q       (q − 1)/2      Odd part      Power of two
+41                   20             5             4 ≡ −1 mod 5
+97                   48             3             2 ≡ −1 mod 3
+Both examples cover every smaller odd prime and every pair of positive exponents.
 ~~~
 
 **One more than a power of two.** The [weight rule](dominoes/pell-weights.md) proposes a nonsquare at both an odd index and its double when the distinct odd prime weights add to one more than a power of two of size at least two. For each prime, take the largest power of two dividing its square minus one and divide by eight. [Check the rule](dominoes/pell-weights.py).

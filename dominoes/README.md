@@ -49,7 +49,7 @@ Width 13    128 choices   →  112 distinct roots   →    3 distinct factors
 | Does the Pell density argument generalize? | [Lucas and Lehmer sequences](lucas-density.md), including Fibonacci, for powers growing up to any fixed power of the logarithm | [Local checks](lucas-check.py), character sums and the divisor estimate |
 | How far apart can the levels be? | [All differences through ten](pell-levels.md) for distinct primes above 7 with arbitrary positive exponents | [Verifier](pell-levels.py), [counts](pell-levels-counts.txt), [local check](pell-levels-local.py) |
 | Can two different associated Pell terms give a square product? | [Proposed classification for all positive indices](pell-companion.md) | [Lifting check](pell-companion.py) |
-| What if one of two primes is 2? | [All positive exponents](pell-two.md) and a broader associated Pell quotient | [Finite verification](pell-two.py) |
+| What if one of two primes is 2? | [All positive exponents](pell-two.md) and a broader associated Pell quotient | [Finite verification](pell-two.py) · [Audit](pell-two-audit.md) |
 | What would settle all pairs of odd primes? | [Sign-list symmetries](pell-symmetry.md) remove the exponents from a necessary condition. The remaining one-prime conjecture is open | [Scaling proof and experiments](pell-symmetry.py) |
 | Can we compute the signs by counting? | [Floor sums and half-circles](pell-floors.md) | [Proof verification](pell-floors.py) |
 | What would an extra symmetry require? | [A large deficiency in circular-unit signatures](pell-rank.md) | [Rank checks](pell-rank.py) |
@@ -58,6 +58,7 @@ Width 13    128 choices   →  112 distinct roots   →    3 distinct factors
 | Could one sign be missing? | [Both signs occur at all primes above seven](pell-both.md) | [Witness search](pell-both.py) |
 | Can short cycles preserve the signs? | [Three-cycle and four-cycle obstructions](pell-three.md) | [Counting identities](pell-dedekind.md) |
 | What if both cubes are 1 up to sign at the other prime? | [Two-way cubic obstruction](pell-cubic.md) at all exponents | [Residue and sign checks](pell-cubic.py) |
+| Which larger primes rule out all smaller partners by a doubling test? | [Reciprocal roots and a Fourier argument](pell-reciprocal.md) | [Estimates and examples](pell-reciprocal.py) |
 | Can the weight grow without bound? | [One more than a power of two](pell-weights.md) covers odd indices and their doubles, including some pairs at arbitrary level differences | [Optional checks](pell-weights.py) |
 | What would a further square require? | [Modulo seven](pell-seven.md) forces 49 or a prime congruent to ±1 modulo 7 to divide the index | [Standalone verification](pell-seven.py) |
 | Can the number of primes grow arbitrarily? | [Two signs modulo 13](pell-thirteen.md) cover an infinite family with restricted residues | [Short verification](pell-thirteen.py) |
