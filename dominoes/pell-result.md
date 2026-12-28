@@ -30,6 +30,8 @@ The [rank test](paley-rank.md) and [two prime sieves](paley-sieve.md) propose th
 
 The [all-exponent congruence proof](pell-pair-powers.md) proposes that for $p<q$ distinct primes and $a,b\ge1$, a square $L_{p^a q^b}$ requires $q>10^{90}$ and $\min(a,b)=1$. For every gap from 4 through 230 at any size it also establishes the stronger odd-valuation condition. See the [verifier](pell-pair-powers.cpp) and the [earlier first-power argument](pell-pairs.md).
 
+**Unrestricted distance.** For $p,q>3$ prime with $v_2(p^2-1)=v_2(q^2-1)$ the [new reciprocity argument](pell-matched.md) proposes nonsquareness for all $p^a q^b$ with $a,b\ge1$ and $p\ne q$. This is a family of limiting proportion one third of pairs. See the [small verification](pell-matched.py). The prime-times-square question remains separate.
+
 **Gap two.** The [reciprocity argument](pell-twin-symbol.md) proposes the stronger odd-valuation result for all powers of twin primes, removing the $10^{100600}$ cutoff in the earlier [midpoint](pell-twins.md) and [repeated-prime](pell-twins-powers.md) calculations. It also rules out squares in $P_{n^2-1}/(P_{n-1}P_{n+1})$ for every even $n\ge4$, even with composite neighbors. See the [80 sign checks](pell-twin-symbol.py) and [second implementation](pell-twin-replay.cpp). The [reflection argument](lucas-gaps.md) gives a separate counting estimate for prescribed gaps.
 
 **Repeated primes.** The [paired trace argument](pell-next.md) excludes $p q^3$ for every prime $q\ge10001$ and every other odd prime $p$. Combined with the one-extra-prime theorem, it gives effective finiteness at $p^a q^b$ with $a,b\ge1$ and $a+b\ge4$. The remaining two-prime patterns for finiteness are $pq$ and $p^2 q$.

@@ -148,11 +148,18 @@ If L_(p²q) is a square         order p² log p             order p²
 
 ~~~text
 Prime gap          2                4 through 230        232
-Pell square        excluded         excluded             unresolved
+Pell square        excluded         excluded             open in general
 Method             reciprocity      congruences
 ~~~
 
 **Twin primes at any size.** The [new reciprocity proof](dominoes/pell-twin-symbol.md) proposes that no positive powers of twin primes give a primitive Pell square. The earlier [midpoint calculation](dominoes/pell-twins.md) gave a lower bound of $10^{100600}$ on the smaller prime. A sign test that changes with the midpoint now reduces the question to a finite list. A [separate estimate](dominoes/lucas-gaps.md) counts possible exceptions at any prescribed even gap. The [paired trace method](dominoes/pell-next.md) treats repeated prime factors.
+
+**Pairs at arbitrary distances.** For each prime above 3 count how many times 2 divides the one of its neighbors divisible by 4. The [new sign formula](dominoes/pell-matched.md) proposes that equal counts rule out a primitive Pell square for every pair of positive exponents.
+
+~~~text
+17 − 1 = 16 = 2⁴ × 1     same count     47 + 1 = 48 = 2⁴ × 3
+17 and 47 work, as do 17 and every prime q ≠ 17 with q ≡ ±15 (mod 32).
+~~~
 
 **Beyond Pell.** For [Lucas and Lehmer sequences](dominoes/lucas-density.md), the new draft studies how many times a prime divides the first term where it appears. The proof would give a new prime of odd multiplicity at almost every index, including in the Fibonacci and Pell sequences.
 
