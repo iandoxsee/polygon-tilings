@@ -48,6 +48,8 @@ The [floor formula](pell-floors.md) expresses each sign at a coprime position as
 
 The [Dedekind sum identity](pell-dedekind.md) gives an exact arithmetic condition on a hypothetical symmetry. The [nonconstancy argument](pell-both.md) proposes that both signs occur on nonzero residues at every prime $q>7$. If $d$ is the order of 2 modulo $q$, the [short-cycle argument](pell-three.md) excludes order three when $3\nmid d$ or $9\mid d$, and order four when $4\mid d$. See the [witness search](pell-both.py).
 
+The [two-way cubic proof](pell-cubic.md) excludes a square at all exponents when $p^3\equiv\pm1\bmod q$ and $q^3\equiv\pm1\bmod p$. See the [residue check](pell-cubic.py). A separate [crossing-count replay](pell-symmetry-replay.cpp) tests the one-prime conjecture from 11 through ten million, with [results and build instructions](pell-symmetry.md#4-what-was-checked).
+
 ### Two-prime square test
 
 **Combined result.** For distinct primes $p,q>7$, the [level comparison](pell-levels.md) proposes nonsquareness at $p^e q^f$ for every positive $e,f$ whenever the valuations $v_2(p^2-1)$ and $v_2(q^2-1)$ differ by at most ten. This condition covers a limiting proportion of $1535/1536$ of prime pairs. See the [verifier](pell-levels.py), [local calculation](pell-levels-local.py) and [counts](pell-levels-counts.txt).

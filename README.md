@@ -223,6 +223,14 @@ Finding opposite signs    At 23 look at positions 13 and 2. At 73 use 52 and 51.
 Testing symmetries        Order 3 is excluded at 31. Order 4 is excluded at 17.
 ~~~
 
+**What if both shuffles repeat after three moves, up to sign?** The [two-way cubic proof](dominoes/pell-cubic.md) proposes a nonsquare for every exponent in that case. [Check the proof's residue cycle](dominoes/pell-cubic.py). Separately, the [crossing-count search](dominoes/pell-symmetry-replay.cpp) found no extra symmetry for any prime from 11 through ten million. See the [experiment](dominoes/pell-symmetry.md#4-what-was-checked).
+
+~~~text
+13³ = 36 × 61 + 1           61³ = 17,460 × 13 + 1
+        ↓                             ↓
+Both remainders are 1. All indices 13ᵃ × 61ᵇ with a,b ≥ 1 qualify.
+~~~
+
 **One more than a power of two.** The [weight rule](dominoes/pell-weights.md) proposes a nonsquare at both an odd index and its double when the distinct odd prime weights add to one more than a power of two of size at least two. For each prime, take the largest power of two dividing its square minus one and divide by eight. [Check the rule](dominoes/pell-weights.py).
 
 ~~~text

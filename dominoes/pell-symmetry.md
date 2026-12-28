@@ -98,6 +98,17 @@ The residues preserving the sign list form a subgroup of the cyclic group of non
 
 For the 9,588 primes from 11 through 100,000, all 26,828 generators tested changed a sign. The largest first witness was position 26 at prime 12,097 for a multiplier of order three. This is evidence for the one-prime conjecture only. It does not extend the existing [numerical bound on exceptional pairs](pell-pair-powers.md), give a uniform bound on the first witness, or establish the conjecture for unbounded primes.
 
+**Second implementation through ten million.** The [C++ replay](pell-symmetry-replay.cpp) uses [crossing counts](pell-dedekind.md) independently of the Pell-symbol code. It checks its sign computation against the literal [floor sum](pell-floors.md) at every nonzero position for primes from 11 through 499. Build with `g++ -O3 -std=c++17 pell-symmetry-replay.cpp -o replay` and run `./replay`.
+
+~~~text
+Primes from 11 through 10,000,000       664,575
+Subgroup generators tested            2,123,668
+Generators preserving every sign             0
+Largest first mismatch                      31   (prime 2,400,767, order 1,200,383)
+~~~
+
+For $x$ reduced modulo $q$ the code counts crossings by summing $\lfloor 2xi/q\rfloor-2\lfloor xi/q\rfloor$ from $i=0$ through $(q-1)/2$. For $S(n,m,a,b)=\sum_{i=0}^{n-1}\lfloor(ai+b)/m\rfloor$, first strip off multiples of $m$ from $a,b$. With $0\le a,b<m$, write $an+b=mn'+b'$ with $0\le b'<m$. If $n'=0$ the sum vanishes. Otherwise $S(n,m,a,b)=S(n',a,m,b')$ by interchanging rows and columns in the count of pairs $0\le i<n$, $1\le j\le(ai+b)/m$. This implements Euclidean division. The ten-million limit keeps all intermediate products within signed 64-bit range. The observed position 31 is a finite maximum for this choice of generators. We claim no bound for larger primes.
+
 ## 5. Why no fixed initial segment of (2) can work
 
 For **every** positive integer $T$ there are infinitely many prime pairs passing all three tests (2) at all $1\le t\le T$. In fact fix any prime $p\equiv1\bmod4$ and take primes

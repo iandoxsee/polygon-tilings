@@ -57,6 +57,7 @@ Width 13    128 choices   →  112 distinct roots   →    3 distinct factors
 | Can we test a multiplier by counting crossings? | [Dedekind sums and twisted values](pell-dedekind.md) | [Checks](pell-dedekind.py) |
 | Could one sign be missing? | [Both signs occur at all primes above seven](pell-both.md) | [Witness search](pell-both.py) |
 | Can short cycles preserve the signs? | [Three-cycle and four-cycle obstructions](pell-three.md) | [Counting identities](pell-dedekind.md) |
+| What if both cubes are 1 up to sign at the other prime? | [Two-way cubic obstruction](pell-cubic.md) at all exponents | [Residue and sign checks](pell-cubic.py) |
 | Can the weight grow without bound? | [One more than a power of two](pell-weights.md) covers odd indices and their doubles, including some pairs at arbitrary level differences | [Optional checks](pell-weights.py) |
 | What would a further square require? | [Modulo seven](pell-seven.md) forces 49 or a prime congruent to ±1 modulo 7 to divide the index | [Standalone verification](pell-seven.py) |
 | Can the number of primes grow arbitrarily? | [Two signs modulo 13](pell-thirteen.md) cover an infinite family with restricted residues | [Short verification](pell-thirteen.py) |
