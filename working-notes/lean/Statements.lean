@@ -56,3 +56,7 @@ import FirstPrimes
 #check FirstPrimes.ParityProjection.survives
 #check FirstPrimes.ParityProjection.excludes
 #check FirstPrimes.ParityProjection.single
+#check FirstPrimes.AuxiliaryThree.two_equations
+#check FirstPrimes.AuxiliaryThree.symmetry
+#check FirstPrimes.AuxiliaryThree.shear
+#check FirstPrimes.AuxiliaryThree.cotangent_algebra

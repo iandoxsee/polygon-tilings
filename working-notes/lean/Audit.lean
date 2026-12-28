@@ -223,3 +223,7 @@ import FirstPrimes
 #print axioms FirstPrimes.ParityProjection.survives
 #print axioms FirstPrimes.ParityProjection.excludes
 #print axioms FirstPrimes.ParityProjection.single
+#print axioms FirstPrimes.AuxiliaryThree.two_equations
+#print axioms FirstPrimes.AuxiliaryThree.symmetry
+#print axioms FirstPrimes.AuxiliaryThree.shear
+#print axioms FirstPrimes.AuxiliaryThree.cotangent_algebra

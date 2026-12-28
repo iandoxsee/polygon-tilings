@@ -30,3 +30,4 @@ import FirstPrimes.FibThree
 import FirstPrimes.PrimeParity
 import FirstPrimes.TripleParity
 import FirstPrimes.ParityProjection
+import FirstPrimes.AuxiliaryThree

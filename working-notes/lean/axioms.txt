@@ -206,3 +206,7 @@
 'FirstPrimes.ParityProjection.survives' depends on axioms: [propext, Classical.choice, Quot.sound]
 'FirstPrimes.ParityProjection.excludes' depends on axioms: [propext, Classical.choice, Quot.sound]
 'FirstPrimes.ParityProjection.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.AuxiliaryThree.two_equations' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.AuxiliaryThree.symmetry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.AuxiliaryThree.shear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.AuxiliaryThree.cotangent_algebra' depends on axioms: [propext, Classical.choice, Quot.sound]

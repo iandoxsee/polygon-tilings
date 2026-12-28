@@ -14,6 +14,12 @@ Can two tilings of the same board be trapped forever, with no way to move from o
 
 **Robinson’s primitive Pell squares** · [Dedicated repository](https://github.com/iandoxsee/primitive-pell-squares) · [Current paper (PDF)](https://github.com/iandoxsee/primitive-pell-squares/blob/main/primitive-pell-squares.pdf) · [Verification programs](https://github.com/iandoxsee/primitive-pell-squares/tree/main/paper/anc) · [Earlier working draft](dominoes/pell-manuscript.md)
 
+**[A proposed proof for every Fibonacci index](working-notes/fibonacci/unrestricted.pdf)** · [Read the argument and reproduce the checks](working-notes/fibonacci/README.md) · [What Lean verifies](working-notes/lean/README.md)
+
+Which Fibonacci numbers introduce a prime an odd number of times? The draft gives a classification with no restriction on how the index factors and extends to a family of Lucas sequences. Independent review is pending.
+
+![Two example indices lead to one parity contradiction](working-notes/fibonacci/unrestricted.svg)
+
 **[Fibonacci indices with arbitrarily many primes](working-notes/fibonacci/README.md)** · [High powers](working-notes/fibonacci/powers.pdf) · [General reduction for review](working-notes/fibonacci/bridge.pdf) · [New parity proofs in Lean](working-notes/lean/README.md)
 
 **[Sixteen ways to make a square](working-notes/fibonacci/smooth.pdf)** · [Lean proof](working-notes/lean/FirstPrimes/FibSmooth.lean) · [Fibonacci and Lucas research updates](working-notes/fibonacci/README.md). The proof covers all Fibonacci indices whose prime factors are all at most 5.

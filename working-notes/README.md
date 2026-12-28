@@ -1,6 +1,14 @@
 # Working notes
 
-## What happens with arbitrarily many primes?
+## A proposed proof for every Fibonacci index
+
+**[Read the standalone paper](fibonacci/unrestricted.pdf)** · [Beginner’s guide](reader-guide.md) · [Checks and review priorities](fibonacci/README.md) · [Partial Lean proofs](lean/README.md)
+
+The proposed argument covers arbitrary factorizations of the index. It would give a new prime of odd multiplicity at every Fibonacci index above 2 except 6 and 12, counting the prime 5 at index 5. It also treats a family of Lucas sequences with two odd coefficients and positive discriminant. The paper is open for independent review.
+
+![How the auxiliary factor of 3 puts the two cases into the same proof](fibonacci/unrestricted.svg)
+
+## Earlier reductions for arbitrarily many primes
 
 **[One large exponent suffices](fibonacci/powers.pdf)** · [Unrestricted reduction](fibonacci/bridge.pdf) · [Lean checks](lean/README.md) · [All supporting notes and code](fibonacci/README.md)
 

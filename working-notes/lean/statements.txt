@@ -145,3 +145,19 @@ FirstPrimes.ParityProjection.single.{u_1} {G : Type u_1} [CommMonoid G] (l : Lis
   (f target : G → ZMod 2) (cyc : t ^ n = 1) (odd : Odd n) (covers : ∀ a ∈ l, ∃ i, a ^ i = t)
   (signal : ∃ x, f (t * x) ≠ f x) (fixed : ∀ (x : G), target (t * x) = target x) :
   FirstPrimes.ParityProjection.project l f ≠ target
+FirstPrimes.AuxiliaryThree.two_equations (j : ℤ → ℤ → FirstPrimes.Adjacent.Bit) (y : ℤ)
+  (h₁ : FirstPrimes.AuxiliaryThree.Four j (y + 1) 1) (h₂ : FirstPrimes.AuxiliaryThree.Four j (y - 2) y)
+  (swap : ∀ (a b : ℤ), j a b = j (2 * b) a) (neg : ∀ (a b : ℤ), j (-a) b = j a b) (u₁ : j 1 (y + 1) = 0)
+  (u₂ : j 2 (y + 1) = 0) (u₃ : j 2 (y - 2) = 0) : j y (y + 1) = j (2 * y) (y - 2) + j y (y - 2)
+FirstPrimes.AuxiliaryThree.symmetry (j : ℤ → ℤ → FirstPrimes.Adjacent.Bit) (x y : ℤ)
+  (van : ∀ (a b : ℤ), a % 3 = 0 → j a b = 0) (neg₁ : ∀ (a b : ℤ), j (-a) b = j a b)
+  (neg₂ : ∀ (a b : ℤ), j a (-b) = j a b) (hx : x % 3 ≠ 0) (hy : y % 3 ≠ 0) (h : FirstPrimes.AuxiliaryThree.Four j x y)
+  (hn : FirstPrimes.AuxiliaryThree.Four j x (-y)) : j x y = j y x
+FirstPrimes.AuxiliaryThree.shear (j : ℤ → ℤ → FirstPrimes.Adjacent.Bit) (c d : ℤ)
+  (h : FirstPrimes.AuxiliaryThree.Four j (c + d) d) (symm : j (c + d) d = j d (c + d)) : j c d = j c (c + d)
+FirstPrimes.AuxiliaryThree.cotangent_algebra.{u_1} {K : Type u_1} [Field K] [CharZero K] (a b : K) (ha : a ≠ 0)
+  (hb : b ≠ 0) (hba : b - a ≠ 0) :
+  have w := (a * b + 1) / (b - a);
+  have s := (a ^ 2 - 1) / (2 * a);
+  have t := (b ^ 2 - 1) / (2 * b);
+  2 * a * b + w * (b - a) - a * t - b * s - w * (t - s) = 2 * (a * b - s * t)

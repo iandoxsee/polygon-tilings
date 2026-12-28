@@ -2,6 +2,24 @@
 
 **Ian Doxsee · Research draft · Extensive use of Astra 6.3**
 
+## Start here for the unrestricted argument
+
+**[Standalone draft for independent review](unrestricted.pdf)** · [Source](unrestricted.md) · [Exact checks](unrestricted.py) · [Output](unrestricted-checks.txt) · [Partial Lean proofs](../lean/README.md)
+
+The proposed theorem gives a prime that occurs for the first time, outside the discriminant, to an odd exponent at **every index from 13 onward**. The index can have any number of prime factors, of any size and multiplicity. This covers Fibonacci and the Lucas recurrence $U_{j+2}=P U_{j+1}+C U_j$ starting at 0 and 1 for coprime odd integers $P,C$ with $P>0$ and $P^2+4C>0$. Granville's conjecture for all nonperiodic Lucas sequences is broader.
+
+For Fibonacci, allowing the prime 5 at index 5 leaves exactly 6 and 12 as exceptions above index 2. A square needs an even number of copies of every prime. At the largest remaining index a new prime of odd multiplicity cannot be paired off by earlier terms. Thus the proposed theorem would give exactly sixteen finite sets of distinct positive indices with square product, including the empty set. Section 1 gives the short argument.
+
+![The odd part 35 uses level 105 and the odd part 45 uses levels 45 and 15](unrestricted.svg)
+
+**How the argument works.** A hypothetical failure would force a rigid pattern in the parity of a sum of floors. Introducing a factor of 3 when needed makes the different cases obey one cancellation rule. A weighted sum along a path then forces a power series to be a square modulo 2. Its first odd-degree term rules this out.
+
+**What to review first.** Check the possible old prime in §2, the change of modulus and signs in (6)–(7), and the weights and divisibility in (9)–(11). Section 7 uses the bounded-denominator theorem for modular functions on congruence subgroups. This draft supplies its own arguments in place of the dependencies on earlier project drafts. It has no end-to-end Lean verification or independent peer review.
+
+Run `python3 unrestricted.py` here with Python 3.10 or later and compare the output to the log. The script checks selected finite identities and paths, then evaluates explicit matrices for ten levels. The two examples at the end of §7 come from this list. The computations alone cannot establish the general theorem.
+
+## Earlier Fibonacci manuscript
+
 [Read the paper](Fibonacci.pdf) · [Mathematical background](PS.pdf) · [Source](Fibonacci.md) · [Run log](checks.txt)
 
 The proposed classification leaves only 6 and 12 among positive indices above 2 without a prime appearing for the first time to odd multiplicity. If the prime must avoid the discriminant 5, also exclude 5. A different result in the same paper concerns nonsquare cyclotomic factors at every positive odd recurrence coefficient. Only the ordinary Fibonacci case has the full first-appearance statement here.

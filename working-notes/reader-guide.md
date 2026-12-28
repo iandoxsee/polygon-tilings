@@ -10,6 +10,16 @@
 
 **A step beyond that example.** [One high exponent](fibonacci/powers.pdf) explains why allowing bigger powers can make a question easier. [The unrestricted reduction](fibonacci/bridge.pdf) identifies what remains to check when many different primes occur together.
 
+## What changes when the index can be anything?
+
+Take $F_{10}=55=5\cdot11$. The 5 has appeared before, in $F_5$. The 11 is new. Multiplying 55 by any selection of earlier positive Fibonacci numbers leaves exactly one copy of 11, so the product cannot be a square.
+
+Compare $F_6=8$. Its only prime, 2, already appeared in $F_3=2$. In fact $F_3F_6=16$. And $F_{12}=144$ is already a square.
+
+The [unrestricted draft](fibonacci/unrestricted.pdf) proposes that these two exceptions explain the entire pattern above index 2. Each other index introduces some prime an odd number of times. One can then include or omit each of $F_1$, $F_2$, the pair $F_3,F_6$ together, and $F_{12}$. That gives $2^4=16$ choices, counting index sets even when the products have equal numerical values.
+
+The hard part is proving the new prime exists even at indices with millions of different prime factors. The draft turns a hypothetical failure into a condition on a power series. Squaring modulo 2 erases every cross term, leaving only even powers. The proof identifies an odd power that would have to survive. The [review checklist](fibonacci/README.md) points to the steps that need scrutiny.
+
 ## A pencil-and-paper starting point
 
 Take the Pell sequence. Start at 0 and 1. Double the last number and add the one before it. This gives 0, 1, 2, 5, 12, 29, 70, 169, …

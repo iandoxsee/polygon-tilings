@@ -1,5 +1,7 @@
 # From Fibonacci to Lucas sequences
 
+**[New standalone argument for both odd residue classes of C](../fibonacci/unrestricted.pdf)** · [Checks and status](../fibonacci/README.md). For coprime odd integers $P,C$ with $P>0$ and $P^2+4C>0$, the proposed proof covers all indices from 13 onward. The earlier draft below records a different approach.
+
 [Read the draft (PDF)](lucas.pdf) · [Markdown source](lucas.md) · [Fibonacci inputs](../fibonacci/README.md) · [Working notes](../README.md)
 
 **Lean update.** [The proof at 25 and 50](../lean/conductor25.md) now connects the recurrence to both square exclusions, assuming the principal ideal property of the degree-ten ring. See [the exact statements](../lean/statements.txt) for the hypotheses.
