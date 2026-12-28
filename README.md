@@ -180,6 +180,13 @@ Prime     Neighbor          Level
 12289  12288 = 2¹² × 3       12   ┘
 ~~~
 
+**Two prime factors, one of them 2.** The [prime-2 proof](dominoes/pell-two.md) proposes that $L_{2^a q^b}$ is never square for any odd prime $q$ and any positive exponents. It also treats a broader quotient of associated Pell numbers. See the [finite checks](dominoes/pell-two.py).
+
+~~~text
+Index 2⁴ × 3²       v = 2³ × 3 = 24        primitive factor X₇₂ / X₂₄
+Index 2⁸ × 5³       v = 2⁷ × 5² = 3200     primitive factor X₁₆₀₀₀ / X₃₂₀₀
+~~~
+
 **What would settle arbitrary prime pairs?** The [sign-list reduction](dominoes/pell-symmetry.md) removes the exponents from a necessary condition for a square at any odd index. For two primes it gives a question about the symmetries of a single list. The general symmetry claim remains conjectural. [Proof check and experiments](dominoes/pell-symmetry.py)
 
 ~~~text

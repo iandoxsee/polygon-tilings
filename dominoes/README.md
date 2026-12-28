@@ -48,6 +48,7 @@ Width 13    128 choices   →  112 distinct roots   →    3 distinct factors
 | Can we sharpen the bound for large divisors? | [Internal audit and proposed exponent $1/1000$](lucas-audit.md) for Lucas and Pell | Geometric valuations and an exponential moment |
 | Does the Pell density argument generalize? | [Lucas and Lehmer sequences](lucas-density.md), including Fibonacci, for powers growing up to any fixed power of the logarithm | [Local checks](lucas-check.py), character sums and the divisor estimate |
 | How far apart can the levels be? | [All differences through ten](pell-levels.md) for distinct primes above 7 with arbitrary positive exponents | [Verifier](pell-levels.py), [counts](pell-levels-counts.txt), [local check](pell-levels-local.py) |
+| What if one of two primes is 2? | [All positive exponents](pell-two.md) and a broader associated Pell quotient | [Finite verification](pell-two.py) |
 | What would settle all pairs of odd primes? | [Sign-list symmetries](pell-symmetry.md) remove the exponents from a necessary condition. The remaining one-prime conjecture is open | [Scaling proof and experiments](pell-symmetry.py) |
 | Can the weight grow without bound? | [One more than a power of two](pell-weights.md) covers odd indices and their doubles, including some pairs at arbitrary level differences | [Optional checks](pell-weights.py) |
 | What would a further square require? | [Modulo seven](pell-seven.md) forces 49 or a prime congruent to ±1 modulo 7 to divide the index | [Standalone verification](pell-seven.py) |
