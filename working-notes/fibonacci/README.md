@@ -6,6 +6,24 @@
 
 **[Standalone draft for independent review](unrestricted.pdf)** · [Source](unrestricted.md) · [Exact checks](unrestricted.py) · [Output](unrestricted-checks.txt) · [Partial Lean proofs](../lean/README.md)
 
+### Two shorter arguments
+
+**[Moving a prime by pairing divisors](factor-move.pdf)** · [Source](factor-move.md) · [Lean theorems](../lean/FirstPrimes/LeafParity.lean)
+
+The draft moves a prime factor between two coordinates without changing a parity. The direct proof pairs the terms indexed by $z$ and $pz$. Lean now checks that move and both factor-of-three transfers on the arithmetic sums. [Read what is still assumed](../lean/README.md#from-the-recurrence-to-the-local-sums).
+
+![At level 105 a factor of five moves between coordinates](factor-move.svg)
+
+**[The weighted path identity by finite differences](finite-path.pdf)** · [Source](finite-path.md) · [Exact tests](finite-path.py) · [Output](finite-path-log.txt) · [Partial Lean proof](../lean/FirstPrimes/FinitePath.lean)
+
+The second derivation of (10) sums a cubic difference on a finite grid. Adjacent edges cancel the intermediate Dedekind sums. The formula gives an endpoint correction even when the level does not divide the last denominator. For the paths in (9), the difference after accounting for the path sums is a multiple of the Jordan totient, hence divisible by 64. The separate parity information in (8) still gives the final modulus 16 in (11).
+
+![Interior endpoint values occur with opposite signs](finite-path.svg)
+
+Run `python3 finite-path.py` with Python 3.10 or newer and assertions enabled. The exact tests are separate from the original script.
+
+### Status of the main draft
+
 **[Adversarial review and corrections](adversarial/README.md)** · [Replay log](adversarial/audit-log.txt). The revised paper requires a positive interval multiplier in §2 and separates even factors before identifying the first odd degree in §7. The theorem statement is unchanged. The formalization now includes the signed factor move, the exceptional character contradiction, the vanishing deductions and the corrected coefficient argument, each with explicit hypotheses.
 
 The proposed theorem gives a prime that occurs for the first time, outside the discriminant, to an odd exponent at **every index from 13 onward**. The index can have any number of prime factors, of any size and multiplicity. This covers Fibonacci and the Lucas recurrence $U_{j+2}=P U_{j+1}+C U_j$ starting at 0 and 1 for coprime odd integers $P,C$ with $P>0$ and $P^2+4C>0$. Granville's conjecture for all nonperiodic Lucas sequences is broader.

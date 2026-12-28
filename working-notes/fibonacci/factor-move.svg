@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="326" viewBox="0 0 980 326" role="img" aria-labelledby="title desc">
+<title id="title">Moving a factor of five at level 105</title>
+<desc id="desc">Divide 30 by 5 to get 6. Replace 1 with 85, a multiple of 5 with the same residue modulo 21. The proof shows that the arithmetic bit is unchanged.</desc>
+<rect width="980" height="326" fill="#f6fafc" rx="18"/>
+<g font-family="DejaVu Sans" fill="#102e44">
+<text x="38" y="52" font-size="32" font-weight="bold">Moving a factor of 5 at level 105</text>
+<text x="38" y="89" font-size="21">Since 105 = 5 × 21, preserve the first entry modulo 21.</text>
+<g text-anchor="middle" font-weight="bold">
+<g font-size="34">
+<rect x="44" y="119" width="144" height="62" rx="10" fill="#dcebf6"/><text x="116" y="162">1</text>
+<rect x="44" y="201" width="144" height="62" rx="10" fill="#c4ece2"/><text x="116" y="244" fill="#006555">30</text>
+<rect x="792" y="119" width="144" height="62" rx="10" fill="#c4ece2"/><text x="864" y="162" fill="#006555">85</text>
+<rect x="792" y="201" width="144" height="62" rx="10" fill="#dcebf6"/><text x="864" y="244">6</text>
+</g>
+<g stroke="#3b6581" stroke-width="3" fill="none"><path d="M203 150 H303 M677 150 H775 l-14 -10 M775 150 l-14 10 M203 232 H303 M677 232 H775 l-14 -10 M775 232 l-14 10"/></g>
+<text x="490" y="159" font-size="23">1 + 4 × 21 = 5 × 17</text>
+<text x="490" y="241" font-size="23">30 ÷ 5 = 6</text>
+<text x="490" y="303" font-size="22" fill="#006555">The two pairs (1, 30) and (85, 6) have the same parity bit.</text>
+</g></g></svg>

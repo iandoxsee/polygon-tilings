@@ -220,3 +220,436 @@ FirstPrimes.Series.unbounded_of_first_odd (y : PowerSeries ℤ) (k : ℕ) (s v :
   (fac : FirstPrimes.Series.red y = s ^ 2 * v) (hs : PowerSeries.constantCoeff s = 1)
   (low : ∀ i < k, (PowerSeries.coeff (2 * i + 1)) v = 0) (lead : (PowerSeries.coeff (2 * k + 1)) v ≠ 0)
   (w : PowerSeries ℚ) (hw : w ^ 2 = (PowerSeries.map (Int.castRingHom ℚ)) y) : ¬FirstPrimes.Series.Bounded w
+FirstPrimes.CycloOrder.binet {K : Type} [Field K] (P D : ℤ) (a b : K) (hs : a + b = ↑P) (ht : a * b = -↑D) (n : ℕ) :
+  (a - b) * ↑(FirstPrimes.Lucas.U P D n) = a ^ n - b ^ n ∧ ↑(FirstPrimes.Lucas.V P D n) = a ^ n + b ^ n
+FirstPrimes.CycloOrder.repeated {K : Type} [Field K] (P D : ℤ) (x : K) (hs : ↑P = x + x) (ht : ↑D = -(x * x)) (n : ℕ) :
+  x * ↑(FirstPrimes.Lucas.U P D n) = ↑n * x ^ n
+FirstPrimes.CycloOrder.roots (K : Type) [Field K] [IsAlgClosed K] (P D : ℤ) : ∃ a b, a + b = ↑P ∧ a * b = -↑D
+FirstPrimes.CycloOrder.frob_bound {K : Type} [Field K] {p : ℕ} [hp : Fact (Nat.Prime p)] [CharP K p] (P D : ℤ) (a b : K)
+  (hs : a + b = ↑P) (ht : a * b = -↑D) (hab : a * b ≠ 0) : orderOf (a / b) ∣ p - 1 ∨ orderOf (a / b) ∣ p + 1
+FirstPrimes.CycloOrder.factor_split {P D : ℤ} {A : ℕ → ℤ} {n : ℕ} (h : FirstPrimes.CycloOrder.Factors P D A)
+  (hn : 1 < n) : FirstPrimes.Lucas.U P D n = A n * ∏ i ∈ (n.divisors.erase 1).erase n, A i
+FirstPrimes.CycloOrder.cofactor {P D : ℤ} {A : ℕ → ℤ} {n : ℕ} (h : FirstPrimes.CycloOrder.Factors P D A) (hn : 1 < n)
+  (hu : FirstPrimes.Lucas.U P D n ≠ 0) {j k : ℕ} (he : n = j * k) (hlt : j < n) :
+  A n ∣ FirstPrimes.Lucas.U (FirstPrimes.Lucas.V P D j) (-(-D) ^ j) k
+FirstPrimes.CycloOrder.index_step {K : Type} [Field K] {p : ℕ} [CharP K p] {P D : ℤ} {A : ℕ → ℤ} {n : ℕ}
+  (h : FirstPrimes.CycloOrder.Factors P D A) (hn : 1 < n) (hu : FirstPrimes.Lucas.U P D n ≠ 0) (hA : ↑p ∣ A n) (a b : K)
+  (hs : a + b = ↑P) (ht : a * b = -↑D) (ha : a ≠ 0) {j k : ℕ} (he : n = j * k) (hlt : j < n) (eq : a ^ j = b ^ j) :
+  p ∣ k
+FirstPrimes.CycloOrder.power_eq {K : Type} [Field K] {p : ℕ} [CharP K p] {P D : ℤ} {A : ℕ → ℤ} {n : ℕ}
+  (h : FirstPrimes.CycloOrder.Factors P D A) (hn : 1 < n) (hA : ↑p ∣ A n) (a b : K) (hs : a + b = ↑P)
+  (ht : a * b = -↑D) : a ^ n = b ^ n
+FirstPrimes.CycloOrder.unit_roots {K : Type} [Field K] {p : ℕ} [CharP K p] {P D : ℤ} {A : ℕ → ℤ} {n : ℕ}
+  (h : FirstPrimes.CycloOrder.Factors P D A) (hn : 1 < n) (cop : IsCoprime P D) (hA : ↑p ∣ A n) (a b : K)
+  (hs : a + b = ↑P) (ht : a * b = -↑D) : a * b ≠ 0
+FirstPrimes.CycloOrder.exact_order {K : Type} [Field K] {p : ℕ} [hp : Fact (Nat.Prime p)] [CharP K p] {P D : ℤ}
+  {A : ℕ → ℤ} {n : ℕ} (h : FirstPrimes.CycloOrder.Factors P D A) (hn : 1 < n) (hu : FirstPrimes.Lucas.U P D n ≠ 0)
+  (cop : IsCoprime P D) (hA : ↑p ∣ A n) (a b : K) (hs : a + b = ↑P) (ht : a * b = -↑D) :
+  orderOf (a / b) = n / p ^ n.factorization p
+FirstPrimes.CycloOrder.order_test {p : ℕ} [hp : Fact (Nat.Prime p)] {P D : ℤ} {A : ℕ → ℤ} {n : ℕ}
+  (h : FirstPrimes.CycloOrder.Factors P D A) (hn : 1 < n) (hu : FirstPrimes.Lucas.U P D n ≠ 0) (cop : IsCoprime P D)
+  (hA : ↑p ∣ A n) : ¬↑p ∣ D ∧ (n / p ^ n.factorization p ∣ p - 1 ∨ n / p ^ n.factorization p ∣ p + 1)
+FirstPrimes.CycloOrder.primitive {p : ℕ} [hp : Fact (Nat.Prime p)] {P D : ℤ} {A : ℕ → ℤ} {n : ℕ}
+  (h : FirstPrimes.CycloOrder.Factors P D A) (hn : 1 < n) (hu : FirstPrimes.Lucas.U P D n ≠ 0) (cop : IsCoprime P D)
+  (hA : ↑p ∣ A n) (good : ¬p ∣ n) : ¬↑p ∣ P ^ 2 + 4 * D ∧ ∀ (j : ℕ), ↑p ∣ FirstPrimes.Lucas.U P D j ↔ n ∣ j
+FirstPrimes.CycloOrder.multiplicity {p : ℕ} [hp : Fact (Nat.Prime p)] {P D : ℤ} {A : ℕ → ℤ} {n : ℕ}
+  (h : FirstPrimes.CycloOrder.Factors P D A) (hn : 1 < n) (hu : FirstPrimes.Lucas.U P D n ≠ 0) (cop : IsCoprime P D)
+  (hA : ↑p ∣ A n) (good : ¬p ∣ n) : (FirstPrimes.Lucas.U P D n).natAbs.factorization p = (A n).natAbs.factorization p
+FirstPrimes.CycloOrder.positive {P D : ℤ} {n : ℕ} (hP : 0 < P) (hd : 0 < P ^ 2 + 4 * D) (hn : 0 < n) :
+  0 < FirstPrimes.Lucas.U P D n
+FirstPrimes.CycloOrder.largest {p : ℕ} [hp : Fact (Nat.Prime p)] {P D : ℤ} {A : ℕ → ℤ} {n : ℕ}
+  (h : FirstPrimes.CycloOrder.Factors P D A) (hn : 1 < n) (hu : FirstPrimes.Lucas.U P D n ≠ 0) (cop : IsCoprime P D)
+  (hA : ↑p ∣ A n) (odd : p % 2 = 1) {q : ℕ} (hq : Nat.Prime q) (hq' : q % 2 = 1) (hqn : q ∣ n) : q ≤ p
+FirstPrimes.CycloOrder.avoid_two {P D : ℤ} {A : ℕ → ℤ} {n : ℕ} (h : FirstPrimes.CycloOrder.Factors P D A) (hn : 1 < n)
+  (hu : FirstPrimes.Lucas.U P D n ≠ 0) (cop : IsCoprime P D) {m : ℕ} (hm : m ∣ n) (odd : ¬2 ∣ m) (big : 3 < m) :
+  ¬2 ∣ A n
+FirstPrimes.CycloOrder.outside_largest {p : ℕ} [hp : Fact (Nat.Prime p)] {P D : ℤ} {A : ℕ → ℤ} {n : ℕ}
+  (h : FirstPrimes.CycloOrder.Factors P D A) (hn : 1 < n) (hP : 0 < P) (disc : 0 < P ^ 2 + 4 * D) (cop : IsCoprime P D)
+  (hA : ↑p ∣ A n) {m : ℕ} (hm : m ∣ n) (odd : ¬2 ∣ m) (big : 3 < m) {q : ℕ} (hq : Nat.Prime q) (hq' : q % 2 = 1)
+  (hqn : q ∣ n) (greatest : ∀ (r : ℕ), Nat.Prime r → r % 2 = 1 → r ∣ n → r ≤ q) (hne : p ≠ q) :
+  ¬↑p ∣ P ^ 2 + 4 * D ∧
+    (∀ (j : ℕ), ↑p ∣ FirstPrimes.Lucas.U P D j ↔ n ∣ j) ∧
+      (FirstPrimes.Lucas.U P D n).natAbs.factorization p = (A n).natAbs.factorization p
+FirstPrimes.LinearIdeal.generator.{u_1} {R : Type u_1} [CommRing R] (θ : R) (a b : ℤ) (cop : IsCoprime a b)
+  (I : Ideal R) [Finite (R ⧸ I)] (hb : ↑a + ↑b * θ ∈ I) : ∃ z, ↑z = (Ideal.Quotient.mk I) θ
+FirstPrimes.LinearIdeal.cyclic.{u_1} {R : Type u_1} [CommRing R] (θ : R) (gen : Algebra.adjoin ℤ {θ} = ⊤) (a b : ℤ)
+  (cop : IsCoprime a b) (I : Ideal R) [Finite (R ⧸ I)] (hb : ↑a + ↑b * θ ∈ I) :
+  Function.Surjective ⇑(Int.castRingHom (R ⧸ I))
+FirstPrimes.LinearIdeal.quotient.{u_1} {R : Type u_1} [CommRing R] [IsDedekindDomain R] [Module.Free ℤ R] (I : Ideal R)
+  (h : Function.Surjective ⇑(Int.castRingHom (R ⧸ I))) : Nonempty (R ⧸ I ≃+* ZMod (Ideal.absNorm I))
+FirstPrimes.LinearIdeal.cut_mul_le.{u_1} {R : Type u_1} [CommRing R] (I : Ideal R) (u v : ℕ) :
+  FirstPrimes.LinearIdeal.cut I u * FirstPrimes.LinearIdeal.cut I v ≤ FirstPrimes.LinearIdeal.cut I (u * v)
+FirstPrimes.LinearIdeal.cut_norm.{u_1} {R : Type u_1} [CommRing R] [IsDedekindDomain R] [Module.Free ℤ R] (I : Ideal R)
+  (h : Function.Surjective ⇑(Int.castRingHom (R ⧸ I))) (n : ℕ) (hn : n ∣ Ideal.absNorm I) :
+  Ideal.absNorm (FirstPrimes.LinearIdeal.cut I n) = n
+FirstPrimes.LinearIdeal.cut_mul.{u_1} {R : Type u_1} [CommRing R] [IsDedekindDomain R] [Module.Free ℤ R] (I : Ideal R)
+  (h : Function.Surjective ⇑(Int.castRingHom (R ⧸ I))) (hi : Ideal.absNorm I ≠ 0) (u v : ℕ)
+  (huv : u * v ∣ Ideal.absNorm I) :
+  FirstPrimes.LinearIdeal.cut I u * FirstPrimes.LinearIdeal.cut I v = FirstPrimes.LinearIdeal.cut I (u * v)
+FirstPrimes.LinearIdeal.cut_self.{u_1} {R : Type u_1} [CommRing R] [IsDedekindDomain R] [Module.Free ℤ R]
+  (I : Ideal R) : FirstPrimes.LinearIdeal.cut I (Ideal.absNorm I) = I
+FirstPrimes.LinearIdeal.cut_prime.{u_1} {R : Type u_1} [CommRing R] [IsDedekindDomain R] [Module.Free ℤ R] (I : Ideal R)
+  (h : Function.Surjective ⇑(Int.castRingHom (R ⧸ I))) (p : ℕ) (hp : Nat.Prime p) (hd : p ∣ Ideal.absNorm I) :
+  (FirstPrimes.LinearIdeal.cut I p).IsPrime
+FirstPrimes.LinearIdeal.unique.{u_1} {R : Type u_1} [CommRing R] [IsDedekindDomain R] [Module.Free ℤ R] (I : Ideal R)
+  (h : Function.Surjective ⇑(Int.castRingHom (R ⧸ I))) (p : ℕ) (hp : Nat.Prime p) (hd : p ∣ Ideal.absNorm I)
+  (J : Ideal R) (hIJ : I ≤ J) (hpJ : ↑p ∈ J) (hJ : J ≠ ⊤) : J = FirstPrimes.LinearIdeal.cut I p
+FirstPrimes.LinearIdeal.cut_pow.{u_1} {R : Type u_1} [CommRing R] [IsDedekindDomain R] [Module.Free ℤ R] (I : Ideal R)
+  (h : Function.Surjective ⇑(Int.castRingHom (R ⧸ I))) (hi : Ideal.absNorm I ≠ 0) (d k : ℕ)
+  (hd : d ^ k ∣ Ideal.absNorm I) : FirstPrimes.LinearIdeal.cut I d ^ k = FirstPrimes.LinearIdeal.cut I (d ^ k)
+FirstPrimes.LinearIdeal.power_test.{u_1} {R : Type u_1} [CommRing R] [IsDedekindDomain R] [Module.Free ℤ R]
+  (I : Ideal R) (h : Function.Surjective ⇑(Int.castRingHom (R ⧸ I))) (hi : Ideal.absNorm I ≠ 0) (d : ℕ)
+  (hd : d ∣ Ideal.absNorm I) (k : ℕ) : FirstPrimes.LinearIdeal.cut I d ^ k ∣ I ↔ d ^ k ∣ Ideal.absNorm I
+FirstPrimes.LinearIdeal.residue.{u_1} {R : Type u_1} [CommRing R] [IsDedekindDomain R] [Module.Free ℤ R] (I : Ideal R)
+  (h : Function.Surjective ⇑(Int.castRingHom (R ⧸ I))) (p : ℕ) (hp : Nat.Prime p) (hd : p ∣ Ideal.absNorm I) :
+  (FirstPrimes.LinearIdeal.cut I p).IsPrime ∧
+    Ideal.absNorm (FirstPrimes.LinearIdeal.cut I p) = p ∧ Nonempty (R ⧸ FirstPrimes.LinearIdeal.cut I p ≃+* ZMod p)
+FirstPrimes.LinearIdeal.shape.{u_1} {R : Type u_1} [CommRing R] [IsDedekindDomain R] [Module.Free ℤ R] (I : Ideal R)
+  (h : Function.Surjective ⇑(Int.castRingHom (R ⧸ I))) (hi : Ideal.absNorm I ≠ 0) (q y : ℕ)
+  (hn : Ideal.absNorm I = q * y ^ 2) :
+  I = FirstPrimes.LinearIdeal.cut I q * FirstPrimes.LinearIdeal.cut I y ^ 2 ∧
+    Ideal.absNorm (FirstPrimes.LinearIdeal.cut I q) = q ∧ Ideal.absNorm (FirstPrimes.LinearIdeal.cut I y) = y
+FirstPrimes.LinearIdeal.principal.{u_1} {R : Type u_1} [CommRing R] [IsDedekindDomain R] [Module.Free ℤ R]
+  [Module.Finite ℤ R] (θ : R) (gen : Algebra.adjoin ℤ {θ} = ⊤) (a b : ℤ) (cop : IsCoprime a b) (B : R)
+  (lin : B = ↑a + ↑b * θ) (ne : B ≠ 0) :
+  Function.Surjective ⇑(Int.castRingHom (R ⧸ Ideal.span {B})) ∧ Ideal.absNorm (Ideal.span {B}) ≠ 0
+FirstPrimes.LinearIdeal.prime_over.{u_1} {R : Type u_1} [CommRing R] [IsDedekindDomain R] [Module.Free ℤ R]
+  [Module.Finite ℤ R] (θ : R) (gen : Algebra.adjoin ℤ {θ} = ⊤) (a b : ℤ) (cop : IsCoprime a b) (B : R)
+  (lin : B = ↑a + ↑b * θ) (ne : B ≠ 0) (p : ℕ) (hp : Nat.Prime p) (hd : p ∣ ((Algebra.norm ℤ) B).natAbs) :
+  ∃ P,
+    P.IsPrime ∧
+      ↑p ∈ P ∧
+        B ∈ P ∧ Ideal.absNorm P = p ∧ Nonempty (R ⧸ P ≃+* ZMod p) ∧ ∀ (J : Ideal R), J ≠ ⊤ → ↑p ∈ J → B ∈ J → J = P
+FirstPrimes.LinearIdeal.square_cases.{u_1} {R : Type u_1} [CommRing R] [IsDedekindDomain R] [Module.Free ℤ R]
+  [Module.Finite ℤ R] (θ : R) (gen : Algebra.adjoin ℤ {θ} = ⊤) (a b : ℤ) (cop : IsCoprime a b) (B : R)
+  (lin : B = ↑a + ↑b * θ) (ne : B ≠ 0) (q y : ℕ) (hq : q = 1 ∨ Nat.Prime q)
+  (hn : ((Algebra.norm ℤ) B).natAbs = q * y ^ 2) :
+  ∃ J,
+    Ideal.absNorm J = y ∧
+      (q = 1 ∧ Ideal.span {B} = J ^ 2 ∨
+        ∃ P,
+          Nat.Prime q ∧
+            P.IsPrime ∧ Ideal.absNorm P = q ∧ ↑q ∈ P ∧ Nonempty (R ⧸ P ≃+* ZMod q) ∧ Ideal.span {B} = P * J ^ 2)
+FirstPrimes.LinearIdeal.fixed_residue.{u_1} {R : Type u_1} [CommRing R] (θ : R) (a b : ℤ) (cop : IsCoprime a b) (p : ℕ)
+  [Fact (Nat.Prime p)] (f : R →+* ZMod p) (h : f (↑a + ↑b * θ) = 0) : ↑b ≠ 0 ∧ f θ = -↑a / ↑b
+FirstPrimes.LinearIdeal.companion (P C : ℤ) (cop : IsCoprime P C) (V : ℕ → ℤ) (one : V 1 = P)
+  (rec : ∀ (j : ℕ), V (j + 2) = P * V (j + 1) + C * V j) (r : ℕ) (hr : 0 < r) : IsCoprime (V r) C
+FirstPrimes.LinearIdeal.rows.{u_1} {R : Type u_1} [CommRing R] (P C : ℤ) (cop : IsCoprime P C) (V : ℕ → ℤ)
+  (one : V 1 = P) (rec : ∀ (j : ℕ), V (j + 2) = P * V (j + 1) + C * V j) (r : ℕ) (hr : 0 < r) (θ B : R)
+  (hb : B = ↑P ^ 2 + ↑C * (2 + θ) ∨ B = ↑P ^ 2 + ↑C * (2 - θ) ∨ B = ↑(V r) ^ 2 - ↑C ^ r * (2 - θ)) :
+  ∃ a b, IsCoprime a b ∧ B = ↑a + ↑b * θ
+FirstPrimes.MobiusParity.two {f a : ℤ → ℤ} {p q x b : ℤ} (h : FirstPrimes.MobiusParity.Fits f a [p, q] x b)
+  (hx : Odd x) :
+  2 ∣ FirstPrimes.MobiusParity.alt [p, q] f x ∧
+    4 ∣
+      FirstPrimes.MobiusParity.alt [p, q] (FirstPrimes.MobiusParity.weighted f) x -
+          FirstPrimes.MobiusParity.alt [p, q] f x -
+        FirstPrimes.MobiusParity.correction a [p, q]
+FirstPrimes.MobiusParity.compare {f a : ℤ → ℤ} {ps : List ℤ} {x b : ℤ} (h : FirstPrimes.MobiusParity.Fits f a ps x b)
+  (hx : Odd x) (len : 2 ≤ ps.length) :
+  2 ∣ FirstPrimes.MobiusParity.alt ps f x ∧
+    4 ∣
+      FirstPrimes.MobiusParity.alt ps (FirstPrimes.MobiusParity.weighted f) x - FirstPrimes.MobiusParity.alt ps f x -
+        FirstPrimes.MobiusParity.correction a ps
+FirstPrimes.MobiusParity.read {ps : List ℤ} {f g : ℤ → ℤ}
+  (h : 4 ∣ FirstPrimes.MobiusParity.alt ps f 1 - FirstPrimes.MobiusParity.alt ps g 1) :
+  FirstPrimes.MobiusParity.bit ps f = FirstPrimes.MobiusParity.bit ps g
+FirstPrimes.MobiusParity.cancel {ps : List ℤ} {f g a : ℤ → ℤ} {b c : ℤ} (hf : FirstPrimes.MobiusParity.Fits f a ps 1 b)
+  (hg : FirstPrimes.MobiusParity.Fits g a ps 1 c) (len : 2 ≤ ps.length) :
+  FirstPrimes.MobiusParity.bit ps f + FirstPrimes.MobiusParity.bit ps g =
+    FirstPrimes.MobiusParity.bit ps (FirstPrimes.MobiusParity.weighted f) +
+      FirstPrimes.MobiusParity.bit ps (FirstPrimes.MobiusParity.weighted g)
+FirstPrimes.MobiusParity.integral {ps : List ℤ} {f a : ℤ → ℤ} {b : ℤ} (hf : FirstPrimes.MobiusParity.Fits f a ps 1 b)
+  (len : 2 ≤ ps.length) : 2 ∣ FirstPrimes.MobiusParity.alt ps (FirstPrimes.MobiusParity.weighted f) 1
+FirstPrimes.MobiusParity.opposite {ps : List ℤ} {f g a : ℤ → ℤ} {b c : ℤ}
+  (hf : FirstPrimes.MobiusParity.Fits f a ps 1 b) (hg : FirstPrimes.MobiusParity.Fits g a ps 1 c) (len : 2 ≤ ps.length)
+  (h :
+    FirstPrimes.MobiusParity.alt ps (FirstPrimes.MobiusParity.weighted f) 1 =
+      -FirstPrimes.MobiusParity.alt ps (FirstPrimes.MobiusParity.weighted g) 1) :
+  FirstPrimes.MobiusParity.bit ps f = FirstPrimes.MobiusParity.bit ps g
+FirstPrimes.MobiusParity.move_bit {ps : List ℤ} {f g a : ℤ → ℤ} {b e : ℤ}
+  (hf : FirstPrimes.MobiusParity.Fits f a ps 1 b) (hg : FirstPrimes.MobiusParity.Fits g a ps 1 e) (len : 2 ≤ ps.length)
+  (p L : ℕ) [Fact (Nat.Prime p)] [NeZero L] (u : (ZMod L)ˣ) (hu : ↑u = ↑p) (c d t : ℤ) (hc : ↑c ≠ 0) (hd : ↑d ≠ 0)
+  (ht : ↑p * ↑t = ↑c) (odd : 2 ≠ 0)
+  (left :
+    ↑(FirstPrimes.MobiusParity.alt ps (FirstPrimes.MobiusParity.weighted f) 1) =
+      2 * ↑p * ↑L * FirstPrimes.SawMove.B p L c (↑p * d))
+  (right :
+    ↑(FirstPrimes.MobiusParity.alt ps (FirstPrimes.MobiusParity.weighted g) 1) =
+      2 * ↑p * ↑L * FirstPrimes.SawMove.B p L (↑p * t) d) :
+  FirstPrimes.MobiusParity.bit ps f = FirstPrimes.MobiusParity.bit ps g
+FirstPrimes.MobiusParity.linear {ps : List ℤ} {f g : ℤ → ℤ} {x y d m : ℤ}
+  (h : FirstPrimes.MobiusParity.OnCube (fun z => f (d * z) = m * g z) ps x) (hy : y = d * x) :
+  FirstPrimes.MobiusParity.alt ps f y = m * FirstPrimes.MobiusParity.alt ps g x
+FirstPrimes.MobiusParity.adjoin {ps : List ℤ} {f g a h : ℤ → ℤ} {b c : ℤ}
+  (hf : FirstPrimes.MobiusParity.Fits f a ps 1 b) (hg : FirstPrimes.MobiusParity.Fits g a ps 1 c) (len : 2 ≤ ps.length)
+  (full : FirstPrimes.MobiusParity.OnCube (fun z => h (1 * z) = 9 * f z) ps 1)
+  (lower : FirstPrimes.MobiusParity.OnCube (fun z => h (3 * z) = 3 * g z) ps 1) :
+  FirstPrimes.MobiusParity.bit (3 :: ps) h =
+    FirstPrimes.MobiusParity.bit ps (FirstPrimes.MobiusParity.weighted f) +
+      FirstPrimes.MobiusParity.bit ps (FirstPrimes.MobiusParity.weighted g)
+FirstPrimes.MobiusParity.paired {ps : List ℤ} {f g a h : ℤ → ℤ} {b c : ℤ}
+  (hf : FirstPrimes.MobiusParity.Fits f a ps 1 b) (hg : FirstPrimes.MobiusParity.Fits g a ps 1 c) (len : 2 ≤ ps.length)
+  (full : FirstPrimes.MobiusParity.OnCube (fun z => g (1 * z) = 9 * h z) ps 1) :
+  FirstPrimes.MobiusParity.bit ps f + FirstPrimes.MobiusParity.bit ps h =
+    FirstPrimes.MobiusParity.bit ps (FirstPrimes.MobiusParity.weighted f) +
+      FirstPrimes.MobiusParity.bit ps (FirstPrimes.MobiusParity.weighted g)
+FirstPrimes.ReducedOrder.test {k : ℕ} (hk : 0 < k) (m t : ℕ) : FirstPrimes.ReducedOrder.R k m ∣ t ↔ k ∣ t * m
+FirstPrimes.ReducedOrder.strip {k : ℕ} (hk : 0 < k) (m p : ℕ) (hp : Nat.Prime p) :
+  FirstPrimes.ReducedOrder.R k m =
+    (if p ∣ FirstPrimes.ReducedOrder.R k m then p else 1) * FirstPrimes.ReducedOrder.R k (p * m)
+FirstPrimes.ReducedOrder.eps_mul {m n : ℕ} (hm : Odd m) (hn : Odd n) :
+  2 ∣ FirstPrimes.ReducedOrder.eps (m * n) - FirstPrimes.ReducedOrder.eps m - FirstPrimes.ReducedOrder.eps n
+FirstPrimes.ReducedOrder.stable {k : ℕ} (hk : 0 < k) (m p q : ℕ) (hp : Nat.Prime p) (hq : Nat.Prime q) (ne : q ≠ p) :
+  q ∣ FirstPrimes.ReducedOrder.R k (p * m) ↔ q ∣ FirstPrimes.ReducedOrder.R k m
+FirstPrimes.ReducedOrder.change_bit {k : ℕ} (hk : 0 < k) (odd : Odd k) (m p : ℕ) (hp : Nat.Prime p) (po : Odd p) :
+  2 ∣
+    FirstPrimes.ReducedOrder.eps (FirstPrimes.ReducedOrder.R k (p * m)) -
+      (FirstPrimes.ReducedOrder.eps (FirstPrimes.ReducedOrder.R k m) + FirstPrimes.ReducedOrder.slope k m ↑p)
+FirstPrimes.ReducedOrder.affine {k m : ℕ} (hk : 0 < k) (odd : Odd k) {ps : List ℕ} (hp : ∀ p ∈ ps, Nat.Prime p ∧ Odd p)
+  (nd : ps.Nodup) {f a : ℤ → ℤ} {x b : ℤ} (ha : ∀ p ∈ ps, a ↑p = FirstPrimes.ReducedOrder.slope k (x.natAbs * m) ↑p)
+  (hb : 2 ∣ FirstPrimes.ReducedOrder.eps (FirstPrimes.ReducedOrder.R k (x.natAbs * m)) - b)
+  (vals :
+    FirstPrimes.MobiusParity.OnCube
+      (fun z => 2 ∣ f z - FirstPrimes.ReducedOrder.eps (FirstPrimes.ReducedOrder.R k (z.natAbs * m)))
+      (List.map Nat.cast ps) x) :
+  FirstPrimes.MobiusParity.Fits f a (List.map Nat.cast ps) x b
+FirstPrimes.ReducedOrder.same_three {k m : ℕ} (hk : 0 < k) (regime : ¬3 ∣ k ∨ 9 ∣ k ∧ ¬3 ∣ m) (q : ℕ)
+  (hq : Nat.Prime q) : FirstPrimes.ReducedOrder.slope k (3 * m) ↑q = FirstPrimes.ReducedOrder.slope k m ↑q
+FirstPrimes.ReducedOrder.reduce {k z v : ℕ} (hz : 0 < z) (hv : 0 < v) (eq : k = z * v) (m : ℕ) :
+  FirstPrimes.ReducedOrder.R k (z * m) = FirstPrimes.ReducedOrder.R v m
+FirstPrimes.ReducedOrder.move_order {p L : ℕ} {c d t : ℤ} (pp : 0 < p) (pl : 0 < L) (hu : IsUnit ↑p)
+  (ht : ↑p * ↑t = ↑c) :
+  FirstPrimes.ReducedOrder.R (p * L) (c * (↑p * d)).natAbs = FirstPrimes.ReducedOrder.R (p * L) (↑p * t * d).natAbs
+FirstPrimes.TripleLift.triple (v : ℕ) (hv : 0 < v) (c d : ℤ) (hc : ↑c ≠ 0) :
+  FirstPrimes.TripleLift.D (3 * v) c (3 * d) = 3 * FirstPrimes.TripleLift.D v c d
+FirstPrimes.TripleLift.lift_scaled (k v : ℕ) (hv : 0 < v) (c : ℤ) (hc : ↑c ≠ 0) :
+  FirstPrimes.TripleLift.scaled (3 * k) (3 * v) c 3 = 9 * FirstPrimes.TripleLift.scaled k v c 1
+FirstPrimes.TripleLift.support {R : ℤ → Prop} {k : ℕ} {ps : List ℤ} {x : ℤ} (pos : 0 < k) (dvd : x * ps.prod ∣ ↑k)
+  (xp : 0 < x) (hp : ∀ p ∈ ps, 0 < p) (h : ∀ (z : ℤ) (v : ℕ), 0 < v → ↑k = z * ↑v → R z) :
+  FirstPrimes.MobiusParity.OnCube R ps x
+FirstPrimes.TripleLift.adjoined_bit {k : ℕ} {ps : List ℤ} {c b e : ℤ} {f g a h : ℤ → ℤ} (pos : 0 < k)
+  (dvd : ps.prod ∣ ↑k) (hp : ∀ p ∈ ps, 0 < p) (len : 2 ≤ ps.length) (hc : ↑c ≠ 0)
+  (vf : FirstPrimes.TripleLift.Values k c 1 f) (vg : FirstPrimes.TripleLift.Values k c 3 g)
+  (vh : FirstPrimes.TripleLift.Values (3 * k) c 3 h) (hf : FirstPrimes.MobiusParity.Fits f a ps 1 b)
+  (hg : FirstPrimes.MobiusParity.Fits g a ps 1 e) :
+  FirstPrimes.MobiusParity.bit (3 :: ps) h =
+    FirstPrimes.MobiusParity.bit ps (FirstPrimes.MobiusParity.weighted f) +
+      FirstPrimes.MobiusParity.bit ps (FirstPrimes.MobiusParity.weighted g)
+FirstPrimes.TripleLift.paired_bit {k : ℕ} {ps : List ℤ} {c b e : ℤ} {f g a h : ℤ → ℤ} (pos : 0 < k) (dvd : ps.prod ∣ ↑k)
+  (hp : ∀ p ∈ ps, 0 < p) (len : 2 ≤ ps.length) (hc : ↑c ≠ 0) (vg : FirstPrimes.TripleLift.Values (3 * k) c 3 g)
+  (vh : FirstPrimes.TripleLift.Values k c 1 h) (hf : FirstPrimes.MobiusParity.Fits f a ps 1 b)
+  (hg : FirstPrimes.MobiusParity.Fits g a ps 1 e) :
+  FirstPrimes.MobiusParity.bit ps f + FirstPrimes.MobiusParity.bit ps h =
+    FirstPrimes.MobiusParity.bit ps (FirstPrimes.MobiusParity.weighted f) +
+      FirstPrimes.MobiusParity.bit ps (FirstPrimes.MobiusParity.weighted g)
+FirstPrimes.TransferBits.Level.dvd' {k : ℕ} {ps : List ℕ} (l : FirstPrimes.TransferBits.Level k ps) :
+  (FirstPrimes.TransferBits.primes ps).prod ∣ ↑k
+FirstPrimes.TransferBits.Level.pos' {k : ℕ} {ps : List ℕ} (l : FirstPrimes.TransferBits.Level k ps) (p : ℤ) :
+  p ∈ FirstPrimes.TransferBits.primes ps → 0 < p
+FirstPrimes.TransferBits.Level.len' {k : ℕ} {ps : List ℕ} (l : FirstPrimes.TransferBits.Level k ps) :
+  2 ≤ (FirstPrimes.TransferBits.primes ps).length
+FirstPrimes.TransferBits.exact_leaf {k : ℕ} {c d : ℤ} (hk : 0 < k) (h : FirstPrimes.TransferBits.Leaf k c d) (z : ℤ)
+  (v : ℕ) (hv : 0 < v) (eq : ↑k = z * ↑v) :
+  ↑(FirstPrimes.TransferBits.dataAt k c d z) = FirstPrimes.TripleLift.scaled k v c d ∧
+    2 ∣
+      FirstPrimes.TransferBits.dataAt k c d z -
+        FirstPrimes.ReducedOrder.eps (FirstPrimes.ReducedOrder.R k (z.natAbs * (c * d).natAbs))
+FirstPrimes.TransferBits.values {k : ℕ} {c d : ℤ} (hk : 0 < k) (h : FirstPrimes.TransferBits.Leaf k c d) :
+  FirstPrimes.TripleLift.Values k c d (FirstPrimes.TransferBits.dataAt k c d)
+FirstPrimes.TransferBits.fits {k : ℕ} {ps : List ℕ} {c d : ℤ} (l : FirstPrimes.TransferBits.Level k ps)
+  (h : FirstPrimes.TransferBits.Leaf k c d) (a : ℤ → ℤ)
+  (ha : ∀ p ∈ ps, a ↑p = FirstPrimes.ReducedOrder.slope k (c * d).natAbs ↑p) :
+  FirstPrimes.MobiusParity.Fits (FirstPrimes.TransferBits.dataAt k c d) a (FirstPrimes.TransferBits.primes ps) 1
+    (FirstPrimes.ReducedOrder.eps (FirstPrimes.ReducedOrder.R k (c * d).natAbs))
+FirstPrimes.TransferBits.integral {k : ℕ} {ps : List ℕ} {c d : ℤ} (l : FirstPrimes.TransferBits.Level k ps)
+  (h : FirstPrimes.TransferBits.Leaf k c d) :
+  2 ∣ FirstPrimes.MobiusParity.alt (FirstPrimes.TransferBits.primes ps) (FirstPrimes.TransferBits.dataAt k c d) 1 ∧
+    2 ∣
+      FirstPrimes.MobiusParity.alt (FirstPrimes.TransferBits.primes ps)
+        (FirstPrimes.MobiusParity.weighted (FirstPrimes.TransferBits.dataAt k c d)) 1
+FirstPrimes.TransferBits.adjoined {k : ℕ} {ps : List ℕ} {c : ℤ} (l : FirstPrimes.TransferBits.Level k ps) (no : ¬3 ∣ k)
+  (hc : ↑c ≠ 0) (h1 : FirstPrimes.TransferBits.Leaf k c 1) (h3 : FirstPrimes.TransferBits.Leaf k c 3)
+  (ht : FirstPrimes.TransferBits.Leaf (3 * k) c 3) :
+  FirstPrimes.TransferBits.j (3 * k) (3 :: ps) c 3 =
+    FirstPrimes.TransferBits.w k ps c 1 + FirstPrimes.TransferBits.w k ps c 3
+FirstPrimes.TransferBits.paired {k : ℕ} {ps : List ℕ} {c : ℤ} (l : FirstPrimes.TransferBits.Level k ps)
+  (upper : FirstPrimes.TransferBits.Level (3 * k) ps) (three : 3 ∣ k) (hc : ↑c ≠ 0)
+  (h1 : FirstPrimes.TransferBits.Leaf (3 * k) c 1) (h3 : FirstPrimes.TransferBits.Leaf (3 * k) c 3)
+  (hl : FirstPrimes.TransferBits.Leaf k c 1) :
+  FirstPrimes.TransferBits.j (3 * k) ps c 1 + FirstPrimes.TransferBits.j k ps c 1 =
+    FirstPrimes.TransferBits.w (3 * k) ps c 1 + FirstPrimes.TransferBits.w (3 * k) ps c 3
+FirstPrimes.TransferBits.move {ps : List ℕ} {c d : ℤ} (p L : ℕ) [Fact (Nat.Prime p)] [NeZero L] (u : (ZMod L)ˣ)
+  (hu : ↑u = ↑p) (t : ℤ) (hc : ↑c ≠ 0) (hd : ↑d ≠ 0) (ht : ↑p * ↑t = ↑c) (odd : 2 ≠ 0)
+  (l : FirstPrimes.TransferBits.Level (p * L) ps) (h1 : FirstPrimes.TransferBits.Leaf (p * L) c (↑p * d))
+  (h2 : FirstPrimes.TransferBits.Leaf (p * L) (↑p * t) d) (left : FirstPrimes.TransferBits.Identifies p L ps c (↑p * d))
+  (right : FirstPrimes.TransferBits.Identifies p L ps (↑p * t) d) :
+  FirstPrimes.TransferBits.j (p * L) ps c (↑p * d) = FirstPrimes.TransferBits.j (p * L) ps (↑p * t) d
+FirstPrimes.DirectMove.lift (p v : ℕ) [Fact (Nat.Prime p)] (hv : 0 < v) (c d : ℤ) (hc : ↑c ≠ 0) :
+  FirstPrimes.TripleLift.D (p * v) c (↑p * d) = ↑p * FirstPrimes.TripleLift.D v c d
+FirstPrimes.DirectMove.scale (p v : ℕ) [NeZero v] (cop : p.Coprime v) (a b : ℤ) :
+  FirstPrimes.TripleLift.D v (↑p * a) (↑p * b) = FirstPrimes.TripleLift.D v a b
+FirstPrimes.DirectMove.symmetry (v : ℕ) (a b : ℤ) : FirstPrimes.TripleLift.D v a b = FirstPrimes.TripleLift.D v b a
+FirstPrimes.DirectMove.cross (p v : ℕ) [Fact (Nat.Prime p)] (hv : 0 < v) (cop : p.Coprime v) (c d t : ℤ) (hc : ↑c ≠ 0)
+  (hd : ↑d ≠ 0) (ht : ↑p * ↑t = ↑c) :
+  FirstPrimes.TripleLift.D (p * v) c (↑p * d) = ↑p * FirstPrimes.TripleLift.D v (↑p * t) d ∧
+    FirstPrimes.TripleLift.D (p * v) (↑p * t) d = ↑p * FirstPrimes.TripleLift.D v c (↑p * d)
+FirstPrimes.DirectMove.cross_scaled (p v L : ℕ) [Fact (Nat.Prime p)] (hv : 0 < v) (dv : v ∣ L) (cop : p.Coprime L)
+  (odd : 2 ≠ 0) (c d t : ℤ) (hc : ↑c ≠ 0) (hd : ↑d ≠ 0) (ht : ↑p * ↑t = ↑c) :
+  FirstPrimes.TripleLift.scaled (p * L) (p * v) c (↑p * d) = ↑p * FirstPrimes.TripleLift.scaled (p * L) v (↑p * t) d ∧
+    FirstPrimes.TripleLift.scaled (p * L) (p * v) (↑p * t) d = ↑p * FirstPrimes.TripleLift.scaled (p * L) v c (↑p * d)
+FirstPrimes.DirectMove.move (p L : ℕ) [Fact (Nat.Prime p)] (cop : p.Coprime L) (c d t : ℤ) (hc : ↑c ≠ 0) (hd : ↑d ≠ 0)
+  (ht : ↑p * ↑t = ↑c) {ps : List ℕ} (l : FirstPrimes.TransferBits.Level (p * L) (p :: ps))
+  (hf : FirstPrimes.TransferBits.Leaf (p * L) c (↑p * d)) (hg : FirstPrimes.TransferBits.Leaf (p * L) (↑p * t) d) :
+  FirstPrimes.TransferBits.j (p * L) (p :: ps) c (↑p * d) = FirstPrimes.TransferBits.j (p * L) (p :: ps) (↑p * t) d
+FirstPrimes.FinitePath.cubic (x y z a b c : ℚ) :
+  FirstPrimes.FinitePath.jump x y z a b c = 2 * a * (y * z) + 2 * b * (z * x) + 2 * c * (x * y) + 2 * a * b * c
+FirstPrimes.FinitePath.regroup {ι : Type} [Fintype ι] (σ : Equiv.Perm ι) (U V W A B C i j k : ι → ℚ) (a b c : ℚ)
+  (up : ∀ (x : ι), U x + a = A (σ x) + i (σ x) / 2) (um : ∀ (x : ι), U x - a = A x - i x / 2)
+  (vp : ∀ (x : ι), V x + b = B (σ x) + j (σ x) / 2) (vm : ∀ (x : ι), V x - b = B x - j x / 2)
+  (wp : ∀ (x : ι), W x + c = C (σ x) + k (σ x) / 2) (wm : ∀ (x : ι), W x - c = C x - k x / 2) :
+  ∑ x, FirstPrimes.FinitePath.jump (U x) (V x) (W x) a b c =
+    ∑ x, FirstPrimes.FinitePath.jump (A x) (B x) (C x) (i x / 2) (j x / 2) (k x / 2)
+FirstPrimes.FinitePath.slice (m R k : ℕ) (hm : 0 < m) (hr : 0 < R) :
+  ∑ j ∈ Finset.range R, FirstPrimes.FinitePath.sample m R k j = (2 * ↑k + 1 - ↑m) / (2 * ↑m)
+FirstPrimes.FinitePath.moment {ι : Type} [Fintype ι] (V W : ι → ℚ) (m R T : ℕ) (r g : ℚ) (hm : 0 < m) (hr : 0 < R)
+  (ht : 0 < T) (fac : ↑m = r * g)
+  (crt :
+    ∑ x, V x * W x =
+      g *
+        ∑ k ∈ Finset.range m,
+          (∑ i ∈ Finset.range R, FirstPrimes.FinitePath.sample m R k i) *
+            ∑ j ∈ Finset.range T, FirstPrimes.FinitePath.sample m T k j) :
+  12 * r * ∑ x, V x * W x = ↑m ^ 2 - 1
+FirstPrimes.FinitePath.crt_product (R T : ℕ) [NeZero R] [NeZero T] (h : R.Coprime T) (f g : ℕ → ℚ) :
+  ∑ x ∈ Finset.range (R * T), f (x % R) * g (x % T) = (∑ i ∈ Finset.range R, f i) * ∑ j ∈ Finset.range T, g j
+FirstPrimes.FinitePath.grid_pair (m R T g : ℕ) [NeZero R] [NeZero T] (hm : 0 < m) (h : R.Coprime T) :
+  ∑ j ∈ Finset.range (g * (R * T) * m), FirstPrimes.FinitePath.grid m R j * FirstPrimes.FinitePath.grid m T j =
+    ↑g *
+      ∑ k ∈ Finset.range m,
+        (∑ i ∈ Finset.range R, FirstPrimes.FinitePath.sample m R k i) *
+          ∑ l ∈ Finset.range T, FirstPrimes.FinitePath.sample m T k l
+FirstPrimes.FinitePath.grid_eq (m R j : ℕ) (hm : 0 < m) (hr : 0 < R) :
+  FirstPrimes.FinitePath.mid (m * R) j = FirstPrimes.FinitePath.grid m R j
+FirstPrimes.FinitePath.midpoint_moment (m R T g M : ℕ) [NeZero R] [NeZero T] (r : ℚ) (hm : 0 < m) (h : R.Coprime T)
+  (fac : ↑m = r * ↑g) (size : M = g * (R * T) * m) :
+  12 * r * ∑ j, FirstPrimes.FinitePath.mid (m * R) ↑j * FirstPrimes.FinitePath.mid (m * T) ↑j = ↑m ^ 2 - 1
+FirstPrimes.FinitePath.left (n j : ℕ) :
+  FirstPrimes.FinitePath.mid n j - 1 / (2 * ↑n) = FirstPrimes.FinitePath.saw n j - FirstPrimes.FinitePath.hit n j / 2
+FirstPrimes.FinitePath.right (n j : ℕ) (hn : 0 < n) :
+  FirstPrimes.FinitePath.mid n j + 1 / (2 * ↑n) =
+    FirstPrimes.FinitePath.saw n (j + 1) + FirstPrimes.FinitePath.hit n (j + 1) / 2
+FirstPrimes.FinitePath.wrap (n M : ℕ) [NeZero M] (hn : 0 < n) (hd : n ∣ M) (j : Fin M) :
+  FirstPrimes.FinitePath.mid n ↑j + 1 / (2 * ↑n) =
+    FirstPrimes.FinitePath.saw n ↑(j + 1) + FirstPrimes.FinitePath.hit n ↑(j + 1) / 2
+FirstPrimes.FinitePath.grid_regroup (a b c M : ℕ) [NeZero M] (ha : 0 < a) (hb : 0 < b) (hc : 0 < c) (da : a ∣ M)
+  (db : b ∣ M) (dc : c ∣ M) :
+  ∑ x,
+      FirstPrimes.FinitePath.jump (FirstPrimes.FinitePath.mid a ↑x) (FirstPrimes.FinitePath.mid b ↑x)
+        (FirstPrimes.FinitePath.mid c ↑x) (1 / (2 * ↑a)) (1 / (2 * ↑b)) (1 / (2 * ↑c)) =
+    ∑ x,
+      FirstPrimes.FinitePath.jump (FirstPrimes.FinitePath.saw a ↑x) (FirstPrimes.FinitePath.saw b ↑x)
+        (FirstPrimes.FinitePath.saw c ↑x) (FirstPrimes.FinitePath.hit a ↑x / 2) (FirstPrimes.FinitePath.hit b ↑x / 2)
+        (FirstPrimes.FinitePath.hit c ↑x / 2)
+FirstPrimes.FinitePath.reciprocity {ι : Type} [Fintype ι] (U V W A B C i j k : ι → ℚ) (r s t M p q w : ℚ)
+  (size : ↑(Fintype.card ι) = M) (level : r * s * t = M) (nz : M ≠ 0) (pU : 12 * r * ∑ x, V x * W x = p - 1)
+  (pV : 12 * s * ∑ x, W x * U x = q - 1) (pW : 12 * t * ∑ x, U x * V x = w - 1)
+  (total :
+    ∑ x, FirstPrimes.FinitePath.jump (U x) (V x) (W x) (r / (2 * M)) (s / (2 * M)) (t / (2 * M)) =
+      ∑ x, FirstPrimes.FinitePath.jump (A x) (B x) (C x) (i x / 2) (j x / 2) (k x / 2)) :
+  12 * M * (∑ x, i x * (B x * C x) + ∑ x, j x * (C x * A x) + ∑ x, k x * (A x * B x) + (∑ x, i x * j x * k x) / 4) =
+    p + q + w
+FirstPrimes.FinitePath.edge (v c d gc gd X Y x y D : ℚ)
+  (hv : 12 * D = -3 * v + v ^ 2 / (c * d) + d / c * gc ^ 2 + c / d * gd ^ 2 - 12 * v * (X - Y))
+  (h1 : 0 = -3 + 1 / (c * d) + d / c + c / d - 12 * (x - y)) :
+  12 * D =
+    12 * v * (Y - v * y) - 12 * v * (X - v * x) + 3 * v * (v - 1) + d / c * (gc ^ 2 - v ^ 2) + c / d * (gd ^ 2 - v ^ 2)
+FirstPrimes.FinitePath.path (F c e b D : ℕ → ℚ) (v : ℚ) (n : ℕ) (nonzero : ∀ i < n, c (i + 1) ≠ 0) (beg : F 1 = 0)
+  (zero : c 0 = 0) (adj : ∀ i < n, c i + c (i + 2) = b i * c (i + 1))
+  (edge :
+    ∀ i < n,
+      12 * D i =
+        F (i + 2) - F (i + 1) + 3 * v * (v - 1) + c (i + 2) / c (i + 1) * e (i + 1) +
+          c (i + 1) / c (i + 2) * e (i + 2)) :
+  12 * ∑ i ∈ Finset.range n, D i =
+    F (n + 1) + 3 * v * (v - 1) * ↑n + ∑ i ∈ Finset.range n, b i * e (i + 1) + c n / c (n + 1) * e (n + 1)
+FirstPrimes.DirectMove.sum_val (v : ℕ) [NeZero v] (f : ℕ → ℚ) : ∑ j, f j.val = ∑ j ∈ Finset.range v, f j
+FirstPrimes.DirectMove.zm (v : ℕ) [NeZero v] (a b : ℤ) :
+  FirstPrimes.TripleLift.D v a b =
+    ↑v * ∑ i, FirstPrimes.SawMove.A (↑(↑a * i).val / ↑v) * FirstPrimes.SawMove.A (↑(↑b * i).val / ↑v)
+FirstPrimes.LeafParity.eval {v : ℕ} [NeZero v] {x : ZMod v} (h : x ≠ 0) :
+  FirstPrimes.LeafParity.a x = ↑x.val / ↑v - 1 / 2
+FirstPrimes.LeafParity.neg {v : ℕ} [NeZero v] (x : ZMod v) : FirstPrimes.LeafParity.a (-x) = -FirstPrimes.LeafParity.a x
+FirstPrimes.LeafParity.pair {v : ℕ} [NeZero v] (u : ZMod v) (m : ℕ) (eq : v = 2 * m + 1) :
+  ∑ i, FirstPrimes.LeafParity.term u i = 2 * ∑ j ∈ Finset.range m, FirstPrimes.LeafParity.term u ↑(j + 1)
+FirstPrimes.LeafParity.single {v : ℕ} [NeZero v] {k : ℕ} (odd : Odd k) (dvd : v ∣ k) {u : ZMod v} (hu : IsUnit u)
+  (i : ℕ) (hi : 0 < i) (lt : 2 * i < v) : ∃ t, 2 * ↑k * ↑v * FirstPrimes.LeafParity.term u ↑i = ↑(↑i + 2 * t)
+FirstPrimes.LeafParity.triangle (m : ℕ) :
+  ∃ t, ∑ i ∈ Finset.range m, (↑i + 1) = FirstPrimes.ReducedOrder.eps (2 * m + 1) + 2 * t
+FirstPrimes.LeafParity.unit_sum {v : ℕ} [NeZero v] {k : ℕ} (odd : Odd k) (dvd : v ∣ k) {u : ZMod v} (hu : IsUnit u) :
+  ∃ t, ↑k * ↑v * ∑ i, FirstPrimes.LeafParity.term u i = ↑(FirstPrimes.ReducedOrder.eps v + 2 * t)
+FirstPrimes.LeafParity.units {v : ℕ} [NeZero v] {k : ℕ} (odd : Odd k) (dvd : v ∣ k) (c d : ℤ) (hc : IsUnit ↑c)
+  (hd : IsUnit ↑d) : ∃ t, FirstPrimes.TripleLift.scaled k v c d = ↑(FirstPrimes.ReducedOrder.eps v + 2 * t)
+FirstPrimes.LeafParity.unit_cast {v : ℕ} {c : ℤ} (hc : c.natAbs.Coprime v) : IsUnit ↑c
+FirstPrimes.LeafParity.level {k : ℕ} (odd : Odd k) (v : ℕ) (hv : 0 < v) (dvd : v ∣ k) (c d : ℤ)
+  (pr : FirstPrimes.LeafParity.Prim v c d) :
+  ∃ t,
+    FirstPrimes.TripleLift.scaled k v c d =
+      ↑(FirstPrimes.ReducedOrder.eps (FirstPrimes.ReducedOrder.R v (c * d).natAbs) + 2 * t)
+FirstPrimes.LeafParity.leaf {k : ℕ} {c d : ℤ} (odd : Odd k) (pr : FirstPrimes.LeafParity.Prim k c d) :
+  FirstPrimes.TransferBits.Leaf k c d
+FirstPrimes.LeafParity.one (k : ℕ) (c : ℤ) : FirstPrimes.LeafParity.Prim k c 1
+FirstPrimes.LeafParity.three (k : ℕ) {c : ℤ} (hc : ↑c ≠ 0) : FirstPrimes.LeafParity.Prim k c 3
+FirstPrimes.LeafParity.adjoined {k : ℕ} {ps : List ℕ} {c : ℤ} (l : FirstPrimes.TransferBits.Level k ps) (no : ¬3 ∣ k)
+  (hc : ↑c ≠ 0) :
+  FirstPrimes.TransferBits.j (3 * k) (3 :: ps) c 3 =
+    FirstPrimes.TransferBits.w k ps c 1 + FirstPrimes.TransferBits.w k ps c 3
+FirstPrimes.LeafParity.paired {k : ℕ} {ps : List ℕ} {c : ℤ} (l : FirstPrimes.TransferBits.Level k ps)
+  (upper : FirstPrimes.TransferBits.Level (3 * k) ps) (div : 3 ∣ k) (hc : ↑c ≠ 0) :
+  FirstPrimes.TransferBits.j (3 * k) ps c 1 + FirstPrimes.TransferBits.j k ps c 1 =
+    FirstPrimes.TransferBits.w (3 * k) ps c 1 + FirstPrimes.TransferBits.w (3 * k) ps c 3
+FirstPrimes.LeafParity.move (p L : ℕ) [Fact (Nat.Prime p)] (cop : p.Coprime L) (c d t : ℤ) (hc : ↑c ≠ 0) (hd : ↑d ≠ 0)
+  (ht : ↑p * ↑t = ↑c) {ps : List ℕ} (l : FirstPrimes.TransferBits.Level (p * L) (p :: ps))
+  (pr : FirstPrimes.LeafParity.Prim (p * L) c (↑p * d)) :
+  FirstPrimes.TransferBits.j (p * L) (p :: ps) c (↑p * d) = FirstPrimes.TransferBits.j (p * L) (p :: ps) (↑p * t) d
+FirstPrimes.VanishingBridge.Laws.neg_right {H : ℤ → ℤ → FirstPrimes.Adjacent.Bit}
+  (h : FirstPrimes.VanishingBridge.Laws H) (a b : ℤ) : H a (-b) = H a b
+FirstPrimes.VanishingBridge.add_value {k : ℕ} {ps : List ℕ} (l : FirstPrimes.TransferBits.Level k ps) (no : ¬3 ∣ k)
+  (x : ℤ) (hx : x % 3 ≠ 0) : FirstPrimes.VanishingBridge.addThree k ps x 3 = FirstPrimes.VanishingBridge.boundary k ps x
+FirstPrimes.VanishingBridge.compare_value {k : ℕ} {ps : List ℕ} (l : FirstPrimes.TransferBits.Level k ps)
+  (upper : FirstPrimes.TransferBits.Level (3 * k) ps) (div : 3 ∣ k) (x : ℤ) (hx : x % 3 ≠ 0) :
+  FirstPrimes.VanishingBridge.compareThree k ps x 1 = FirstPrimes.VanishingBridge.boundary (3 * k) ps x
+FirstPrimes.VanishingBridge.adjoined {k : ℕ} {ps : List ℕ} (l : FirstPrimes.TransferBits.Level k ps) (no : ¬3 ∣ k)
+  (laws : FirstPrimes.VanishingBridge.Laws (FirstPrimes.VanishingBridge.addThree k ps))
+  (normal :
+    ∀ (a b : ℤ),
+      FirstPrimes.LeafParity.Prim (3 * k) a b →
+        b % 3 = 0 →
+          ∃ t,
+            t % 3 ≠ 0 ∧ FirstPrimes.VanishingBridge.addThree k ps a b = FirstPrimes.VanishingBridge.addThree k ps t 3)
+  (zero : ∀ (t : ℤ), t % 3 ≠ 0 → FirstPrimes.VanishingBridge.boundary k ps t = 0) (x y : ℤ) :
+  FirstPrimes.VanishingBridge.addThree k ps x y = 0
+FirstPrimes.VanishingBridge.paired {k : ℕ} {ps : List ℕ} (l : FirstPrimes.TransferBits.Level k ps)
+  (upper : FirstPrimes.TransferBits.Level (3 * k) ps) (div : 3 ∣ k)
+  (laws : FirstPrimes.VanishingBridge.Laws (FirstPrimes.VanishingBridge.compareThree k ps))
+  (per :
+    ∀ (t : ℤ),
+      FirstPrimes.VanishingBridge.compareThree k ps (t + ↑(3 * k)) 1 =
+        FirstPrimes.VanishingBridge.compareThree k ps t 1)
+  (normal :
+    ∀ (a b : ℤ),
+      FirstPrimes.LeafParity.Prim (3 * k) a b →
+        a % 3 ≠ 0 →
+          b % 3 ≠ 0 →
+            ∃ t,
+              t % 3 ≠ 0 ∧
+                t.natAbs.gcd (3 * k) = (a * b).natAbs.gcd (3 * k) ∧
+                  FirstPrimes.VanishingBridge.compareThree k ps a b = FirstPrimes.VanishingBridge.compareThree k ps t 1)
+  (constant :
+    ∀ (s t : ℤ),
+      s % 3 ≠ 0 →
+        t % 3 ≠ 0 →
+          s.natAbs.gcd (3 * k) = t.natAbs.gcd (3 * k) →
+            FirstPrimes.VanishingBridge.boundary (3 * k) ps s = FirstPrimes.VanishingBridge.boundary (3 * k) ps t)
+  (base : FirstPrimes.VanishingBridge.boundary (3 * k) ps 1 = 0) (x y : ℤ) (hx : x % 3 ≠ 0) (hy : y % 3 ≠ 0) :
+  FirstPrimes.VanishingBridge.compareThree k ps x y = 0

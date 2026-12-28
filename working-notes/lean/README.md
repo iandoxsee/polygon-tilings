@@ -1,12 +1,37 @@
 # Lean checks for first appearances of primes
 
-**Partial formalization · Lean 4.24.0 and Mathlib v4.24.0.** This package contains 37 modules checking parts of the [working notes](../README.md). The full Pell, Fibonacci and Lucas classifications remain research proposals. Ian Doxsee used Astra 6.3 extensively in the underlying research. ChatGPT and Codex assisted with the mathematics, code, formal proofs, tests and exposition.
+**Partial formalization · Lean 4.24.0 and Mathlib v4.24.0.** This package contains 47 modules checking parts of the [working notes](../README.md). The full Pell, Fibonacci and Lucas classifications remain research proposals. Ian Doxsee used Astra 6.3 extensively in the underlying research. ChatGPT and Codex assisted with the mathematics, code, formal proofs, tests and exposition.
+
+## From the recurrence to the local sums
+
+Ten modules accompany the [factor move proof](../fibonacci/factor-move.pdf) and the [finite path proof](../fibonacci/finite-path.pdf). The full [statements](statements.txt) and [axiom report](axioms.txt) include these results. The numbering below follows the [standalone manuscript](../fibonacci/unrestricted.pdf).
+
+### Section 2
+
+* [CycloOrder](FirstPrimes/CycloOrder.lean) derives the order test using the recurrence. Given the integer divisor product `Factors`, the quotient at a proper index multiple is a Lucas term for a new recurrence. When the two new roots coincide modulo the prime, the repeated-root formula controls the quotient. This rules out an order below the prime-to-characteristic part. The theorem `outside_largest` also checks the multiplicity and first appearance for primes other than the largest odd index prime when the odd part exceeds three.
+* [LinearIdeal](FirstPrimes/LinearIdeal.lean) treats a nonzero linear element $B=a+b\theta$ with coprime integer coefficients in a finite free Dedekind domain generated over the integers by $\theta$. It proves that the quotient by $(B)$ is cyclic, verifies prime ideal uniqueness and residue degree one, and transfers the two possible norm shapes to ideal factorizations. `rows` addresses the coefficients of the three linear expressions.
+
+Separate steps still include the homogeneous cyclotomic product, identifying the ring of integers, evaluating the norm, joining the norm arguments to the recurrence, and the Hilbert symbol calculation.
+
+### Sections 4 and 5
+
+**Start at the end of [LeafParity](FirstPrimes/LeafParity.lean).** Its theorems `move`, `adjoined` and `paired` prove identities about actual finite sums given arithmetic hypotheses. Here `j` is the bit from the full divisor sum, and `w` uses the extra divisor weight. The supplied list should contain each distinct prime of the level once to match the paper. Some theorems also work with shorter lists. In `move` place the prime being transferred first.
+
+* [MobiusParity](FirstPrimes/MobiusParity.lean) takes alternating sums over a list of primes. The correction for two primes survives modulo four before halving. With more primes it disappears.
+* [ReducedOrder](FirstPrimes/ReducedOrder.lean) derives the necessary affine parity from the additive order of the product of the coordinates. It shows which increments agree when a factor of three is added.
+* [TripleLift](FirstPrimes/TripleLift.lean) sums the three lifts explicitly. [TransferBits](FirstPrimes/TransferBits.lean) links both transfers to actual rational sawtooth sums under a single-level parity hypothesis.
+* [DirectMove](FirstPrimes/DirectMove.lean) pairs divisors to prove the factor move. The subsequent proof in [LeafParity](FirstPrimes/LeafParity.lean) discharges the parity hypothesis. It removes common factors by induction and proves the unit case by pairing opposite residues.
+* [VanishingBridge](FirstPrimes/VanishingBridge.lean) connects these boundary values to the earlier [vanishing proofs](FirstPrimes/ThreeVanishing.lean). Its two final theorems still take the local laws, reduction to representatives and the requisite boundary behavior as inputs. Formalizing the four-term law for these sums, iterating moves, and deriving the boundary behavior from the interval and sign lemmas remain open steps.
+
+### Section 6
+
+[FinitePath](FirstPrimes/FinitePath.lean) checks the cubic expansion, grid moments, boundary regrouping, edge subtraction and telescoping for the finite proof. The identification with concrete boundary Dedekind sums, arithmetic specialization of the grid parameters, and full weighted modular argument remain on paper.
 
 ## Local steps in the unrestricted argument
 
 Four modules accompany the [adversarial review](../fibonacci/adversarial/README.md). The [statement log](statements.txt) displays every assumption.
 
-* [SawMove](FirstPrimes/SawMove.lean) defines the rational sawtooth with value zero at integers. It proves distribution over lifts, the full local sum used at 3, and the signed equality of the two half differences in (4). Here `S` is the unit sum divided by the level, in coordinates $r/p+s/L$ with $r$ nonzero and $s$ a unit. The proof needs $p$ prime and invertible modulo $L$. The passage from this parametrization to the original divisor sum and the parity correction (2) remain to be formalized.
+* [SawMove](FirstPrimes/SawMove.lean) defines the rational sawtooth with value zero at integers. It proves distribution over lifts, the full local sum used at 3, and the signed equality of the two half differences in (4). Here `S` is the unit sum divided by the level, in coordinates $r/p+s/L$ with $r$ nonzero and $s$ a unit. The proof needs $p$ prime and invertible modulo $L$. The direct proof above bypasses this parametrization and now verifies the parity correction (2).
 * [ThreeCharacter](FirstPrimes/ThreeCharacter.lean) proves the exceptional sign law is impossible for all primes $q\ge7$ given (1) and (7) restricted to the gcd class, expressed over the field modulo $q$. It constructs the inverse of the fractional linear map and avoids at most five residues. The Chinese remainder step is on paper.
 * [ThreeVanishing](FirstPrimes/ThreeVanishing.lean) proves the final vanishing deductions in both branches of §5. The adjoined case uses Euclidean descent from vanishing at pairs touching 3. The paired case uses symmetry and reduction to a representative $(t,1)$, reusing [Adjacent](FirstPrimes/Adjacent.lean). It also checks the shear in both orientations at an interior vertex. The local laws are hypotheses, with the bit extended by zero on nonprimitive pairs.
 * [OddDegree](FirstPrimes/OddDegree.lean) proves the corrected §7 coefficient argument. Earlier even terms are allowed. Given the factorization modulo two and the first odd coefficient of the remaining factor, a rational square root cannot have bounded denominators. Deriving the factorization and identifying the coefficient for the eta product are paper steps.
@@ -110,6 +135,6 @@ lake env lean Audit.lean > local-axioms.txt
 diff -u axioms.txt local-axioms.txt
 ~~~
 
-[Audit.lean](Audit.lean) requests axiom dependencies for 233 declarations. [The saved output](axioms.txt) contains only `propext`, `Classical.choice` and `Quot.sound` or subsets thereof. The project uses no proof placeholders or native decision procedure. A successful build checks the precise statements in the files. It cannot certify that a manuscript supplies the hypotheses of those statements.
+[Audit.lean](Audit.lean) requests axiom dependencies for 346 declarations. [The saved output](axioms.txt) contains only `propext`, `Classical.choice` and `Quot.sound` or subsets thereof. The project uses no proof placeholders or native decision procedure. A successful build checks the precise statements in the files. It cannot certify that a manuscript supplies the hypotheses of those statements.
 
 **Remaining issue for the original route.** The principal ideal property for this ring is still assumed in Lean. The [new reciprocity argument](../reciprocity/README.md) avoids this hypothesis for odd coefficients on paper. It has not been formalized. The paper proposes an integral basis, a discriminant computation, a Minkowski bound, and generators for the small prime ideals. None of these is supplied by a clean axiom report. See [the statements](statements.txt) to distinguish premises from conclusions.

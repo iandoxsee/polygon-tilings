@@ -35,3 +35,13 @@ import FirstPrimes.ThreeCharacter
 import FirstPrimes.SawMove
 import FirstPrimes.ThreeVanishing
 import FirstPrimes.OddDegree
+import FirstPrimes.CycloOrder
+import FirstPrimes.LinearIdeal
+import FirstPrimes.MobiusParity
+import FirstPrimes.ReducedOrder
+import FirstPrimes.TripleLift
+import FirstPrimes.TransferBits
+import FirstPrimes.DirectMove
+import FirstPrimes.FinitePath
+import FirstPrimes.LeafParity
+import FirstPrimes.VanishingBridge

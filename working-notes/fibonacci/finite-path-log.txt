@@ -1,0 +1,6 @@
+grid triples 2600
+nonprimitive triples 494
+oriented edges 25880
+equation (10) 3708
+nonzero endpoint corrections 32292
+weighted differences divisible by J2 100

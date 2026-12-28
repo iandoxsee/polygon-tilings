@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="376" viewBox="0 0 980 376" role="img" aria-labelledby="title desc">
+<title id="title">A contribution at the middle vertex cancels</title>
+<desc id="desc">Along the two edges from 1 over 1 through 1 over 2 to 1 over 3, the first difference includes plus F at 1 over 2 and the second includes minus F at the same point. Only the endpoint values and explicit corrections remain.</desc>
+<rect width="980" height="376" fill="#f6fafc" rx="18"/>
+<g font-family="DejaVu Sans" fill="#102e44">
+<text x="38" y="52" font-size="32" font-weight="bold">Why the middle value disappears</text>
+<text x="39" y="88" font-size="20">Each edge contributes a difference of two F values, plus explicit corrections.</text>
+<path d="M145 146 H428 M518 146 H816" stroke="#3b6581" stroke-width="4"/>
+<path d="M410 135 L430 146 L410 157 M798 135 L818 146 L798 157" stroke="#3b6581" stroke-width="4" fill="none"/>
+<g font-size="24" font-weight="bold" text-anchor="middle">
+<rect x="54" y="117" width="96" height="58" rx="12" fill="#dcebf6"/><text x="102" y="155">1/1</text>
+<rect x="442" y="117" width="96" height="58" rx="12" fill="#c4ece2"/><text x="490" y="155">1/2</text>
+<rect x="830" y="117" width="96" height="58" rx="12" fill="#dcebf6"/><text x="878" y="155">1/3</text>
+</g>
+<g font-size="27" font-weight="bold" text-anchor="middle">
+<text x="186" y="233">− F(1, 1)</text>
+<rect x="304" y="195" width="172" height="55" rx="8" fill="#c4ece2"/>
+<text x="390" y="233" fill="#006555">+ F(1, 2)</text>
+<rect x="504" y="195" width="172" height="55" rx="8" fill="#c4ece2"/>
+<text x="590" y="233" fill="#006555">− F(1, 2)</text>
+<text x="794" y="233">+ F(1, 3)</text>
+<path d="M390 256 V268 H590 V256" stroke="#006555" stroke-width="2" fill="none"/>
+</g>
+<text x="490" y="294" font-size="21" font-weight="bold" text-anchor="middle" fill="#006555">These add to zero</text>
+<text x="490" y="345" font-size="20" text-anchor="middle">The same cancellation works at every interior vertex of a longer path.</text>
+</g></svg>
