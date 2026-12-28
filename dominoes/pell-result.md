@@ -19,6 +19,12 @@ For example the second line covers $3p$, $30p^2$ and $97p^{1000}$ for arbitraril
 
 A [refinement for very unequal factors](pell-unbalanced.md) also excludes $m=ap$ whenever $a\ge3$ and the prime $p$ is at least $(8a)^{40\varphi(a)}$. Both factors can vary. This leaves the general two-prime problem open.
 
+The [smaller-field argument](pell-radical.md) sharpens the ceiling for repeated factors in $a$. For example, a square at $p^2q$ with $q>p^2$ requires $\log q=O(p^2)$.
+
+### A separate obstruction at arbitrary indices
+
+The [rank test](paley-rank.md) and [two prime sieves](paley-sieve.md) propose that **$qL_m$ cannot be square for any odd prime $q\mid m$ below $2^{32}$**. Here $m$ itself has no upper bound. This allows a direct reduction to the ordinary square question for all mixed indices with prime factors below that cutoff. The same note gives a convergent reciprocal sum over the potentially obstructing primes.
+
 ### Two-prime square test
 
 The [all-exponent congruence proof](pell-pair-powers.md) proposes that for $p<q$ distinct primes and $a,b\ge1$, a square $L_{p^a q^b}$ requires $q>10^{90}$ and $\min(a,b)=1$. For every gap from 4 through 230 at any size it also establishes the stronger odd-valuation condition. See the [verifier](pell-pair-powers.cpp) and the [earlier first-power argument](pell-pairs.md).

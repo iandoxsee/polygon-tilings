@@ -104,6 +104,17 @@ Width 13 dominoes          weight 1 → 112         weight 2 → 128
 Five rows of forests       rational weight > 0 → 32 terms
 ~~~
 
+**Which square test is still needed?** The [new prime sieve](dominoes/paley-sieve.md) and [Paley graph argument](dominoes/paley-rank.md) address the extra square class in the domino proof. The [smaller-field estimate](dominoes/pell-radical.md) improves the bound when one prime is very large.
+
+~~~text
+For mixed m with largest prime q below 2³²
+    Is L_m a square?             still a separate question
+    Is q times L_m a square?     ruled out in the proposed proof, any size m
+
+Index p²q with q very large     earlier bound on log q     new bound
+If L_(p²q) is a square         order p² log p             order p²
+~~~
+
 **Two primes.** For $p<q$ and all positive $a,b$, the [proposed two-prime result](dominoes/pell-pair-powers.md) rules out squares at $p^a q^b$ when $q\le10^{90}$. When both exponents are at least two it works at every size. The [verifier](dominoes/pell-pair-powers.cpp) tests residue classes.
 
 ~~~text

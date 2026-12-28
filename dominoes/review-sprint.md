@@ -11,6 +11,11 @@ These are working results developed with extensive assistance from Astra. The co
 5. In the [second proof at 2](local-two-more.md) check the choice of truncation length when one denominator is a nonunit and the argument grouping eight roots modulo 2. The last elimination requires a gcd of all cyclotomic coordinates.
 6. In the [forest calculation](forest-five.md), check the bound on the derivative variation, the nonvanishing of the Laurent polynomial under an angular shift, and the passage from a square in a larger abelian field to a square of a quotient in a smaller one. The two finite-field programs exclude orders and then test arguments. The large test must produce **empty standard output and six completion lines on standard error**.
 
+## Rank test and smaller-field estimate
+
+* In [the rank proof](paley-rank.md), check the quotient before taking the symbol. The two original terms can both have zero symbol. Check the even denominator and the cancellation of the factors at 2. The [two implementations](paley-sieve.md) both found 50,817,342 primes and one survivor eliminated at 67.
+* In [the smaller-field proof](pell-radical.md), check that all powers of the two roots can be moved into the arguments, that only odd valuations outside $2R$ contribute to the ideal estimate, and that the use of $Z\le L_a$ is confined to the stronger special case. Check the unit-height assumptions against Lemmas 3.5, 3.9 and Proposition 3.10 of the linked paper.
+
 ## New checks on repeated primes
 
 * Audit the [Lucas estimates](lucas-audit.md) and the [corner argument](lucas-corners.md) separately. In particular a product of powers need not be uniformly distributed on all nonzero residues. Check the proper subgroup average and re-run the [3,240 identities](lucas-corners.py).

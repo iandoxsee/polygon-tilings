@@ -19,6 +19,8 @@ In particular this addresses a range with **two varying primes**, taking $a=q$ p
              choose one with cost ≤ the average
 ~~~
 
+The [smaller-field estimate](pell-radical.md) improves the ceiling for multipliers with large repeated factors. It also bounds the product of primes of odd multiplicity even without assuming a square.
+
 ## 1. Choosing a factor
 
 Use the notation $f=\varphi(a)$, $K=\mathbb Q(\sqrt2,\zeta_a)$, $b=[K:\mathbb Q]$, $x=-\alpha^{2p}$. Put $D=2f$ if $8\mid a$ and $D=4f$ otherwise. Thus $2b\le D$. Assume $L_{ap}$ is a square. We have

@@ -31,6 +31,8 @@ The first result extends [the squarefree calculation](pell-pairs.md). For $p^2q$
              outside prime has odd valuation.
 ~~~
 
+The [arbitrary-index extension](paley-rank.md) removes the two-prime restriction on the extra square class. Its [prime sieve](paley-sieve.md) excludes that class at every mixed index whose largest prime is below $2^{32}$.
+
 ## 1. A finite list of exponent patterns
 
 When both exponents are at least two we have $v\ge pq$. For $v\ge64$ apply the [trace bound](pell-prime.md#extending-the-prime-to-arbitrary-powers). Indeed $v\ge\varphi(pq)/4$ and $4\mid\varphi(pq)$ when both primes are odd. For $p=2$ use the separate bound there for radical $2q$, since $v\ge q$. All remaining cases with $v<64$ here have both primes below 64 and are checked directly.

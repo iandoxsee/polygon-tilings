@@ -6,10 +6,14 @@
 
 [Beginner’s guide](../WALKTHROUGH.md) · [Working manuscript](manuscript.md) · [Prior work](priority.md) · [Adversarial review](audit.md)
 
+**Two distinct questions.** The [all-width recurrence proposal](all-widths.md) uses a fixed finite list of orders. It does not assume the general Pell square conjecture. The [irreducibility problem](stanley-density.md) has a separate proof and its exact density remains open.
+
 ## New research drafts
 
 | Question | Proposed answer | Checks and dependencies |
 |---|---|---|
+| What happens at arbitrary mixed indices? | [The extra square class is excluded for every largest prime below $2^{32}$](paley-sieve.md) | [Rank argument](paley-rank.md), [direct sieve](paley-sieve.cpp), [segmented sieve](paley-segments.cpp), [cycle check](paley-rank.py) |
+| What if $q$ is much larger than $p$ at index $p^2q$? | [Upper bound of order $p^2$ on $\log q$ for a square](pell-radical.md) | [Exact products](pell-radical.py) and the logarithmic estimate |
 | What if we test every power on the same prime tuple? | [At most $O_t(X^{t-0.3}\log X)$ exceptions](lucas-corners.md) among ordered tuples of $t$ distinct primes up to $X$, for fixed $t$ | [Cancellation checks](lucas-corners.py), character sums and trace cutoff |
 | Can we sharpen the bound for large divisors? | [Internal audit and proposed exponent $1/1000$](lucas-audit.md) for Lucas and Pell | Geometric valuations and an exponential moment |
 | Does the Pell density argument generalize? | [Lucas and Lehmer sequences](lucas-density.md), including Fibonacci, for powers growing up to any fixed power of the logarithm | [Local checks](lucas-check.py), character sums and the divisor estimate |
