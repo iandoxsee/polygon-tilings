@@ -19,6 +19,18 @@ For example the second line covers $3p$, $30p^2$ and $97p^{1000}$ for arbitraril
 
 A [refinement for very unequal factors](pell-unbalanced.md) also excludes $m=ap$ whenever $a\ge3$ and the prime $p$ is at least $(8a)^{40\varphi(a)}$. Both factors can vary. This leaves the general two-prime problem open.
 
+### Counting possible exceptions
+
+Three proposed arguments reach beyond the fixed-prime setting.
+
+| What is counted? | Proposed result |
+|---|---|
+| [Two varying primes](pell-box.md) $p,q\le X$ | At most $O(X^{17/10}\log X)$ exceptional pairs, even with comparable primes |
+| [All integers](pell-tail.md) | The proportion with even one exceptional divisor above $B$ tends uniformly to zero as $B$ grows |
+| [All domino widths](stanley-density.md) | Irreducibility of Stanley's explicit polynomial has a natural density strictly above zero and at most $29/35$ |
+
+Here an exceptional index lacks an odd prime outside the index occurring to odd valuation in its primitive factor. The second estimate implies density zero for squares of the primitive factor among all indices. It leaves open whether any further squares exist. The third result uses the second one and a separate argument on Galois orbits.
+
 ### Reading order
 
 1. The [first-exponent note](pell-prime.md) converts a hypothetical square at $ap$ to a unit very close to two in a field of bounded discriminant. A logarithmic lower bound sets a ceiling, then a modular calculation forces any prime candidate beyond it. The same note handles exponents at least three by a different argument.

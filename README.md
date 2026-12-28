@@ -104,6 +104,16 @@ Width 13 dominoes          weight 1 → 112         weight 2 → 128
 Five rows of forests       rational weight > 0 → 32 terms
 ~~~
 
+**How often can the Pell test fail?** A [two-prime estimate](dominoes/pell-box.md) leads to a [proposed density-zero result for all indices](dominoes/pell-tail.md). The [consequence for dominoes](dominoes/stanley-density.md) concerns irreducibility of the original polynomial. Its exact density remains open.
+
+~~~text
+Pick a large integer n
+   ├─ test L(n) alone             → failure rate tends to zero
+   └─ test every divisor of n     → 7 or 30 already obstruct some widths
+
+Proposed irreducibility density        0 < D ≤ 29/35
+~~~
+
 **Weights and factorization.** A [short argument for three factors](dominoes/three-factors.md) leaves just five identities at rational squared weights. The [irreducibility draft](dominoes/irreducibility.md) asks a different question about the same polynomial.
 
 ```text

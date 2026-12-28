@@ -11,6 +11,14 @@ These are working results developed with extensive assistance from Astra. The co
 5. In the [second proof at 2](local-two-more.md) check the choice of truncation length when one denominator is a nonunit and the argument grouping eight roots modulo 2. The last elimination requires a gcd of all cyclotomic coordinates.
 6. In the [forest calculation](forest-five.md), check the bound on the derivative variation, the nonvanishing of the Laurent polynomial under an angular shift, and the passage from a square in a larger abelian field to a square of a quotient in a smaller one. The two finite-field programs exclude orders and then test arguments. The large test must produce **empty standard output and six completion lines on standard error**.
 
+## Additional review for the density results
+
+* In the [box estimate](pell-box.md), check that the largest shift has a simple root even with the small factor $a$ present. Check the distinction between period $sR$ for the Pell character and the extra factor $\ell$ when a variable multiplier is used. The Fourier weights give exact uniformity for each pair of periods.
+* In the [divisor estimate](pell-tail.md), check the independent valuation comparison uniformly in $N$ and the ordering of events. The gap belongs to $n$ and is inherited by all divisors. The union bound over eligible divisors is unconditional.
+* In the [density theorem](stanley-density.md), check that the prime detecting a new radical stays unramified in the earlier field. In the even case the largest prime must be handled before appending the blocks that involve it.
+
+The small [box test](pell-box-test.py) checks the character identities on 287,568 residue tuples in 16 cases. The asymptotic estimates have no computational certification.
+
 ## What was checked
 
 | Calculation | Observed result |
