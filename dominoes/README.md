@@ -62,6 +62,7 @@ Width 13    128 choices   →  112 distinct roots   →    3 distinct factors
 | Can short cycles preserve the signs? | [Three-cycle and four-cycle obstructions](pell-three.md) | [Counting identities](pell-dedekind.md) |
 | What if both cubes are 1 up to sign at the other prime? | [Two-way cubic obstruction](pell-cubic.md) at all exponents | [Residue and sign checks](pell-cubic.py) |
 | Which larger primes rule out all smaller partners by a doubling test? | [Reciprocal roots and a Fourier argument](pell-reciprocal.md) | [Estimates and examples](pell-reciprocal.py) |
+| How restricted is a one-prime symmetry? | [Sum-free condition](pell-sumfree.md) · [Joint rank bound](pell-joint.md) · [Reciprocal projection](pell-projection.md) · [Order three](pell-triples.md) · [Odd subgroups](pell-edge.md) | [Constants](pell-projection.py) · [Triples](pell-triples.py) · [Subgroups](pell-edge.py) |
 | Can the weight grow without bound? | [One more than a power of two](pell-weights.md) covers odd indices and their doubles, including some pairs at arbitrary level differences | [Optional checks](pell-weights.py) |
 | What would a further square require? | [Modulo seven](pell-seven.md) forces 49 or a prime congruent to ±1 modulo 7 to divide the index | [Standalone verification](pell-seven.py) |
 | Can the number of primes grow arbitrarily? | [Two signs modulo 13](pell-thirteen.md) cover an infinite family with restricted residues | [Short verification](pell-thirteen.py) |
