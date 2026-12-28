@@ -28,6 +28,8 @@ The [rank test](paley-rank.md) and [two prime sieves](paley-sieve.md) propose th
 
 ### Unbounded numbers of distinct primes
 
+The [weight rule](pell-weights.md) gives nonsquares at odd $m$ and at $2m$ whenever the sum of $2^{v_2(p^2-1)-3}$ over distinct primes dividing $m$ is one of $3,5,9,17,33,\ldots$. In particular, for a pair with one prime in $\{3,5\}$ modulo 8 and the other in $\{1,7\}$ modulo 8, there is no level-gap restriction. See the [optional checks](pell-weights.py).
+
 The [modulo-seven proof](pell-seven.md) proposes that for every $n\ge2$ with $49\nmid n$ and no prime factor congruent to $\pm1$ modulo 7, the only squares occur at 7 and 30. It allows any power of two. See the [standalone verifier](pell-seven.py).
 
 The [modulo-13 proof](pell-thirteen.md) treats odd indices with at least two distinct primes, all congruent to $\pm2,\pm3,\pm4,\pm6\bmod13$, with an even number of distinct prime factors congruent to $\pm2,\pm6$. Every positive exponent is allowed. The proof also treats these indices multiplied by 13 once. See the [sign table check](pell-thirteen.py).

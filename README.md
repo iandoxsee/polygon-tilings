@@ -180,6 +180,14 @@ Prime     Neighbor          Level
 12289  12288 = 2¹² × 3       12   ┘
 ~~~
 
+**One more than a power of two.** The [weight rule](dominoes/pell-weights.md) proposes a nonsquare at both an odd index and its double when the distinct odd prime weights add to one more than a power of two of size at least two. For each prime, take the largest power of two dividing its square minus one and divide by eight. [Check the rule](dominoes/pell-weights.py).
+
+~~~text
+Odd primes       3    7   11   13   17
+Weights          1 +  2 +  1 +  1 +  4  =  9  ✓
+Exponents        any positive integers
+~~~
+
 **A filter for every index.** The [modulo-seven proof](dominoes/pell-seven.md) proposes that any further primitive Pell square must have an index divisible by 49 or by a prime that is 1 or −1 modulo 7. It allows arbitrarily many primes and every power of 2. See the [standalone verifier](dominoes/pell-seven.py).
 
 ~~~text
