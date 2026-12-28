@@ -8,17 +8,19 @@
 
 ### From interval signs to path cancellation
 
-**[Four-page guide](finite-laws.pdf)** · [Source](finite-laws.md) · [Lean proof map](../lean/README.md#from-interval-signs-to-equation-8) · [Endpoint theorems](../lean/FirstPrimes/BuildPath.lean)
+**[Four-page guide](finite-laws.pdf)** · [Source](finite-laws.md) · [Lean proof map](../lean/README.md#from-interval-signs-to-equation-8) · [Endpoint theorems](../lean/FirstPrimes/SignPeriod.lean)
 
-The four sums below have an even number of odd halves. An elementary identity explains why this always works at the levels used in the proof. Lean now connects the required sign tests from (1) to both versions of (8), including the construction of a path. The sign tests and level conditions are inputs. The unrestricted theorem remains open to verification.
+The four sums below have an even number of odd halves. An elementary identity explains why this always works at the levels used in the proof. Lean now connects the required sign tests from (1) to both versions of (11), including construction of the path and the proof of (10). The sign tests and level conditions are inputs. The unrestricted theorem remains open to verification.
 
 ![At level 21 the two odd halves 63 and minus 63 cancel modulo two](finite-laws.svg)
 
 [Exact checks](finite-laws.py) · [Output](finite-laws-log.txt). Run `python3 finite-laws.py` with Python 3.10 or newer and assertions enabled. The script checks every residue pair at odd levels through 75 and tests the floor comparison with both positive and negative lifts.
 
-**[The conditional congruence (11)](../lean/FirstPrimes/Eleven.lean)** · [What remains to check](../lean/README.md#from-the-single-level-formula-to-the-periods)
+**[Proof of (10)](../lean/FirstPrimes/PathTen.lean)** · [From signs to (11)](../lean/FirstPrimes/SignPeriod.lean) · [The two contradictions in Lean](../lean/FirstPrimes/PeriodExamples.lean)
 
-The second stage adds (10) as a hypothesis. Lean then proves (11), including integrality of the periods. The exact script verifies (10) directly for the two examples from the draft, along with their halved paths. The last column shows why the sign tests would give a contradiction in these examples.
+The sign tests would force the period to be divisible by 16. Lean proves that both examples below leave remainder 8, using Euclidean division and reciprocity. The Python script checks the same values by direct summation. At 105 this rules out both proposed sign laws for the original level 35. At 45 it rules out invariance at 45. A proof for all levels still needs the uniform contradiction in Section 7.
+
+![The two computed periods lie halfway between successive multiples of 16](finite-laws-periods.svg)
 
 | Level | Endpoint | Edges | Computed period | Modulo 16, computed / forced by (11) |
 |---:|---:|---:|---:|---:|
@@ -33,7 +35,7 @@ The draft moves a prime factor between two coordinates without changing a parity
 
 ![At level 105 a factor of five moves between coordinates](factor-move.svg)
 
-**[The weighted path identity by finite differences](finite-path.pdf)** · [Source](finite-path.md) · [Exact tests](finite-path.py) · [Output](finite-path-log.txt) · [Partial Lean proof](../lean/FirstPrimes/FinitePath.lean)
+**[The weighted path identity by finite differences](finite-path.pdf)** · [Source](finite-path.md) · [Exact tests](finite-path.py) · [Output](finite-path-log.txt) · [Lean proof of (10)](../lean/FirstPrimes/PathTen.lean)
 
 The second derivation of (10) sums a cubic difference on a finite grid. Adjacent edges cancel the intermediate Dedekind sums. The formula gives an endpoint correction even when the level does not divide the last denominator. For the paths in (9), the difference after accounting for the path sums is a multiple of the Jordan totient, hence divisible by 64. The separate parity information in (8) still gives the final modulus 16 in (11).
 

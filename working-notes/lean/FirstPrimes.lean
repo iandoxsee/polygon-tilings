@@ -70,3 +70,11 @@ import FirstPrimes.PeriodBridge
 import FirstPrimes.DedekindMod
 import FirstPrimes.IntegerPeriod
 import FirstPrimes.Eleven
+import FirstPrimes.GridBoundary
+import FirstPrimes.GridLaw
+import FirstPrimes.EdgeLaw
+import FirstPrimes.EndpointLaw
+import FirstPrimes.PathTen
+import FirstPrimes.SignPeriod
+import FirstPrimes.DedekindEval
+import FirstPrimes.PeriodExamples

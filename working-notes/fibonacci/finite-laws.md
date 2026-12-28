@@ -102,9 +102,9 @@ This is (8) with an odd denominator cleared. See `BuildPath.adjoined` and `Build
 
 \newpage
 
-# 4. The additional input needed for (11)
+# 4. From the path identity to (11)
 
-The next implication assumes (10) on a path and its halved image at all divisors of $L$. For a path of $h$ edges to $a/C$, the single-level formula in question is
+Lean proves (10) on both the original and halved paths for all divisors of $L$. For a path of $h$ edges to $a/C$, the single-level formula in question is
 $$
 \begin{aligned}
 12\sum_i D_v(c_{i-1},c_i)={}&
@@ -112,7 +112,7 @@ $$
  &+\sum_{i=1}^{h-1} b_i\big[\gcd(v,c_i)^2-v^2\big],
 \end{aligned}
 $$
-where $s(a,n)=D_n(a,1)/n$ and $b_i$ is the determinant of the two columns flanking column $i$, taken in order. This determinant gives $c_{i-1}+c_{i+1}=b_i c_i$. The finite proof of (10) is a separate project. Its full arithmetic specialization remains unverified in Lean.
+where $s(a,n)=D_n(a,1)/n$ and $b_i$ is the determinant of the two columns flanking column $i$, taken in order. This determinant gives $c_{i-1}+c_{i+1}=b_i c_i$. The [finite proof](https://github.com/iandoxsee/polygon-tilings/blob/main/working-notes/fibonacci/finite-path.pdf) evaluates a cubic difference in two ways to prove a reciprocity formula. The determinant condition converts it to an edge identity. Intermediate terms cancel on summation. Only at the final denominator do we need $v\mid C$.
 
 Write $R_k(a,C)$ for $-12$ times the sum of the first bracket over $v\mid k$ with weights $\mu(k/v)$. For odd $a$, let $P_k=R_k(a,C)-R_k(a,2C)$. The two paths have the same length. Each weighted interior correction is divisible by 64 by the argument on page two, using $n=0$ for the $v^2$ term. Subtracting gives
 $$
@@ -130,8 +130,8 @@ $$
 $$
 The bracket is even because $a$ is odd. Hence $aM_n\equiv a^2+1\bmod n$, including even $n$. For $m=C/v$, subtraction gives $m\mid M_C-M_m$ by coprimality. Each summand of $R_k$ before the Möbius weight is $v(M_C-M_m)/m$, an integer. The same holds at $2C$. Since $L$ is odd, we conclude (11).
 
-The Lean theorems in `Eleven` assume (10) for the indicated paths in addition to the inputs on page three. Their arithmetic proof of integrality is independent of the eta transformation law.
+The theorems in `SignPeriod` take the sign and level conditions on page three and a reduced endpoint with odd numerator and positive denominator divisible by $L$. They prove (11) directly.
 
-**Check without the sign assumption.** At $(L,a,C)=(105,211,1680)$ the script constructs 42 edges and finds $P_L=58632$. At $(45,271,630)$ it constructs 20 edges and finds $P_L-P_{15}=-648$. Both give 8 modulo 16. The script verifies (10) at every required divisor for these paths and their halved images. These examples demonstrate the obstruction at two levels. They do not replace a uniform argument.
+**Check without the sign assumption.** At $(L,a,C)=(105,211,1680)$ the script constructs 42 edges and finds $P_L=58632$. At $(45,271,630)$ it constructs 20 edges and finds $P_L-P_{15}=-648$. Both give 8 modulo 16. Lean independently evaluates both periods by Euclidean division and reciprocity. It rules out the sign tests at 35 and 45. The argument at general levels still needs a uniform contradiction.
 
 Ian Doxsee used Astra 6.3 extensively. ChatGPT and Codex assisted with mathematics, exposition, code and Lean proofs.

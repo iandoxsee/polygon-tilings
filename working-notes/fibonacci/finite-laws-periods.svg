@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="330" viewBox="0 0 880 330" role="img" aria-labelledby="title desc">
+<title id="title">Both computed periods miss divisibility by 16</title>
+<desc id="desc">At level 105 the period 58,632 lies halfway between 58,624 and 58,640. At level 45 the period minus 648 lies halfway between minus 656 and minus 640. Each period has remainder eight.</desc>
+<rect width="880" height="330" rx="16" fill="#f3f6f7"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#15354c">
+<text x="34" y="43" font-size="25" font-weight="bold">Each period falls halfway between multiples of 16</text>
+<text x="34" y="76" font-size="18">The sign tests force a multiple of 16. Both computed periods leave remainder 8.</text>
+<g transform="translate(0 151)">
+<text x="34" y="7" font-size="21" font-weight="bold">Level 105</text>
+<path d="M218 0h564" stroke="#8397a4" stroke-width="3"/>
+<path d="M218 -10v20 M782 -10v20" stroke="#15354c" stroke-width="4"/>
+<circle cx="500" cy="0" r="10" fill="#ad461c"/>
+<g text-anchor="middle" font-size="20"><text x="218" y="39">58,624</text><text x="782" y="39">58,640</text>
+<text x="500" y="-20" font-size="24" fill="#a64217" font-weight="bold">58,632</text></g></g>
+<g transform="translate(0 263)">
+<text x="34" y="7" font-size="21" font-weight="bold">Level 45</text>
+<path d="M218 0h564" stroke="#8397a4" stroke-width="3"/>
+<path d="M218 -10v20 M782 -10v20" stroke="#15354c" stroke-width="4"/>
+<circle cx="500" cy="0" r="10" fill="#ad461c"/>
+<g text-anchor="middle" font-size="20"><text x="218" y="39">−656</text><text x="782" y="39">−640</text>
+<text x="500" y="-20" font-size="24" fill="#a64217" font-weight="bold">−648</text></g></g>
+</g></svg>

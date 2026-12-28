@@ -8,10 +8,9 @@ import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Ring
 
 /-! Algebra of the finite path supplement. The grid proof checks the
-pair moments and endpoint regrouping separately. The identification
-of the boundary sums with Dedekind sums and arithmetic specialization
-of the grid parameters still require the paper argument. The path
-statement assumes the edge formula (C). -/
+pair moments and endpoint regrouping separately. GridBoundary and
+GridLaw identify the sums and specialize the parameters. EdgeLaw proves
+(C), and PathTen applies it to the manuscript's lists of columns. -/
 namespace FirstPrimes.FinitePath
 open Finset
 

@@ -1,6 +1,10 @@
 # Lean checks for first appearances of primes
 
-**Partial formalization · Lean 4.24.0 and Mathlib v4.24.0.** This package contains 72 modules checking parts of the [working notes](../README.md). The full Pell, Fibonacci and Lucas classifications remain research proposals. Ian Doxsee used Astra 6.3 extensively in the underlying research. ChatGPT and Codex assisted with the mathematics, code, formal proofs, tests and exposition.
+**Partial formalization · Lean 4.24.0 and Mathlib v4.24.0.** This package contains 80 modules checking parts of the [working notes](../README.md). The full Pell, Fibonacci and Lucas classifications remain research proposals. Ian Doxsee used Astra 6.3 extensively in the underlying research. ChatGPT and Codex assisted with the mathematics, code, formal proofs, tests and exposition.
+
+**[Current endpoint](FirstPrimes/SignPeriod.lean)** · [Proof of (10)](FirstPrimes/PathTen.lean) · [Two complete sign obstructions](FirstPrimes/PeriodExamples.lean)
+
+The sign and level assumptions of the two branches now imply the congruence (11) at every admissible endpoint. Equation (10) is proved for both paths. The two sample levels also have explicit contradictions verified in Lean.
 
 ## From interval signs to equation (8)
 
@@ -20,11 +24,16 @@ Start with **[BuildPath.adjoined and BuildPath.paired](FirstPrimes/BuildPath.lea
 
 ### From the single-level formula to the periods
 
-[Eleven.adjoined and Eleven.paired](FirstPrimes/Eleven.lean) now give (11) under the same sign and level conditions plus an odd numerator and the **additional input (10)** for the relevant paths and their halved images. See [Ten](FirstPrimes/PeriodBridge.lean) and the first lines of the [statement log](statements.txt) for the precise formula. Equation (8) has no such input.
+Start with **[SignPeriod.adjoined and SignPeriod.paired](FirstPrimes/SignPeriod.lean)**. For any reduced endpoint with odd numerator and positive denominator divisible by $L$, these give (11) from the level and sign conditions above. [Eleven](FirstPrimes/Eleven.lean) isolates the implication using (10). The new proof supplies (10) for the entire path and its halved image.
 
+* [GridBoundary](FirstPrimes/GridBoundary.lean) expresses the boundary contributions as sawtooth sums. If the two neighboring denominators are coprime, the triple jump occurs once. [GridLaw](FirstPrimes/GridLaw.lean) specializes all three midpoint sums and proves the required three-term reciprocity law. The third argument may have common factors with either denominator.
+* [EdgeLaw](FirstPrimes/EdgeLaw.lean) uses the determinant to permute residues. [EndpointLaw](FirstPrimes/EndpointLaw.lean) retains the sum with numerator $av$ and denominator $c$ until the last column. Only at that point does the proof use $v$ dividing $C$ to replace it by the sum with numerator $a$ and denominator $C/v$.
+* [PathTen](FirstPrimes/PathTen.lean) proves the telescoping identity with its endpoint correction. Its theorem `ten` gives (10) for every regular path starting at $(1,0)$ when the level divides the final denominator. It permits even levels and arbitrary numerator parity. [SignPeriod.both](FirstPrimes/SignPeriod.lean) applies this result twice.
 * [WeightPath](FirstPrimes/WeightPath.lean) weights the interior corrections by inclusion–exclusion. [PeriodBridge](FirstPrimes/PeriodBridge.lean) derives (9) with a multiple of 64 as the error term, then proves (11) after multiplication by the odd level.
 * [DedekindMod](FirstPrimes/DedekindMod.lean) proves the congruence for $M_n=12n s(a,n)$ at every positive modulus and odd unit numerator. [IntegerPeriod](FirstPrimes/IntegerPeriod.lean) proves the periods integral and removes the multiplier. These steps use only finite sums.
-* The concrete proof of (10), the analytic eta transformation, cusp behavior, bounded denominators and final application to unrestricted indices are still incomplete in Lean. The previous [finite path supplement](../fibonacci/finite-path.pdf) gives a paper proof of (10).
+* [DedekindEval](FirstPrimes/DedekindEval.lean) proves an evaluation algorithm by Euclidean division from three-term reciprocity. [PeriodExamples](FirstPrimes/PeriodExamples.lean) uses the Lean kernel to evaluate the two periods. They equal 58,632 and −648. Both are 8 modulo 16, so the sign assumptions fail at 35 and 45, respectively. The relevant period levels are 105 and 45. The two exclusions have no sign or path hypotheses.
+
+**Remaining scope.** The general argument still needs the passage from a hypothetical Lucas counterexample to the sign tests at the reduced levels and a contradiction for all required levels. The analytic eta transformation, cusp behavior and bounded-denominator argument are outside these finite calculations.
 
 ## From the recurrence to the local sums
 
@@ -49,7 +58,7 @@ Separate steps still include the homogeneous cyclotomic product, identifying the
 
 ### Section 6
 
-[FinitePath](FirstPrimes/FinitePath.lean) checks the cubic expansion, grid moments, boundary regrouping, edge subtraction and telescoping for the finite proof. The identification with concrete boundary Dedekind sums, arithmetic specialization of the grid parameters, and full weighted modular argument remain on paper.
+[FinitePath](FirstPrimes/FinitePath.lean) checks the cubic expansion, grid moments, boundary regrouping, edge subtraction and telescoping for the finite proof. The [proof above](#from-the-single-level-formula-to-the-periods) supplies the arithmetic specialization and connects the result to (11).
 
 ## Local steps in the unrestricted argument
 
@@ -62,7 +71,7 @@ Four modules accompany the [adversarial review](../fibonacci/adversarial/README.
 
 [AuxiliaryThree](FirstPrimes/AuxiliaryThree.lean) checks four deductions from [§§4–5 of the standalone draft](../fibonacci/unrestricted.pdf). The theorem `cotangent_algebra` checks a field identity. The theorem `two_equations` combines two instances of the four-term relation used in (7). The theorems `symmetry` and `shear` verify the indicated consequences of vanishing and symmetry. The hypotheses are explicit in [the statements](statements.txt).
 
-The elementary proof above bypasses the Fourier calculation. The global reciprocity input, the arithmetic specialization of (10) and modular transformation still require work. The [prime test](FirstPrimes/PrimeParity.lean) and [power series argument](FirstPrimes/Denominators.lean) cover other pieces. The [general product classification](FirstPrimes/FibProducts.lean) takes the large-index result as a hypothesis.
+The elementary proof above bypasses the Fourier calculation. The global reciprocity input and modular transformation still require work. The [prime test](FirstPrimes/PrimeParity.lean) and [power series argument](FirstPrimes/Denominators.lean) cover other pieces. The [general product classification](FirstPrimes/FibProducts.lean) takes the large-index result as a hypothesis.
 
 ## Prime parity and cancellation
 
@@ -159,6 +168,6 @@ lake env lean Audit.lean > local-axioms.txt
 diff -u axioms.txt local-axioms.txt
 ~~~
 
-[Audit.lean](Audit.lean) requests axiom dependencies for 482 declarations. [The saved output](axioms.txt) contains only `propext`, `Classical.choice` and `Quot.sound` or subsets thereof. The project uses no proof placeholders or native decision procedure. A successful build checks the precise statements in the files. It cannot certify that a manuscript supplies the hypotheses of those statements.
+[Audit.lean](Audit.lean) requests axiom dependencies for 519 declarations. [The saved output](axioms.txt) contains only `propext`, `Classical.choice` and `Quot.sound` or subsets thereof. The project uses no proof placeholders or native decision procedure. A successful build checks the precise statements in the files. It cannot certify that a manuscript supplies the hypotheses of those statements.
 
 **Remaining issue for the original route.** The principal ideal property for this ring is still assumed in Lean. The [new reciprocity argument](../reciprocity/README.md) avoids this hypothesis for odd coefficients on paper. It has not been formalized. The paper proposes an integral basis, a discriminant computation, a Minkowski bound, and generators for the small prime ideals. None of these is supplied by a clean axiom report. See [the statements](statements.txt) to distinguish premises from conclusions.
