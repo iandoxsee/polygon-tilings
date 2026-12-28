@@ -1,5 +1,7 @@
 # Does Stanley’s polynomial stay irreducible at a positive fraction of widths?
 
+**Follow-ups.** See the [overall sign estimate](sign-density.md) for a rate independent of the large-divisor theorem, the [conditional numerical interval](sign-bound.md) separating ordinary squares from the extra obstruction, and the [finite classification](sign-classification.md).
+
 **Proposed theorem for independent review.** Write $n=k+1$ for a strip of width $k$. The set of $k$ for which Stanley's original explicit denominator $Q_k$ is irreducible over $\mathbb Q$ has a natural density $D$ satisfying
 
 $$

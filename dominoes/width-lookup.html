@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Does the domino polynomial split?</title>
+<style>
+:root{color-scheme:light;--navy:#112e40;--jade:#006756;--paper:#f7f5ef}
+*{box-sizing:border-box}body{font:17px/1.55 system-ui,sans-serif;margin:0;color:var(--navy);background:var(--paper)}
+main{max-width:720px;margin:4vh auto;padding:1.3rem}
+header{font-weight:700;letter-spacing:.14em;font-size:.78rem;text-transform:uppercase;color:var(--jade);display:flex;align-items:center;gap:12px}
+.tile{height:24px;width:48px;background:linear-gradient(to right,var(--jade) 48%,white 48% 52%,var(--jade) 52%);border-radius:4px}
+h1{font: bold clamp(2.1rem,6vw,3.25rem)/1.04 Georgia,serif;letter-spacing:-.035em;margin:.6em 0 .4em}
+label{font-weight:650;display:block}input,button{font:inherit;padding:.56em .85em;border:1px solid #aac0bf;border-radius:7px;background:white;color:inherit}
+input{display:block;width:100%;margin:.35em 0 .65em;font-variant-numeric:tabular-nums;font-size:1.3em}
+button{cursor:pointer;padding:.2em .75em;margin:3px 0}button:hover{background:#e2efed}
+section{border-left:5px solid var(--jade);background:#fff;box-shadow:0 5px 30px #112e4009;border-radius:0 12px 12px 0;padding:1.35em;margin:1.4em 0}
+h2{margin:0;font-size:1.35em;color:var(--jade)}#path{font-size:.91em;font-weight:600;margin:0 0 .5em}
+#degrees{display:flex;gap:.3em;color:white;font-size:.93em;font-weight:600}
+#degrees div{flex:1;text-align:center;padding:.6em .3em;border-radius:5px;background:var(--navy)}
+#degrees div+div{background:var(--jade)}
+small,footer{font-size:.88rem}footer{border-top:1px solid #bcccca;margin-top:2em;padding-top:1em}
+a{color:var(--jade)}code{font-size:1em}
+</style>
+<main>
+<header><span class="tile"></span>Polygon tilings &nbsp; / &nbsp; Dominoes</header>
+<h1>Does the domino polynomial split?</h1>
+<p>Stanley’s formula packages the counts for every length of a fixed-width rectangle in a fraction. Try a width to see whether its original denominator factors over the rational numbers.</p>
+<label for="k">Board width, from 1 through 4,294,967,294</label>
+<input id="k" inputmode="numeric" type="text" value="23" autocomplete="off">
+<small>Try a width</small>
+<button>6</button> <button>9</button> <button>13</button> <button>23</button> <button>215</button> <button>3545</button>
+<section aria-live="polite">
+<p id="path"></p><h2 id="result"></h2><p id="why"></p><div id="degrees"></div>
+</section>
+<p>Each bar represents a rational factor. Degree measures the size of that factor. The shortest recurrence is a separate question. For example, at width 6 all eight roots are distinct even though the polynomial splits.</p>
+<footer>Research draft for independent review · Ian Doxsee with extensive assistance from Astra. This lookup works offline. It uses the 199 rows of the <a href="https://github.com/iandoxsee/polygon-tilings/blob/main/dominoes/sign-classification.md">classification</a>. No data is sent.</footer>
+</main>
+<script>
+"use strict";
+const rows=[[2,"-"],[24,"4"],[136,"8"],[264,"12"],[408,"4,8"],[410,"10"],[792,"4,12"],[1450,"5"],[3546,"9"],[4488,"8,12"],[10746,"18"],[11890,"5,10"],[13464,"4,8,12"],[14328,"4,18"],[18464,"16"],[27672,"4,24"],[27880,"8,10"],[42552,"4,9"],[55392,"4,16"],[83016,"24"],[98600,"5,8"],[156024,"4,9,12"],[157608,"12,18"],[178618,"22"],[224200,"20"],[241128,"8,9"],[243576,"4,8,18"],[304392,"12,24"],[313888,"8,16"],[468072,"9,12"],[470424,"4,8,24"],[472824,"4,12,18"],[609312,"12,16"],[723384,"4,8,9"],[730728,"8,18"],[808520,"5,8,10"],[913176,"4,12,24"],[940824,"4,36"],[941664,"4,8,16"],[1230346,"26"],[1389322,"11"],[1411272,"8,24"],[1515624,"11,12"],[1827936,"4,12,16"],[1838440,"10,20"],[2116962,"9,18"],[2143416,"4,22"],[2652408,"4,8,9,12"],[2679336,"8,12,18"],[2822472,"36"],[2822616,"4,9,18"],[3785120,"10,16"],[3811400,"8,20"],[4546872,"4,11,12"],[5174664,"8,12,24"],[6501800,"5,20"],[7957224,"8,9,12"],[8038008,"4,8,12,18"],[10349064,"12,36"],[10358304,"8,12,16"],[11309818,"13"],[12146024,"8,22"],[13386400,"5,16"],[14764152,"4,26"],[15523992,"4,8,12,24"],[15994008,"4,8,36"],[16354152,"9,24"],[16520184,"4,18,24"],[16671864,"4,11"],[21307424,"32"],[23577576,"12,22"],[25765608,"8,11,12"],[31047192,"4,12,36"],[31048776,"9,12,18"],[31074912,"4,8,12,16"],[31253480,"8,10,20"],[32736672,"9,16"],[33069024,"4,16,18"],[36438072,"4,8,22"],[36616690,"10,22"],[47982024,"8,36"],[47984472,"4,8,9,18"],[49062456,"4,9,24"],[49560552,"18,24"],[53314760,"5,10,20"],[54655714,"34"],[63866976,"4,16,24"],[63922272,"4,32"],[64347040,"8,10,16"],[70732728,"4,12,22"],[77296824,"4,8,11,12"],[83663528,"8,26"],[93146328,"4,9,12,18"],[94473896,"8,11"],[98210016,"4,9,16"],[99207072,"16,18"],[109768480,"5,10,16"],[110530600,"5,8,20"],[127844448,"4,48"],[129498050,"5,22"],[135717816,"4,13"],[143953416,"8,9,18"],[154589704,"8,17"],[162405672,"12,26"],[175934088,"8,12,36"],[179895672,"4,9,12,24"],[181722024,"12,18,24"],[185342328,"4,9,36"],[187223976,"18,36"],[191600928,"16,24"],[227568800,"5,8,16"],[250990584,"4,8,26"],[252220930,"10,26"],[266112200,"40"],[278020584,"8,9,24"],[280843128,"4,8,18,24"],[283421688,"4,8,11"],[284811010,"10,11"],[316689714,"9,22"],[356034122,"38"],[360103392,"4,9,12,16"],[362226208,"8,32"],[363759264,"12,16,18"],[383533344,"48"],[400818792,"8,12,22"],[419137146,"54"],[463769112,"4,8,17"],[487217016,"4,12,26"],[517453600,"16,20"],[527802264,"4,8,12,36"],[527829192,"8,9,12,18"],[539687016,"9,12,24"],[545166072,"4,12,18,24"],[556026984,"9,36"],[556523424,"8,9,16"],[561671928,"4,18,36"],[562173408,"4,8,16,18"],[655868568,"4,34"],[657006242,"17"],[702536736,"12,16,24"],[703144992,"12,32"],[769067624,"8,13"],[834061752,"4,8,9,24"],[842529384,"8,18,24"],[892000850,"5,26"],[895733784,"4,9,11,12"],[904827528,"11,12,18"],[906350920,"5,8,10,20"],[959714514,"18,22"],[1007258450,"5,11"],[1025445938,"11,22"],[1061884010,"5,10,22"],[1080310176,"9,12,16"],[1084770072,"4,24,36"],[1085738592,"4,8,16,24"],[1086678624,"4,8,32"],[1091277792,"4,12,16,18"],[1202456376,"4,8,12,22"],[1257411114,"27"],[1279619352,"4,18,22"],[1406288928,"12,48"],[1492895976,"12,13"],[1583487576,"4,8,9,12,18"],[1649001376,"16,22"],[1669570272,"4,8,9,16"],[1676548152,"4,27"],[1686520224,"8,16,18"],[1747514472,"11,12,24"],[1866064160,"5,8,10,16"],[2038765608,"9,12,36"],[2059463736,"4,12,18,36"],[2107610208,"4,12,16,24"],[2109434976,"4,12,32"],[2171421792,"4,16,36"],[2173355616,"4,8,48"],[2181403458,"9,26"],[2182120040,"10,40"],[2261617450,"25"],[2307202872,"4,8,13"],[2318512690,"10,13"],[2463267906,"9,11"],[2471358648,"4,22,24"],[2489934920,"8,10,22"],[2687201352,"9,11,12"],[2714482584,"4,11,12,18"],[2760896424,"8,12,26"],[3058226424,"4,8,9,12,24"],[3089274408,"8,12,18,24"],[3150819576,"4,8,9,36"],[3182807592,"8,18,36"],[3254310216,"24,36"],[3254476248,"4,9,18,24"],[3257215776,"8,16,24"],[3498060192,"11,12,16"],[3716588552,"8,34"],[3800276568,"4,9,22"],[4218866784,"4,12,48"],[4243119520,"10,16,20"],[4272409464,"4,38"]];
+const fmt=x=>x.toLocaleString("en-US");
+const deg=e=>e<=30?fmt(2**e):"2^"+fmt(e);
+function classify(k){
+  if(!Number.isSafeInteger(k)||k<1||k>4294967294)return ["Enter a whole width in range.","",0];
+  const n=k+1;
+  if(n%7===0||n%30===0){
+    let factors=[7,30].filter(m=>n%m===0).join(" and ");
+    return ["Reducible","Width + 1 is divisible by "+factors+". This already forces a split. The family table is unnecessary here.",0];
+  }
+  for(const [b,orders] of rows){
+    if(n%b)continue;
+    let j=Math.round(Math.sqrt(n/b));
+    if(b*j*j===n)return ["Two equal-degree factors",fmt(n)+" = "+fmt(b)+" × "+fmt(j)+"². "+(orders==="-"?"The extra sign is fixed because half this number is a square.":"The extra sign is linked to the branch choices at "+(orders.includes(",")?"orders ":"order ")+orders.replaceAll(",",", ")+".") ,2];
+  }
+  return ["Irreducible","Neither 7 nor 30 divides width + 1, and none of the 199 square families applies. All roots belong to one group of algebraic conjugates.",1];
+}
+const get=id=>document.getElementById(id);
+function update(){
+  const raw=get("k").value.trim(),k=/^(?:\d+|\d{1,3}(?:,\d{3})+)$/.test(raw)?Number(raw.replaceAll(",","")):NaN;
+  const [verdict,reason,bars]=classify(k);
+  get("path").textContent=reason?"Width "+fmt(k)+"  →  width + 1 = "+fmt(k+1):"";
+  get("result").textContent=verdict;
+  get("why").textContent=reason;
+  get("degrees").replaceChildren();
+  for(let i=0;i<bars;i++){
+    const item=document.createElement("div");
+    item.textContent="Degree "+deg(Math.ceil(k/2)-(bars-1));
+    get("degrees").append(item);
+  }
+}
+get("k").addEventListener("input",update);
+for(const button of document.querySelectorAll("button"))button.onclick=()=>{get("k").value=button.textContent;update()};
+update();
+</script>
+</html>

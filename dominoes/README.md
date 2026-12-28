@@ -8,6 +8,20 @@
 
 **Two distinct questions.** The [all-width recurrence proposal](all-widths.md) uses a fixed finite list of orders. It does not assume the general Pell square conjecture. The [irreducibility problem](stanley-density.md) has a separate proof and its exact density remains open.
 
+## Width classification and review
+
+[Offline width lookup](https://github.com/iandoxsee/polygon-tilings/raw/refs/heads/main/dominoes/width-lookup.html) · [Classification](sign-classification.md) · [Table](sign-families.tsv) · [Reviewer guide](reviewer.md) · [Offline review ZIP](https://github.com/iandoxsee/polygon-tilings/raw/refs/heads/main/dominoes/recurrence-review.zip)
+
+~~~text
+Width + 1 divisible by 7 or 30?    yes → reducible
+                 no
+Width + 1 in the 199 families?     yes → two equal-degree factors
+                 no
+             irreducible
+~~~
+
+This proposed rule covers widths 1 through 4,294,967,294. The [sign estimate](sign-density.md) treats larger widths and gives a way to reduce the square-relation test. The [density interval](sign-bound.md) would put the limiting percentage between 82.857125% and 82.857143% if 7 and 30 are the only ordinary Pell-square exceptions. The bound on the extra obstruction alone requires no such conjecture.
+
 ## Integrated manuscript and extensions
 
 ~~~text

@@ -147,6 +147,10 @@ There is another way to group the list. Some entries have to travel together if 
 
 The [Lucas and Paley work](dominoes/lucas-paley.md) comes in when we try to recognize those groups more quickly. The relevant numbers come from a recurrence like the Fibonacci rule. For dominoes, start with 0 and 1 and double the latest number before adding the preceding one. We test whether multiplying a particular factor by a prime could make it a square. The new search covers that sequence and seven relatives. It leaves open whether the factor alone can be a square at any new index.
 
+**Try a width yourself.** Save the [offline calculator](https://github.com/iandoxsee/polygon-tilings/raw/refs/heads/main/dominoes/width-lookup.html) and open it in a browser. Start with 23. Adding one gives 24, one of the numbers in the [family table](dominoes/sign-families.tsv). Now try 215. Adding one gives 216, which is 24 times a square. These two widths split for the same reason. There are 199 starting numbers in the range we checked, including 2, 24, 136 and 264. Before using the table, always check whether 7 or 30 divides the width plus one. Either gives a split on its own.
+
+The [density estimate](dominoes/sign-bound.md) asks how often this happens as the range grows indefinitely. One possible source of exceptions costs fewer than 17.2 per 100 million in the limit, according to the draft. That leaves a separate problem of finding any new ordinary square factors in the Pell sequence.
+
 For widths above two the counting rules get complicated. One way to package them uses a fraction made from polynomials. A *root* is a number that makes a polynomial zero. The denominator can contain the same root twice, just as $(x-2)^2$ does.
 
 This project studies Stanley’s explicit denominator before cancelling factors. Add one to the width. Multiply together the distinct primes in that number, using each once. For width 55, adding one gives 56. Removing repeated factors gives 2 × 7 = 14, which signals a repeated root. For width 11 we get 12, then 2 × 3 = 6, which gives simple roots.

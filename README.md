@@ -92,6 +92,21 @@ Multiply the two side lengths printed on each piece. The largest area exceeds th
 
 ### 10. Domino counting formulas
 
+**[Download the offline width lookup](https://github.com/iandoxsee/polygon-tilings/raw/refs/heads/main/dominoes/width-lookup.html)** · [199 families](dominoes/sign-classification.md) · [Download the referee packet](https://github.com/iandoxsee/polygon-tilings/raw/refs/heads/main/dominoes/recurrence-review.zip)
+
+Open the saved HTML file to check a width from 1 to 4,294,967,294. The proposed classification concerns Stanley’s original denominator. [How rarely the extra sign matters](dominoes/sign-density.md) and [a conditional interval for the limiting density](dominoes/sign-bound.md) address larger widths.
+
+~~~text
+4,294,967,294 widths   →   736,280,107 excluded by 7 or 30
+                       →        67,073 further splits in 199 families
+                       → 3,558,620,114 irreducible
+
+At width 23          4,096 = 2,048 + 2,048
+At width 215         same split pattern since 216 = 24 × 3²
+~~~
+
+The extra prime-times-square obstruction has a proposed density cost below 17.2 per 100 million. Further ordinary Pell squares could cause additional losses.
+
 **[Read the 12-page manuscript](dominoes/manuscript.pdf)** · [Text and proof](dominoes/manuscript.md) · [Run all ten checks](dominoes/check-manuscript.py)
 
 How long is the shortest counting rule? Can the original polynomial be split into smaller rational pieces? The [square-relation test](dominoes/label-orbits.md) addresses the second question at any one width. The [Lucas and Paley extension](dominoes/lucas-paley.md) tests a separate arithmetic obstruction and sharpens the proposed estimate for rare primes. Each argument still needs independent review.

@@ -1,5 +1,7 @@
 # When is Stanley's explicit polynomial irreducible?
 
+**Finite classification.** The [199-family table](sign-classification.md) applies this rule through width 4,294,967,294. See also the [overall sign estimate](sign-density.md).
+
 **Further result.** The [square-relation test](label-orbits.md) gives a proposed exact criterion at a single width without the norm hypothesis. This note gives a simpler rule when that hypothesis holds.
 
 **Proposed criterion for independent review.** The new point is to permit a prime dividing the norm of one mode to divide the board parameter as well. The argument below does not need the uniform denominator reduction. It does require a stated norm condition. Extensive AI assistance from Astra was used.
