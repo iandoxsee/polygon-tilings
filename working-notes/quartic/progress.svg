@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 375" width="1024" height="375" role="img" aria-labelledby="title desc">
+<title id="title">Which Lucas indices have been covered?</title><desc id="desc">These are all the indices of totient 8, 10, or 12. At 21 and 42 the new paper uses conjugate factors. Pell at index 30 is the only proposed exception.</desc>
+<rect x="0" y="0" width="1024" height="375" rx="18" fill="#f8fbfc"/>
+<text x="30" y="45" font-family="DejaVu Sans" font-weight="bold" font-size="28" text-anchor="start" fill="#102e44">Where must a new prime occur an odd number of times?</text>
+<text x="30" y="80" font-family="DejaVu Sans" font-weight="normal" font-size="20" text-anchor="start" fill="#35576c">Proposed classification for coprime Lucas parameters with distinct real roots</text>
+<text x="30" y="137" font-family="DejaVu Sans" font-weight="bold" font-size="21" text-anchor="start" fill="#102e44">Totient  8</text>
+<rect x="204" y="103" width="118" height="49" rx="10" fill="#e9eff1"/>
+<text x="263" y="136" font-family="DejaVu Sans" font-weight="bold" font-size="24" text-anchor="middle" fill="#102e44">15</text>
+<rect x="338" y="103" width="118" height="49" rx="10" fill="#e9eff1"/>
+<text x="397" y="136" font-family="DejaVu Sans" font-weight="bold" font-size="24" text-anchor="middle" fill="#102e44">16</text>
+<rect x="472" y="103" width="118" height="49" rx="10" fill="#e9eff1"/>
+<text x="531" y="136" font-family="DejaVu Sans" font-weight="bold" font-size="24" text-anchor="middle" fill="#102e44">20</text>
+<rect x="606" y="103" width="118" height="49" rx="10" fill="#e9eff1"/>
+<text x="665" y="136" font-family="DejaVu Sans" font-weight="bold" font-size="24" text-anchor="middle" fill="#102e44">24</text>
+<rect x="740" y="103" width="118" height="49" rx="10" fill="#fff0de"/>
+<text x="799" y="136" font-family="DejaVu Sans" font-weight="bold" font-size="24" text-anchor="middle" fill="#983812">30</text>
+<text x="30" y="200" font-family="DejaVu Sans" font-weight="bold" font-size="21" text-anchor="start" fill="#102e44">Totient  10</text>
+<rect x="204" y="166" width="118" height="49" rx="10" fill="#e9eff1"/>
+<text x="263" y="199" font-family="DejaVu Sans" font-weight="bold" font-size="24" text-anchor="middle" fill="#102e44">11</text>
+<rect x="338" y="166" width="118" height="49" rx="10" fill="#e9eff1"/>
+<text x="397" y="199" font-family="DejaVu Sans" font-weight="bold" font-size="24" text-anchor="middle" fill="#102e44">22</text>
+<text x="30" y="263" font-family="DejaVu Sans" font-weight="bold" font-size="21" text-anchor="start" fill="#102e44">Totient  12</text>
+<rect x="204" y="229" width="118" height="49" rx="10" fill="#e9eff1"/>
+<text x="263" y="262" font-family="DejaVu Sans" font-weight="bold" font-size="24" text-anchor="middle" fill="#102e44">13</text>
+<rect x="338" y="229" width="118" height="49" rx="10" fill="#00675f"/>
+<text x="397" y="262" font-family="DejaVu Sans" font-weight="bold" font-size="24" text-anchor="middle" fill="white">21</text>
+<rect x="472" y="229" width="118" height="49" rx="10" fill="#e9eff1"/>
+<text x="531" y="262" font-family="DejaVu Sans" font-weight="bold" font-size="24" text-anchor="middle" fill="#102e44">26</text>
+<rect x="606" y="229" width="118" height="49" rx="10" fill="#e9eff1"/>
+<text x="665" y="262" font-family="DejaVu Sans" font-weight="bold" font-size="24" text-anchor="middle" fill="#102e44">28</text>
+<rect x="740" y="229" width="118" height="49" rx="10" fill="#e9eff1"/>
+<text x="799" y="262" font-family="DejaVu Sans" font-weight="bold" font-size="24" text-anchor="middle" fill="#102e44">36</text>
+<rect x="874" y="229" width="118" height="49" rx="10" fill="#00675f"/>
+<text x="933" y="262" font-family="DejaVu Sans" font-weight="bold" font-size="24" text-anchor="middle" fill="white">42</text>
+<text x="30" y="317" font-family="DejaVu Sans" font-weight="bold" font-size="21" text-anchor="start" fill="#00675f">21 and 42 complete the last row. Only Pell at 30 is exceptional.</text>
+<text x="30" y="352" font-family="DejaVu Sans" font-weight="normal" font-size="19" text-anchor="start" fill="#35576c">Further families include every power of 17 or 19 multiplied by any power of 2.</text>
+</svg>

@@ -121,3 +121,13 @@ if __name__ == "__main__":
     count = 0
     thirteen.check()
     print(count, "sextic scalar multiplications agreed.")
+    import paired
+
+    count = 0
+    paired.check()
+    print(count, "additional scalar multiplications agreed.")
+    import primepower
+
+    count = 0
+    primepower.check()
+    print(count, "degree eight and nine scalar multiplications agreed.")

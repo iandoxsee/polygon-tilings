@@ -1,6 +1,17 @@
 # Lean checks for first appearances of primes
 
-**Partial formalization · Lean 4.24.0 and Mathlib v4.24.0.** This package contains 17 modules checking parts of the [working notes](../README.md). The full Pell, Fibonacci and Lucas classifications remain research proposals. Ian Doxsee used Astra 6.3 extensively in the underlying research. ChatGPT and Codex assisted with the mathematics, code, formal proofs, tests and exposition.
+**Partial formalization · Lean 4.24.0 and Mathlib v4.24.0.** This package contains 21 modules checking parts of the [working notes](../README.md). The full Pell, Fibonacci and Lucas classifications remain research proposals. Ian Doxsee used Astra 6.3 extensively in the underlying research. ChatGPT and Codex assisted with the mathematics, code, formal proofs, tests and exposition.
+
+## From two exclusions to infinitely many indices
+
+For the [21 and 42 paper](../quartic/paired.pdf), the theorem `FirstPrimes.Paired.families` assumes exactly the two square exclusions displayed in [the statements](statements.txt). For each base index, the absolute value of the homogeneous factor must be neither a square nor seven times a square on the specified coprime parameters. From those premises it proves the primitive prime of odd multiplicity conclusion at $2^a3^{i+1}7^{j+1}$ for all natural $a,i,j$.
+
+* [Transfer](FirstPrimes/Transfer.lean) proves the passage from the sampled recurrence back to the original one, with its prime support and multiplicity conditions.
+* [SquareClass](FirstPrimes/SquareClass.lean) extracts an odd exponent away from the allowed prime.
+* [Base](FirstPrimes/Base.lean) verifies the explicit polynomial identities and links the exclusions to both families.
+* [CubicNorm](FirstPrimes/CubicNorm.lean) checks a finite obstruction modulo 5 for both signs. This is a separate step toward the exclusions.
+
+The number field, rank bounds and local arguments proving the two exclusions are still outside Lean. The new dimer recurrences also remain on paper.
 
 ## Local uniqueness on the elliptic curves
 
@@ -58,6 +69,6 @@ lake env lean Audit.lean > local-axioms.txt
 diff -u axioms.txt local-axioms.txt
 ~~~
 
-[Audit.lean](Audit.lean) requests axiom dependencies for all 99 public theorems and lemmas. [The saved output](axioms.txt) contains only `propext`, `Classical.choice` and `Quot.sound` or subsets thereof. The project uses no proof placeholders or native decision procedure. A successful build checks the precise statements in the files. It cannot certify that a manuscript supplies the hypotheses of those statements.
+[Audit.lean](Audit.lean) requests axiom dependencies for 139 declarations. [The saved output](axioms.txt) contains only `propext`, `Classical.choice` and `Quot.sound` or subsets thereof. The project uses no proof placeholders or native decision procedure. A successful build checks the precise statements in the files. It cannot certify that a manuscript supplies the hypotheses of those statements.
 
 **Remaining issue for the original route.** The principal ideal property for this ring is still assumed in Lean. The [new reciprocity argument](../reciprocity/README.md) avoids this hypothesis for odd coefficients on paper. It has not been formalized. The paper proposes an integral basis, a discriminant computation, a Minkowski bound, and generators for the small prime ideals. None of these is supplied by a clean axiom report. See [the statements](statements.txt) to distinguish premises from conclusions.

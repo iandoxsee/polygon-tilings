@@ -1,5 +1,7 @@
 # Why a new prime can still hide inside a square
 
+**Why a tiling researcher might care.** [Try the weighted domino example](response/README.md). A prime appearing an odd number of times in one factor can separate two terms of the tiling formula that would otherwise be hard to distinguish. That tells us how long a recurrence we really need to compute a physical observable.
+
 **Reader's guide · 28 December 2026.** These are working proofs for independent review. The project used Astra 6.3 extensively, including for the mathematics. ChatGPT and Codex assisted with the extensions, checks, writing and selected Lean proofs.
 
 [One short argument](smooth/smooth.pdf) · [One explicit classification](quartic/paper.pdf) · [Calculations to replay](quartic/README.md) · [What Lean checks](lean/README.md) · [All notes](README.md)
@@ -36,7 +38,7 @@ There are two independent ways of making progress. Fix the sequence and cover **
 | What varies? | Proposed result | What is still missing? |
 |---|---|---|
 | All Lucas and Lehmer parameters, even with complex roots, and indices supported on a fixed finite set of primes | [Finitely many exceptions](smooth/README.md) beyond 12, 18 or 30, depending on the class. The boundaries are sharp. | The proof gives no list or computable bound on the exceptions. |
-| All coprime Lucas parameters with distinct real roots, on five families | [An explicit classification](quartic/README.md) with the single exception Pell 30. The [addendum](quartic/eleven.pdf) covers powers of 11 or 13 multiplied by any power of 2, without exception. | Arbitrary prime support. In particular 21 and 42 are separate problems. |
+| All coprime Lucas parameters with distinct real roots, on five families | [An explicit classification](quartic/README.md) with the single exception Pell 30. The [addendum](quartic/eleven.pdf) covers powers of 11 or 13 multiplied by any power of 2, without exception. | The [new proof](quartic/paired.pdf) adds 21, 42 and their families, plus powers of 17 or 19 with arbitrary doublings. Arbitrary prime support remains open. |
 | A square second coefficient in the plus-sign recurrence | [Nine families](nine/README.md) with precisely three exceptional triples, plus an extension after doubling | The application to the entire Pell conic retains the earlier sign hypotheses. |
 | Two odd coefficients and positive discriminant | [A common sign obstruction](reciprocity/README.md) and a bounded computation on the odd part of the index | The unbounded conclusion invokes substantially longer arguments. |
 

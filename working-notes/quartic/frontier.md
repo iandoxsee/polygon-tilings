@@ -1,5 +1,7 @@
 # A small obstruction at 21 and 42
 
+The [full proposed proof](paired.pdf) uses this calculation in §3. [CubicNorm.lean](../lean/FirstPrimes/CubicNorm.lean) verifies the finite norm obstruction.
+
 [Back to the proposed classifications](README.md) · **Exploratory lemma.** This calculation eliminates one square class at each index. It does not classify either index.
 
 The indices with $\varphi(n)=12$ are 13, 21, 26, 28, 36 and 42. The [addendum](eleven.pdf) treats the first and third. The [doubling argument](../nine/doubled.pdf) treats the fourth and fifth. At 21 and 42 the real field has degree six again. The possible square classes are different. Here is one of them that can be discarded by hand.

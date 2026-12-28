@@ -218,7 +218,7 @@ def check_row(n, t, prime, mult):
     check_disks(n, t, roots, rank)
 
 
-def check_disks(n, t, roots, rank):
+def check_disks(n, t, roots, rank, twists=None, sqrt=None):
     """Test rational poles, integral residues, all ordinates and the next digit."""
     inv(T)
     inv(Q * (P**2 - 4 * Q))
@@ -228,9 +228,18 @@ def check_disks(n, t, roots, rank):
     # No direction of an infinite disk can occur.
     assert all(any(((T * v * v) % p)[1:]) for v in span if v != zero)
     sq = {}
-    for z in residues(p):
+    if twists is None:
+        twists = [T] * len(roots)
+    assert len(twists) == len(roots)
+    for z in residues(p) if sqrt is None else []:
         sq.setdefault(z * z % p, []).append(z)
     assert zero not in [T * (u + e) % p for e in roots for u in range(p)]
+
+    def solutions(z):
+        if z not in sq:
+            sq[z] = sqrt(z) if sqrt else []
+        return sq[z]
+
     expect = {
         (xx.numerator * pow(xx.denominator, -1, m) % m, (sign * yy) % p)
         for xx, yy in known.items()
@@ -239,11 +248,12 @@ def check_disks(n, t, roots, rank):
     survived = set()
     disks = 0
     for u in range(p):
-        if not all(T * (u + e) % p in sq for e in roots):
+        if not all(solutions(t * (u + e) % p) for t, e in zip(twists, roots)):
             continue
         x = T * (u + a) % m
         y2 = x * (x * x + P * x + Q)
-        for w in sq[y2 % p]:
+        assert solutions(y2 % p)
+        for w in solutions(y2 % p):
             disks += 1
             y = (w + (y2 - w * w) * inv(2 * w)) % m
             v = logP(x, y)

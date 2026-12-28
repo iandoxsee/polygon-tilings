@@ -1,0 +1,21 @@
+2 2 tilings 2
+ x 0.5 mean 0.400000 variance 0.640000
+ x 1.0 mean 1.000000 variance 1.000000
+ x 2.0 mean 1.600000 variance 0.640000
+4 5 tilings 95
+ x 0.5 mean 3.385407 variance 1.982344
+ x 1.0 mean 5.157895 variance 2.996122
+ x 2.0 mean 7.263991 variance 2.861343
+5 6 tilings 1183
+ x 0.5 mean 4.144141 variance 3.878214
+ x 1.0 mean 7.076923 variance 4.355030
+ x 2.0 mean 9.761882 variance 3.115827
+6 7 tilings 31529
+ x 0.5 mean 6.683761 variance 4.725369
+ x 1.0 mean 10.655492 variance 6.390750
+ x 2.0 mean 14.956905 variance 5.655262
+13 20 tilings 5422065916132126528319352874496
+ x 0.5 mean 37.813695 variance 32.553167
+ x 1.0 mean 63.880218 variance 40.465260
+ x 2.0 mean 89.954598 variance 32.396280
+All distributions agree within 1e-12 in each bin.

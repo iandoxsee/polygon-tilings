@@ -1,5 +1,15 @@
 # Working notes
 
+## From Lucas sequences back to statistical mechanics
+
+**[Start with the physical model](response/README.md)** · [Recurrences and susceptibility](response/response.pdf) · [New arithmetic draft](quartic/paired.pdf) · [What Lean checks](lean/README.md)
+
+![Distribution of vertical dominoes as the relative weight changes](response/strip.svg)
+
+At equal weights our proposed proof gives the minimal denominator for every orientation moment sum at every width from two onward. The extension to rational weights on specific infinite families uses our Lucas work. The finite-width shift in the peak of the orientation response has a separate calculation.
+
+The [new classification](quartic/README.md) includes all indices with totient 8, 10 or 12 when combined with the earlier drafts. Lean now reduces the entire family $2^a3^b7^c$ with $b,c>0$ to two explicit exclusions. The elliptic curve proofs of these exclusions still need independent review.
+
 Early results from the [polygon tilings project](../README.md). Each update records what we can prove or test so far, including corrections and questions that still need review. Ian Doxsee used **Astra 6.3** extensively for mathematical exploration, proofs, code, checks and writing.
 
 ## 28 December 2026 · What happens when a new prime arrives twice?
@@ -13,11 +23,11 @@ A prime that appears for the first time with an odd exponent prevents a product 
 | Question | Working result | Paper and checks |
 |---|---|---|
 | How far can exceptions persist as the sequence varies? | For a fixed finite list of index primes, only finitely many failures beyond sharp boundaries of 12, 18 and 30, depending on the parameters. No explicit threshold follows. | [Lucas and Lehmer finiteness](smooth/README.md) |
-| Can we find every exception on specific families? | For real roots, five families starting at indices of totient eight have only Pell 30. All positive powers of 11 or 13 with arbitrary doublings have no failures. | [Main paper and addendum](quartic/README.md) |
+| Can we find every exception on specific families? | For real roots, five families starting at indices of totient eight have only Pell 30. All positive powers of 11, 13, 17 or 19 with arbitrary doublings have no failures. | [Main paper and addendum](quartic/README.md) |
 | What changes when the second coefficient is square? | Three exceptions on nine families. A doubled-index argument handles more general coefficients at 28, 36 and their extensions. | [Two related papers](nine/README.md) |
 | Can we shorten the arguments for odd coefficients? | A single reciprocity calculation, with a check through odd part ten billion. The unbounded application retains earlier dependencies. | [Sign test](reciprocity/README.md) |
 
-These are proposed proofs for external review. [Counterexample searches](diagnostics/README.md) are listed separately from the calculations required for a proof. The [17 Lean modules](lean/README.md) cover selected steps only.
+These are proposed proofs for external review. [Counterexample searches](diagnostics/README.md) are listed separately from the calculations required for a proof. The [21 Lean modules](lean/README.md) cover selected steps only.
 
 ## 28 December 2026 · Formal proofs and two more Lucas families
 

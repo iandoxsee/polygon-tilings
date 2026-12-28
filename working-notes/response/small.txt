@@ -1,0 +1,7 @@
+positive rational candidate [2, 5, 6] [0, 1/2]~
+positive rational candidate [1, 5, 7] [0, 5]~
+counts [7, 21, 35, 35, 21, 7, 1] max rational gcd degrees [1, 1, 3, 6, 15, 30, 70]
+slopes [2, 4, 6] 6 [0]~
+slopes [1, 3, 4, 5, 7] 40 [0]~
+weight four: 64 distinct subset products modulo 1000081
+All residual checks passed.

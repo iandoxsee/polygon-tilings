@@ -15,3 +15,7 @@ import FirstPrimes.Signatures
 import FirstPrimes.Signs
 import FirstPrimes.UnitBound
 import FirstPrimes.Lifting
+import FirstPrimes.Transfer
+import FirstPrimes.SquareClass
+import FirstPrimes.Base
+import FirstPrimes.CubicNorm

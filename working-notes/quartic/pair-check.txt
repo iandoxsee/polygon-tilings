@@ -1,0 +1,6 @@
+21 1 p 11 M 1773620 logs [(6, 0, 0, 9, 4, 3)] disks 16 survivors 2 x ['0']
+21 2 p 11 M 1773620 logs [(6, 5, 4, 0, 8, 10)] disks 16 survivors 2 x ['-1/4']
+42 1 p 19 M 47050704 logs [(14, 1, 13, 6, 4, 3)] disks 22 survivors 0 x []
+42 2 p 19 M 47050704 logs [(15, 0, 7, 5, 13, 12), (15, 9, 11, 15, 11, 7)] disks 22 survivors 4 x ['0', '-1/4']
+42 4 p 11 M 1771904 logs [(10, 1, 2, 0, 2, 9)] disks 6 survivors 0 x []
+All five positive-rank tests for 21 and 42 passed.

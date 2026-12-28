@@ -47,3 +47,32 @@ FirstPrimes.Lifting.disk36 (j : ZMod 25) : ¬(5 + 5 * j = 0 ∧ 20 * j = 0)
 FirstPrimes.Lifting.sieve24 (j : ℕ) (t : Fin 4) (h5 : j % 4 = if ↑t % 2 = 0 then 3 else 1)
   (h11 : j % 8 ∈ [[0, 1, 3, 4, 5], [0, 3, 4, 5, 7], [0, 1, 4, 5, 7], [0, 1, 3, 4, 7]][↑t])
   (h19 : j % 8 ∈ [[0, 1, 4, 5, 6], [0, 2, 3, 4, 7], [0, 1, 2, 4, 5], [0, 3, 4, 6, 7]][↑t]) : False
+FirstPrimes.Lucas.first_dvd {P C : ℤ} {q r n : ℕ} (hq : Nat.Prime q) (hc : ¬↑q ∣ C) (hr : 0 < r)
+  (hd : ↑q ∣ FirstPrimes.Lucas.U P C r) (hfirst : ∀ (i : ℕ), 0 < i → i < r → ¬↑q ∣ FirstPrimes.Lucas.U P C i)
+  (hn : ↑q ∣ FirstPrimes.Lucas.U P C n) : r ∣ n
+FirstPrimes.Lucas.primitive_transfer {P C : ℤ} {q m L : ℕ} (hm : 0 < m) (hL : 0 < L)
+  (hs : FirstPrimes.Lucas.Supported m L)
+  (h : FirstPrimes.Lucas.PrimitiveAt (FirstPrimes.Lucas.V P C m) (-(-C) ^ m) q L) :
+  FirstPrimes.Lucas.PrimitiveAt P C q (m * L) ∧
+    ∀ (k : ℕ),
+      ↑q ^ k ∣ FirstPrimes.Lucas.U P C (m * L) ↔ ↑q ^ k ∣ FirstPrimes.Lucas.U (FirstPrimes.Lucas.V P C m) (-(-C) ^ m) L
+FirstPrimes.Lucas.odd_transfer {P C : ℤ} {q m L : ℕ} (hm : 0 < m) (hL : 0 < L) (hs : FirstPrimes.Lucas.Supported m L)
+  (h : FirstPrimes.Lucas.OddAt (FirstPrimes.Lucas.V P C m) (-(-C) ^ m) q L) : FirstPrimes.Lucas.OddAt P C q (m * L)
+FirstPrimes.Lucas.covers_transfer {m L : ℕ} (hL : 0 < L) (base : FirstPrimes.Lucas.Covers L) (hm : 0 < m)
+  (hs : FirstPrimes.Lucas.Supported m L) : FirstPrimes.Lucas.Covers (L * m)
+FirstPrimes.Lucas.outside_prime {b : ℕ} (hb : Nat.Prime b) (n : ℕ) (h : ¬FirstPrimes.Lucas.SquareClass b n) :
+  ∃ q k, Nat.Prime q ∧ q ≠ b ∧ q ^ (2 * k + 1) ∣ n ∧ ¬q ^ (2 * k + 2) ∣ n
+FirstPrimes.Lucas.odd_factor {P C a B : ℤ} {N q k : ℕ} (hN : 0 < N) (hq : Nat.Prime q)
+  (fact : FirstPrimes.Lucas.U P C N = B * a) (d : ↑q ^ (2 * k + 1) ∣ a) (nd : ¬↑q ^ (2 * k + 2) ∣ a)
+  (good : ¬↑q ∣ (P ^ 2 + 4 * C) * B) (old : ∀ (i : ℕ), 0 < i → i < N → i ∣ N → FirstPrimes.Lucas.U P C i ∣ B) :
+  FirstPrimes.Lucas.OddAt P C q N
+def FirstPrimes.Paired.Excludes : Bool → Prop :=
+fun b =>
+  ∀ (P C : ℤ), FirstPrimes.Lucas.Regular P C → ¬FirstPrimes.Lucas.SquareClass 7 (FirstPrimes.Paired.atom b P C).natAbs
+FirstPrimes.Paired.base21 (ex : FirstPrimes.Paired.Excludes false) : FirstPrimes.Lucas.Covers 21
+FirstPrimes.Paired.base42 (ex : FirstPrimes.Paired.Excludes true) : FirstPrimes.Lucas.Covers 42
+FirstPrimes.Paired.families (h21 : FirstPrimes.Paired.Excludes false) (h42 : FirstPrimes.Paired.Excludes true)
+  (a i j : ℕ) : FirstPrimes.Lucas.Covers (2 ^ a * 3 ^ (i + 1) * 7 ^ (j + 1))
+FirstPrimes.Paired.nonsquare_pair (d P C : FirstPrimes.Paired.F) (hd : d = 1 ∨ d = -1) (h : P ≠ 0 ∨ C ≠ 0) :
+  (∀ (z : FirstPrimes.Paired.F), FirstPrimes.Paired.side 0 4 2 4 d P C ≠ z ^ 2) ∨
+    ∀ (z : FirstPrimes.Paired.F), FirstPrimes.Paired.side 4 0 3 3 d P C ≠ z ^ 2

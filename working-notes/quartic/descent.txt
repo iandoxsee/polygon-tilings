@@ -23,4 +23,23 @@ L=13 k=4 twist=1 starting 16 real 10 at 13 8 at 2 3 rank <= 1
 L=26 k=3 twist=0 starting 16 real 10 at 13 8 at 2 3 rank <= 1
 L=26 k=3 twist=1 starting 14 real 8 at 2 3 rank <= 1
 All four sextic descent bounds verified.
-All 152 local abscissas verified.
+L=21 class 1 starting 16 real 10 at 7 8 at 2 3 rank <= 1
+L=21 class 2 starting 16 real 10 at 7 8 at 2 3 rank <= 1
+L=21 class 4 starting 16 real 10 at 7 8 at 2 2 rank <= 0
+torsion test at 5 [108, 140]
+torsion test at 13 [188, 188, 188]
+L=42 class 1 starting 16 real 10 at 7 8 at 2 3 rank <= 1
+L=42 class 2 starting 16 real 10 at 7 8 at 2 4 rank <= 2
+L=42 class 4 starting 16 real 10 at 7 8 at 2 3 rank <= 1
+All six ranks bounded.
+L=17 twist 0 k=3 starting 22 real 14 at 17 12 at 2 6 at 2 4 rank <= 2
+L=17 twist 1 k=5 starting 22 real 14 at 17 12 at 2 6 at 2 3 rank <= 1
+L=34 twist 0 k=7 starting 22 real 14 at 17 12 at 2 6 at 2 3 rank <= 1
+L=34 twist 1 k=3 starting 20 real 12 at 2 6 at 2 3 rank <= 1
+All four bounds verified for 17
+L=19 twist 0 k=3 starting 22 real 13 at 19 11 at 2 3 rank <= 1
+L=19 twist 1 k=6 starting 22 real 13 at 19 11 at 2 3 rank <= 1
+L=38 twist 0 k=3 starting 22 real 13 at 19 11 at 2 3 rank <= 1
+L=38 twist 1 k=3 starting 20 real 11 at 2 3 rank <= 1
+All four bounds verified for 19
+All 316 local abscissas verified.

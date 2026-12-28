@@ -14,6 +14,10 @@ Can two tilings of the same board be trapped forever, with no way to move from o
 
 **Robinson’s primitive Pell squares** · [Dedicated repository](https://github.com/iandoxsee/primitive-pell-squares) · [Current paper (PDF)](https://github.com/iandoxsee/primitive-pell-squares/blob/main/primitive-pell-squares.pdf) · [Verification programs](https://github.com/iandoxsee/primitive-pell-squares/tree/main/paper/anc) · [Earlier working draft](dominoes/pell-manuscript.md)
 
+**[Domino tilings as a model of matter](working-notes/response/README.md)** · [Seven-page draft](working-notes/response/response.pdf) · [Lucas extensions at 21, 42, 17 and 19](working-notes/quartic/paired.pdf). Explore how a preference for one orientation changes the fluctuations in a closely packed layer.
+
+![Three distributions on the same 13 by 20 rectangle](working-notes/response/strip.svg)
+
 **[Working notes · Fibonacci, Pell and Lucas](working-notes/README.md)** · [Fibonacci draft](working-notes/fibonacci/Fibonacci.pdf) · [Pell extension](working-notes/pell/main.pdf) · [Lucas extension](working-notes/lucas/README.md) · [Lean proofs of selected steps](working-notes/lean/README.md) · Proposed proofs, audit notes and reproducible checks.
 
 **[Why new primes matter · A guide to the Lucas research](working-notes/reader-guide.md)** · [Finiteness and its sharp boundaries](working-notes/smooth/README.md) · [Explicit families and proof calculations](working-notes/quartic/README.md) · [Scope of the numerical searches](working-notes/diagnostics/README.md)

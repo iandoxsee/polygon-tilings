@@ -17,3 +17,14 @@ import FirstPrimes
 #check FirstPrimes.Lifting.derivative
 #check FirstPrimes.Lifting.disk36
 #check FirstPrimes.Lifting.sieve24
+#check FirstPrimes.Lucas.first_dvd
+#check FirstPrimes.Lucas.primitive_transfer
+#check FirstPrimes.Lucas.odd_transfer
+#check FirstPrimes.Lucas.covers_transfer
+#check FirstPrimes.Lucas.outside_prime
+#check FirstPrimes.Lucas.odd_factor
+#print FirstPrimes.Paired.Excludes
+#check FirstPrimes.Paired.base21
+#check FirstPrimes.Paired.base42
+#check FirstPrimes.Paired.families
+#check FirstPrimes.Paired.nonsquare_pair

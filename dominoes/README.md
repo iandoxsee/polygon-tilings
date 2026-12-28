@@ -1,5 +1,9 @@
 # Domino tilings of rectangles and cylinders
 
+**[From counts to fluctuations](../working-notes/response/README.md)** · [Physics and recurrence draft](../working-notes/response/response.pdf). At width 13, how do 112 terms become 224 when we count all the vertical dominoes? What changes if vertical dominoes have lower energy?
+
+![Distribution of vertical domino counts at three weights](../working-notes/response/strip.svg)
+
 **Pell research.** The [primitive Pell squares repository](https://github.com/iandoxsee/primitive-pell-squares) now hosts the [current paper](https://github.com/iandoxsee/primitive-pell-squares/blob/main/primitive-pell-squares.pdf), its source, verification programs and internal audit. Earlier Pell notes remain here for stable links.
 
 **Research drafts for independent review.** How many earlier counts determine the next one? For width 13 the classical formula has 128 terms. Combining terms with the same rate of growth leaves 112. Guo and Tao already gave this example. The central question is whether their four proposed primitive identities account for every coincidence.

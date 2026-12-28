@@ -1,0 +1,8 @@
+17 0 p 5 M 390148 logs [(1, 1, 1, 3, 4, 0, 1, 2), (3, 4, 3, 2, 4, 0, 3, 3)] disks 8 survivors 2 x ['0']
+17 1 p 5 M 390064 logs [(4, 0, 2, 4, 4, 3, 4, 0)] disks 2 survivors 2 x ['-1/4']
+34 0 p 5 M 391044 logs [(0, 3, 2, 0, 1, 3, 2, 2)] disks 0 survivors 0 x []
+34 1 p 5 M 389728 logs [(3, 1, 0, 1, 3, 0, 2, 0)] disks 10 survivors 4 x ['0', '-1/4']
+19 0 p 3 M 19616 logs [(1, 1, 1, 0, 1, 1, 2, 0, 2)] disks 4 survivors 2 x ['0']
+19 1 p 3 M 19772 logs [(0, 0, 1, 1, 1, 1, 1, 2, 0)] disks 4 survivors 2 x ['-1/4']
+38 0 p 3 M 19856 logs [(0, 1, 2, 2, 2, 1, 2, 2, 0)] disks 6 survivors 0 x []
+38 1 p 3 M 19856 logs [(2, 1, 0, 1, 2, 0, 2, 0, 1)] disks 6 survivors 4 x ['0', '-1/4']
