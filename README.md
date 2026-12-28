@@ -144,11 +144,23 @@ Index p²q with q very large     earlier bound on log q     new bound
 If L_(p²q) is a square         order p² log p             order p²
 ~~~
 
-**Two primes.** For $p<q$ and all positive $a,b$, the [proposed two-prime result](dominoes/pell-pair-powers.md) rules out squares at $p^a q^b$ when $q\le10^{90}$. When both exponents are at least two it works at every size. The [verifier](dominoes/pell-pair-powers.cpp) tests residue classes.
+**All prime pairs, and all odd indices.** Our [new two-prime proof](dominoes/pell-bridge.md) proposes that the primitive Pell factor is nonsquare at every $p^a q^b$ for distinct primes and positive exponents. The [extension to three or more odd primes](dominoes/pell-many.md) and [prime-power argument](dominoes/README.md#2-a-nonsquare-estimate-for-every-higher-odd-prime-power) together with the pair result leave only 7 among odd indices above 1. This is a computer-assisted research draft awaiting independent review. See the [Dedekind eta argument](dominoes/pell-doubling.md) and the [overview](dominoes/pell-result.md).
+
+~~~text
+Suppose a square exists
+        ↓ signs agree after multiplying a position by 8
+Five equations force a repeating pattern of length 9
+        ↓ the pattern collapses to zero
+Signs of a doubling difference all vanish
+        ↓ a modular function would have bounded denominators
+Its coefficients have ever larger powers of 2 in their denominators
+~~~
+
+**Earlier bounds for two primes.** For $p<q$ and all positive $a,b$, the [proposed two-prime result](dominoes/pell-pair-powers.md) rules out squares at $p^a q^b$ when $q\le10^{90}$. When both exponents are at least two it works at every size. The [verifier](dominoes/pell-pair-powers.cpp) tests residue classes.
 
 ~~~text
 Prime gap          2                4 through 230        232
-Pell square        excluded         excluded             open in general
+Pell square        excluded         excluded             outside these earlier bounds
 Method             reciprocity      congruences
 ~~~
 

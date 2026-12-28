@@ -4,6 +4,10 @@
 
 The notes below were developed by Ian Doxsee with extensive use of Astra for derivation, exploration, program design, checking and writing. The arguments have not received independent review. We make no priority or computational record claim.
 
+## Main proposed classification for odd indices and two primes
+
+The [two-prime argument](pell-bridge.md) proposes a nonsquare at every $p^a q^b$ with distinct primes and positive exponents, including 2. It uses the [Dedekind eta obstruction](pell-doubling.md) for the remaining odd pairs. The [many-prime extension](pell-many.md) treats every odd index with at least three distinct prime factors. Together with the [prime and prime-power results](README.md#2-a-nonsquare-estimate-for-every-higher-odd-prime-power), this would leave **7 as the only odd index above 1** with a square primitive factor. These proofs use finite calculations. The general sign symmetry question and the separate prime-times-square question remain open.
+
 ## What the new drafts cover
 
 ~~~text
@@ -13,12 +17,13 @@ Index m                         Question                  Outcome in these notes
 a × p^b with 1 ≤ a ≤ 100        Any prime, any b ≥ 1?     Only 7 and 30 proposed
 Fixed primes plus one more      Finitely many squares?    Proposed effective bound
 Powers of twin primes          Any positive exponents?   No squares proposed
-Two unrestricted large primes  All squares classified?   Open
+Two distinct primes            Any positive exponents?   No squares proposed
+Odd indices above 1            Any squares?              Only 7 proposed
 ~~~
 
 For example the second line covers $3p$, $30p^2$ and $97p^{1000}$ for arbitrarily large primes. The third line allows an index such as $2^i3^j5^k p^l$ with every exponent varying. Its effective bound is much larger than the practical range. The statement for a fixed set of primes plus one more is a finiteness result. It does not give an explicit list of all solutions for every fixed set.
 
-A [refinement for very unequal factors](pell-unbalanced.md) also excludes $m=ap$ whenever $a\ge3$ and the prime $p$ is at least $(8a)^{40\varphi(a)}$. Both factors can vary. This leaves the general two-prime problem open.
+A [refinement for very unequal factors](pell-unbalanced.md) also excludes $m=ap$ whenever $a\ge3$ and the prime $p$ is at least $(8a)^{40\varphi(a)}$. Both factors can vary. The proof for arbitrary pairs above uses a different method.
 
 The [smaller-field argument](pell-radical.md) sharpens the ceiling for repeated factors in $a$. For example, a square at $p^2q$ with $q>p^2$ requires $\log q=O(p^2)$.
 
