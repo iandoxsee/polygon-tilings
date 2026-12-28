@@ -1,0 +1,10 @@
+Discriminant 5^17, Minkowski bound rounded down 316
+Verified generator norms [5, 49, 101, 149, 151, 199, 251]
+Unit signs 3e0 31c 0da 0ae 156 169 0b5 24d 233 383 rank 10
+P parity 1 C mod 4 1 nonzero residual masks 1ac 1af
+P parity 1 C mod 4 3 nonzero residual masks 1ae 1ad
+P parity 1 C mod 4 2 nonzero residual masks 002 003
+P parity 1 C mod 4 0 nonzero residual masks 000 001
+P parity 0 C mod 4 1 nonzero residual masks 000 002
+P parity 0 C mod 4 3 nonzero residual masks 002 000
+Direct atom comparisons passed

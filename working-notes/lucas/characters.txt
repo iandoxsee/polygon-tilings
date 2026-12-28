@@ -1,0 +1,18 @@
+higher 512000
+odd 106500
+sequences 500
+third trace valuation 10 3
+third trace valuation 11 1
+third trace valuation 12 1
+third trace valuation 13 1
+third trace valuation 14 1
+third trace valuation 15 1
+third trace valuation 2 249
+third trace valuation 3 121
+third trace valuation 4 60
+third trace valuation 5 25
+third trace valuation 6 21
+third trace valuation 7 6
+third trace valuation 8 9
+third trace valuation 9 1
+twice 248000

@@ -1,0 +1,5 @@
+P odd 1..159, C = 1 mod 4 in [-199,401], n=3..160
+Plus C=1, odd P=161..999, n=3..512. Only coprime pairs with D>0.
+{'sequences': 9835, 'terms': 1701770, 'discriminant cases at powers of five': 3500}
+Failures by index {6: 371, 12: 9}
+First examples (P,C,new part) {6: (101, -199, 2401), 12: (23, -95, 14641)}

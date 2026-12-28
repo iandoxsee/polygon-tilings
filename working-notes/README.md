@@ -2,6 +2,12 @@
 
 Early results from the [polygon tilings project](../README.md). Each update records what we can prove or test so far, including corrections and questions that still need review. Ian Doxsee used **Astra 6.3** extensively for mathematical exploration, proofs, code, checks and writing.
 
+## 28 December 2026 · From Fibonacci to Lucas sequences
+
+**[Read the two-parameter extension](lucas/README.md)** · [Nine-page draft](lucas/lucas.pdf) · [Direct tests](lucas/direct.txt)
+
+The proposed threshold of 13 extends to a family with two variable coefficients. The draft also predicts that the only positive indices usable in square products of distinct ordinary Lucas numbers are 1 and 3. Section 7 treats powers of five separately, using a degree-ten number field. The broader proof relies on the Fibonacci draft and awaits independent review.
+
 ## 28 December 2026 · First appearances of primes
 
 Why did a tiling project end up studying prime numbers? A [question about counting domino tilings](../README.md#10-domino-counting-formulas) led us to ask when different expressions containing square roots can coincide. For positive integers, the product of two square roots is rational exactly when the product of the integers is a square. That makes a prime appearing an odd number of times useful evidence.
