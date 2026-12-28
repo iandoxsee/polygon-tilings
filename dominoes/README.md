@@ -10,6 +10,8 @@
 
 | Question | Proposed answer | Checks and dependencies |
 |---|---|---|
+| What if we test every power on the same prime tuple? | [At most $O_t(X^{t-0.3}\log X)$ exceptions](lucas-corners.md) among ordered tuples of $t$ distinct primes up to $X$, for fixed $t$ | [Cancellation checks](lucas-corners.py), character sums and trace cutoff |
+| Can we sharpen the bound for large divisors? | [Internal audit and proposed exponent $1/1000$](lucas-audit.md) for Lucas and Pell | Geometric valuations and an exponential moment |
 | Does the Pell density argument generalize? | [Lucas and Lehmer sequences](lucas-density.md), including Fibonacci, for powers growing up to any fixed power of the logarithm | [Local checks](lucas-check.py), character sums and the divisor estimate |
 | What about twin primes? | [Both would exceed $10^{100600}$](pell-twins.md). The [midpoint reflection](lucas-gaps.md) also bounds the count for each prescribed gap | [Congruence computation](pell-twins.cpp) and a separate analytic proof |
 | What if both twin primes have arbitrary positive exponents? | [All exponents](pell-twins-powers.md) for the smaller prime through $10^{1000}$. Any size for total exponent at least four | [Independent recurrence tables](pell-twins-powers.py) and the trace bound |

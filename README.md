@@ -129,6 +129,14 @@ p ≤ 10^1000             both positive            all
 any size                both positive, a+b ≥ 4  all
 ~~~
 
+**How often do repeated primes work?** Pick $t$ distinct primes up to $X$, with $t$ fixed. The [new counting argument](dominoes/lucas-corners.md) proposes at most $O_t(X^{t-0.3}\log X)$ exceptional ordered tuples, even if we test every choice of positive exponents on every nonempty subset. The [internal audit](dominoes/lucas-audit.md) gives a stronger estimate for arbitrary integers too.
+
+~~~text
+Two primes chosen once      pq     p²q     pq²     p²q²     p³q    ...
+Same pair tested             ✓      ✓       ✓       ✓        ✓    ...
+A single exceptional index counts against the whole pair.
+~~~
+
 **How often can the Pell test fail?** A [two-prime estimate](dominoes/pell-box.md) leads to a [proposed density-zero result for all indices](dominoes/pell-tail.md). The [consequence for dominoes](dominoes/stanley-density.md) concerns irreducibility of the original polynomial. Its exact density remains open.
 
 ~~~text

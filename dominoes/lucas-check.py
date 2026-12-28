@@ -121,7 +121,7 @@ def check(A, Q, k):
             assert len(roots) == 2
             top = {w*pow(C, -1, ell) % ell for w in roots}
             bottom = {pow(w, -1, ell) for w in top}
-            assert top != bottom
+            assert top.isdisjoint(bottom)
             for z in range(min(60, R)):
                 if (z*z-h*h) % R == 0:
                     continue

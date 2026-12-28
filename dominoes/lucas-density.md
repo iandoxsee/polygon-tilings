@@ -12,6 +12,8 @@ Pell             13      33461      33461                        1
 
 At Pell index 7 there is a new prime, but its multiplicity makes the whole term a square. The theorem concerns how often this extra complication can occur.
 
+**Follow-ups.** The [internal audit](lucas-audit.md#4-a-sharper-tail-estimate-suggested-by-the-audit) gives a proposed improvement to $\delta=1/1000$ in the statement below. For samples built from distinct primes with arbitrary repetitions, see [the repeated-prime argument](lucas-corners.md).
+
 ## 1. Statement
 
 Take integers $A,Q$ with $D=A-4Q$ and $AQD\ne0$. Put

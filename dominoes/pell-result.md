@@ -33,11 +33,12 @@ For twin primes $p,p+2$, the [second calculation](pell-twins-powers.md) excludes
 
 ### Counting possible exceptions
 
-Three proposed arguments reach beyond the fixed-prime setting.
+These proposed arguments reach beyond the fixed-prime setting.
 
 | What is counted? | Proposed result |
 |---|---|
 | [Two varying primes](pell-box.md) $p,q\le X$ | At most $O(X^{17/10}\log X)$ exceptional pairs, even with comparable primes |
+| [Any powers on the same primes](lucas-corners.md) | The same pair bound simultaneously for all powers. For $p^2q\le X$ the bound is $O_\varepsilon(X^{207/220+\varepsilon})$ |
 | [All integers](pell-tail.md) | The proportion with even one exceptional divisor above $B$ tends uniformly to zero as $B$ grows |
 | [All domino widths](stanley-density.md) | Irreducibility of Stanley's explicit polynomial has a natural density strictly above zero and at most $29/35$ |
 
