@@ -2,7 +2,7 @@
 title: "Primitive prime factors of odd multiplicity"
 subtitle: "All Fibonacci indices and Lucas sequences with two odd coefficients"
 author: "Ian Doxsee · Proposed proof for independent review"
-geometry: margin=0.88in
+geometry: margin=0.82in
 fontsize: 11pt
 colorlinks: true
 header-includes: |
@@ -83,9 +83,9 @@ equal to 1 in the square-ideal case. With the extra ideal it equals the residue 
 
 Take $E=\zeta^{h(1-u)/2}(1-\zeta^{hu})/(1-\zeta^h)$. This is a real unit by geometric sums in both directions. Its conjugate at $j$ is $\sin(\pi jhu/m)/\sin(\pi jh/m)$. The negative places of $L$ are exactly the interval in $J_m$. This gives the left bit of (1), since the sign of $\sin(\pi x)$ for nonintegral $x$ is $(-1)^{\lfloor x\rfloor}$. At a place over $\mathfrak q$, $\zeta$ reduces to order $d$. When $d\mid h$, $E$ and $\sigma^{-1}E$ each reduce to $u$ by geometric summation. This gives $\epsilon=1$ only for the extra ideal in the first case.
 
-If $d\nmid h$, replace $h$ by $q^{v_q(m)}h$. This raises both reductions by a power of Frobenius and leaves their residue symbols unchanged. The sign bit at that multiplier is zero by the next paragraph, completing the proof.
+In the extra-ideal case only, if $d\nmid h$, replace $h$ by $q^{v_q(m)}h$. This raises both reductions by a power of Frobenius and leaves their residue symbols unchanged. The sign bit at that multiplier is zero by the next paragraph. Since the only possible odd valuations of $W$ are at $\mathfrak q$ and possibly $\sigma\mathfrak q$, the product formula now shows the requisite residue product is trivial. The square-ideal case gave zero directly.
 
-**Interval cancellation.** In a difference of floors with arguments $jgu/k$ and $jg/k$, the parity of the difference is periodic in $j$ modulo $k$ and invariant under negation when $k\nmid jg$, since $u$ is odd and a unit. For $s$ coprime to six, summing this difference on $(ks/6,ks/2)$ over $(j,k)=1$ gives the same parity as on $(k/6,k/2)$, for odd $k>1$ and $k\nmid g$. Indeed a full period cancels in opposite pairs. For $s=6v+1$ translate the endpoints by whole periods. For $s=6v-1$ the two residual parts reflect to $(0,k/6)$ and $(0,k/2)$.
+**Interval cancellation.** In a difference of floors with arguments $jgu/k$ and $jg/k$, the parity of the difference is periodic in $j$ modulo $k$ and invariant under negation when $k\nmid jg$, since $u$ is odd and a unit. For a positive integer $s$ coprime to six, summing this difference on $(ks/6,ks/2)$ over $(j,k)=1$ gives the same parity as on $(k/6,k/2)$, for odd $k>1$ and $k\nmid g$. Indeed a full period cancels in opposite pairs. For $s=6v+1$ translate the endpoints by whole periods. For $s=6v-1$ the two residual parts reflect to $(0,k/6)$ and $(0,k/2)$.
 
 Apply this at $k=d$, $s=q^{v_q(m)}$, $g=h$. Here $d>1$ implies $q>3$. Removing multiples of $q$ by the same rule with $s/q$ subtracts the difference at $qh$ from that at $h$. The two agree by $q\equiv\pm1\bmod d$ and the same periodicity and reflection in $h$. This proves the required vanishing.
 
@@ -128,7 +128,7 @@ $$
  B_k(c,d)&=\sum_{v\mid k}\mu(k/v)(k/v) U_v^*(c,d).
  \end{aligned}
 $$
-Here $D_v$ sums over **all** residues. Use congruences in $\mathbb Z_{(2)}$, the rationals of odd denominator. We will use the bit
+Here $D_v$ sums over **all** residues. Use congruences in $\mathbb Z_{(2)}$, the rationals of odd denominator. For use with the local identities one can extend the bit by zero off primitive pairs. This preserves (3) since its four pairs have the same three-way gcd. The swap rule also survives since $k$ is odd. On primitive pairs put
 $$
  j_k(c,d)=(T_k(c,d)-T_k(c,2d))/2\bmod2.
 $$
@@ -199,16 +199,16 @@ $$
 $$
 by choosing a lift of $z$ modulo $3n$ for which $z/3$ is prime to 3, then scaling both entries by its inverse. The argument on the right uses division modulo $n$.
 
-Here (1) gives $J_n=0$ on units. Take $y\equiv-1\bmod3$ so that $u=y+1$ and $v=y-2$ are both units modulo $n$. Apply (3) at $(u,1)$ and $(v,y)$, which are primitive since $L$ is odd. The first gives $H(y,1)=H(y,u)$ since $H(1,u)=H(2,u)=0$. In the second use $H(-2,y)=H(y,1)$ and $H(-2,v)=0$. Hence
+From this point through (7) we assume (1), which gives $J_n=0$ on units by taking $h=1$. All arguments of $J_n$ use odd lifts, including when written with an even numerator. Take $y\equiv-1\bmod3$ so that $u=y+1$ and $v=y-2$ are both units modulo $n$. Apply (3) at $(u,1)$ and $(v,y)$, which are primitive since $L$ is odd. The first gives $H(y,1)=H(y,u)$ since $H(1,u)=H(2,u)=0$. In the second use $H(-2,y)=H(y,1)$ and $H(-2,v)=0$. Hence
 $$
  J_n(3y/u)=H(y,u)=H(2y,v)+H(y,v)=J_n(6y/v)+J_n(3y/v).           \tag{7}
 $$
 
-If $\epsilon=1$, put $d=n/q$. Take $y=0\bmod d$ and vary $y\bmod q$ outside $0,-1,2$, maintaining the condition at 3. The right side of (7) is always $\chi_q(2)$ by (1), with an odd lift of 2. The left arguments have gcd $d$ with $n$ and occupy $q-3$ distinct positions by injectivity of $3y/(y+1)$ modulo $q$. Yet (1) makes $J_n$ balanced on that gcd class, since the $q-1$ nonzero residues there are permuted by unit multiplication with the Legendre bit as change. This is impossible since $q\ge7$ and $q-3>(q-1)/2$.
+If $\epsilon=1$, put $d=n/q$. Take $y=0\bmod d$ and vary $y\bmod q$ outside $0,-1,2$, maintaining the condition at 3. The right side of (7) is always $\chi_q(2)$ by (1), with an odd lift of 2. On the gcd class $d$, identify an argument with its nonzero residue $x$ modulo $q$. The left side thus gives the same value at every $x$ outside $0,2,3$, by taking $y=x/(3-x)$ modulo $q$. Choose a nonsquare $a$ modulo $q$. Since $q\ge7$ there is an $x$ outside $0,2,3,2/a,3/a$. The values at $x,ax$ agree. Yet (1) makes them differ by one, using a unit congruent to $a$ modulo $q$ and 1 modulo $d$. This is impossible.
 
 Thus $\epsilon=0$ and $J_n$ is constant on every gcd class. For each proper divisor $g\mid n$ take $y=0\bmod g$, $y=1\bmod n/g$ and $y=-1\bmod3$. Both $u,v$ are units modulo $n$ and (7) gives zero on the class of $g$. We conclude $J_n=0$ everywhere.
 
-Now $H(c,d)=0$ whenever $3\mid d$, by moving all primes of $(d,n)$ using (4) and then applying (6) with scaling. Swapping gives the same if $3\mid c$. For $3\nmid cd$ choose signs so $3\mid c-d$. Equation (3) now forces $H(c,d)=H(d,c)$. Consequently $H$ is symmetric everywhere. By (3), $H(x,y)=H(x,x+y)$ on primitive pairs. Symmetry and this shear reduce any coprime integer pair to an axis by Euclid. Every primitive residue pair has a coprime lift: choose $d\ne0$ and adjust $c$ by multiples of $L$ to avoid the primes of $d$ outside $L$ by the Chinese remainder theorem. This proves (5).
+Now $H(c,d)=0$ whenever $3\mid d$, by moving all primes of $(d,n)$ using (4) and then applying (6) with scaling. Swapping gives the same if $3\mid c$. For $3\nmid cd$ choose signs so $3\mid c-d$. Equation (3) now forces $H(c,d)=H(d,c)$. Consequently $H$ is symmetric everywhere. By (3), $H(x,y)=H(x,x+y)$ on primitive pairs. After changing signs to obtain nonnegative representatives, use symmetry and this shear to subtract the smaller coordinate from the larger until an axis is reached. The three-way gcd is unchanged, and the bit vanishes on the axes. This proves (5).
 
 **At least two factors of three.** Here $L=3^b n$, $b\ge2$, $n>1$. Write $l=L/3$ and put $H=j_L+j_l$. For $3\nmid x$, grouping the divisors of $L$ with nonzero Möbius weights, all divisible by 3, gives
 $$
@@ -307,7 +307,7 @@ $$
 $$
 is invariant on $\Gamma(2L)$. For $C<0$ use inversion. For $C=0$ the action is translation by a multiple of $2L$ and the leading eta exponents cancel by the definition of $J_2(k)$.
 
-The function is holomorphic on the upper half-plane and meromorphic at the cusps. Indeed $W^{16}=Z^{24}$ is a weight-zero quotient of products of the modular discriminant at rational dilations. At any cusp $\gamma\infty$, for each such dilation $t$ take $\rho\in\mathrm{SL}_2(\mathbb Z)$ with $\rho\infty=t\gamma\infty$. Then $\rho^{-1}\operatorname{diag}(t,1)\gamma$ is upper triangular. The weight-12 transform of the dilated discriminant is therefore a constant times the discriminant at $uz+v$ for rational $u>0,v$. This gives a Laurent expansion with finite principal part in fractional powers of the local parameter. Single-valuedness of $W$ and the polynomial growth bound from its sixteenth power give meromorphy.
+The function is holomorphic on the upper half-plane and meromorphic at the cusps. Indeed $W^{16}=Z^{24}$ is a weight-zero quotient of products of the modular discriminant at rational dilations. At any cusp $\gamma\infty$, for each such dilation $t$ take $\rho\in\mathrm{SL}_2(\mathbb Z)$ with $\rho\infty=t\gamma\infty$. Then $\rho^{-1}\operatorname{diag}(t,1)\gamma$ is upper triangular. The weight-12 transform of the dilated discriminant is therefore a constant times the discriminant at $uz+v$ for rational $u>0,v$. This gives a Laurent expansion with finite principal part in fractional powers of the local parameter. Thus $W$ is single-valued in a punctured cusp disk by invariance and grows at most as a fixed power of the reciprocal local parameter by the bound on its sixteenth power. This gives meromorphy.
 
 By the integral basis theorem for congruence cusp forms [7, Thm. 3.52], as applied in [6, Lemma 6.1], the rational Fourier expansion of $W$ at infinity must have bounded denominators. More explicitly multiply by a sufficiently large power of the discriminant to get a cusp form on $\Gamma(2L)$. A basis with algebraic integer coefficients bounds the denominators of its expansion by solving a nonsingular finite coefficient minor over a number field and clearing the finitely many resulting denominators. Rational algebraic integers are integers. The discriminant has an integral Laurent inverse, so division preserves this bound. This use of a modular root obstruction follows the method discussed in [6].
 
@@ -317,7 +317,9 @@ $$
 $$
 In particular $W$ has rational coefficients and constant one, and $W^2=Z^3$ has integral coefficients. A bounded denominator for $W$ implies all coefficients are integral at two: otherwise scale by a minimal positive power of two clearing their dyadic denominators. Its square reduces to zero modulo two and the series itself does not, impossible in $\mathbb F_2[[x]]$.
 
-A square modulo two has no odd-degree coefficients. But $Z^3$ does. The powers with $J_2(k)$ are even and contribute only even degrees after reduction. In the adjoined case $L=3n$ is squarefree and the $v=1$ factor gives coefficient one at $X$. In the paired case $L=3^b n$ the smallest divisor with nonzero weight in the denominator level is $v_0=3^{b-2}$, of odd weight $v_0\mu(3n)$, and the numerator starts at $3v_0$. Thus the coefficient at $X^{v_0}$ is one modulo two. Since $L$ is odd, both are odd degrees in $x$. This contradicts (11) and proves the proposed theorem.
+A square modulo two has no odd-degree coefficients. But $Z^3$ does. Work in $\mathbb F_2[[X]]$ and extract all factors with exponents from the $J_2(k)$ terms of $Z^3$. Together they are a series in $X^2$ with constant term one, since those exponents are even. Multiplying by such a series preserves the first nonzero **odd** degree. Every positive even shift at that degree uses a smaller odd coefficient, hence contributes zero.
+
+In the remaining product, when $L=3n$ is squarefree the $v=1$ factor gives coefficient one at $X$. In the paired case $L=3^b n$, the smallest divisor with nonzero weight at the denominator level is $v_0=3^{b-2}$, with odd weight $v_0\mu(3n)$. The smallest such divisor at the numerator level is $3v_0$. Taking the reciprocal and cubing preserve the first coefficient after one modulo two. Thus the first odd degree is $v_0$. Earlier even terms in the full series are harmless. For example at $L=3645$ the factor $V_L$ has a term of degree 64, while the first odd term of $Z^3$ has degree 81. Since $X=x^L$ with $L$ odd, either branch gives an odd degree in $x$. This contradicts (11) and proves the proposed theorem.
 
 **Two examples for checking signs.** For the odd part 35, adjoin 3 and take $L=105$. For the odd part 45 take $L=45$ and $l=15$. Using the matrices below, the last column gives the left side of (11), evaluated by the defining Dedekind sums without assuming failure.
 $$
@@ -331,7 +333,7 @@ Each period is 8 modulo 16. The matrices belong to $\Gamma(2L)$. Thus in each of
 
 # Review and references
 
-The essential review points are the treatment of the possible extra ideal in §2, the effect of adjoining 3 in (6)–(7), and the weights and integral periods in (9)–(11). The accompanying exact-arithmetic checks test examples only. Individual finite deductions are formalized in Lean. There is no end-to-end formal proof or claim of priority.
+The [adversarial checks and revision notes](https://github.com/iandoxsee/polygon-tilings/tree/main/working-notes/fibonacci/adversarial) document two corrections and the scope of the partial Lean verification. The essential review points are the treatment of the possible extra ideal in §2, the effect of adjoining 3 in (6)–(7), and the weights and integral periods in (9)–(11). The accompanying exact-arithmetic checks test examples only. Individual finite deductions are formalized in Lean. There is no end-to-end formal proof or claim of priority.
 
 1. A. Granville, *Primitive prime factors in second-order linear recurrence sequences*, Acta Arith. 155 (2012), §7. [DOI](https://doi.org/10.4064/aa155-4-7).
 2. Y. Bilu, G. Hanrot and P. M. Voutier, *Existence of primitive divisors of Lucas and Lehmer numbers*, J. reine angew. Math. 539 (2001), 75–122.

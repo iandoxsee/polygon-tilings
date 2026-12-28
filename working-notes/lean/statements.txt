@@ -161,3 +161,62 @@ FirstPrimes.AuxiliaryThree.cotangent_algebra.{u_1} {K : Type u_1} [Field K] [Cha
   have s := (a ^ 2 - 1) / (2 * a);
   have t := (b ^ 2 - 1) / (2 * b);
   2 * a * b + w * (b - a) - a * t - b * s - w * (t - s) = 2 * (a * b - s * t)
+FirstPrimes.ThreeCharacter.preimage {q : ℕ} [Fact (Nat.Prime q)] (h3 : 3 ≠ 0) (x : ZMod q) (h0 : x ≠ 0) (h2 : x ≠ 2)
+  (hx : x ≠ 3) : ∃ y, y ≠ 0 ∧ y + 1 ≠ 0 ∧ y - 2 ≠ 0 ∧ 3 * y / (y + 1) = x
+FirstPrimes.ThreeCharacter.avoid {q : ℕ} [Fact (Nat.Prime q)] (hq : 7 ≤ q) (a : ZMod q) (ha : a ≠ 0) :
+  ∃ x, x ≠ 0 ∧ x ≠ 2 ∧ x ≠ 3 ∧ a * x ≠ 2 ∧ a * x ≠ 3
+FirstPrimes.ThreeCharacter.impossible {q : ℕ} [Fact (Nat.Prime q)] (hq : 7 ≤ q) (J : ZMod q → FirstPrimes.Adjacent.Bit)
+  (twist : ∀ (a x : ZMod q), a ≠ 0 → x ≠ 0 → J (a * x) + J x = FirstPrimes.ThreeCharacter.bit a)
+  (eq7 :
+    ∀ (y : ZMod q), y ≠ 0 → y + 1 ≠ 0 → y - 2 ≠ 0 → J (3 * y / (y + 1)) = J (6 * y / (y - 2)) + J (3 * y / (y - 2))) :
+  False
+FirstPrimes.SawMove.periodic (x : ℚ) (m : ℤ) : FirstPrimes.SawMove.A (x + ↑m) = FirstPrimes.SawMove.A x
+FirstPrimes.SawMove.lifts (p : ℕ) [NeZero p] (z : ℚ) (hz : 0 ≤ z) (hlt : z < 1) :
+  ∑ j, FirstPrimes.SawMove.A ((z + ↑j.val) / ↑p) = FirstPrimes.SawMove.A z
+FirstPrimes.SawMove.shift (p : ℕ) [NeZero p] (x : ℚ) (a : ℤ) :
+  FirstPrimes.SawMove.A (x + ↑a / ↑p) = FirstPrimes.SawMove.A (x + ↑(↑a).val / ↑p)
+FirstPrimes.SawMove.distribution (p : ℕ) [NeZero p] (x : ℚ) :
+  ∑ j, FirstPrimes.SawMove.A (x + ↑j.val / ↑p) = FirstPrimes.SawMove.A (↑p * x)
+FirstPrimes.SawMove.recast (p : ℕ) [NeZero p] (x : ℚ) (a : ℤ) (r : ZMod p) :
+  FirstPrimes.SawMove.A (x + ↑a * (↑r.val / ↑p)) = FirstPrimes.SawMove.A (x + ↑(↑a * r).val / ↑p)
+FirstPrimes.SawMove.full (p : ℕ) [Fact (Nat.Prime p)] (x : ℚ) (a : ℤ) (ha : ↑a ≠ 0) :
+  ∑ r, FirstPrimes.SawMove.A (x + ↑a * (↑r.val / ↑p)) = FirstPrimes.SawMove.A (↑p * x)
+FirstPrimes.SawMove.deleted (p : ℕ) [Fact (Nat.Prime p)] (x : ℚ) (a : ℤ) (ha : ↑a ≠ 0) :
+  ∑ r ∈ Finset.univ.erase 0, FirstPrimes.SawMove.A (x + ↑a * (↑r.val / ↑p)) =
+    FirstPrimes.SawMove.A (↑p * x) - FirstPrimes.SawMove.A x
+FirstPrimes.SawMove.one_fiber (p : ℕ) [Fact (Nat.Prime p)] (c d : ℤ) (hc : ↑c ≠ 0) (x : ℚ) :
+  ∑ r, FirstPrimes.SawMove.A (↑c * (x + ↑r.val / ↑p)) * FirstPrimes.SawMove.A (↑p * ↑d * (x + ↑r.val / ↑p)) =
+    FirstPrimes.SawMove.A (↑c * (↑p * x)) * FirstPrimes.SawMove.A (↑d * (↑p * x))
+FirstPrimes.SawMove.fiber_eq (p : ℕ) [Fact (Nat.Prime p)] (c d : ℤ) (hc : ↑c ≠ 0) (x : ℚ) :
+  FirstPrimes.SawMove.fiber p c (↑p * d) x =
+    (FirstPrimes.SawMove.A (↑c * (↑p * x)) - FirstPrimes.SawMove.A (↑c * x)) * FirstPrimes.SawMove.A (↑d * (↑p * x))
+FirstPrimes.SawMove.base_eq (L : ℕ) [NeZero L] (s : (ZMod L)ˣ) (a b : ℤ) (h : ↑a = ↑b) :
+  FirstPrimes.SawMove.A (↑a * FirstPrimes.SawMove.base L s) = FirstPrimes.SawMove.A (↑b * FirstPrimes.SawMove.base L s)
+FirstPrimes.SawMove.base_mul (p L : ℕ) [NeZero L] (u s : (ZMod L)ˣ) (hu : ↑u = ↑p) (c : ℤ) :
+  FirstPrimes.SawMove.A (↑c * (↑p * FirstPrimes.SawMove.base L s)) =
+    FirstPrimes.SawMove.A (↑c * FirstPrimes.SawMove.base L (u * s))
+FirstPrimes.SawMove.move (p L : ℕ) [Fact (Nat.Prime p)] [NeZero L] (u : (ZMod L)ˣ) (hu : ↑u = ↑p) (c d t : ℤ)
+  (hc : ↑c ≠ 0) (hd : ↑d ≠ 0) (ht : ↑p * ↑t = ↑c) :
+  FirstPrimes.SawMove.S p L c (↑p * d) + FirstPrimes.SawMove.S p L (↑p * t) d = 0
+FirstPrimes.SawMove.move_half (p L : ℕ) [Fact (Nat.Prime p)] [NeZero L] (u : (ZMod L)ˣ) (hu : ↑u = ↑p) (c d t : ℤ)
+  (hc : ↑c ≠ 0) (hd : ↑d ≠ 0) (ht : ↑p * ↑t = ↑c) (odd : 2 ≠ 0) :
+  FirstPrimes.SawMove.B p L c (↑p * d) = -FirstPrimes.SawMove.B p L (↑p * t) d
+FirstPrimes.ThreeVanishing.adjoined (H : ℤ → ℤ → FirstPrimes.Adjacent.Bit) (neg₁ : ∀ (a b : ℤ), H (-a) b = H a b)
+  (neg₂ : ∀ (a b : ℤ), H a (-b) = H a b) (four : ∀ (x y : ℤ), FirstPrimes.AuxiliaryThree.Four H x y)
+  (left : ∀ (a b : ℤ), a % 3 = 0 → H a b = 0) (right : ∀ (a b : ℤ), b % 3 = 0 → H a b = 0) (x y : ℤ) : H x y = 0
+FirstPrimes.ThreeVanishing.paired (H : ℤ → ℤ → FirstPrimes.Adjacent.Bit) (L : ℤ) (odd : L % 2 = 1) (three : L % 3 = 0)
+  (per : ∀ (t : ℤ), H (t + L) 1 = H t 1) (neg : ∀ (t : ℤ), H (-t) 1 = H t 1)
+  (sym : ∀ (a b : ℤ), a % 3 ≠ 0 → b % 3 ≠ 0 → H a b = H b a) (swap : ∀ (a b : ℤ), H a b = H (2 * b) a)
+  (four : ∀ (a b : ℤ), FirstPrimes.AuxiliaryThree.Four H a b) (base : H 1 1 = 0) (x y t : ℤ) (ht : t % 3 ≠ 0)
+  (move : H x y = H t 1) : H x y = 0
+FirstPrimes.ThreeVanishing.interior (H : ℤ → ℤ → FirstPrimes.Adjacent.Bit) (L : ℕ) (odd : L % 2 = 1)
+  (per : ∀ (a b k : ℤ), H a (b + k * ↑L) = H a b) (swap : ∀ (a b : ℤ), H a b = H (2 * b) a)
+  (four : ∀ (a b : ℤ), FirstPrimes.AuxiliaryThree.Four H a b) (off : ∀ (a b : ℤ), a % 3 ≠ 0 → b % 3 ≠ 0 → H a b = 0)
+  (c d : ℤ) (hc : c % 3 = 0) (hd : d % 3 ≠ 0) : H c d = H c (c + d) ∧ H d c = H (c + d) c
+FirstPrimes.Series.even_factor (u v : PowerSeries (ZMod 2)) (k : ℕ) (hu : PowerSeries.constantCoeff u = 1)
+  (even : ∀ (j : ℕ), (PowerSeries.coeff (2 * j + 1)) u = 0) (low : ∀ i < k, (PowerSeries.coeff (2 * i + 1)) v = 0) :
+  (PowerSeries.coeff (2 * k + 1)) (u * v) = (PowerSeries.coeff (2 * k + 1)) v
+FirstPrimes.Series.unbounded_of_first_odd (y : PowerSeries ℤ) (k : ℕ) (s v : PowerSeries (ZMod 2))
+  (fac : FirstPrimes.Series.red y = s ^ 2 * v) (hs : PowerSeries.constantCoeff s = 1)
+  (low : ∀ i < k, (PowerSeries.coeff (2 * i + 1)) v = 0) (lead : (PowerSeries.coeff (2 * k + 1)) v ≠ 0)
+  (w : PowerSeries ℚ) (hw : w ^ 2 = (PowerSeries.map (Int.castRingHom ℚ)) y) : ¬FirstPrimes.Series.Bounded w

@@ -6,6 +6,8 @@
 
 **[Standalone draft for independent review](unrestricted.pdf)** · [Source](unrestricted.md) · [Exact checks](unrestricted.py) · [Output](unrestricted-checks.txt) · [Partial Lean proofs](../lean/README.md)
 
+**[Adversarial review and corrections](adversarial/README.md)** · [Replay log](adversarial/audit-log.txt). The revised paper requires a positive interval multiplier in §2 and separates even factors before identifying the first odd degree in §7. The theorem statement is unchanged. The formalization now includes the signed factor move, the exceptional character contradiction, the vanishing deductions and the corrected coefficient argument, each with explicit hypotheses.
+
 The proposed theorem gives a prime that occurs for the first time, outside the discriminant, to an odd exponent at **every index from 13 onward**. The index can have any number of prime factors, of any size and multiplicity. This covers Fibonacci and the Lucas recurrence $U_{j+2}=P U_{j+1}+C U_j$ starting at 0 and 1 for coprime odd integers $P,C$ with $P>0$ and $P^2+4C>0$. Granville's conjecture for all nonperiodic Lucas sequences is broader.
 
 For Fibonacci, allowing the prime 5 at index 5 leaves exactly 6 and 12 as exceptions above index 2. A square needs an even number of copies of every prime. At the largest remaining index a new prime of odd multiplicity cannot be paired off by earlier terms. Thus the proposed theorem would give exactly sixteen finite sets of distinct positive indices with square product, including the empty set. Section 1 gives the short argument.

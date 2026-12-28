@@ -1,0 +1,23 @@
+hilbert.py
+1 Counter({'symbols': 509988, 'frob_checks': 10184, 'places': 1158, 'factors': 571, 'L': 371, 'M': 200, 'old_q': 38, 'old_q_square_index': 13, 'old_q_d_gt_1': 11, 'old_q_delta': 10})
+3 Counter({'symbols': 693184, 'frob_checks': 14272, 'places': 1958, 'factors': 934, 'L': 600, 'M': 334, 'old_q': 75, 'negC': 72, 'old_q_square_index': 31, 'old_q_d_gt_1': 22, 'old_q_delta': 15})
+5 Counter({'symbols': 821440, 'frob_checks': 17344, 'places': 2784, 'factors': 1299, 'L': 830, 'M': 469, 'negC': 159, 'old_q': 108, 'old_q_square_index': 48, 'old_q_d_gt_1': 30, 'old_q_delta': 21})
+7 Counter({'symbols': 948480, 'frob_checks': 19504, 'places': 3741, 'factors': 1726, 'L': 1096, 'M': 630, 'negC': 350, 'old_q': 152, 'old_q_square_index': 61, 'old_q_d_gt_1': 39, 'old_q_delta': 33})
+9 Counter({'symbols': 1045808, 'frob_checks': 21976, 'places': 4644, 'factors': 2101, 'L': 1327, 'M': 774, 'negC': 559, 'old_q': 207, 'old_q_square_index': 92, 'old_q_d_gt_1': 52, 'old_q_delta': 39})
+11 Counter({'symbols': 1125188, 'frob_checks': 23376, 'places': 5611, 'factors': 2496, 'L': 1573, 'M': 923, 'negC': 774, 'old_q': 261, 'old_q_square_index': 106, 'old_q_d_gt_1': 64, 'old_q_delta': 50})
+13 Counter({'symbols': 1181852, 'frob_checks': 24776, 'places': 6472, 'factors': 2840, 'L': 1790, 'M': 1050, 'negC': 954, 'old_q': 308, 'old_q_square_index': 116, 'old_q_d_gt_1': 76, 'old_q_delta': 55})
+reduction.py
+Counter({'remove3': 4689752, 'remove_power': 966044, 'old': 2144})
+Counter({'remove3': 4689752, 'remove_power': 966044, 'prime': 5130, 'old': 2144})
+weaker.py
+All 105² ordered pairs tested. Abstract (5) fails at (1,31) when (4) is omitted.
+stress.py
+Counter({'equation 10': 8425, 'negative numerator': 961, 'equation 9': 144, 'Gamma(2L) period by generators': 144})
+series.py
+V_3645 nonzero degrees through 243: [0, 64, 128, 243]
+Z^3 nonzero degrees through 81: [0, 81]
+all 51 pass
+branch.py
+46
+attack.cpp
+levels 93 primitive pairs 6694464 divisors 7621891 moves 1987472 interval 16180 adjoined 2846 paired 3762

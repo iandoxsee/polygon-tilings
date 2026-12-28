@@ -31,3 +31,7 @@ import FirstPrimes.PrimeParity
 import FirstPrimes.TripleParity
 import FirstPrimes.ParityProjection
 import FirstPrimes.AuxiliaryThree
+import FirstPrimes.ThreeCharacter
+import FirstPrimes.SawMove
+import FirstPrimes.ThreeVanishing
+import FirstPrimes.OddDegree

@@ -4,6 +4,8 @@
 
 **[Read the standalone paper](fibonacci/unrestricted.pdf)** · [Beginner’s guide](reader-guide.md) · [Checks and review priorities](fibonacci/README.md) · [Partial Lean proofs](lean/README.md)
 
+[Three adversarial checks and two corrections](fibonacci/adversarial/README.md) · [New Lean results and their hypotheses](lean/README.md#local-steps-in-the-unrestricted-argument)
+
 The proposed argument covers arbitrary factorizations of the index. It would give a new prime of odd multiplicity at every Fibonacci index above 2 except 6 and 12, counting the prime 5 at index 5. It also treats a family of Lucas sequences with two odd coefficients and positive discriminant. The paper is open for independent review.
 
 ![How the auxiliary factor of 3 puts the two cases into the same proof](fibonacci/unrestricted.svg)
