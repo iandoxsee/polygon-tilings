@@ -31,3 +31,5 @@ python3 replay.py
 **Example to reproduce.** The untwisted row for 30 uses $p=7$. The two directions span 49 vectors in a space of 2,401. All ten candidate disks are tested. Only the two signs at $x=1/4$ survive, and their differential directions are outside the span. The uniqueness argument on paper is indispensable. Testing digits alone cannot exclude a second answer much farther out.
 
 These files are research drafts for review. The older Fibonacci, Pell and Lucas sign arguments are not dependencies. The project used Astra 6.3 extensively, with ChatGPT and Codex assistance on these extensions. No end-to-end formal proof or priority claim is intended.
+
+**Next question.** The remaining indices of totient twelve are 21 and 42 after including the [doubled families](../nine/doubled.pdf). A [short calculation modulo 5](frontier.md) eliminates one possible square class at both. The classifications at those indices remain open in this project.
