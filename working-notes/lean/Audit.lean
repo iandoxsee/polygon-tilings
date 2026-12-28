@@ -108,3 +108,9 @@ import FirstPrimes
 
 #print axioms FirstPrimes.UnitBound.representatives
 #print axioms FirstPrimes.UnitBound.bound
+#print axioms FirstPrimes.Lifting.cross
+#print axioms FirstPrimes.Lifting.moved
+#print axioms FirstPrimes.Lifting.curve
+#print axioms FirstPrimes.Lifting.derivative
+#print axioms FirstPrimes.Lifting.disk36
+#print axioms FirstPrimes.Lifting.sieve24

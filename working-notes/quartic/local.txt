@@ -1,0 +1,10 @@
+15 0 p 7 M 2480 logs [(3, 5, 4, 0)] disks 10 survivors 2 x ['0']
+15 1 p 7 M 2480 logs [(2, 0, 6, 2)] disks 10 survivors 2 x ['-1/4']
+16 0 p 5 M 644 logs [(4, 3, 0, 0), (1, 0, 2, 4)] disks 4 survivors 2 x ['-1/4']
+20 0 p 7 M 2420 logs [(2, 6, 6, 3)] disks 8 survivors 2 x ['-1/4']
+20 1 p 7 M 2420 logs [(2, 5, 3, 3)] disks 8 survivors 2 x ['0']
+24 0 p 5 M 24 logs [(2, 2, 0, 0)] disks 4 survivors 2 x ['-1/4']
+24 1 p 13 M 1584 logs [(7, 12, 12, 9)] disks 12 survivors 2 x ['0']
+30 0 p 7 M 2448 logs [(6, 2, 4, 0), (3, 1, 6, 1)] disks 10 survivors 2 x ['1/4']
+30 1 p 19 M 2688 logs [(8, 14, 9, 0), (14, 2, 7, 11)] disks 16 survivors 4 x ['0', '-1/4']
+All nine disk computations passed.

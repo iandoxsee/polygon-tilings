@@ -1,0 +1,5 @@
+13 0 p 7 M 117296 logs [(5, 4, 3, 4, 3, 5)] disks 8 survivors 2 x ['0']
+13 1 p 7 M 117000 logs [(5, 6, 6, 4, 6, 5)] disks 6 survivors 2 x ['-1/4']
+26 0 p 7 M 117752 logs [(4, 4, 0, 0, 6, 6)] disks 4 survivors 0 x []
+26 1 p 7 M 117548 logs [(3, 3, 1, 0, 6, 1)] disks 10 survivors 4 x ['0', '-1/4']
+All four sextic disk computations passed.

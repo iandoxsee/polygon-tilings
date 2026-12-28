@@ -1,0 +1,26 @@
+L=15 disc 1125
+ twist 0 starting 14 real 10 at 3 8 at 5 6 at 2 3 rank <= 1
+ twist 1 starting 14 real 10 at 3 8 at 5 6 at 2 3 rank <= 1
+L=16 disc 2048
+ twist 0 starting 10 real 6 at 2 4 rank <= 2
+L=20 disc 2000
+ twist 0 starting 12 real 8 at 2 3 at 5 3 rank <= 1
+ twist 1 starting 12 real 8 at 2 3 at 5 3 rank <= 1
+L=24 disc 2304
+ twist 0 starting 12 real 8 at 2 3 at 3 3 rank <= 1
+ twist 1 starting 12 real 8 at 2 3 at 3 3 rank <= 1
+L=30 disc 1125
+ twist 0 starting 14 real 10 at 3 8 at 5 6 at 2 4 rank <= 2
+ twist 1 starting 14 real 10 at 3 8 at 5 6 at 2 4 rank <= 2
+All nine quartic descent bounds verified.
+L=11 k=3 T=1 starting 14 real 9 at 11 7 at 2 4 rank <= 2
+L=11 k=3 T=11 starting 14 real 9 at 11 7 at 2 3 rank <= 1
+L=22 k=4 T=1 starting 14 real 9 at 11 7 at 2 3 rank <= 1
+L=22 k=3 T=11 starting 14 real 9 at 11 7 at 2 3 rank <= 1
+All four quintic descent bounds verified.
+L=13 k=3 twist=0 starting 16 real 10 at 13 8 at 2 3 rank <= 1
+L=13 k=4 twist=1 starting 16 real 10 at 13 8 at 2 3 rank <= 1
+L=26 k=3 twist=0 starting 16 real 10 at 13 8 at 2 3 rank <= 1
+L=26 k=3 twist=1 starting 14 real 8 at 2 3 rank <= 1
+All four sextic descent bounds verified.
+All 152 local abscissas verified.

@@ -2,11 +2,28 @@
 
 Early results from the [polygon tilings project](../README.md). Each update records what we can prove or test so far, including corrections and questions that still need review. Ian Doxsee used **Astra 6.3** extensively for mathematical exploration, proofs, code, checks and writing.
 
+## 28 December 2026 · What happens when a new prime arrives twice?
+
+**[Begin with a worked example, terminology and a review plan](reader-guide.md)**
+
+A prime that appears for the first time with an odd exponent prevents a product with earlier terms from being a square. At the thirtieth Pell number the only new prime is 31, and both copies arrive together.
+
+![Each prime factor of the thirtieth Pell number labeled by its first occurrence](pell30.svg)
+
+| Question | Working result | Paper and checks |
+|---|---|---|
+| How far can exceptions persist as the sequence varies? | For a fixed finite list of index primes, only finitely many failures beyond sharp boundaries of 12, 18 and 30, depending on the parameters. No explicit threshold follows. | [Lucas and Lehmer finiteness](smooth/README.md) |
+| Can we find every exception on specific families? | For real roots, five families starting at indices of totient eight have only Pell 30. All positive powers of 11 or 13 with arbitrary doublings have no failures. | [Main paper and addendum](quartic/README.md) |
+| What changes when the second coefficient is square? | Three exceptions on nine families. A doubled-index argument handles more general coefficients at 28, 36 and their extensions. | [Two related papers](nine/README.md) |
+| Can we shorten the arguments for odd coefficients? | A single reciprocity calculation, with a check through odd part ten billion. The unbounded application retains earlier dependencies. | [Sign test](reciprocity/README.md) |
+
+These are proposed proofs for external review. [Counterexample searches](diagnostics/README.md) are listed separately from the calculations required for a proof. The [17 Lean modules](lean/README.md) cover selected steps only.
+
 ## 28 December 2026 · Formal proofs and two more Lucas families
 
 **[Lean package and proof guide](lean/README.md)** · [Axiom report](lean/axioms.txt) · [Corrections to the first Lucas draft](lucas/audit/audit.md)
 
-The 16 Lean modules check selected arguments for Pell, Fibonacci and Lucas sequences. The [new proof at 25 and 50](lean/conductor25.md) connects the square tests to the recurrence factors at all higher powers for odd coefficients, conditional on the principal ideal property of a degree-ten ring. The full classifications still depend on unformalized steps. One audit finding changed the draft. If $C=2$, replacing it by $C^5=32$ loses a hypothesis needed at index 25. The [revised paper](lucas/lucas.pdf) restricts that substitution. A separate argument for even $C$ is under review.
+The first 16 Lean modules check selected arguments for Pell, Fibonacci and Lucas sequences. The [new proof at 25 and 50](lean/conductor25.md) connects the square tests to the recurrence factors at all higher powers for odd coefficients, conditional on the principal ideal property of a degree-ten ring. The full classifications still depend on unformalized steps. One audit finding changed the draft. If $C=2$, replacing it by $C^5=32$ loses a hypothesis needed at index 25. The [revised paper](lucas/lucas.pdf) restricts that substitution. A separate argument for even $C$ is under review.
 
 | Recurrence coefficients | Proposed result | What to read |
 | --- | --- | --- |

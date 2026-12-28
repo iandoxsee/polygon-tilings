@@ -4,7 +4,7 @@ Can two tilings of the same board be trapped forever, with no way to move from o
 
 **[Start here · A beginner’s walkthrough of all 18 notes](WALKTHROUGH.md)**
 
-**Missing pictures or slow connection?** [Download all 46 illustrations in one offline gallery](https://github.com/iandoxsee/polygon-tilings/raw/refs/heads/main/guide/polygon-tilings-gallery.zip) (135 KB ZIP). Unzip it and open the HTML file in your browser. You can also [save the HTML file directly](guide/polygon-tilings-gallery.html) using GitHub’s **Download raw file** button.
+**Missing pictures or slow connection?** [Download the original 46 tiling illustrations in one offline gallery](https://github.com/iandoxsee/polygon-tilings/raw/refs/heads/main/guide/polygon-tilings-gallery.zip) (135 KB ZIP). Unzip it and open the HTML file in your browser. You can also [save the HTML file directly](guide/polygon-tilings-gallery.html) using GitHub’s **Download raw file** button.
 
 > **Heavy use of Astra.** Ian Doxsee used Astra extensively to explore conjectures, develop proposed proofs, write and run search and verification code, and draft these notes. This includes the mathematics as well as the exposition. [How to evaluate the evidence](WALKTHROUGH.md#reading-the-evidence)
 
@@ -15,6 +15,8 @@ Can two tilings of the same board be trapped forever, with no way to move from o
 **Robinson’s primitive Pell squares** · [Dedicated repository](https://github.com/iandoxsee/primitive-pell-squares) · [Current paper (PDF)](https://github.com/iandoxsee/primitive-pell-squares/blob/main/primitive-pell-squares.pdf) · [Verification programs](https://github.com/iandoxsee/primitive-pell-squares/tree/main/paper/anc) · [Earlier working draft](dominoes/pell-manuscript.md)
 
 **[Working notes · Fibonacci, Pell and Lucas](working-notes/README.md)** · [Fibonacci draft](working-notes/fibonacci/Fibonacci.pdf) · [Pell extension](working-notes/pell/main.pdf) · [Lucas extension](working-notes/lucas/README.md) · [Lean proofs of selected steps](working-notes/lean/README.md) · Proposed proofs, audit notes and reproducible checks.
+
+**[Why new primes matter · A guide to the Lucas research](working-notes/reader-guide.md)** · [Finiteness and its sharp boundaries](working-notes/smooth/README.md) · [Explicit families and proof calculations](working-notes/quartic/README.md) · [Scope of the numerical searches](working-notes/diagnostics/README.md)
 
 [Main results](#main-results) · [Six explorations](#six-explorations) · [Run the checks](#reproduce-the-checks)
 

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 337" width="1040" height="337" role="img" aria-labelledby="title desc">
+<title id="title">Prime factors at Pell index 30</title><desc id="desc">Each tile is one prime factor. The six earlier primes are labeled by their first indices. Both copies of 31 arrive at 30.</desc>
+<rect x="0" y="0" width="1040" height="337" rx="18" fill="#f8fbfc"/>
+<text x="30" y="47" font-family="DejaVu Sans" font-weight="bold" font-size="29" text-anchor="start" fill="#102e44">Why Pell index 30 is exceptional</text>
+<text x="30" y="82" font-family="DejaVu Sans" font-weight="normal" font-size="20" text-anchor="start" fill="#35576c">107,578,520,350 split into its individual prime factors</text>
+<rect x="28" y="112" width="102" height="104" rx="10" fill="#d9f1e9"/>
+<text x="79" y="156" font-family="DejaVu Sans" font-weight="bold" font-size="31" text-anchor="middle" fill="#00675f">2</text>
+<text x="79" y="194" font-family="DejaVu Sans" font-weight="normal" font-size="17" text-anchor="middle" fill="#102e44">at 2</text>
+<rect x="138" y="112" width="102" height="104" rx="10" fill="#d9f1e9"/>
+<text x="189" y="156" font-family="DejaVu Sans" font-weight="bold" font-size="31" text-anchor="middle" fill="#00675f">5</text>
+<text x="189" y="194" font-family="DejaVu Sans" font-weight="normal" font-size="17" text-anchor="middle" fill="#102e44">at 3</text>
+<rect x="248" y="112" width="102" height="104" rx="10" fill="#d9f1e9"/>
+<text x="299" y="156" font-family="DejaVu Sans" font-weight="bold" font-size="31" text-anchor="middle" fill="#00675f">5</text>
+<text x="299" y="194" font-family="DejaVu Sans" font-weight="normal" font-size="17" text-anchor="middle" fill="#102e44">at 3</text>
+<rect x="358" y="112" width="102" height="104" rx="10" fill="#d9f1e9"/>
+<text x="409" y="156" font-family="DejaVu Sans" font-weight="bold" font-size="31" text-anchor="middle" fill="#00675f">7</text>
+<text x="409" y="194" font-family="DejaVu Sans" font-weight="normal" font-size="17" text-anchor="middle" fill="#102e44">at 6</text>
+<rect x="468" y="112" width="102" height="104" rx="10" fill="#d9f1e9"/>
+<text x="519" y="156" font-family="DejaVu Sans" font-weight="bold" font-size="31" text-anchor="middle" fill="#00675f">29</text>
+<text x="519" y="194" font-family="DejaVu Sans" font-weight="normal" font-size="17" text-anchor="middle" fill="#102e44">at 5</text>
+<rect x="578" y="112" width="102" height="104" rx="10" fill="#d9f1e9"/>
+<text x="629" y="156" font-family="DejaVu Sans" font-weight="bold" font-size="31" text-anchor="middle" fill="#00675f">41</text>
+<text x="629" y="194" font-family="DejaVu Sans" font-weight="normal" font-size="17" text-anchor="middle" fill="#102e44">at 10</text>
+<rect x="688" y="112" width="102" height="104" rx="10" fill="#d9f1e9"/>
+<text x="739" y="156" font-family="DejaVu Sans" font-weight="bold" font-size="31" text-anchor="middle" fill="#00675f">269</text>
+<text x="739" y="194" font-family="DejaVu Sans" font-weight="normal" font-size="17" text-anchor="middle" fill="#102e44">at 15</text>
+<rect x="798" y="112" width="102" height="104" rx="10" fill="#fff0de"/>
+<text x="849" y="156" font-family="DejaVu Sans" font-weight="bold" font-size="31" text-anchor="middle" fill="#983812">31</text>
+<text x="849" y="194" font-family="DejaVu Sans" font-weight="normal" font-size="17" text-anchor="middle" fill="#102e44">at 30</text>
+<rect x="908" y="112" width="102" height="104" rx="10" fill="#fff0de"/>
+<text x="959" y="156" font-family="DejaVu Sans" font-weight="bold" font-size="31" text-anchor="middle" fill="#983812">31</text>
+<text x="959" y="194" font-family="DejaVu Sans" font-weight="normal" font-size="17" text-anchor="middle" fill="#102e44">at 30</text>
+<rect x="28" y="225" width="762" height="5" rx="2" fill="#00675f"/>
+<rect x="798" y="225" width="212" height="5" rx="2" fill="#983812"/>
+<text x="28" y="257" font-family="DejaVu Sans" font-weight="bold" font-size="19" text-anchor="start" fill="#00675f">Seen earlier</text>
+<text x="798" y="257" font-family="DejaVu Sans" font-weight="bold" font-size="19" text-anchor="start" fill="#983812">New pair</text>
+<text x="28" y="305" font-family="DejaVu Sans" font-weight="normal" font-size="21" text-anchor="start" fill="#102e44">Both copies of 31 arrive together. No new prime has an odd exponent.</text>
+</svg>

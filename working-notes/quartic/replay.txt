@@ -1,0 +1,26 @@
+15 0 p 7 M 2480 logs [(3, 5, 4, 0)] disks 10 survivors 2 x ['0']
+15 1 p 7 M 2480 logs [(2, 0, 6, 2)] disks 10 survivors 2 x ['-1/4']
+16 0 p 5 M 644 logs [(4, 3, 0, 0), (1, 0, 2, 4)] disks 4 survivors 2 x ['-1/4']
+20 0 p 7 M 2420 logs [(2, 6, 6, 3)] disks 8 survivors 2 x ['-1/4']
+20 1 p 7 M 2420 logs [(2, 5, 3, 3)] disks 8 survivors 2 x ['0']
+24 0 p 5 M 24 logs [(2, 2, 0, 0)] disks 4 survivors 2 x ['-1/4']
+24 1 p 13 M 1584 logs [(7, 12, 12, 9)] disks 12 survivors 2 x ['0']
+30 0 p 7 M 2448 logs [(6, 2, 4, 0), (3, 1, 6, 1)] disks 10 survivors 2 x ['1/4']
+30 1 p 19 M 2688 logs [(8, 14, 9, 0), (14, 2, 7, 11)] disks 16 survivors 4 x ['0', '-1/4']
+176 quartic scalar multiplications agreed.
+11 0 p 5 M 3088 logs [(2, 2, 3, 0, 3), (2, 0, 0, 2, 4)] disks 6 survivors 2 x ['0']
+11 1 p 5 M 3088 logs [(0, 3, 4, 1, 2)] disks 6 survivors 2 x ['-1/4']
+22 0 p 5 M 3104 logs [(1, 0, 4, 3, 3)] disks 6 survivors 0 x []
+22 1 p 5 M 3024 logs [(2, 1, 0, 1, 0)] disks 6 survivors 4 x ['0', '-1/4']
+11 0 p 7 M 16740 logs [(0, 2, 0, 1, 3), (5, 2, 4, 1, 1)] disks 10 survivors 2 x ['0']
+11 1 p 7 M 16740 logs [(3, 1, 4, 4, 3)] disks 10 survivors 2 x ['-1/4']
+22 0 p 7 M 16960 logs [(3, 1, 2, 3, 2)] disks 8 survivors 0 x []
+22 1 p 7 M 16972 logs [(0, 2, 0, 2, 6)] disks 8 survivors 4 x ['0', '-1/4']
+All four curves passed at both primes.
+130 quintic scalar multiplications agreed.
+13 0 p 7 M 117296 logs [(5, 4, 3, 4, 3, 5)] disks 8 survivors 2 x ['0']
+13 1 p 7 M 117000 logs [(5, 6, 6, 4, 6, 5)] disks 6 survivors 2 x ['-1/4']
+26 0 p 7 M 117752 logs [(4, 4, 0, 0, 6, 6)] disks 4 survivors 0 x []
+26 1 p 7 M 117548 logs [(3, 3, 1, 0, 6, 1)] disks 10 survivors 4 x ['0', '-1/4']
+All four sextic disk computations passed.
+60 sextic scalar multiplications agreed.

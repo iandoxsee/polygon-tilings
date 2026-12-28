@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 338" width="1040" height="338" role="img" aria-labelledby="title desc">
+<title id="title">Three exceptions in nine families</title><desc id="desc">At each exception the relevant cyclotomic factor consists of a single prime squared.</desc>
+<rect x="0" y="0" width="1040" height="338" rx="18" fill="#f8fbfc"/>
+<text x="28" y="43" font-family="DejaVu Sans" font-weight="bold" font-size="28" text-anchor="start" fill="#102e44">When the only new prime occurs twice</text>
+<rect x="28" y="73" width="312" height="205" rx="10" fill="#d9f1e9"/>
+<text x="184" y="115" font-family="DejaVu Sans" font-weight="bold" font-size="26" text-anchor="middle" fill="#102e44">Index 7</text>
+<text x="184" y="157" font-family="DejaVu Sans" font-weight="normal" font-size="21" text-anchor="middle" fill="#35576c">P = 2      H = 1</text>
+<rect x="52" y="181" width="264" height="74" rx="10" fill="#ffffff"/>
+<text x="184" y="227" font-family="DejaVu Sans" font-weight="bold" font-size="24" text-anchor="middle" fill="#983812">169 = 13 × 13</text>
+<rect x="362" y="73" width="312" height="205" rx="10" fill="#d9f1e9"/>
+<text x="518" y="115" font-family="DejaVu Sans" font-weight="bold" font-size="26" text-anchor="middle" fill="#102e44">Index 18</text>
+<text x="518" y="157" font-family="DejaVu Sans" font-weight="normal" font-size="21" text-anchor="middle" fill="#35576c">P = 1      H = 2</text>
+<rect x="386" y="181" width="264" height="74" rx="10" fill="#ffffff"/>
+<text x="518" y="227" font-family="DejaVu Sans" font-weight="bold" font-size="24" text-anchor="middle" fill="#983812">361 = 19 × 19</text>
+<rect x="696" y="73" width="312" height="205" rx="10" fill="#d9f1e9"/>
+<text x="852" y="115" font-family="DejaVu Sans" font-weight="bold" font-size="26" text-anchor="middle" fill="#102e44">Index 30</text>
+<text x="852" y="157" font-family="DejaVu Sans" font-weight="normal" font-size="21" text-anchor="middle" fill="#35576c">P = 2      H = 1</text>
+<rect x="720" y="181" width="264" height="74" rx="10" fill="#ffffff"/>
+<text x="852" y="227" font-family="DejaVu Sans" font-weight="bold" font-size="24" text-anchor="middle" fill="#983812">961 = 31 × 31</text>
+<text x="28" y="313" font-family="DejaVu Sans" font-weight="normal" font-size="19" text-anchor="start" fill="#35576c">The numbers in white are the cyclotomic factors, which contain the new primes.</text>
+</svg>

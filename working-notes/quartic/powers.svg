@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 340" width="1040" height="340" role="img" aria-labelledby="title desc">
+<title id="title">Two families of indices</title><desc id="desc">Each panel doubles to the right. Move down by multiplying by eleven on the left and by thirteen on the right.</desc>
+<rect x="0" y="0" width="1040" height="340" rx="18" fill="#f8fbfc"/>
+<text x="28" y="43" font-family="DejaVu Sans" font-weight="bold" font-size="27" text-anchor="start" fill="#102e44">Powers of 11 or 13, with any number of doublings</text>
+<text x="28" y="85" font-family="DejaVu Sans" font-weight="bold" font-size="19" text-anchor="start" fill="#35576c">Multiply down by 11 and across by 2</text>
+<rect x="28" y="104" width="110" height="58" rx="7" fill="#00675f"/>
+<text x="83" y="142" font-family="DejaVu Sans" font-weight="bold" font-size="22" text-anchor="middle" fill="#ffffff">11</text>
+<rect x="146" y="104" width="110" height="58" rx="7" fill="#d9f1e9"/>
+<text x="201" y="142" font-family="DejaVu Sans" font-weight="bold" font-size="22" text-anchor="middle" fill="#102e44">22</text>
+<rect x="264" y="104" width="110" height="58" rx="7" fill="#d9f1e9"/>
+<text x="319" y="142" font-family="DejaVu Sans" font-weight="bold" font-size="22" text-anchor="middle" fill="#102e44">44</text>
+<rect x="382" y="104" width="110" height="58" rx="7" fill="#d9f1e9"/>
+<text x="437" y="142" font-family="DejaVu Sans" font-weight="bold" font-size="22" text-anchor="middle" fill="#102e44">88</text>
+<rect x="28" y="172" width="110" height="58" rx="7" fill="#d9f1e9"/>
+<text x="83" y="210" font-family="DejaVu Sans" font-weight="bold" font-size="22" text-anchor="middle" fill="#102e44">121</text>
+<rect x="146" y="172" width="110" height="58" rx="7" fill="#d9f1e9"/>
+<text x="201" y="210" font-family="DejaVu Sans" font-weight="bold" font-size="22" text-anchor="middle" fill="#102e44">242</text>
+<rect x="264" y="172" width="110" height="58" rx="7" fill="#d9f1e9"/>
+<text x="319" y="210" font-family="DejaVu Sans" font-weight="bold" font-size="22" text-anchor="middle" fill="#102e44">484</text>
+<rect x="382" y="172" width="110" height="58" rx="7" fill="#d9f1e9"/>
+<text x="437" y="210" font-family="DejaVu Sans" font-weight="bold" font-size="22" text-anchor="middle" fill="#102e44">968</text>
+<rect x="28" y="240" width="110" height="58" rx="7" fill="#d9f1e9"/>
+<text x="83" y="278" font-family="DejaVu Sans" font-weight="bold" font-size="22" text-anchor="middle" fill="#102e44">1,331</text>
+<rect x="146" y="240" width="110" height="58" rx="7" fill="#d9f1e9"/>
+<text x="201" y="278" font-family="DejaVu Sans" font-weight="bold" font-size="22" text-anchor="middle" fill="#102e44">2,662</text>
+<rect x="264" y="240" width="110" height="58" rx="7" fill="#d9f1e9"/>
+<text x="319" y="278" font-family="DejaVu Sans" font-weight="bold" font-size="22" text-anchor="middle" fill="#102e44">5,324</text>
+<rect x="382" y="240" width="110" height="58" rx="7" fill="#d9f1e9"/>
+<text x="437" y="278" font-family="DejaVu Sans" font-weight="bold" font-size="22" text-anchor="middle" fill="#102e44">10,648</text>
+<text x="538" y="85" font-family="DejaVu Sans" font-weight="bold" font-size="19" text-anchor="start" fill="#35576c">Multiply down by 13 and across by 2</text>
+<rect x="538" y="104" width="110" height="58" rx="7" fill="#00675f"/>
+<text x="593" y="142" font-family="DejaVu Sans" font-weight="bold" font-size="22" text-anchor="middle" fill="#ffffff">13</text>
+<rect x="656" y="104" width="110" height="58" rx="7" fill="#d9f1e9"/>
+<text x="711" y="142" font-family="DejaVu Sans" font-weight="bold" font-size="22" text-anchor="middle" fill="#102e44">26</text>
+<rect x="774" y="104" width="110" height="58" rx="7" fill="#d9f1e9"/>
+<text x="829" y="142" font-family="DejaVu Sans" font-weight="bold" font-size="22" text-anchor="middle" fill="#102e44">52</text>
+<rect x="892" y="104" width="110" height="58" rx="7" fill="#d9f1e9"/>
+<text x="947" y="142" font-family="DejaVu Sans" font-weight="bold" font-size="22" text-anchor="middle" fill="#102e44">104</text>
+<rect x="538" y="172" width="110" height="58" rx="7" fill="#d9f1e9"/>
+<text x="593" y="210" font-family="DejaVu Sans" font-weight="bold" font-size="22" text-anchor="middle" fill="#102e44">169</text>
+<rect x="656" y="172" width="110" height="58" rx="7" fill="#d9f1e9"/>
+<text x="711" y="210" font-family="DejaVu Sans" font-weight="bold" font-size="22" text-anchor="middle" fill="#102e44">338</text>
+<rect x="774" y="172" width="110" height="58" rx="7" fill="#d9f1e9"/>
+<text x="829" y="210" font-family="DejaVu Sans" font-weight="bold" font-size="22" text-anchor="middle" fill="#102e44">676</text>
+<rect x="892" y="172" width="110" height="58" rx="7" fill="#d9f1e9"/>
+<text x="947" y="210" font-family="DejaVu Sans" font-weight="bold" font-size="22" text-anchor="middle" fill="#102e44">1,352</text>
+<rect x="538" y="240" width="110" height="58" rx="7" fill="#d9f1e9"/>
+<text x="593" y="278" font-family="DejaVu Sans" font-weight="bold" font-size="22" text-anchor="middle" fill="#102e44">2,197</text>
+<rect x="656" y="240" width="110" height="58" rx="7" fill="#d9f1e9"/>
+<text x="711" y="278" font-family="DejaVu Sans" font-weight="bold" font-size="22" text-anchor="middle" fill="#102e44">4,394</text>
+<rect x="774" y="240" width="110" height="58" rx="7" fill="#d9f1e9"/>
+<text x="829" y="278" font-family="DejaVu Sans" font-weight="bold" font-size="22" text-anchor="middle" fill="#102e44">8,788</text>
+<rect x="892" y="240" width="110" height="58" rx="7" fill="#d9f1e9"/>
+<text x="947" y="278" font-family="DejaVu Sans" font-weight="bold" font-size="22" text-anchor="middle" fill="#102e44">17,576</text>
+</svg>

@@ -1,8 +1,18 @@
 # Lean checks for first appearances of primes
 
-**Partial formalization · Lean 4.24.0 and Mathlib v4.24.0.** This package contains 16 modules checking parts of the [working notes](../README.md). The full Pell, Fibonacci and Lucas classifications remain research proposals. Ian Doxsee used Astra 6.3 extensively in the underlying research. ChatGPT and Codex assisted with the mathematics, code, formal proofs, tests and exposition.
+**Partial formalization · Lean 4.24.0 and Mathlib v4.24.0.** This package contains 17 modules checking parts of the [working notes](../README.md). The full Pell, Fibonacci and Lucas classifications remain research proposals. Ian Doxsee used Astra 6.3 extensively in the underlying research. ChatGPT and Codex assisted with the mathematics, code, formal proofs, tests and exposition.
 
-## The main new result
+## Local uniqueness on the elliptic curves
+
+[Lifting.lean](FirstPrimes/Lifting.lean) checks six steps from [the two papers on nine families and doubling](../nine/README.md).
+
+* `cross` and `moved` give the rank-one algebraic obstruction to a coordinate change fixed by Frobenius. They assume the logarithmic proportionality and the indicated reduction properties.
+* `curve` and `derivative` check the polynomial identities for the elliptic model and its differential after clearing denominators.
+* `disk36` rules out the final congruences modulo 25. The theorem `sieve24` proves the incompatibility of the three supplied residue tables.
+
+The checker does not construct the local logarithms, prove the rank bounds, derive the residue tables or verify the higher-dimensional argument in the [quartic paper](../quartic/README.md).
+
+## The conditional result at 25 and 50
 
 [Read the proof guide for 25 and 50](conductor25.md) · [Lean theorem](FirstPrimes/Conductor25.lean) · [Exact hypotheses](statements.txt)
 
@@ -48,6 +58,6 @@ lake env lean Audit.lean > local-axioms.txt
 diff -u axioms.txt local-axioms.txt
 ~~~
 
-[Audit.lean](Audit.lean) requests axiom dependencies for all 93 public theorems and lemmas. [The saved output](axioms.txt) contains only `propext`, `Classical.choice` and `Quot.sound` or subsets thereof. The project uses no proof placeholders or native decision procedure. A successful build checks the precise statements in the files. It cannot certify that a manuscript supplies the hypotheses of those statements.
+[Audit.lean](Audit.lean) requests axiom dependencies for all 99 public theorems and lemmas. [The saved output](axioms.txt) contains only `propext`, `Classical.choice` and `Quot.sound` or subsets thereof. The project uses no proof placeholders or native decision procedure. A successful build checks the precise statements in the files. It cannot certify that a manuscript supplies the hypotheses of those statements.
 
-**Next priority.** Prove the principal ideal property for this ring. The paper proposes an integral basis, a discriminant computation, a Minkowski bound, and generators for the small prime ideals. None of these is supplied by a clean axiom report. See [the statements](statements.txt) to distinguish premises from conclusions.
+**Remaining issue for the original route.** The principal ideal property for this ring is still assumed in Lean. The [new reciprocity argument](../reciprocity/README.md) avoids this hypothesis for odd coefficients on paper. It has not been formalized. The paper proposes an integral basis, a discriminant computation, a Minkowski bound, and generators for the small prime ideals. None of these is supplied by a clean axiom report. See [the statements](statements.txt) to distinguish premises from conclusions.

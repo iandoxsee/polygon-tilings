@@ -11,3 +11,9 @@ import FirstPrimes
 #check FirstPrimes.Conductor25.base_cases
 #check FirstPrimes.Conductor25.higher
 #check FirstPrimes.Conductor25.atoms
+#check FirstPrimes.Lifting.cross
+#check FirstPrimes.Lifting.moved
+#check FirstPrimes.Lifting.curve
+#check FirstPrimes.Lifting.derivative
+#check FirstPrimes.Lifting.disk36
+#check FirstPrimes.Lifting.sieve24

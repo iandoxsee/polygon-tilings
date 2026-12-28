@@ -1,0 +1,17 @@
+Cyclotomic factors and three exceptional values verified.
+Three cubic descents: no matches mod 4. Reduction orders verified.
+Dyadic candidates for 14 [(-4, 0, 1), (-3, 1, 2), (1, 0, -1), (1, 0, 0)]
+Dyadic candidates for 18 [(-8, 1, 3), (-4, 0, 1), (1, 0, 0), (2, 0, -1)]
+Index 15: 128 failed dyadic tests. Reduction orders 48, 160.
+Index 7 normalized parameter mod 9 (8, 4, 2) in integral basis
+Index 14 normalized parameter mod 9 (8, 7, 5) in integral basis
+Index 18 normalized parameter mod 49 (23, 12, 9) in integral basis
+Index 20 normalized parameter mod 9 (2, 6) in integral basis
+Index 24 normalized parameter mod 25 (12, 20) in integral basis
+Index 30 normalized parameter mod 49 (27, 21) in integral basis
+Power of two, sign 1 normalized parameter mod 3 (2, 1)
+Power of two, sign -1 normalized parameter mod 3 (0, 1)
+Index 24 through 5 [[3, 7], [1, 5], [3, 7], [1, 5]]
+Index 24 through 11 [[3], [5], [7], [1]]
+Index 24 through 19 [[], [], [], []]
+Finite checks passed.

@@ -2,6 +2,8 @@
 
 **Research draft.** This note transfers a collection of quadratic sign tests from the [Pell manuscript](https://github.com/iandoxsee/polygon-tilings/blob/main/working-notes/pell/main.tex) (PS). The sign obstructions there require independent review. We isolate the dependencies below. The new transfer and the local residue certificate can be checked separately. The [Lean checks](../lean/README.md) include the §5 residue argument. The full proof awaits review and we make no priority claim. Astra 6.3 was used extensively in the underlying work. ChatGPT and Codex assisted with this extension and its checks.
 
+**Later development.** The [nine-family draft](../nine/nine.pdf) treats every index left by assertion A below. If both arguments hold, the only failures above two on the whole conic are 7 and 30 in the classical Pell sequence. The dependence on the earlier sign obstructions remains.
+
 ## Proposed result
 
 Take positive coprime integers $t,H$ with $t^2+H^2=2s^2$, $s>0$. All three integers are odd. Set
