@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 376" width="980" height="376" role="img" aria-labelledby="title desc">
+<title id="title">Four independent choices</title><desc id="desc">At 5-smooth indices the only square products use any combination of four blocks. The block at indices 3 and 6 must be taken together.</desc>
+<rect x="0" y="0" width="980" height="376" rx="18" fill="#f8fbfc"/>
+<text x="35" y="46" font-family="DejaVu Sans" font-weight="bold" font-size="31" text-anchor="start" fill="#102e44">Which Fibonacci numbers multiply to a square?</text>
+<text x="35" y="84" font-family="DejaVu Sans" font-weight="normal" font-size="22" text-anchor="start" fill="#35576c">For indices built from 2, 3 and 5, take or skip each block independently.</text>
+<rect x="35" y="115" width="215" height="146" rx="10" fill="#d9f1e9"/>
+<text x="142" y="151" font-family="DejaVu Sans" font-weight="bold" font-size="21" text-anchor="middle" fill="#00675f">Index 1</text>
+<text x="142" y="220" font-family="DejaVu Sans" font-weight="bold" font-size="28" text-anchor="middle" fill="#102e44">1 = 1²</text>
+<rect x="266" y="115" width="215" height="146" rx="10" fill="#d9f1e9"/>
+<text x="373" y="151" font-family="DejaVu Sans" font-weight="bold" font-size="21" text-anchor="middle" fill="#00675f">Index 2</text>
+<text x="373" y="220" font-family="DejaVu Sans" font-weight="bold" font-size="28" text-anchor="middle" fill="#102e44">1 = 1²</text>
+<rect x="497" y="115" width="215" height="146" rx="10" fill="#fff0de"/>
+<text x="604" y="151" font-family="DejaVu Sans" font-weight="bold" font-size="21" text-anchor="middle" fill="#983812">Indices 3 and 6</text>
+<text x="604" y="220" font-family="DejaVu Sans" font-weight="bold" font-size="28" text-anchor="middle" fill="#102e44">2 × 8 = 4²</text>
+<rect x="728" y="115" width="215" height="146" rx="10" fill="#d9f1e9"/>
+<text x="835" y="151" font-family="DejaVu Sans" font-weight="bold" font-size="21" text-anchor="middle" fill="#00675f">Index 12</text>
+<text x="835" y="220" font-family="DejaVu Sans" font-weight="bold" font-size="28" text-anchor="middle" fill="#102e44">144 = 12²</text>
+<rect x="35" y="282" width="908" height="68" rx="10" fill="#102e44"/>
+<text x="489" y="326" font-family="DejaVu Sans" font-weight="bold" font-size="23" text-anchor="middle" fill="#ffffff">2   ×   2   ×   2   ×   2   =   16 index sets, including the empty set</text>
+</svg>

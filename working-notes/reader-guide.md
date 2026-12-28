@@ -6,6 +6,8 @@
 
 [One short argument](smooth/smooth.pdf) · [One explicit classification](quartic/paper.pdf) · [Calculations to replay](quartic/README.md) · [What Lean checks](lean/README.md) · [All notes](README.md)
 
+**A complete example.** [Sixteen ways to make a square](fibonacci/smooth.pdf) proves the Fibonacci product result on all indices built from 2, 3 and 5. The [formal proof](lean/FirstPrimes/FibSmooth.lean) includes the classification and the count.
+
 ## A pencil-and-paper starting point
 
 Take the Pell sequence. Start at 0 and 1. Double the last number and add the one before it. This gives 0, 1, 2, 5, 12, 29, 70, 169, …

@@ -20,3 +20,10 @@ import FirstPrimes.SquareClass
 import FirstPrimes.Base
 import FirstPrimes.CubicNorm
 import FirstPrimes.Information
+import FirstPrimes.FibFive
+import FirstPrimes.FibMixed
+import FirstPrimes.FibProducts
+import FirstPrimes.FibSampling
+import FirstPrimes.FibSmall
+import FirstPrimes.FibSmooth
+import FirstPrimes.FibThree

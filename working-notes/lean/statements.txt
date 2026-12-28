@@ -87,3 +87,36 @@ FirstPrimes.Information.common_change.{u_1, u_2, u_3} {A : Type u_1} {B : Type u
   [DecidableEq B] {D : Type u_3} (g : A → B) (p u : A → ℝ) (hp : ∀ (i : A), 0 < p i)
   (he : FirstPrimes.Information.full p u = FirstPrimes.Information.coarse g p u) (d : D → ℝ) (b c : B)
   (moves : ∀ (f : D), ∃ i j, g i = b ∧ g j = c ∧ u j - u i = d f) (f f' : D) : d f = d f'
+FirstPrimes.FibFive.powers (a b : ℕ) : ∃ q, FirstPrimes.Lucas.OddAt 1 1 q (2 ^ a * 5 ^ (b + 2))
+FirstPrimes.FibMixed.powers (a b c : ℕ) : ∃ q, FirstPrimes.Lucas.OddAt 1 1 q (2 ^ a * 3 ^ (b + 1) * 5 ^ (c + 1))
+FirstPrimes.FibProducts.square_iff_on (s : Finset ℕ) (pos : ∀ i ∈ s, 0 < i)
+  (tail : ∀ n ∈ s, 13 ≤ n → ∃ p, FirstPrimes.Lucas.OddAt 1 1 p n) :
+  IsSquare (∏ i ∈ s, Nat.fib i) ↔ s ⊆ {1, 2, 3, 6, 12} ∧ (3 ∈ s ↔ 6 ∈ s)
+FirstPrimes.FibProducts.sixteen_on (S : Finset ℕ) (pos : ∀ i ∈ S, 0 < i) (base : {1, 2, 3, 6, 12} ⊆ S)
+  (tail : ∀ n ∈ S, 13 ≤ n → ∃ p, FirstPrimes.Lucas.OddAt 1 1 p n) :
+  {s ∈ S.powerset | IsSquare (∏ i ∈ s, Nat.fib i)}.card = 16
+FirstPrimes.FibProducts.square_iff (tail : ∀ (n : ℕ), 13 ≤ n → ∃ p, FirstPrimes.Lucas.OddAt 1 1 p n) (s : Finset ℕ)
+  (pos : ∀ i ∈ s, 0 < i) : IsSquare (∏ i ∈ s, Nat.fib i) ↔ s ⊆ {1, 2, 3, 6, 12} ∧ (3 ∈ s ↔ 6 ∈ s)
+FirstPrimes.FibProducts.sixteen (tail : ∀ (n : ℕ), 13 ≤ n → ∃ p, FirstPrimes.Lucas.OddAt 1 1 p n) (N : ℕ)
+  (bound : 12 ≤ N) : {s ∈ (Finset.Icc 1 N).powerset | IsSquare (∏ i ∈ s, Nat.fib i)}.card = 16
+FirstPrimes.Lucas.odd_sample {P C : ℤ} {q r n : ℕ} (hr : 0 < r) (hn : 1 < n)
+  (h : FirstPrimes.Lucas.OddAt P C q (r * n)) : FirstPrimes.Lucas.OddAt (FirstPrimes.Lucas.V P C r) (-(-C) ^ r) q n
+FirstPrimes.Lucas.odd_sample_iff {P C : ℤ} {q r n : ℕ} (hr : 0 < r) (hn : 1 < n)
+  (hs : FirstPrimes.Lucas.Supported r n) :
+  FirstPrimes.Lucas.OddAt P C q (r * n) ↔ FirstPrimes.Lucas.OddAt (FirstPrimes.Lucas.V P C r) (-(-C) ^ r) q n
+FirstPrimes.Lucas.fibonacci_sample {r n : ℕ} (tail : ∀ (i : ℕ), 13 ≤ i → ∃ p, FirstPrimes.Lucas.OddAt 1 1 p i)
+  (hr : 0 < r) (hn : 1 < n) (hi : 13 ≤ r * n) : ∃ p, FirstPrimes.Lucas.OddAt (FirstPrimes.Lucas.V 1 1 r) (-(-1) ^ r) p n
+FirstPrimes.FibSmall.powers (a : ℕ) : ∃ q, FirstPrimes.Lucas.OddAt 1 1 q (2 ^ (a + 2))
+FirstPrimes.FibSmall.triples (a : ℕ) : ∃ q, FirstPrimes.Lucas.OddAt 1 1 q (2 ^ (a + 3) * 3)
+FirstPrimes.FibSmall.quintuples (a : ℕ) : ∃ q, FirstPrimes.Lucas.OddAt 1 1 q (2 ^ (a + 2) * 5)
+FirstPrimes.FibSmooth.classification (n : ℕ) (s : FirstPrimes.FibSmooth.Smooth n) (big : 2 < n) :
+  (∃ q, FirstPrimes.Lucas.OddAt 1 1 q n) ↔ n ≠ 5 ∧ n ≠ 6 ∧ n ≠ 12
+FirstPrimes.FibSmooth.fibonacci (n : ℕ) (sm : FirstPrimes.FibSmooth.Smooth n) (hn : 13 ≤ n) :
+  ∃ p, Nat.Prime p ∧ ¬p ∣ 5 ∧ (∀ (i : ℕ), 0 < i → i < n → ¬p ∣ Nat.fib i) ∧ Odd ((Nat.fib n).factorization p)
+FirstPrimes.FibSmooth.square_iff (s : Finset ℕ) (sm : ∀ i ∈ s, FirstPrimes.FibSmooth.Smooth i) (pos : ∀ i ∈ s, 0 < i) :
+  IsSquare (∏ i ∈ s, Nat.fib i) ↔ s ⊆ {1, 2, 3, 6, 12} ∧ (3 ∈ s ↔ 6 ∈ s)
+FirstPrimes.FibSmooth.sixteen (S : Finset ℕ) (sm : ∀ i ∈ S, FirstPrimes.FibSmooth.Smooth i) (pos : ∀ i ∈ S, 0 < i)
+  (base : {1, 2, 3, 6, 12} ⊆ S) : {s ∈ S.powerset | IsSquare (∏ i ∈ s, Nat.fib i)}.card = 16
+FirstPrimes.FibSmooth.sample {r n : ℕ} (hr : 0 < r) (hn : 1 < n) (sm : FirstPrimes.FibSmooth.Smooth (r * n))
+  (hi : 13 ≤ r * n) : ∃ p, FirstPrimes.Lucas.OddAt (FirstPrimes.Lucas.V 1 1 r) (-(-1) ^ r) p n
+FirstPrimes.FibThree.powers (a b : ℕ) : ∃ q, FirstPrimes.Lucas.OddAt 1 1 q (2 ^ a * 3 ^ (b + 2))

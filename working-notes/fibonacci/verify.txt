@@ -1,0 +1,2 @@
+78495 primes tested. Direct checks needed for [17, 29, 41]
+96 direct levels passed.

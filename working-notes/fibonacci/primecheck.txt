@@ -1,0 +1,4 @@
+3242 pairs of prime witnesses below 30000
+2560 repeated-prime checks
+5377 single-three checks
+26194 extra-prime removal checks

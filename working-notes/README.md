@@ -1,5 +1,13 @@
 # Working notes
 
+## Which Fibonacci numbers multiply to a square?
+
+**[Three-page explanation](fibonacci/smooth.pdf)** · [The Lean theorem](lean/FirstPrimes/FibSmooth.lean) · [Research extensions and checks](fibonacci/README.md)
+
+At indices built from 2, 3 and 5 there are exactly sixteen finite selections giving a square, including the empty selection. This part has a complete Lean proof. The [largest-prime shortcut](fibonacci/largest.md) and [extensions to other recurrences](fibonacci/even.md) are working arguments for review.
+
+![Sixteen ways to choose Fibonacci indices giving square products](fibonacci/blocks.svg)
+
 ## From Lucas sequences back to statistical mechanics
 
 **[What can a domino count detect?](response/patterns.md)** · [Spatial fields, quantum information and diffraction](response/fields.pdf) · [Weighted recurrences for rectangles and cylinders](response/weighted.pdf) · [Comparison with prior work](response/literature.md)

@@ -10,9 +10,13 @@ Can two tilings of the same board be trapped forever, with no way to move from o
 
 [**Why these five problems?**](DIRECTIONS.md) · [**Literature review and priorities**](LITERATURE.md) · [Search log](searches.tsv) · [Verification commands](README.md#reproduce-the-checks)
 
-**Drafts for independent review.** We make no claim of priority. Each note identifies the source problem and what the computation checks. The mathematical arguments have not been peer reviewed or formally verified.
+**Drafts for independent review.** We make no claim of priority. Each note identifies the source problem and what the computation checks. The drafts await peer review. The [Lean package](working-notes/lean/README.md) identifies the specific statements checked by a proof assistant.
 
 **Robinson’s primitive Pell squares** · [Dedicated repository](https://github.com/iandoxsee/primitive-pell-squares) · [Current paper (PDF)](https://github.com/iandoxsee/primitive-pell-squares/blob/main/primitive-pell-squares.pdf) · [Verification programs](https://github.com/iandoxsee/primitive-pell-squares/tree/main/paper/anc) · [Earlier working draft](dominoes/pell-manuscript.md)
+
+**[Sixteen ways to make a square](working-notes/fibonacci/smooth.pdf)** · [Lean proof](working-notes/lean/FirstPrimes/FibSmooth.lean) · [Fibonacci and Lucas research updates](working-notes/fibonacci/README.md). The proof covers all Fibonacci indices whose prime factors are all at most 5.
+
+![Four independent choices give all sixteen square products by index set](working-notes/fibonacci/blocks.svg)
 
 **[Spatial patterns, quantum measurements and diffraction](working-notes/response/patterns.md)** · [New weighted recurrence families](working-notes/response/weighted.pdf) · [Literature review](working-notes/response/literature.md)
 

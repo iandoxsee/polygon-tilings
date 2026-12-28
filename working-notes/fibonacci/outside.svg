@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 380" width="980" height="380" role="img" aria-labelledby="title desc">
+<title id="title">What changes with the coefficients?</title><desc id="desc">Two exact checks from index 3 to 4096 and two proposed families for negative discriminants.</desc>
+<rect x="0" y="0" width="980" height="380" rx="18" fill="#f8fbfc"/>
+<text x="32" y="45" font-family="DejaVu Sans" font-weight="bold" font-size="30" text-anchor="start" fill="#102e44">Changing the recurrence</text>
+<text x="32" y="84" font-family="DejaVu Sans" font-weight="normal" font-size="21" text-anchor="start" fill="#35576c">Each new term is P times the last term plus C times the one before it.</text>
+<rect x="32" y="135" width="916" height="53" rx="10" fill="#fff0de"/>
+<text x="56" y="170" font-family="DejaVu Sans" font-weight="bold" font-size="22" text-anchor="start" fill="#102e44">P = 1, C = 4</text>
+<text x="373" y="170" font-family="DejaVu Sans" font-weight="bold" font-size="22" text-anchor="start" fill="#983812">No witness at 4, 8 and 18</text>
+<rect x="32" y="197" width="916" height="53" rx="10" fill="#d9f1e9"/>
+<text x="56" y="232" font-family="DejaVu Sans" font-weight="bold" font-size="22" text-anchor="start" fill="#102e44">P = 6, C = 1</text>
+<text x="373" y="232" font-family="DejaVu Sans" font-weight="bold" font-size="22" text-anchor="start" fill="#00675f">A witness at every tested index</text>
+<text x="32" y="119" font-family="DejaVu Sans" font-weight="bold" font-size="19" text-anchor="start" fill="#35576c">Exact search from index 3 through 4,096</text>
+<text x="32" y="290" font-family="DejaVu Sans" font-weight="bold" font-size="20" text-anchor="start" fill="#35576c">Negative discriminant     •     proposed families for independent review</text>
+<rect x="32" y="306" width="916" height="55" rx="10" fill="#e9eff1"/>
+<text x="490" y="342" font-family="DejaVu Sans" font-weight="bold" font-size="24" text-anchor="middle" fill="#102e44">40 × 2ⁱ × 5ʲ      and      48 × 2ⁱ × 3ʲ        (i, j ≥ 0)</text>
+</svg>

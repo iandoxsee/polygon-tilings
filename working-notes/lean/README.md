@@ -1,6 +1,17 @@
 # Lean checks for first appearances of primes
 
-**Partial formalization · Lean 4.24.0 and Mathlib v4.24.0.** This package contains 22 modules checking parts of the [working notes](../README.md). The full Pell, Fibonacci and Lucas classifications remain research proposals. Ian Doxsee used Astra 6.3 extensively in the underlying research. ChatGPT and Codex assisted with the mathematics, code, formal proofs, tests and exposition.
+**Partial formalization · Lean 4.24.0 and Mathlib v4.24.0.** This package contains 29 modules checking parts of the [working notes](../README.md). The full Pell, Fibonacci and Lucas classifications remain research proposals. Ian Doxsee used Astra 6.3 extensively in the underlying research. ChatGPT and Codex assisted with the mathematics, code, formal proofs, tests and exposition.
+
+## A complete theorem for 5-smooth Fibonacci indices
+
+[Read the short proof](../fibonacci/smooth.pdf) · [Inspect the statements](statements.txt)
+
+Start at [FibSmooth](FirstPrimes/FibSmooth.lean). In the namespace `FirstPrimes.FibSmooth`, `classification` gives the exact strict exceptions 5, 6 and 12 above 2. The theorem `fibonacci` states the result from 13 on using Mathlib's `Nat.fib` and `factorization`. The theorems `square_iff` and `sixteen` classify square products and count the choices. These results require only the displayed restrictions on indices and sets. They do not depend on an unproved part of the manuscript.
+
+* [FibSmall](FirstPrimes/FibSmall.lean), [FibThree](FirstPrimes/FibThree.lean), [FibFive](FirstPrimes/FibFive.lean) and [FibMixed](FirstPrimes/FibMixed.lean) handle the different prime supports and exponents by recurrence identities, modular arguments and inequalities.
+* [FibProducts](FirstPrimes/FibProducts.lean) separates the argument for products from the first-appearance problem. Its unrestricted `sixteen` for the interval from 1 to any $N\ge12$ **assumes** the first-appearance assertion from 13 on.
+* [FibSampling](FirstPrimes/FibSampling.lean) proves that an odd-multiplicity primitive prime at $rn$ stays primitive with the same multiplicity in the sampled sequence at $n>1$. It also proves the converse when every prime of $r$ divides $n$.
+
 
 ## Information lost by counting
 
@@ -75,6 +86,6 @@ lake env lean Audit.lean > local-axioms.txt
 diff -u axioms.txt local-axioms.txt
 ~~~
 
-[Audit.lean](Audit.lean) requests axiom dependencies for 142 declarations. [The saved output](axioms.txt) contains only `propext`, `Classical.choice` and `Quot.sound` or subsets thereof. The project uses no proof placeholders or native decision procedure. A successful build checks the precise statements in the files. It cannot certify that a manuscript supplies the hypotheses of those statements.
+[Audit.lean](Audit.lean) requests axiom dependencies for 187 declarations. [The saved output](axioms.txt) contains only `propext`, `Classical.choice` and `Quot.sound` or subsets thereof. The project uses no proof placeholders or native decision procedure. A successful build checks the precise statements in the files. It cannot certify that a manuscript supplies the hypotheses of those statements.
 
 **Remaining issue for the original route.** The principal ideal property for this ring is still assumed in Lean. The [new reciprocity argument](../reciprocity/README.md) avoids this hypothesis for odd coefficients on paper. It has not been formalized. The paper proposes an integral basis, a discriminant computation, a Minkowski bound, and generators for the small prime ideals. None of these is supplied by a clean axiom report. See [the statements](statements.txt) to distinguish premises from conclusions.

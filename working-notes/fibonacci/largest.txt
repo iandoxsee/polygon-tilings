@@ -1,0 +1,6 @@
+zero projection at 17, direct levels passed: 11
+zero projection at 29, direct levels passed: 29
+zero projection at 41, direct levels passed: 56
+q = 3 mod 4: 39321 / 39321, maximum first witness 19
+q = 1 mod 4: 39171 / 39174, maximum first witness 15
+D = 1 included: 3

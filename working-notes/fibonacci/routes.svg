@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 420" width="980" height="420" role="img" aria-labelledby="title desc">
+<title id="title">One calculation at the largest prime</title><desc id="desc">Odd parts with at most one factor of three are reduced to their squarefree part away from three. For at most three primes above three the tests below cover every largest prime from seven through one million.</desc>
+<rect x="0" y="0" width="980" height="420" rx="18" fill="#f8fbfc"/>
+<text x="32" y="44" font-family="DejaVu Sans" font-weight="bold" font-size="30" text-anchor="start" fill="#102e44">One prime can stand in for many products</text>
+<text x="32" y="82" font-family="DejaVu Sans" font-weight="normal" font-size="23" text-anchor="start" fill="#35576c">Example    2⁸ × 3 × 5⁷ × 11⁴ × 43²    →    5 × 11 × 43    →    test at 43</text>
+<rect x="32" y="109" width="916" height="60" rx="10" fill="#102e44"/>
+<text x="490" y="148" font-family="DejaVu Sans" font-weight="bold" font-size="23" text-anchor="middle" fill="#ffffff">78,495 choices of largest prime from 7 to 1,000,000</text>
+<rect x="32" y="188" width="449" height="152" rx="10" fill="#d9f1e9"/>
+<text x="54" y="221" font-family="DejaVu Sans" font-weight="bold" font-size="21" text-anchor="start" fill="#00675f">Projection works</text>
+<text x="54" y="263" font-family="DejaVu Sans" font-weight="bold" font-size="30" text-anchor="start" fill="#102e44">78,492 primes</text>
+<text x="54" y="295" font-family="DejaVu Sans" font-weight="normal" font-size="19" text-anchor="start" fill="#35576c">A single nonzero entry</text>
+<text x="54" y="321" font-family="DejaVu Sans" font-weight="normal" font-size="19" text-anchor="start" fill="#35576c">rules out the failure pattern.</text>
+<rect x="499" y="188" width="449" height="152" rx="10" fill="#fff0de"/>
+<text x="521" y="221" font-family="DejaVu Sans" font-weight="bold" font-size="21" text-anchor="start" fill="#983812">Projection vanishes</text>
+<text x="521" y="263" font-family="DejaVu Sans" font-weight="bold" font-size="30" text-anchor="start" fill="#102e44">17, 29, 41</text>
+<text x="521" y="295" font-family="DejaVu Sans" font-weight="normal" font-size="19" text-anchor="start" fill="#35576c">Direct checks pass at all</text>
+<text x="521" y="321" font-family="DejaVu Sans" font-weight="normal" font-size="19" text-anchor="start" fill="#35576c">96 remaining levels.</text>
+<text x="32" y="374" font-family="DejaVu Sans" font-weight="normal" font-size="20" text-anchor="start" fill="#102e44">Up to three primes above 3, with arbitrary exponents. At most one factor of 3.</text>
+<text x="32" y="401" font-family="DejaVu Sans" font-weight="normal" font-size="18" text-anchor="start" fill="#35576c">The arithmetic conclusion depends on the reciprocity argument.</text>
+</svg>

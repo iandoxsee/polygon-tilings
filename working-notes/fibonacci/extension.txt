@@ -1,0 +1,4 @@
+index 48, minus twice a square: [0, 0, 0, []] [4, [4], [[-2, 4]]]
+index 40 twist: [Mod(-16/15*x - 37/45, x^2 - x - 1), Mod(49/75*x + 407/675, x^2 - x - 1)] lambda=1
+first descent candidates modulo four: List([1, -1])
+index 32 exploratory search: [[-1, 1], [-1, -1], [1, 1], [1, -1]]

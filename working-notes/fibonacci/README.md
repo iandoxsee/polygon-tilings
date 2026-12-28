@@ -6,7 +6,36 @@
 
 The proposed classification leaves only 6 and 12 among positive indices above 2 without a prime appearing for the first time to odd multiplicity. If the prime must avoid the discriminant 5, also exclude 5. A different result in the same paper concerns nonsquare cyclotomic factors at every positive odd recurrence coefficient. Only the ordinary Fibonacci case has the full first-appearance statement here.
 
-## Where to start
+## First read the three-page proof
+
+**[Sixteen ways to make a square](smooth.pdf)** · [Text](smooth.md) · [Lean theorem](../lean/FirstPrimes/FibSmooth.lean) · [Build and audit](../lean/README.md)
+
+Take Fibonacci numbers at indices whose only possible prime factors are 2, 3 and 5. No matter how high the exponents go, there are exactly sixteen finite selections giving a square product, counting the empty selection. The blocks in the picture give every one. For example, picking indices 3, 6 and 12 gives $2\cdot8\cdot144=48^2$.
+
+![Four blocks of indices. Take either, both or neither of 1 and 2, include 3 and 6 together or omit both, and optionally include 12.](blocks.svg)
+
+Lean checks the entire statement on this family. At every such index above 2 the strict primitive prime condition holds except at 5, 6 and 12. The prime 5 at index 5 is new but divides the discriminant. The proof covers both the newness of the other primes and the parity of their exponents. It also proves a transfer to sampled recurrences. The general Fibonacci theorem in the longer paper remains a proposal.
+
+## Shorter routes through the general argument
+
+These depend on the [reciprocity implication](../reciprocity/signs.md) for two odd coprime coefficients and positive discriminant. They have not been formalized.
+
+1. [Two elementary prime witnesses](prime-floor.md) exclude both possible patterns at every prime above five. Three floor identities remove repeated primes above three and one factor of three. [Code](primecheck.py) · [Output](primecheck.txt)
+2. [Projecting the parity obstruction](projection.md) handles safe largest primes with at most one factor of three. At $3^b s$, $b\ge2$ and $(s,6)=1$, it handles all cases with no $p\mid s$ congruent to $\pm1$ modulo $3^b$. For example it works at $9\cdot5\cdot7$ and is silent at $9\cdot17$. [Code](projection.py) · [Output](projection.txt)
+3. [Checking many composite indices at one prime](largest.md) explains how to handle products with at most three distinct primes above 3 whose largest is between 7 and a million, allowing unlimited exponents, any power of two and at most one factor of three. When the largest prime is 3 modulo 4 the same calculation allows any number of smaller primes. [C++](largest.cpp) · [Run](largest.txt) · [Independent Python replay](verify.py) · [Run](verify.txt)
+
+![The projection works at 78,492 primes. Three primes require 96 direct checks, all of which pass.](routes.svg)
+
+## What survives a change of coefficients?
+
+![The two searches through index 4096 with proposed negative-discriminant families below](outside.svg)
+
+* [One even coefficient](even.md) gives partial arguments for $(P,C)=(1,4),(6,1)$ and a test excluding square trace quotients. The search strips out old primes by gcd before testing the remaining integer for squareness. [Code](evencheck.py) · [Output](evencheck.txt)
+* [Negative discriminants](extension.md) proposes extensions at 40 and 48 and partial progress from 32. It depends on earlier descent and local calculations. For odd coefficients a genus-three curve remains open in the powers-of-two argument. The search bound 5,000 is a height bound on the rational coordinate. [PARI/GP code](extension.gp) · [Output](extension.txt)
+
+Run the Python scripts with Python 3.10 or later, using the default settings. The C++ commands are in [the largest-prime note](largest.md). Run `gp -q -f extension.gp` with PARI/GP 2.17.2. These checks do not settle the general Granville problem. The project used Astra 6.3 extensively, with ChatGPT and Codex assistance in mathematical exploration, formalization, implementation, testing and writing.
+
+## Reading the longer manuscript
 
 Pages 1–2 state both claims and the consequences for products. They illustrate the issue at 153, where the prime 17 occurs despite first appearing at index 9. The paper gives proposed proofs, with no claim of peer review or of historical priority. The author used Astra 6.3 extensively, with further assistance from ChatGPT and Codex. Two separate AI audits are included below.
 

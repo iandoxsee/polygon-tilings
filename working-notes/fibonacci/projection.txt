@@ -1,0 +1,9 @@
+72218 projection differences checked, including nonunits
+120 powers-of-three tests, 15 constant projections, all predicted
+M = 9 constant H sum = 1
+M = 27 constant H sum = 1
+M = 81 constant H sum = 1
+M = 243 constant H sum = 1
+M = 729 constant H sum = 1
+M = 2187 constant H sum = 1
+2260 odd primes larger than 3 checked for the two-point identity
