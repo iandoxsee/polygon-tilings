@@ -13,6 +13,10 @@ The [input](FirstPrimes/ExplicitComparison.lean) is an equality of two signs. Th
 
 Why does comparing signs help? A square denominator cannot give a negative Jacobi symbol. A prime times a square permits a negative sign, but only in a pattern governed by the prime. The floor sums violate both patterns at the required levels. The missing identity would let us apply this obstruction to the actual Lucas factors.
 
+## A second route
+
+The [lattice proof](../fibonacci/lattice/README.md) proposes a derivation of the same identity using ordinary quadratic Gauss sums. Lean now verifies the implication from the [four specified phase evaluations](FirstPrimes/LatticeBridge.lean) to the identity and the target. Constructing those data is still a proof obligation.
+
 ## Precisely what remains
 
 Use $U_0=0,U_1=1$ and $V_0=2,V_1=P$, with the same recursion $X_{j+2}=P X_{j+1}+C X_j$. Put $n=2^a m$ with $m>3$ odd. Write $A_n$ for the positive last factor in $U_n=\prod_{d\mid n,\ d>1} A_d$. The Lean construction assigns each prime power to the first term it divides.

@@ -1,0 +1,12 @@
+Worked example at Fibonacci index 30 passed
+Lucas comparisons 648
+complementary interval 88
+conjugate needed in formula 216
+even forms 15
+general linear forms 352
+independent lattice sums 204
+noncyclic discriminant groups 7
+nontrivial reference quotient 80
+nonunit argument 120
+small trace forms 48
+wrong if conjugate deleted 104

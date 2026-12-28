@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 413" width="960" height="413" role="img" aria-labelledby="title desc">
+<title id="title">The missing sign at Fibonacci index 30</title>
+<desc id="desc">The unit evaluates to 19 and its conjugate to 13 modulo 31. Their product is a nonsquare, in agreement with the odd sum of floors. In the reference quotient modulo 5 both unit values equal 3.</desc>
+<rect width="960" height="413" rx="18" fill="#f7f5ef"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#173647">
+<text x="36" y="49" font-weight="bold" font-size="27">Why the conjugate matters at Fibonacci index 30</text>
+<text x="36" y="82" font-size="18">The odd part is 15. Use x = 3 and u = 13. Both signs can be checked by hand.</text>
+<g font-size="17" font-weight="bold">
+<text x="50" y="131">Quotient</text><text x="263" y="131">Unit</text><text x="367" y="131">Conjugate</text><text x="526" y="131">Product</text><text x="702" y="131">Square test</text>
+</g>
+<rect x="28" y="148" width="904" height="59" rx="9" fill="#d7ece8"/>
+<rect x="28" y="215" width="904" height="59" rx="9" fill="#efe5d4"/>
+<g font-size="20">
+<text x="50" y="185">Lucas · mod 31</text><text x="266" y="185">19</text><text x="330" y="185">×</text><text x="403" y="185">13</text><text x="526" y="185">247 ≡ 30</text><text x="702" y="185" font-weight="bold" fill="#02594f">Nonsquare  −1</text>
+<text x="50" y="252">Reference · mod 5</text><text x="271" y="252">3</text><text x="330" y="252">×</text><text x="409" y="252">3</text><text x="526" y="252">9 ≡ 4</text><text x="702" y="252" font-weight="bold" fill="#734617">Square  +1</text>
+</g>
+<g font-size="18">
+<text x="36" y="315">The first value alone gives +1 since 9² ≡ 19 modulo 31. The second factor changes the sign.</text>
+<text x="36" y="349">Only j = 4 and 7 lie in the interval and are coprime to 15.</text>
+<text x="36" y="384" font-weight="bold">Their floors add to 10 + 0 + 18 + 1 = 29, giving the predicted sign −1.</text>
+</g></g></svg>

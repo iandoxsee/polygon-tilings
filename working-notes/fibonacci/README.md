@@ -6,6 +6,14 @@
 
 **[Standalone draft for independent review](unrestricted.pdf)** · [Source](unrestricted.md) · [Exact checks](unrestricted.py) · [Output](unrestricted-checks.txt) · [Partial Lean proofs](../lean/README.md)
 
+## A lattice proof for review
+
+**[Read the six-page note](lattice/comparison.pdf)** · [Four parts and their verification status](lattice/README.md) · [Formal implication](../lean/FirstPrimes/LatticeBridge.lean)
+
+The new argument uses integral quadratic forms to derive the remaining sign identity on paper. Lean checks the conclusion from four specified Gauss-sum evaluations. Constructing those evaluations in Lean remains open.
+
+![Where the conjugate changes the answer at Fibonacci index 30](lattice/illustration.svg)
+
 ## One open identity in the Lean proof
 
 **[Conditional theorem and worked example](../lean/comparison.md)** · [Exact remaining hypothesis](../lean/FirstPrimes/ExplicitComparison.lean) · [Kernel replay](../lean/replay.txt)

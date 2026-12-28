@@ -565,7 +565,7 @@ FirstPrimes.PrimeParity.nonzero_short (p : ℕ) (hp : p % 6 = 1 ∨ p % 6 = 5) (
 FirstPrimes.PrimeParity.witnesses (p : ℕ) [hp : Fact (Nat.Prime p)] (big : 5 < p) :
   (∃ v, v % 2 = 1 ∧ p.Coprime v ∧ FirstPrimes.PrimeParity.J p v % 2 = 1) ∧
     ∃ v, v % 2 = 1 ∧ p.Coprime v ∧ (-1) ^ FirstPrimes.PrimeParity.J p v ≠ legendreSym p ↑v
-FirstPrimes.TripleParity.triple_zero {p D h δ r : ℕ} (hp : p % 6 = 1 ∨ p % 6 = 5) (hh : h % 2 = 1) (hd : D ≠ 0)
+FirstPrimes.TripleParity.triple_zero {p D h δ r : ℕ} (_hp : p % 6 = 1 ∨ p % 6 = 5) (hh : h % 2 = 1) (_hd : D ≠ 0)
   (sig : δ = 0 ∧ r = 1 ∨ δ = 1 ∧ r = 0) (e : p + δ = 3 * (D * h) + r)
   (cases : D = 2 ∧ D * h % 4 = 2 ∨ D = 4 ∧ D * h % 8 = 4 ∨ (D % 24 = 8 ∨ D % 24 = 16) ∧ D * h % 8 = 0) :
   FirstPrimes.PrimeParity.J p (p + 3 * D) % 2 = 0
@@ -2360,3 +2360,231 @@ def FirstPrimes.ExplicitComparison.Reciprocity : Prop :=
                             (FirstPrimes.RankFactors.part P C (2 ^ a * m)) =
                           FirstPrimes.TraceUnits.sign
                             (FirstPrimes.SignAudit.interval m (x * u) + FirstPrimes.SignAudit.interval m x)
+FirstPrimes.NormLayer.layer {P C : ℤ} {m : ℕ} (h : FirstPrimes.LucasTarget.Admissible P C) (a : ℕ) (o : Odd m) :
+  FirstPrimes.Lucas.V P C (2 ^ a * m) = ∏ d ∈ m.divisors, FirstPrimes.RankFactors.A P C (2 ^ (a + 1) * d)
+FirstPrimes.NormLayer.full {P C : ℤ} {m : ℕ} (h : FirstPrimes.LucasTarget.Admissible P C) (a : ℕ) (o : Odd m) :
+  FirstPrimes.Lucas.V (FirstPrimes.ExplicitComparison.B P C a) (-FirstPrimes.ExplicitComparison.coeff C a ^ 2) m -
+      2 * (-FirstPrimes.ExplicitComparison.coeff C a) ^ m =
+    (FirstPrimes.ExplicitComparison.B P C a + 2 * FirstPrimes.ExplicitComparison.coeff C a) *
+      (∏ d ∈ m.divisors.erase 1, FirstPrimes.RankFactors.A P C (2 ^ a * d)) ^ 2
+FirstPrimes.CycloProduct.linear {K : Type} [Field K] {m : ℕ} {ζ : K} [DecidableEq K] (hm : 0 < m)
+  (hz : IsPrimitiveRoot ζ m) (X₀ : K) : ∏ z ∈ Polynomial.nthRootsFinset m 1, (X₀ - z) = X₀ ^ m - 1
+FirstPrimes.CycloProduct.affine {K : Type} [Field K] {m : ℕ} {ζ : K} [DecidableEq K] (hm : 0 < m)
+  (hz : IsPrimitiveRoot ζ m) (p v : K) (nv : v ≠ 0) :
+  ∏ z ∈ Polynomial.nthRootsFinset m 1, (p + v * z) = p ^ m - (-v) ^ m
+FirstPrimes.CycloProduct.traces {K : Type} [Field K] {m : ℕ} {ζ : K} [DecidableEq K] [IsAlgClosed K] [CharZero K]
+  (hm : 0 < m) (hz : IsPrimitiveRoot ζ m) (b v : ℤ) (nv : v ≠ 0) :
+  ∏ z ∈ Polynomial.nthRootsFinset m 1, (↑b + ↑v * (z + z⁻¹)) = ↑(FirstPrimes.Lucas.V b (-v ^ 2) m - 2 * (-v) ^ m)
+FirstPrimes.CycloProduct.side {P C : ℤ} (h : FirstPrimes.LucasTarget.Admissible P C) (a : ℕ) :
+  0 < FirstPrimes.ExplicitComparison.B P C a + 2 * FirstPrimes.ExplicitComparison.coeff C a
+FirstPrimes.CycloProduct.primitive {K : Type} [Field K] {m : ℕ} {ζ : K} [DecidableEq K] [IsAlgClosed K] [CharZero K]
+  {P C : ℤ} (h : FirstPrimes.LucasTarget.Admissible P C) (a : ℕ) (hm : 1 < m) (o : Odd m) (hz : IsPrimitiveRoot ζ m) :
+  ∏ z ∈ primitiveRoots m K,
+      (↑(FirstPrimes.ExplicitComparison.B P C a) + ↑(FirstPrimes.ExplicitComparison.coeff C a) * (z + z⁻¹)) =
+    ↑(FirstPrimes.RankFactors.A P C (2 ^ a * m)) ^ 2
+FirstPrimes.TraceQuotient.primitive {P C : ℤ} (h : FirstPrimes.LucasTarget.Admissible P C) (a : ℕ) :
+  IsCoprime (FirstPrimes.ExplicitComparison.B P C a) (FirstPrimes.ExplicitComparison.coeff C a)
+FirstPrimes.TraceQuotient.cyclic {R : Type} [CommRing R] {θ : R} {D : ℕ} {b v : ℤ} (gen : Algebra.adjoin ℤ {θ} = ⊤)
+  (cop : IsCoprime b v) (I : Ideal R) [Finite (R ⧸ I)] (hb : ↑b + ↑v * θ ∈ I) (size : Nat.card (R ⧸ I) = D) :
+  Nonempty (R ⧸ I ≃+* ZMod D)
+FirstPrimes.TraceQuotient.root {R : Type} [CommRing R] {θ : R} {D : ℕ} {b v t : ℤ} (f : R →+* ZMod D)
+  (cop : IsCoprime b v) (hb : f (↑b + ↑v * θ) = 0) (ht : b + v * t ≡ 0 [ZMOD ↑D]) : f θ = ↑t
+FirstPrimes.TraceQuotient.mapV {R : Type} [CommRing R] {S : Type} [CommRing S] (g : R →+* S) (a : R) (n : ℕ) :
+  g (FirstPrimes.Lucas.V a (-1) n) = FirstPrimes.Lucas.V (g a) (-1) n
+FirstPrimes.TraceQuotient.evaluate {R : Type} [CommRing R] {θ : R} {D : ℕ} {t : ℤ} (f : R →+* ZMod D) (r : f θ = ↑t)
+  (x u : ℤ) : f (FirstPrimes.TraceQuotient.value θ x u) = ↑(FirstPrimes.TraceUnits.E t x u)
+FirstPrimes.TraceQuotient.conjugate {R : Type} [CommRing R] {θ : R} {D : ℕ} (gen : Algebra.adjoin ℤ {θ} = ⊤)
+  (s : R ≃+* R) (hs : s (-1 - θ) = (θ - 1) * (-1 - θ)) (f : R →+* ZMod D) (hf : f (-1 - θ) = 0) (z : R) :
+  f (z * s.symm z) = f z ^ 2
+FirstPrimes.OddGauss.periodic {K : Type} [Field K] {f : ℤ → K} {n : ℕ} (h : FirstPrimes.OddGauss.Character n f)
+  {i j : ℤ} (e : i ≡ j [ZMOD ↑n]) : f i = f j
+FirstPrimes.OddGauss.orthogonal {K : Type} [Field K] {f : ℤ → K} {n : ℕ} (h : FirstPrimes.OddGauss.Character n f)
+  (x : ℤ) (nd : ¬↑n ∣ x) (m : ℕ) (d : ↑n ∣ x * ↑m) : ∑ i ∈ Finset.range m, f (x * ↑i) = 0
+FirstPrimes.OddGauss.transport {K : Type} [Field K] {p : ℕ} [NeZero p] (g : ZMod p → K) :
+  ∑ i, g i = ∑ i ∈ Finset.range p, g ↑i
+FirstPrimes.OddGauss.weigh {K : Type} [Field K] {p : ℕ} [Fact (Nat.Prime p)] (op : Odd p) (g : ZMod p → K) :
+  ∑ i, g (i ^ 2) = ∑ y, (↑((quadraticChar (ZMod p)) y) + 1) * g y
+FirstPrimes.OddGauss.prime {K : Type} [Field K] {f : ℤ → K} {p : ℕ} {c : ℤ} [Fact (Nat.Prime p)] (op : Odd p)
+  (h : FirstPrimes.OddGauss.Character p f) (nc : ¬↑p ∣ c) :
+  FirstPrimes.OddGauss.G p f c = ↑(jacobiSym c p) * FirstPrimes.OddGauss.G p f 1
+FirstPrimes.OddGauss.boxes {K : Type} [Field K] {f : ℤ → K} {p k : ℕ} (h : FirstPrimes.OddGauss.Character (p * k) f)
+  (hp : 0 < p) (hk : 0 < k) (l : ℕ) (co : k.Coprime l) (c : ℤ) :
+  FirstPrimes.OddGauss.G (p * k) f c = ∑ j ∈ Finset.range k, ∑ i ∈ Finset.range p, f (c * (↑k * ↑i + ↑l * ↑j) ^ 2)
+FirstPrimes.OddGauss.scale {K : Type} [Field K] {f : ℤ → K} {p k : ℕ} (h : FirstPrimes.OddGauss.Character (p * k) f)
+  (hp : 0 < p) (co : k.Coprime p) : FirstPrimes.OddGauss.Character k fun z => f (↑p ^ 2 * z)
+FirstPrimes.OddGauss.split {K : Type} [Field K] {f : ℤ → K} {p k : ℕ} (h : FirstPrimes.OddGauss.Character (p * k) f)
+  (hp : 0 < p) (hk : 0 < k) (co : k.Coprime p) (c : ℤ) :
+  FirstPrimes.OddGauss.G (p * k) f c =
+    FirstPrimes.OddGauss.G k (fun z => f (↑p ^ 2 * z)) c * FirstPrimes.OddGauss.G p (fun z => f (↑k ^ 2 * z)) c
+FirstPrimes.OddGauss.lift {K : Type} [Field K] {f : ℤ → K} {p k : ℕ} {c : ℤ}
+  (h : FirstPrimes.OddGauss.Character (p * (p * k)) f) (pr : Nat.Prime p) (hk : 0 < k) (op : Odd p) (nc : ¬↑p ∣ c) :
+  FirstPrimes.OddGauss.G (p * (p * k)) f c = ↑p * FirstPrimes.OddGauss.G k (fun z => f (↑p ^ 2 * z)) c
+FirstPrimes.OddGauss.multiplier {K : Type} [Field K] {f : ℤ → K} {n : ℕ} {c : ℤ} (o : Odd n)
+  (h : FirstPrimes.OddGauss.Character n f) (co : c.natAbs.Coprime n) :
+  FirstPrimes.OddGauss.G n f c = ↑(jacobiSym c n) * FirstPrimes.OddGauss.G n f 1
+FirstPrimes.OddGauss.ratio {K : Type} [Field K] {f : ℤ → K} {n : ℕ} {c : ℤ} (o : Odd n)
+  (h : FirstPrimes.OddGauss.Character n f) {a : ℤ} (ca : a.natAbs.Coprime n) (cc : c.natAbs.Coprime n) :
+  FirstPrimes.OddGauss.G n f (a * c) = ↑(jacobiSym c n) * FirstPrimes.OddGauss.G n f a
+FirstPrimes.PhaseComparison.sign_add (a b : ZMod 2) :
+  FirstPrimes.TraceUnits.sign (a + b) = FirstPrimes.TraceUnits.sign a * FirstPrimes.TraceUnits.sign b
+FirstPrimes.PhaseComparison.one {K : Type} [Field K] {ω : K} (w h f : ZMod 2) (hw : ω ^ 4 = -1) :
+  ω ^
+      (FirstPrimes.TraceUnits.sign (w + f) - FirstPrimes.TraceUnits.sign w - FirstPrimes.TraceUnits.sign (w + h + f) +
+        FirstPrimes.TraceUnits.sign (w + h)) =
+    ↑(FirstPrimes.TraceUnits.sign (h * f))
+FirstPrimes.PhaseComparison.infinity {ι K : Type} [Field K] {ω : K} (s : Finset ι) (w h f : ι → ZMod 2)
+  (hw : ω ^ 4 = -1) (nw : ω ≠ 0) :
+  ω ^
+      (FirstPrimes.PhaseComparison.signature s (w + f) - FirstPrimes.PhaseComparison.signature s w -
+          FirstPrimes.PhaseComparison.signature s (w + h + f) +
+        FirstPrimes.PhaseComparison.signature s (w + h)) =
+    ↑(FirstPrimes.TraceUnits.sign (∑ i ∈ s, h i * f i))
+FirstPrimes.PhaseComparison.row {ι K : Type} [Field K] {ω : K} {n : ℕ} {a c : ℤ} {ψ : ℤ → K} [CharZero K] (o : Odd n)
+  (add : FirstPrimes.OddGauss.Character n ψ) (pa : a.natAbs.Coprime n) (pc : c.natAbs.Coprime n) {L T U : K}
+  {s : Finset ι} {w f : ι → ZMod 2} (r : FirstPrimes.PhaseComparison.Row n ψ a c L T U ω s w f) (nw : ω ≠ 0) :
+  ↑(jacobiSym c n) * T =
+    U * ω ^ (FirstPrimes.PhaseComparison.signature s (w + f) - FirstPrimes.PhaseComparison.signature s w)
+FirstPrimes.PhaseComparison.compare {ι K : Type} [Field K] {ω : K} {n d : ℕ} {a b c y : ℤ} {ψ φ : ℤ → K} [CharZero K]
+  (o : Odd n) (od : Odd d) (add : FirstPrimes.OddGauss.Character n ψ) (ad : FirstPrimes.OddGauss.Character d φ)
+  (pa : a.natAbs.Coprime n) (pc : c.natAbs.Coprime n) (pb : b.natAbs.Coprime d) (py : y.natAbs.Coprime d)
+  (sq : IsSquare ↑y) {L M T U : K} {s : Finset ι} {w h f : ι → ZMod 2}
+  (first : FirstPrimes.PhaseComparison.Row n ψ a c L T U ω s w f)
+  (second : FirstPrimes.PhaseComparison.Row d φ b y M T U ω s (w + h) f) (hw : ω ^ 4 = -1) (nw : ω ≠ 0) :
+  jacobiSym c n = FirstPrimes.TraceUnits.sign (∑ i ∈ s, h i * f i)
+FirstPrimes.LatticeBridge.permute {m : ℕ} (o : Odd m) (g : ℕ → ZMod 2) :
+  ∑ j ∈ FirstPrimes.LatticeBridge.places m, g j =
+    ∑ j ∈ FirstPrimes.LatticeBridge.places m, g (FirstPrimes.LatticeBridge.dbl m j)
+FirstPrimes.LatticeBridge.flip {m : ℕ} (big : 3 < m) (o : Odd m) (j : ℕ) (hj : j ∈ FirstPrimes.LatticeBridge.places m) :
+  FirstPrimes.LatticeBridge.other m j + FirstPrimes.LatticeBridge.other m (FirstPrimes.LatticeBridge.dbl m j) =
+    FirstPrimes.LatticeBridge.left m j
+FirstPrimes.LatticeBridge.fold {m : ℕ} (big : 3 < m) (o : Odd m) (e z : ℕ → ZMod 2)
+  (rel : ∀ j ∈ FirstPrimes.LatticeBridge.places m, z (FirstPrimes.LatticeBridge.dbl m j) = e j) :
+  ∑ j ∈ FirstPrimes.LatticeBridge.places m, FirstPrimes.LatticeBridge.other m j * (e j + z j) =
+    ∑ j ∈ FirstPrimes.LatticeBridge.places m, FirstPrimes.LatticeBridge.left m j * e j
+FirstPrimes.LatticeBridge.floors (m : ℕ) (x u : ℤ) :
+  ∑ j ∈ FirstPrimes.LatticeBridge.places m,
+      FirstPrimes.LatticeBridge.left m j * FirstPrimes.LatticeBridge.unitBit m x u j =
+    FirstPrimes.SignAudit.interval m (x * u) + FirstPrimes.SignAudit.interval m x
+FirstPrimes.LatticeBridge.inverse_bit {m : ℕ} (big : 3 < m) (o : Odd m) {x u : ℤ} (nx : ¬↑m ∣ x) (ou : Odd u)
+  (cu : u.natAbs.Coprime m) (j : ℕ) (hj : j ∈ FirstPrimes.LatticeBridge.places m) :
+  FirstPrimes.LatticeBridge.unitBit m (x * ↑((m + 1) / 2)) u (FirstPrimes.LatticeBridge.dbl m j) =
+    FirstPrimes.LatticeBridge.unitBit m x u j
+FirstPrimes.LatticeBridge.recover {m : ℕ} (big : 3 < m) (o : Odd m) {x u : ℤ} (nx : ¬↑m ∣ x) (ou : Odd u)
+  (cu : u.natAbs.Coprime m) (both : Bool) :
+  ∑ j ∈ FirstPrimes.LatticeBridge.places m,
+      FirstPrimes.LatticeBridge.ref m both j * FirstPrimes.LatticeBridge.bits m x u both j =
+    FirstPrimes.SignAudit.interval m (x * u) + FirstPrimes.SignAudit.interval m x
+FirstPrimes.LatticeBridge.odd_part {m : ℕ} {P C : ℤ} (h : FirstPrimes.LucasTarget.Admissible P C) (a : ℕ) (big : 3 < m)
+  (o : Odd m) : Odd (FirstPrimes.RankFactors.part P C (2 ^ a * m))
+FirstPrimes.LatticeBridge.reciprocity (l : FirstPrimes.LatticeBridge.LatticeInput) :
+  FirstPrimes.ExplicitComparison.Reciprocity
+FirstPrimes.LatticeBridge.target (l : FirstPrimes.LatticeBridge.LatticeInput) : FirstPrimes.LucasTarget.Target
+FirstPrimes.TraceQuotient.residue {P C : ℤ} (h : FirstPrimes.LucasTarget.Admissible P C) (a : ℕ) :
+  4 ∣ FirstPrimes.ExplicitComparison.B P C a + 1
+FirstPrimes.TraceQuotient.modFour {R : Type} [CommRing R] {P C : ℤ} (h : FirstPrimes.LucasTarget.Admissible P C) (a : ℕ)
+  (θ : R) :
+  4 ∣
+    ↑(FirstPrimes.ExplicitComparison.B P C a) + ↑(FirstPrimes.ExplicitComparison.coeff C a) * θ -
+      FirstPrimes.TraceQuotient.reference θ (decide (FirstPrimes.ExplicitComparison.coeff C a % 4 = 3))
+FirstPrimes.TraceQuotient.dyadic {R : Type} [CommRing R] {P C : ℤ} (h : FirstPrimes.LucasTarget.Admissible P C) (a : ℕ)
+  (θ z y : R) (lin : R →+ ℤ) :
+  lin ((↑(FirstPrimes.ExplicitComparison.B P C a) + ↑(FirstPrimes.ExplicitComparison.coeff C a) * θ) * z * y ^ 2) ≡
+    lin
+      (FirstPrimes.TraceQuotient.reference θ (decide (FirstPrimes.ExplicitComparison.coeff C a % 4 = 3)) * z *
+        y ^ 2) [ZMOD
+    4]
+FirstPrimes.OddGauss.shiftG {K : Type} [Field K] {f : ℤ → K} {n : ℕ} (h : FirstPrimes.OddGauss.Character n f)
+  (hn : 0 < n) (c : ℤ) (i : ℕ) : ∑ j ∈ Finset.range n, f (c * (↑i + ↑j) ^ 2) = FirstPrimes.OddGauss.G n f c
+FirstPrimes.OddGauss.norm {K : Type} [Field K] {f : ℤ → K} {n : ℕ} {c : ℤ} (o : Odd n)
+  (h : FirstPrimes.OddGauss.Character n f) (co : c.natAbs.Coprime n) :
+  FirstPrimes.OddGauss.G n f c * FirstPrimes.OddGauss.G n f (-c) = ↑n
+FirstPrimes.OddGauss.nonzero {K : Type} [Field K] {f : ℤ → K} {n : ℕ} {c : ℤ} [CharZero K] (o : Odd n)
+  (h : FirstPrimes.OddGauss.Character n f) (co : c.natAbs.Coprime n) : FirstPrimes.OddGauss.G n f c ≠ 0
+FirstPrimes.OddIndex.cancel {K H : Type} [Field K] [AddCommGroup H] [Fintype H] (χ : H → K)
+  (add : ∀ (x y : H), χ (x + y) = χ x * χ y) (nt : ¬∀ (x : H), χ x = 1) : ∑ x, χ x = 0
+FirstPrimes.OddIndex.descend {K X H Y : Type} [Field K] [CharZero K] [AddCommGroup X] [Fintype X] [AddCommGroup H]
+  [Fintype H] [Fintype Y] (i : H → X) (q : X → K) (χ : X → H → K) (shift : ∀ (x : X) (h : H), q (x + i h) = q x * χ x h)
+  (add : ∀ (x : X) (h j : H), χ x (h + j) = χ x h * χ x j) (keep : X → Prop) [DecidablePred keep]
+  (test : ∀ (x : X), keep x ↔ ∀ (h : H), χ x h = 1) (e : { x // keep x } ≃ Y × H) (r : Y → K)
+  (flat : ∀ (x : { x // keep x }), q ↑x = r (e x).1) : ∑ x, q x = ↑(Fintype.card H) * ∑ y, r y
+FirstPrimes.OddIndex.trans {L : Type} [AddCommGroup L] {x y z : L} (xy : FirstPrimes.OddIndex.Same x y)
+  (yz : FirstPrimes.OddIndex.Same y z) : FirstPrimes.OddIndex.Same x z
+FirstPrimes.OddIndex.pair {L : Type} [AddCommGroup L] (b : L →+ L →+ ℤ) {x y u v : L}
+  (xu : FirstPrimes.OddIndex.Same x u) (yv : FirstPrimes.OddIndex.Same y v) : (b x) y % 2 = (b u) v % 2
+FirstPrimes.OddIndex.pivot {L : Type} [AddCommGroup L] (b : L →+ L →+ ℤ) {x y : L} (o : Odd ((b x) x))
+  (ev : Even ((b x) y)) : FirstPrimes.OddIndex.Same (FirstPrimes.OddIndex.step b x y) y
+FirstPrimes.OddIndex.perp {L : Type} [AddCommGroup L] (b : L →+ L →+ ℤ) (x y : L) :
+  (b x) (FirstPrimes.OddIndex.step b x y) = 0
+FirstPrimes.OddIndex.orthogonalize {L ι : Type} [AddCommGroup L] (b : L →+ L →+ ℤ) [Fintype ι]
+  (sym : ∀ (x y : L), (b x) y = (b y) x) (v : ι → L) (diag : ∀ (i : ι), Odd ((b (v i)) (v i)))
+  (off : ∀ (i j : ι), i ≠ j → Even ((b (v i)) (v j))) :
+  ∃ w,
+    (∀ (i : ι), FirstPrimes.OddIndex.Same (w i) (v i)) ∧
+      (∀ (i : ι), Odd ((b (w i)) (w i))) ∧ ∀ (i j : ι), i ≠ j → (b (w i)) (w j) = 0
+def FirstPrimes.TraceQuotient.reference : {R : Type} → [CommRing R] → R → Bool → R :=
+fun {R} [CommRing R] θ both => if both = true then -1 - θ else θ - 1
+def FirstPrimes.TraceQuotient.value : {R : Type} → [CommRing R] → R → ℤ → ℤ → R :=
+fun {R} [CommRing R] θ x u =>
+  ↑u.sign * (1 + ∑ j ∈ Finset.range (u.natAbs / 2), FirstPrimes.Lucas.V θ (-1) (x.natAbs * (j + 1)))
+structure FirstPrimes.OddGauss.Character {K : Type} [Field K] (n : ℕ) (f : ℤ → K) : Prop
+number of parameters: 4
+fields:
+  FirstPrimes.OddGauss.Character.add : ∀ (i j : ℤ), f (i + j) = f i * f j
+  FirstPrimes.OddGauss.Character.ker : ∀ (i : ℤ), f i = 1 ↔ ↑n ∣ i
+constructor:
+  FirstPrimes.OddGauss.Character.mk {K : Type} [Field K] {n : ℕ} {f : ℤ → K} (add : ∀ (i j : ℤ), f (i + j) = f i * f j)
+    (ker : ∀ (i : ℤ), f i = 1 ↔ ↑n ∣ i) : FirstPrimes.OddGauss.Character n f
+def FirstPrimes.OddGauss.G : {K : Type} → [Field K] → ℕ → (ℤ → K) → ℤ → K :=
+fun {K} [Field K] n f c => ∑ i ∈ Finset.range n, f (c * ↑i ^ 2)
+def FirstPrimes.OddIndex.Same : {L : Type} → [AddCommGroup L] → L → L → Prop :=
+fun {L} [AddCommGroup L] x y => ∃ z, x = y + 2 • z
+def FirstPrimes.PhaseComparison.Row : {ι K : Type} →
+  [Field K] → ℕ → (ℤ → K) → ℤ → ℤ → K → K → K → K → Finset ι → (ι → ZMod 2) → (ι → ZMod 2) → Prop :=
+fun {ι K} [Field K] n ψ a c L T U ω s w f =>
+  FirstPrimes.OddGauss.G n ψ a = L * T * ω ^ FirstPrimes.PhaseComparison.signature s w ∧
+    FirstPrimes.OddGauss.G n ψ (a * c) = L * U * ω ^ FirstPrimes.PhaseComparison.signature s (w + f)
+def FirstPrimes.PhaseComparison.signature : {ι : Type} → Finset ι → (ι → ZMod 2) → ℤ :=
+fun {ι} s w => ∑ i ∈ s, FirstPrimes.TraceUnits.sign (w i)
+def FirstPrimes.LatticeBridge.places : ℕ → Finset ℕ :=
+fun m => {j ∈ Finset.range m | m.Coprime j ∧ 2 * j < m}
+def FirstPrimes.LatticeBridge.ref : ℕ → Bool → ℕ → ZMod 2 :=
+fun m both => if both = true then FirstPrimes.LatticeBridge.other m else FirstPrimes.LatticeBridge.left m
+def FirstPrimes.LatticeBridge.bits : ℕ → ℤ → ℤ → Bool → ℕ → ZMod 2 :=
+fun m x u both =>
+  if both = true then
+    FirstPrimes.LatticeBridge.unitBit m x u + FirstPrimes.LatticeBridge.unitBit m (x * ↑((m + 1) / 2)) u
+  else FirstPrimes.LatticeBridge.unitBit m x u
+def FirstPrimes.LatticeBridge.FourSums : ℕ → ℕ → ℤ → ℤ → ℤ → Bool → Prop :=
+fun n m x u c both =>
+  ∃ d a b y ψ φ L M T U ω w,
+    Odd d ∧
+      FirstPrimes.OddGauss.Character n ψ ∧
+        FirstPrimes.OddGauss.Character d φ ∧
+          a.natAbs.Coprime n ∧
+            c.natAbs.Coprime n ∧
+              b.natAbs.Coprime d ∧
+                y.natAbs.Coprime d ∧
+                  IsSquare ↑y ∧
+                    ω ^ 4 = -1 ∧
+                      ω ≠ 0 ∧
+                        FirstPrimes.PhaseComparison.Row n ψ a c L T U ω (FirstPrimes.LatticeBridge.places m) w
+                            (FirstPrimes.LatticeBridge.bits m x u both) ∧
+                          FirstPrimes.PhaseComparison.Row d φ b y M T U ω (FirstPrimes.LatticeBridge.places m)
+                            (w + FirstPrimes.LatticeBridge.ref m both) (FirstPrimes.LatticeBridge.bits m x u both)
+def FirstPrimes.LatticeBridge.LatticeInput : Prop :=
+∀ (P C : ℤ),
+  FirstPrimes.LucasTarget.Admissible P C →
+    ∀ (a m : ℕ),
+      3 < m →
+        Odd m →
+          ∀ (t : ℤ),
+            FirstPrimes.ExplicitComparison.B P C a + FirstPrimes.ExplicitComparison.coeff C a * t ≡ 0 [ZMOD
+                FirstPrimes.RankFactors.A P C (2 ^ a * m)] →
+              ∀ (x u : ℤ),
+                Odd x →
+                  ¬↑m ∣ x →
+                    Odd u →
+                      u.natAbs.Coprime m →
+                        have both := decide (FirstPrimes.ExplicitComparison.coeff C a % 4 = 3);
+                        FirstPrimes.LatticeBridge.FourSums (FirstPrimes.RankFactors.part P C (2 ^ a * m)) m x u
+                          (FirstPrimes.TraceUnits.eval t m both x u) both

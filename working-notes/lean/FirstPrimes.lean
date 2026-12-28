@@ -107,3 +107,10 @@ import FirstPrimes.Window
 import FirstPrimes.TraceUnits
 import FirstPrimes.JacobiReduction
 import FirstPrimes.ExplicitComparison
+import FirstPrimes.NormLayer
+import FirstPrimes.CycloProduct
+import FirstPrimes.TraceQuotient
+import FirstPrimes.OddGauss
+import FirstPrimes.PhaseComparison
+import FirstPrimes.LatticeBridge
+import FirstPrimes.OddIndex

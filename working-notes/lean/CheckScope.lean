@@ -1,3 +1,4 @@
+import FirstPrimes.LatticeBridge
 import FirstPrimes.ExplicitComparison
 open FirstPrimes FirstPrimes.Lucas FirstPrimes.LucasTarget
 example (r : ExplicitComparison.Reciprocity) :
@@ -36,3 +37,13 @@ example : OddAt 1 1 61 15 := by
   have v : ∀ i ∈ Finset.Ico 1 15, ¬ (61:ℤ) ∣ U (1:ℤ) 1 i := by decide +kernel
   exact ⟨⟨by decide,by decide,by decide,fun i hi lt => v i (Finset.mem_Ico.mpr ⟨hi,lt⟩)⟩,
     0,by decide⟩
+
+-- This route must reach exactly the same unrestricted conclusion.
+example (l : LatticeBridge.LatticeInput) : LucasTarget.Target :=
+  LatticeBridge.target l
+
+example (l : LatticeBridge.LatticeInput) : TargetEquivalence.MinusTarget :=
+  TargetEquivalence.equivalent.mp (LatticeBridge.target l)
+
+#print axioms FirstPrimes.LatticeBridge.target
+#check FirstPrimes.LatticeBridge.target
