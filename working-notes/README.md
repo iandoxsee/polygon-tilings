@@ -4,6 +4,14 @@
 
 **[Read the standalone paper](fibonacci/unrestricted.pdf)** · [Beginner’s guide](reader-guide.md) · [Checks and review priorities](fibonacci/README.md) · [Partial Lean proofs](lean/README.md)
 
+## One open identity in the Lean proof
+
+**[Conditional theorem and worked example](lean/comparison.md)** · [Exact remaining hypothesis](lean/FirstPrimes/ExplicitComparison.lean) · [Kernel replay](lean/replay.txt)
+
+Lean proves the full index range from one Jacobi-symbol identity. Proving that identity in general is still open in this formalization. The powers of two and three times powers of two above the cutoff are unconditional. Earlier drafts and audit PDFs describe previous stages of verification.
+
+![Two signs at Fibonacci index 15](lean/comparison.svg)
+
 **[Which theorem is being proved?](fibonacci/target-audit/README.md)** · [Formal target](lean/FirstPrimes/LucasTarget.lean) · [Equivalent tests and remaining gaps](fibonacci/target-audit/audit.pdf)
 
 **[Finite contradiction at every reduced level](fibonacci/auxiliary.pdf)** · [Lean exclusions](lean/FirstPrimes/NoReducedSigns.lean) · [Example at numerator 13](fibonacci/auxiliary.svg)

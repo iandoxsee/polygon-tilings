@@ -6,6 +6,14 @@
 
 **[Standalone draft for independent review](unrestricted.pdf)** · [Source](unrestricted.md) · [Exact checks](unrestricted.py) · [Output](unrestricted-checks.txt) · [Partial Lean proofs](../lean/README.md)
 
+## One open identity in the Lean proof
+
+**[Conditional theorem and worked example](../lean/comparison.md)** · [Exact remaining hypothesis](../lean/FirstPrimes/ExplicitComparison.lean) · [Kernel replay](../lean/replay.txt)
+
+Lean proves the full index range from one Jacobi-symbol identity. Proving that identity in general is still open in this formalization. The powers of two and three times powers of two above the cutoff are unconditional. Earlier drafts and audit PDFs describe previous stages of verification.
+
+![Two signs at Fibonacci index 15](../lean/comparison.svg)
+
 ### Does the theorem say exactly what we mean?
 
 **[Four-page audit](target-audit/audit.pdf)** · [Reproducible tests](target-audit/README.md) · [Formal target](../lean/FirstPrimes/LucasTarget.lean) · [Equivalent minus-sign formulation](../lean/FirstPrimes/TargetEquivalence.lean)
@@ -22,7 +30,7 @@ A hypothetical failure would force a certain number to be divisible by 16 for **
 
 ![At numerator 13 the adjoined period has remainders 8 and 0, the paired difference has 0 and 8](auxiliary.svg)
 
-The numerator 13 is just an example. Section 7 proves that some fraction must work for every required level. Lean checks the contradiction from the reduced sign tests in both branches. The derivation of those inputs and the other index cases in §§2–3 still require formalization. Run `python3 auxiliary.py` to compare the four displayed numbers by direct summation and reciprocity, check 15,912 denominator pairs and test the projection on eight prime powers.
+The numerator 13 is just an example. Section 7 proves that some fraction must work for every required level. Lean checks the contradiction from the reduced sign tests in both branches. The [new assembly](../lean/comparison.md) proves the derivation and the other index cases assuming the explicit Jacobi comparison in §2. Run `python3 auxiliary.py` to compare the four displayed numbers by direct summation and reciprocity, check 15,912 denominator pairs and test the projection on eight prime powers.
 
 ### From interval signs to path cancellation
 

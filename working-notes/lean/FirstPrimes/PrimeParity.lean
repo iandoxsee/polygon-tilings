@@ -165,8 +165,8 @@ theorem decomposition {n : ℕ} (hn : n ≠ 0) :
 
 set_option maxHeartbeats 1200000 in
 theorem signparity {p D h δ r : ℕ}
-    (hp : p % 6 = 1 ∨ p % 6 = 5) (hh : h % 2 = 1)
-    (hd : D ≠ 0)
+    (_hp : p % 6 = 1 ∨ p % 6 = 5) (hh : h % 2 = 1)
+    (_hd : D ≠ 0)
     (sig : (δ = 0 ∧ r = 1) ∨ (δ = 1 ∧ r = 0))
     (e : p+δ = 3*(D*h)+r)
     (cases : (D = 2 ∧ D*h % 4 = 2) ∨ (D = 4 ∧ D*h % 8 = 4) ∨
@@ -188,10 +188,10 @@ theorem signparity {p D h δ r : ℕ}
   have length : p/2 = p/6 + D*h := by omega
   have x : tri (p/2) % 2 = (tri (p/6) + D*h/2) % 2 := by
     have ev : D*h % 2 = 0 := by omega
-    clear h2 h6 d f sig cases e he hp sg a hh hd
+    clear h2 h6 d f sig cases e he _hp sg a hh _hd
     omega
   have y : (tri ((D-1)/2) + tri ((D-1)/6) + D*h/2) % 2 = 1 := by
-    clear x h2 h6 b c a sig e he hp sg hh length
+    clear x h2 h6 b c a sig e he _hp sg hh length
     rcases cases with ⟨e1,e2⟩|⟨e1,e2⟩|⟨e1,e2⟩ <;> omega
   clear b c d f cases he sig sg
   omega

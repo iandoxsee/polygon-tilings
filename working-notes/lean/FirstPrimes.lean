@@ -96,3 +96,14 @@ import FirstPrimes.TargetControls
 import FirstPrimes.SignAudit
 import FirstPrimes.PrimeSignAudit
 import FirstPrimes.EarlyResidue
+import FirstPrimes.RankFactors
+import FirstPrimes.SmallFactors
+import FirstPrimes.PowerSigns
+import FirstPrimes.DropThree
+import FirstPrimes.AllSigns
+import FirstPrimes.Sampling
+import FirstPrimes.Assembly
+import FirstPrimes.Window
+import FirstPrimes.TraceUnits
+import FirstPrimes.JacobiReduction
+import FirstPrimes.ExplicitComparison

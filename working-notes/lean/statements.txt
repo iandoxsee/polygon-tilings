@@ -554,7 +554,7 @@ FirstPrimes.PrimeParity.parity24 (j h : ℕ) (hh : h % 2 = 1) :
   2 ^ (j + 1) = 2 ∧ 2 ^ (j + 1) * h % 4 = 2 ∨
     2 ^ (j + 1) = 4 ∧ 2 ^ (j + 1) * h % 8 = 4 ∨ (2 ^ (j + 1) % 24 = 8 ∨ 2 ^ (j + 1) % 24 = 16) ∧ 2 ^ (j + 1) * h % 8 = 0
 FirstPrimes.PrimeParity.decomposition {n : ℕ} (hn : n ≠ 0) : ∃ j h, h % 2 = 1 ∧ 6 * n = 3 * (2 ^ (j + 1) * h)
-FirstPrimes.PrimeParity.signparity {p D h δ r : ℕ} (hp : p % 6 = 1 ∨ p % 6 = 5) (hh : h % 2 = 1) (hd : D ≠ 0)
+FirstPrimes.PrimeParity.signparity {p D h δ r : ℕ} (_hp : p % 6 = 1 ∨ p % 6 = 5) (hh : h % 2 = 1) (_hd : D ≠ 0)
   (sig : δ = 0 ∧ r = 1 ∨ δ = 1 ∧ r = 0) (e : p + δ = 3 * (D * h) + r)
   (cases : D = 2 ∧ D * h % 4 = 2 ∨ D = 4 ∧ D * h % 8 = 4 ∨ (D % 24 = 8 ∨ D % 24 = 16) ∧ D * h % 8 = 0) :
   FirstPrimes.PrimeParity.J p (p + D) % 2 = 1
@@ -2125,3 +2125,238 @@ fun m d q [Fact (Nat.Prime q)] e =>
               if ↑d ∣ x ∧ ¬IsSquare ↑u then e else 0
 def FirstPrimes.SignAudit.interval : ℕ → ℤ → ZMod 2 :=
 fun m x => ↑(∑ j ∈ Finset.range m with m.Coprime j ∧ m < 6 * j ∧ 2 * j < m, x * ↑j / ↑m)
+FirstPrimes.RankFactors.coefficient {P C : ℤ} {r p : ℕ} (cp : IsCoprime P C) (hp : Nat.Prime p) (hr : 0 < r)
+  (d : ↑p ∣ FirstPrimes.Lucas.U P C r) : ¬↑p ∣ C
+FirstPrimes.RankFactors.rank_power {P C : ℤ} {n r p k : ℕ} (cp : IsCoprime P C) (hp : Nat.Prime p) (hk : 0 < k)
+  (hr : 0 < r) (hd : ↑p ^ k ∣ FirstPrimes.Lucas.U P C r)
+  (first : ∀ (i : ℕ), 0 < i → i < r → ¬↑p ^ k ∣ FirstPrimes.Lucas.U P C i) (hit : ↑p ^ k ∣ FirstPrimes.Lucas.U P C n) :
+  r ∣ n
+FirstPrimes.RankFactors.located {P C : ℤ} {n p k : ℕ} (cp : IsCoprime P C) (hp : Nat.Prime p) (hk : 0 < k) (hn : 0 < n)
+  (hit : ↑p ^ k ∣ FirstPrimes.Lucas.U P C n) :
+  1 < FirstPrimes.RankFactors.entry P C p k ∧
+    FirstPrimes.RankFactors.entry P C p k ∣ n ∧ ↑p ^ k ∣ FirstPrimes.Lucas.U P C (FirstPrimes.RankFactors.entry P C p k)
+FirstPrimes.RankFactors.part_pos (P C : ℤ) (i : ℕ) : 0 < FirstPrimes.RankFactors.part P C i
+FirstPrimes.RankFactors.valuation {P C : ℤ} {n p : ℕ} (a : FirstPrimes.LucasTarget.Admissible P C) (hn : 0 < n)
+  (hp : Nat.Prime p) : (FirstPrimes.RankFactors.part P C n).factorization p = FirstPrimes.RankFactors.weight P C n p
+FirstPrimes.RankFactors.count {P C : ℤ} {n p : ℕ} (a : FirstPrimes.LucasTarget.Admissible P C) (hn : 0 < n)
+  (hp : Nat.Prime p) :
+  ∑ i ∈ n.divisors.erase 1, FirstPrimes.RankFactors.weight P C i p = (FirstPrimes.Lucas.U P C n).natAbs.factorization p
+FirstPrimes.RankFactors.factors {P C : ℤ} (a : FirstPrimes.LucasTarget.Admissible P C) :
+  FirstPrimes.CycloOrder.Factors P C (FirstPrimes.RankFactors.A P C)
+FirstPrimes.RankFactors.unconditional {P C : ℤ} {n : ℕ} (a : FirstPrimes.LucasTarget.Admissible P C) (hn : 1 < n) :
+  (∃ p, FirstPrimes.Lucas.OddAt P C p n) ↔
+    ¬IsSquare (FirstPrimes.LucasTarget.remove (FirstPrimes.RankFactors.part P C n) n)
+FirstPrimes.SmallFactors.twice (P C : ℤ) (m : ℕ) :
+  FirstPrimes.Lucas.U P C (m * 2) = FirstPrimes.Lucas.U P C m * FirstPrimes.Lucas.V P C m
+FirstPrimes.SmallFactors.sixteen {P C : ℤ} (a : FirstPrimes.LucasTarget.Admissible P C) :
+  FirstPrimes.RankFactors.A P C 16 = FirstPrimes.Lucas.V P C 8
+FirstPrimes.SmallFactors.twenty {P C : ℤ} (a : FirstPrimes.LucasTarget.Admissible P C) :
+  FirstPrimes.RankFactors.A P C 20 =
+    FirstPrimes.Lucas.V P C 2 ^ 4 - 5 * C ^ 2 * FirstPrimes.Lucas.V P C 2 ^ 2 + 5 * (C ^ 2) ^ 2
+FirstPrimes.SmallFactors.twentyfour {P C : ℤ} (a : FirstPrimes.LucasTarget.Admissible P C) :
+  FirstPrimes.RankFactors.A P C 24 = FirstPrimes.Lucas.V P C 4 ^ 2 - 3 * C ^ 4
+FirstPrimes.SmallFactors.no_five {P C : ℤ} (a : FirstPrimes.LucasTarget.Admissible P C) (y : ℕ) :
+  FirstPrimes.RankFactors.part P C 20 ≠ 5 * y ^ 2
+FirstPrimes.SmallFactors.by_residue {P C : ℤ} (a : FirstPrimes.LucasTarget.Admissible P C) {n : ℕ} (hn : 1 < n)
+  (r : ↑(FirstPrimes.RankFactors.A P C n) = 6 ∨ ↑(FirstPrimes.RankFactors.A P C n) = 7)
+  (exclude : ∀ (p : ℕ), Nat.Prime p → p ≠ 2 → ↑p ∣ FirstPrimes.RankFactors.A P C n → ¬p ∣ n) :
+  ∃ p, FirstPrimes.Lucas.OddAt P C p n
+FirstPrimes.SmallFactors.at16 {P C : ℤ} (a : FirstPrimes.LucasTarget.Admissible P C) :
+  ∃ p, FirstPrimes.Lucas.OddAt P C p 16
+FirstPrimes.SmallFactors.at24 {P C : ℤ} (a : FirstPrimes.LucasTarget.Admissible P C) :
+  ∃ p, FirstPrimes.Lucas.OddAt P C p 24
+FirstPrimes.PowerSigns.count (l r : ℕ) : {j ∈ Finset.Ioc l r | ¬3 ∣ j}.card + (r / 3 - l / 3) = r - l
+FirstPrimes.PowerSigns.test {m : ℕ} (hm : 5 < m) (o : Odd m) (div : 9 ∣ m) (no : ¬5 ∣ m)
+  (co : ∀ (j : ℕ), m.Coprime j ↔ ¬3 ∣ j) (e : ZMod 2) : ¬FirstPrimes.SignAudit.SignLaw m 1 3 e
+FirstPrimes.DropThree.reflect {m : ℕ} {x : ℤ} (hm : 1 < m) (nx : ¬↑m ∣ x) (j : ℕ)
+  (hj : j ∈ FirstPrimes.DropThree.wide m) :
+  FirstPrimes.DropThree.term m x j + FirstPrimes.DropThree.term m x (2 * m - j) = 1
+FirstPrimes.DropThree.cancel {m : ℕ} {x u : ℤ} (hm : 1 < m) (nx : ¬↑m ∣ x) (cu : u.natAbs.Coprime m) :
+  ∑ j ∈ FirstPrimes.DropThree.wide m, (FirstPrimes.DropThree.term m (x * u) j + FirstPrimes.DropThree.term m x j) = 0
+FirstPrimes.DropThree.split {m : ℕ} (no : ¬3 ∣ m) (x : ℤ) :
+  FirstPrimes.SignAudit.interval (3 * m) (3 * x) + FirstPrimes.SignAudit.interval m (3 * x) =
+    ∑ j ∈ FirstPrimes.DropThree.wide m, FirstPrimes.DropThree.term m x j
+FirstPrimes.DropThree.descend {m : ℕ} {x u : ℤ} (hm : 1 < m) (no : ¬3 ∣ m) (nx : ¬↑m ∣ x) (cu : u.natAbs.Coprime m) :
+  FirstPrimes.SignAudit.interval (3 * m) (3 * x * u) + FirstPrimes.SignAudit.interval (3 * m) (3 * x) =
+    FirstPrimes.SignAudit.interval m (3 * x * u) + FirstPrimes.SignAudit.interval m (3 * x)
+FirstPrimes.DropThree.periodic {m : ℕ} {x : ℤ} (hm : 1 < m) {y : ℤ} (eq : x ≡ y [ZMOD 2 * ↑m]) :
+  FirstPrimes.SignAudit.interval m x = FirstPrimes.SignAudit.interval m y
+FirstPrimes.DropThree.lift_arg {m : ℕ} (no : ¬3 ∣ m) (a : ℤ) (b : ℕ) : ∃ y, a ≡ y [ZMOD 2 * ↑m] ∧ y % 3 = ↑b % 3
+FirstPrimes.DropThree.reduce {m q d : ℕ} [Fact (Nat.Prime q)] (hm : 1 < m) (no : ¬3 ∣ m) (dq : q ∣ m) (dd : d ∣ m)
+  {e : ZMod 2} (h : FirstPrimes.SignAudit.SignLaw (3 * m) (3 * d) q e) : FirstPrimes.SignAudit.SignLaw m d q e
+FirstPrimes.AllSigns.largest {m : ℕ} (hm : 1 < m) : ∃ q, Nat.Prime q ∧ FirstPrimes.AllSigns.Top m q
+FirstPrimes.AllSigns.lower {m q : ℕ} (o : Odd m) (hp : Nat.Prime q) (dv : q ∣ m) : 3 ≤ q
+FirstPrimes.AllSigns.no_three {m q d : ℕ} [Fact (Nat.Prime q)] (big : 5 < m) (o : Odd m)
+  (top : FirstPrimes.AllSigns.Top m q) (eq : m = d * q) (no : ¬3 ∣ m) (sf : FirstPrimes.AllSigns.Reduced m)
+  (e : ZMod 2) : ¬FirstPrimes.SignAudit.SignLaw m d q e
+FirstPrimes.AllSigns.composite {m q d : ℕ} [Fact (Nat.Prime q)] (big : 5 < m) (o : Odd m)
+  (top : FirstPrimes.AllSigns.Top m q) (eq : m = d * q) (hq : 3 < q) (sf : FirstPrimes.AllSigns.Reduced m)
+  (e : ZMod 2) : ¬FirstPrimes.SignAudit.SignLaw m d q e
+FirstPrimes.AllSigns.pure {m d b : ℕ} (big : 5 < m) (o : Odd m) (top : FirstPrimes.AllSigns.Top m 3)
+  (eq : m = d * 3 ^ b) (nd : ¬3 ∣ d) (e : ZMod 2) [Fact (Nat.Prime 3)] : ¬FirstPrimes.SignAudit.SignLaw m d 3 e
+FirstPrimes.Sampling.oddV {P C : ℤ} {m : ℕ} (a : FirstPrimes.LucasTarget.Admissible P C) (h : ¬3 ∣ m) :
+  Odd (FirstPrimes.Lucas.V P C m)
+FirstPrimes.Sampling.valid {P C : ℤ} {m : ℕ} (a : FirstPrimes.LucasTarget.Admissible P C) (h : ¬3 ∣ m) :
+  FirstPrimes.LucasTarget.Admissible (FirstPrimes.Lucas.V P C m) (-(-C) ^ m)
+FirstPrimes.Sampling.sample {m k : ℕ} (hm : ¬3 ∣ m) (hk : 0 < k) (hs : FirstPrimes.Lucas.Supported m k)
+  (g : FirstPrimes.Sampling.Good k) : FirstPrimes.Sampling.Good (m * k)
+FirstPrimes.Sampling.small (m a b : ℕ) (h : b ≤ a) (hb : 0 < b) (hm : 0 < m)
+  (g : FirstPrimes.Sampling.Good (2 ^ b * m)) : FirstPrimes.Sampling.Good (2 ^ a * m)
+FirstPrimes.Sampling.strip
+  (base :
+    ∀ (m : ℕ),
+      5 < m → Odd m → FirstPrimes.AllSigns.Reduced m ∨ m = 25 → ∀ (a : ℕ), FirstPrimes.Sampling.Good (2 ^ a * m))
+  (m : ℕ) (big : 5 < m) (o : Odd m) (a : ℕ) : FirstPrimes.Sampling.Good (2 ^ a * m)
+FirstPrimes.Sampling.powers (a : ℕ) (h : 13 ≤ 2 ^ a) : FirstPrimes.Sampling.Good (2 ^ a)
+FirstPrimes.Sampling.triple (a : ℕ) (h : 13 ≤ 2 ^ a * 3) : FirstPrimes.Sampling.Good (2 ^ a * 3)
+FirstPrimes.Assembly.failed {P C : ℤ} {a m q : ℕ} (h : FirstPrimes.LucasTarget.Admissible P C) (big : 3 < m) (o : Odd m)
+  (hp : Nat.Prime q) (top : FirstPrimes.AllSigns.Top m q) (f : ¬∃ p, FirstPrimes.Lucas.OddAt P C p (2 ^ a * m)) :
+  FirstPrimes.Lucas.SquareClass q (FirstPrimes.RankFactors.part P C (2 ^ a * m))
+FirstPrimes.Assembly.twenty (s : FirstPrimes.Assembly.SignInput) : FirstPrimes.Sampling.Good 20
+FirstPrimes.Assembly.base (s : FirstPrimes.Assembly.SignInput) (m : ℕ) (big : 5 < m) (o : Odd m)
+  (red : FirstPrimes.AllSigns.Reduced m ∨ m = 25) (a : ℕ) : FirstPrimes.Sampling.Good (2 ^ a * m)
+FirstPrimes.Assembly.target (s : FirstPrimes.Assembly.SignInput) : FirstPrimes.LucasTarget.Target
+FirstPrimes.Window.unit_mul {d : ℕ} {x u : ℤ} (nx : ¬↑d ∣ x) (cu : u.natAbs.Coprime d) : ¬↑d ∣ x * u
+FirstPrimes.Window.congr_arg {d : ℕ} {x u : ℤ} (hd : 1 < d) (ou : Odd u) (nx : ¬↑d ∣ x) (cu : u.natAbs.Coprime d)
+  {i j : ℕ} (co : d.Coprime i) (eq : ↑i ≡ ↑j [ZMOD ↑d] ∨ -↑i ≡ ↑j [ZMOD ↑d]) :
+  FirstPrimes.Window.delta d x u j = FirstPrimes.Window.delta d x u i
+FirstPrimes.Window.symm {d : ℕ} {x u : ℤ} (hd : 1 < d) (ou : Odd u) (nx : ¬↑d ∣ x) (cu : u.natAbs.Coprime d) :
+  FirstPrimes.Window.Symm d (FirstPrimes.Window.f d x u)
+FirstPrimes.Window.full {d : ℕ} {g : ℕ → ZMod 2} (hd : 1 < d) (o : Odd d) (s : FirstPrimes.Window.Symm d g) :
+  ∑ i ∈ Finset.range d, g i = 0
+FirstPrimes.Window.shift {d : ℕ} {g : ℕ → ZMod 2} (hd : 1 < d) (o : Odd d) (s : FirstPrimes.Window.Symm d g) (k n : ℕ) :
+  FirstPrimes.Window.pre g (k * d + n) = FirstPrimes.Window.pre g n
+FirstPrimes.Window.reflect_pre {d : ℕ} {g : ℕ → ZMod 2} (hd : 1 < d) (o : Odd d) (s : FirstPrimes.Window.Symm d g)
+  (n : ℕ) (hn : n < d) : FirstPrimes.Window.pre g (d - 1 - n) = FirstPrimes.Window.pre g n
+FirstPrimes.Window.unroll {n : ℕ} (o : Odd n) (d : ℕ) (x u : ℤ) :
+  ∑ i ∈ FirstPrimes.Window.window n d, FirstPrimes.Window.delta d x u i =
+    FirstPrimes.Window.pre (FirstPrimes.Window.f d x u) (n / 2) -
+      FirstPrimes.Window.pre (FirstPrimes.Window.f d x u) (n / 6)
+FirstPrimes.Window.extend {d s : ℕ} {x u : ℤ} (hd : 1 < d) (o : Odd d) (os : Odd s) (ns : ¬3 ∣ s) (ou : Odd u)
+  (nx : ¬↑d ∣ x) (cu : u.natAbs.Coprime d) :
+  ∑ i ∈ FirstPrimes.Window.window (d * s) d, FirstPrimes.Window.delta d x u i =
+    ∑ i ∈ FirstPrimes.Window.window d d, FirstPrimes.Window.delta d x u i
+FirstPrimes.Window.vanish {d q : ℕ} {x u : ℤ} (hd : 1 < d) (o : Odd d) (pr : Nat.Prime q) (big : 3 < q) (nd : ¬q ∣ d)
+  (pm : d ∣ q - 1 ∨ d ∣ q + 1) (b : ℕ) (ou : Odd u) (nx : ¬↑d ∣ x) (cu : u.natAbs.Coprime d) :
+  FirstPrimes.SignAudit.interval (d * q ^ (b + 1)) (↑q ^ (b + 1) * x * u) +
+      FirstPrimes.SignAudit.interval (d * q ^ (b + 1)) (↑q ^ (b + 1) * x) =
+    0
+FirstPrimes.TraceUnits.freshman {q : ℕ} [Fact (Nat.Prime q)] (t : ℤ) (n : ℕ) :
+  FirstPrimes.Lucas.V t (-1) (q * n) ≡ FirstPrimes.Lucas.V t (-1) n [ZMOD ↑q]
+FirstPrimes.TraceUnits.iterate {q : ℕ} [Fact (Nat.Prime q)] (t : ℤ) (b n : ℕ) :
+  FirstPrimes.Lucas.V t (-1) (q ^ b * n) ≡ FirstPrimes.Lucas.V t (-1) n [ZMOD ↑q]
+FirstPrimes.TraceUnits.constant {q d : ℕ} {t : ℤ} (h : FirstPrimes.Lucas.V t (-1) d ≡ 2 [ZMOD ↑q]) (j : ℕ)
+  (dv : d ∣ j) : FirstPrimes.Lucas.V t (-1) j ≡ 2 [ZMOD ↑q]
+FirstPrimes.TraceUnits.at_multiple {q d : ℕ} {t x u : ℤ} (h : FirstPrimes.Lucas.V t (-1) d ≡ 2 [ZMOD ↑q]) (dv : ↑d ∣ x)
+  (o : Odd u) : FirstPrimes.TraceUnits.E t x u ≡ u [ZMOD ↑q]
+FirstPrimes.TraceUnits.at_power {q : ℕ} [Fact (Nat.Prime q)] (b : ℕ) (t x u : ℤ) :
+  FirstPrimes.TraceUnits.E t (↑q ^ b * x) u ≡ FirstPrimes.TraceUnits.E t x u [ZMOD ↑q]
+FirstPrimes.TraceUnits.same {q : ℕ} [Fact (Nat.Prime q)] (b m : ℕ) (both : Bool) (t x u : ℤ) :
+  FirstPrimes.TraceUnits.eval t m both (↑q ^ b * x) u ≡ FirstPrimes.TraceUnits.eval t m both x u [ZMOD ↑q]
+FirstPrimes.JacobiReduction.neg (r : ZMod 2) : FirstPrimes.TraceUnits.sign r = -1 ↔ r = 1
+FirstPrimes.JacobiReduction.positive (r : ZMod 2) : FirstPrimes.TraceUnits.sign r = 1 ↔ r = 0
+FirstPrimes.JacobiReduction.cancel_square (z : ℤ) (p y : ℕ) (hp : 0 < p) (hy : 0 < y) (r : ZMod 2)
+  (e : jacobiSym z (p * y ^ 2) = FirstPrimes.TraceUnits.sign r) : jacobiSym z p = FirstPrimes.TraceUnits.sign r
+FirstPrimes.JacobiReduction.square {A m q : ℕ} (h : FirstPrimes.TraceUnits.Identity m A) (ha : 0 < A) (y : ℕ)
+  (sq : A = y ^ 2) [Fact (Nat.Prime q)] (d : ℕ) : FirstPrimes.SignAudit.SignLaw m d q 0
+FirstPrimes.JacobiReduction.residue {m q d : ℕ} {t x u : ℤ} [Fact (Nat.Prime q)] {both : Bool}
+  (rt : FirstPrimes.Lucas.V t (-1) d ≡ 2 [ZMOD ↑q]) (dx : ↑d ∣ x) (ou : Odd u) {r : ZMod 2}
+  (eq : jacobiSym (FirstPrimes.TraceUnits.eval t m both x u) q = FirstPrimes.TraceUnits.sign r) :
+  r = if ¬IsSquare ↑u then if both = true then 0 else 1 else 0
+FirstPrimes.JacobiReduction.extra {A m q d b : ℕ} [Fact (Nat.Prime q)] (h : FirstPrimes.TraceUnits.Identity m A)
+  (ha : 0 < A) (y : ℕ) (sq : A = q * y ^ 2) (o : Odd m) (eq : m = d * q ^ b) (nd : ¬q ∣ d)
+  (top : FirstPrimes.AllSigns.Top m q) (pm : d ∣ q - 1 ∨ d ∣ q + 1) : ∃ e, FirstPrimes.SignAudit.SignLaw m d q e
+FirstPrimes.JacobiReduction.sign_input (h : FirstPrimes.JacobiReduction.Comparison) : FirstPrimes.Assembly.SignInput
+FirstPrimes.JacobiReduction.target (h : FirstPrimes.JacobiReduction.Comparison) : FirstPrimes.LucasTarget.Target
+FirstPrimes.ExplicitComparison.cop {P C : ℤ} {n : ℕ} (h : FirstPrimes.LucasTarget.Admissible P C) (hn : 1 < n) :
+  IsCoprime (FirstPrimes.RankFactors.A P C n) C
+FirstPrimes.ExplicitComparison.scale {t M v b : ℤ} (e : b + v * t ≡ 0 [ZMOD M]) (n : ℕ) :
+  FirstPrimes.Lucas.V b (-v ^ 2) n ≡ (-v) ^ n * FirstPrimes.Lucas.V t (-1) n [ZMOD M]
+FirstPrimes.ExplicitComparison.doubling (P C : ℤ) (n : ℕ) :
+  FirstPrimes.Lucas.V P C (n * 2) = FirstPrimes.Lucas.V P C n ^ 2 - 2 * (-C) ^ n
+FirstPrimes.ExplicitComparison.odd_relation {P C : ℤ} {m : ℕ} (h : FirstPrimes.LucasTarget.Admissible P C)
+  (hm : 3 < m) :
+  FirstPrimes.Lucas.V (FirstPrimes.ExplicitComparison.B P C 0) (-FirstPrimes.ExplicitComparison.coeff C 0 ^ 2) m ≡
+    (-FirstPrimes.ExplicitComparison.coeff C 0) ^ m * 2 [ZMOD FirstPrimes.RankFactors.A P C (2 ^ 0 * m)]
+FirstPrimes.ExplicitComparison.even_relation {P C : ℤ} {m : ℕ} (h : FirstPrimes.LucasTarget.Admissible P C) (hm : 3 < m)
+  (o : Odd m) (a : ℕ) :
+  FirstPrimes.Lucas.V (FirstPrimes.ExplicitComparison.B P C (a + 1))
+      (-FirstPrimes.ExplicitComparison.coeff C (a + 1) ^ 2) m ≡
+    (-FirstPrimes.ExplicitComparison.coeff C (a + 1)) ^ m * 2 [ZMOD FirstPrimes.RankFactors.A P C (2 ^ (a + 1) * m)]
+FirstPrimes.ExplicitComparison.comparison (r : FirstPrimes.ExplicitComparison.Reciprocity) :
+  FirstPrimes.JacobiReduction.Comparison
+FirstPrimes.ExplicitComparison.target (r : FirstPrimes.ExplicitComparison.Reciprocity) : FirstPrimes.LucasTarget.Target
+def FirstPrimes.RankFactors.entry : ℤ → ℤ → ℕ → ℕ → ℕ :=
+fun P C p k => if h : ∃ i, 0 < i ∧ ↑p ^ k ∣ FirstPrimes.Lucas.U P C i then Nat.find h else 0
+def FirstPrimes.RankFactors.weight : ℤ → ℤ → ℕ → ℕ → ℕ :=
+fun P C i p =>
+  {k ∈ Finset.Icc 1 ((FirstPrimes.Lucas.U P C i).natAbs.factorization p) |
+      FirstPrimes.RankFactors.entry P C p k = i}.card
+def FirstPrimes.RankFactors.part : ℤ → ℤ → ℕ → ℕ :=
+fun P C i => ∏ p ∈ (FirstPrimes.Lucas.U P C i).natAbs.primeFactors, p ^ FirstPrimes.RankFactors.weight P C i p
+def FirstPrimes.RankFactors.A : ℤ → ℤ → ℕ → ℤ :=
+fun P C i => ↑(FirstPrimes.RankFactors.part P C i)
+def FirstPrimes.Sampling.Good : ℕ → Prop :=
+fun n => ∀ (P C : ℤ), FirstPrimes.LucasTarget.Admissible P C → ∃ p, FirstPrimes.Lucas.OddAt P C p n
+def FirstPrimes.Assembly.SignInput : Prop :=
+∀ (P C : ℤ),
+  FirstPrimes.LucasTarget.Admissible P C →
+    ∀ (a m : ℕ),
+      3 < m →
+        Odd m →
+          ∀ (q : ℕ) [inst : Fact (Nat.Prime q)],
+            FirstPrimes.AllSigns.Top m q →
+              ∀ (d b : ℕ),
+                m = d * q ^ b →
+                  ¬q ∣ d →
+                    FirstPrimes.Lucas.SquareClass q (FirstPrimes.RankFactors.part P C (2 ^ a * m)) →
+                      ∃ e,
+                        FirstPrimes.SignAudit.SignLaw m d q e ∧
+                          (e = 1 → ∃ y, FirstPrimes.RankFactors.part P C (2 ^ a * m) = q * y ^ 2)
+def FirstPrimes.TraceUnits.E : ℤ → ℤ → ℤ → ℤ :=
+fun t x u => u.sign * (1 + ∑ j ∈ Finset.range (u.natAbs / 2), FirstPrimes.Lucas.V t (-1) (x.natAbs * (j + 1)))
+def FirstPrimes.TraceUnits.eval : ℤ → ℕ → Bool → ℤ → ℤ → ℤ :=
+fun t m both x u =>
+  FirstPrimes.TraceUnits.E t x u * if both = true then FirstPrimes.TraceUnits.E t (x * ↑((m + 1) / 2)) u else 1
+def FirstPrimes.TraceUnits.sign : ZMod 2 → ℤ :=
+fun r => if r = 0 then 1 else -1
+def FirstPrimes.TraceUnits.Identity : ℕ → ℕ → Prop :=
+fun m A =>
+  ∃ t both,
+    FirstPrimes.Lucas.V t (-1) m ≡ 2 [ZMOD ↑A] ∧
+      ∀ (x u : ℤ),
+        Odd x →
+          ¬↑m ∣ x →
+            Odd u →
+              u.natAbs.Coprime m →
+                jacobiSym (FirstPrimes.TraceUnits.eval t m both x u) A =
+                  FirstPrimes.TraceUnits.sign
+                    (FirstPrimes.SignAudit.interval m (x * u) + FirstPrimes.SignAudit.interval m x)
+def FirstPrimes.JacobiReduction.Comparison : Prop :=
+∀ (P C : ℤ),
+  FirstPrimes.LucasTarget.Admissible P C →
+    ∀ (a m : ℕ), 3 < m → Odd m → FirstPrimes.TraceUnits.Identity m (FirstPrimes.RankFactors.part P C (2 ^ a * m))
+def FirstPrimes.ExplicitComparison.B : ℤ → ℤ → ℕ → ℤ :=
+fun P C a => FirstPrimes.Lucas.V P C (2 ^ (a - 1) * 2)
+def FirstPrimes.ExplicitComparison.coeff : ℤ → ℕ → ℤ :=
+fun C a => if a = 0 then C else (-C) ^ 2 ^ (a - 1)
+def FirstPrimes.ExplicitComparison.Reciprocity : Prop :=
+∀ (P C : ℤ),
+  FirstPrimes.LucasTarget.Admissible P C →
+    ∀ (a m : ℕ),
+      3 < m →
+        Odd m →
+          ∀ (t : ℤ),
+            FirstPrimes.ExplicitComparison.B P C a + FirstPrimes.ExplicitComparison.coeff C a * t ≡ 0 [ZMOD
+                FirstPrimes.RankFactors.A P C (2 ^ a * m)] →
+              ∀ (x u : ℤ),
+                Odd x →
+                  ¬↑m ∣ x →
+                    Odd u →
+                      u.natAbs.Coprime m →
+                        jacobiSym
+                            (FirstPrimes.TraceUnits.eval t m (decide (FirstPrimes.ExplicitComparison.coeff C a % 4 = 3))
+                              x u)
+                            (FirstPrimes.RankFactors.part P C (2 ^ a * m)) =
+                          FirstPrimes.TraceUnits.sign
+                            (FirstPrimes.SignAudit.interval m (x * u) + FirstPrimes.SignAudit.interval m x)

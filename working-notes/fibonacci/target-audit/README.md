@@ -36,6 +36,6 @@ diff -u symbol-log.txt /tmp/lucas-symbol.txt
 
 ## What is still open in the formalization?
 
-The root of the remaining issue is the implication from an actual failure to the sign law. The complete construction of the norm and ideal data, global reciprocity, level descent and remaining small supports in §§2–3 must be joined to the proved obstructions. The computational tests supply evidence about these steps. They do not discharge them.
+The [conditional Lean theorem](../../lean/comparison.md) now connects a single explicit Jacobi identity to the target. The identity still needs a proof. Run the [signed comparison](signed.py) with Python 3.10 or later to check negative arguments and multiple representatives of the trace. See the [output](signed-log.txt). The PDF and source in this directory record the previous audit stage.
 
 Ian Doxsee used Astra 6.3 extensively. ChatGPT and Codex assisted in the mathematics, formalization, tests and writing.

@@ -1,0 +1,6 @@
+comparisons 241440
+negative symbol 88080
+negative x or u 187200
+nonunit x 63360
+sequence and index pairs 640
+two factors 48288

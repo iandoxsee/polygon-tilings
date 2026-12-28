@@ -1,14 +1,22 @@
 # Lean checks for first appearances of primes
 
-**Partial formalization · Lean 4.24.0 and Mathlib v4.24.0.** This package contains 98 modules checking parts of the [working notes](../README.md). The full Pell, Fibonacci and Lucas classifications remain research proposals. Ian Doxsee used Astra 6.3 extensively in the underlying research. ChatGPT and Codex assisted with the mathematics, code, formal proofs, tests and exposition.
+**Partial formalization · Lean 4.24.0 and Mathlib v4.24.0.** This package contains 109 modules checking parts of the [working notes](../README.md). The full Pell, Fibonacci and Lucas classifications remain research proposals. Ian Doxsee used Astra 6.3 extensively in the underlying research. ChatGPT and Codex assisted with the mathematics, code, formal proofs, tests and exposition.
+
+## One open identity in the Lean proof
+
+**[Conditional theorem and worked example](comparison.md)** · [Exact remaining hypothesis](FirstPrimes/ExplicitComparison.lean) · [Kernel replay](replay.txt)
+
+Lean proves the full index range from one Jacobi-symbol identity. Proving that identity in general is still open in this formalization. The powers of two and three times powers of two above the cutoff are unconditional. Earlier drafts and audit PDFs describe previous stages of verification.
+
+![Two signs at Fibonacci index 15](comparison.svg)
 
 ## Exact target and equivalent formulations
 
 **[Statement audit](../fibonacci/target-audit/README.md)** · [Exact definition](FirstPrimes/LucasTarget.lean) · [Alternative recurrence and nonsquare test](FirstPrimes/TargetEquivalence.lean) · [Controls](FirstPrimes/TargetControls.lean)
 
-The intended theorem is `FirstPrimes.LucasTarget.Target`. It quantifies over odd coprime coefficients with positive first coefficient and positive discriminant, and over all indices from 13 onward. The older `FirstPrimes.Lucas.Covers` quantifies over a larger coefficient class and would fail at 30. The new declaration is a **proposition awaiting a proof**.
+The intended theorem is `FirstPrimes.LucasTarget.Target`. It quantifies over odd coprime coefficients with positive first coefficient and positive discriminant, and over all indices from 13 onward. The older `FirstPrimes.Lucas.Covers` quantifies over a larger coefficient class and would fail at 30. Lean now proves the target under one explicit arithmetic hypothesis.
 
-Lean verifies the equivalences with a rank test, a nonsquare test and a shortened history using only maximal proper divisors. [TargetFactors](FirstPrimes/TargetFactors.lean) proves the equivalence with the filtered last factor under the divisor-product hypothesis. [SignAudit](FirstPrimes/SignAudit.lean) connects the signed integer equation (1) to the restricted sign tests and builds the required prime lists. It forces the exceptional bit at 5 and rules out both bits at 15 and 25. [PrimeSignAudit](FirstPrimes/PrimeSignAudit.lean) handles primes above five. [EarlyResidue](FirstPrimes/EarlyResidue.lean) checks the residue calculations on the displayed small-factor expressions. See the definitions at the end of [statements.txt](statements.txt).
+Lean verifies the equivalences with a rank test, a nonsquare test and a shortened history using only maximal proper divisors. [TargetFactors](FirstPrimes/TargetFactors.lean) proves the equivalence with the filtered last factor under the divisor-product hypothesis, which [RankFactors](FirstPrimes/RankFactors.lean) now proves. [SignAudit](FirstPrimes/SignAudit.lean) connects the signed integer equation (1) to the restricted sign tests and builds the required prime lists. It forces the exceptional bit at 5 and rules out both bits at 15 and 25. [PrimeSignAudit](FirstPrimes/PrimeSignAudit.lean) handles primes above five. [EarlyResidue](FirstPrimes/EarlyResidue.lean) checks the residue calculations on the displayed small-factor expressions. See the definitions at the end of [statements.txt](statements.txt).
 
 **[Two general exclusions](FirstPrimes/NoReducedSigns.lean)** · [From signs to (11)](FirstPrimes/SignPeriod.lean) · [Proof of (10)](FirstPrimes/PathTen.lean) · [Two numerical examples](FirstPrimes/PeriodExamples.lean)
 
@@ -57,7 +65,7 @@ The main steps can be checked separately.
 3. [KernelLifts](FirstPrimes/KernelLifts.lean) constructs the roots above the residues $1,\ldots,(p-1)/2$, checks projection between powers, and extends the forced relation to nonunits. [ParityObstruction](FirstPrimes/ParityObstruction.lean) verifies separation even after the modulus is divided by a small divisor.
 4. [ShortShifts](FirstPrimes/ShortShifts.lean) uses $m^m$ boxes for $m$ multipliers, allowing the difference of two indices to share a factor with the modulus. [ParityIsolation](FirstPrimes/ParityIsolation.lean) applies finite differences at zero and at the negative of the smallest shift.
 
-**Remaining scope.** A complete formalization still requires the general passage from a hypothetical Lucas failure to the sign law, the reduction to these levels, and the other index cases in §§2–3. The alternative analytic appendix is outside the formal proof and is unnecessary for these two theorems.
+**Remaining scope.** The remaining premise is the [explicit Jacobi identity in §2](comparison.md). The passage from this identity to the sign law, the level reductions and the other index cases are checked. The alternative analytic appendix is outside the formal proof and is unnecessary for these two theorems.
 
 ## From the recurrence to the local sums
 
@@ -95,7 +103,7 @@ Four modules accompany the [adversarial review](../fibonacci/adversarial/README.
 
 [AuxiliaryThree](FirstPrimes/AuxiliaryThree.lean) checks four deductions from [§§4–5 of the standalone draft](../fibonacci/unrestricted.pdf). The theorem `cotangent_algebra` checks a field identity. The theorem `two_equations` combines two instances of the four-term relation used in (7). The theorems `symmetry` and `shear` verify the indicated consequences of vanishing and symmetry. The hypotheses are explicit in [the statements](statements.txt).
 
-The elementary proof above bypasses the Fourier calculation. The global reciprocity input and modular transformation still require work. The [prime test](FirstPrimes/PrimeParity.lean) and [power series argument](FirstPrimes/Denominators.lean) cover other pieces. The [general product classification](FirstPrimes/FibProducts.lean) takes the large-index result as a hypothesis.
+The elementary proof above bypasses the Fourier calculation. The global reciprocity input remains open. The finite proof avoids the analytic modular transformation. The [prime test](FirstPrimes/PrimeParity.lean) and [power series argument](FirstPrimes/Denominators.lean) cover other pieces. The [general product classification](FirstPrimes/FibProducts.lean) takes the large-index result as a hypothesis.
 
 ## Prime parity and cancellation
 
@@ -105,7 +113,7 @@ The three modules below prove components of the [shorter parity arguments](../fi
 * [TripleParity](FirstPrimes/TripleParity.lean) gives a single even $D$ coprime to $p$ for which the two multipliers $p+D$ and $p+3D$ give opposite parities. This is used in the [argument at multiples of nine](../fibonacci/powers.md). The theorem includes $p=5$.
 * [ParityProjection](FirstPrimes/ParityProjection.lean) proves cancellation for a list of any length in a commutative monoid. The hypothesis on each outside factor is explicit. Some power of that factor must equal one of the specified translations of odd order. The single-cycle case is `FirstPrimes.ParityProjection.single`.
 
-The identifications between the recurrence, the parity test, the group elements and the projected sum are still paper arguments. The build emits unused-argument warnings for two matching hypotheses on the auxiliary lemmas `signparity` and `triple_zero`. Both final witness theorems pass the axiom audit.
+The identifications between the recurrence, the parity test, the group elements and the projected sum are still paper arguments. The build emits unused-argument warnings for two hypotheses of the older auxiliary lemma `triple_zero`. Both final witness theorems pass the axiom audit.
 
 
 ## A complete theorem for 5-smooth Fibonacci indices
@@ -192,6 +200,6 @@ lake env lean Audit.lean > local-axioms.txt
 diff -u axioms.txt local-axioms.txt
 ~~~
 
-[Audit.lean](Audit.lean) requests axiom dependencies for 646 declarations. [The saved output](axioms.txt) contains only `propext`, `Classical.choice` and `Quot.sound` or subsets thereof. The project uses no proof placeholders or native decision procedure. A successful build checks the precise statements in the files. It cannot certify that a manuscript supplies the hypotheses of those statements.
+[Audit.lean](Audit.lean) requests axiom dependencies for 717 declarations. [The saved output](axioms.txt) contains only `propext`, `Classical.choice` and `Quot.sound` or subsets thereof. The project uses no proof placeholders or native decision procedure. A successful build checks the precise statements in the files. It cannot certify that a manuscript supplies the hypotheses of those statements.
 
 **Remaining issue for the original route.** The principal ideal property for this ring is still assumed in Lean. The [new reciprocity argument](../reciprocity/README.md) avoids this hypothesis for odd coefficients on paper. It has not been formalized. The paper proposes an integral basis, a discriminant computation, a Minkowski bound, and generators for the small prime ideals. None of these is supplied by a clean axiom report. See [the statements](statements.txt) to distinguish premises from conclusions.
