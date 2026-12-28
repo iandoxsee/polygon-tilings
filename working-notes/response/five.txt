@@ -1,0 +1,9 @@
+m=5 d=1 rank [0, 0] points [[-1, 1], [0, 0], [-1, -1], [0]]
+m=5 d=5 rank [0, 0] points [[5, 25], [0, 0], [5, -25], [0]]
+m=10 d=1 rank [0, 0] points [[0, 0], [0]]
+m=10 d=5 rank [0, 0] points [[0, 0], [0]]
+n=120 x=1 j=[4, 10, 15, 20, 28, 30, 40, 44, 45, 50, 52] prime 1000000321 distinct 1536 of 2048
+n=120 x=2 j=[10, 15, 20, 24, 30, 40, 45, 48, 50] prime 1000000321 distinct 512 of 512
+n=72 x=4 j=[4, 6, 9, 12, 18, 20, 24, 27, 28, 30] prime 999999937 distinct 1024 of 1024
+n=30 x=1 j=[1, 7, 11, 13] prime 1000000021 distinct 15 of 16
+All four curves and all four subset tests passed.

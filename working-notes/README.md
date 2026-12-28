@@ -2,6 +2,8 @@
 
 ## From Lucas sequences back to statistical mechanics
 
+**[What can a domino count detect?](response/patterns.md)** · [Spatial fields, quantum information and diffraction](response/fields.pdf) · [Weighted recurrences for rectangles and cylinders](response/weighted.pdf) · [Comparison with prior work](response/literature.md)
+
 **[Start with the physical model](response/README.md)** · [Recurrences and susceptibility](response/response.pdf) · [New arithmetic draft](quartic/paired.pdf) · [What Lean checks](lean/README.md)
 
 ![Distribution of vertical dominoes as the relative weight changes](response/strip.svg)
@@ -27,7 +29,7 @@ A prime that appears for the first time with an odd exponent prevents a product 
 | What changes when the second coefficient is square? | Three exceptions on nine families. A doubled-index argument handles more general coefficients at 28, 36 and their extensions. | [Two related papers](nine/README.md) |
 | Can we shorten the arguments for odd coefficients? | A single reciprocity calculation, with a check through odd part ten billion. The unbounded application retains earlier dependencies. | [Sign test](reciprocity/README.md) |
 
-These are proposed proofs for external review. [Counterexample searches](diagnostics/README.md) are listed separately from the calculations required for a proof. The [21 Lean modules](lean/README.md) cover selected steps only.
+These are proposed proofs for external review. [Counterexample searches](diagnostics/README.md) are listed separately from the calculations required for a proof. The [22 Lean modules](lean/README.md) cover selected steps only.
 
 ## 28 December 2026 · Formal proofs and two more Lucas families
 

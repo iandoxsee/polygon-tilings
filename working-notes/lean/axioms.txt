@@ -137,3 +137,6 @@
 'FirstPrimes.Paired.families' depends on axioms: [propext, Classical.choice, Quot.sound]
 'FirstPrimes.Paired.norm_det' depends on axioms: [propext, Quot.sound]
 'FirstPrimes.Paired.nonsquare_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.Information.loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.Information.exact_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.Information.common_change' depends on axioms: [propext, Classical.choice, Quot.sound]

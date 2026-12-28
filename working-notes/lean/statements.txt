@@ -76,3 +76,14 @@ FirstPrimes.Paired.families (h21 : FirstPrimes.Paired.Excludes false) (h42 : Fir
 FirstPrimes.Paired.nonsquare_pair (d P C : FirstPrimes.Paired.F) (hd : d = 1 ∨ d = -1) (h : P ≠ 0 ∨ C ≠ 0) :
   (∀ (z : FirstPrimes.Paired.F), FirstPrimes.Paired.side 0 4 2 4 d P C ≠ z ^ 2) ∨
     ∀ (z : FirstPrimes.Paired.F), FirstPrimes.Paired.side 4 0 3 3 d P C ≠ z ^ 2
+FirstPrimes.Information.loss.{u_1, u_2} {A : Type u_1} {B : Type u_2} [Fintype A] [Fintype B] [DecidableEq B]
+  (g : A → B) (p u : A → ℝ) (hp : ∀ (i : A), 0 < p i) :
+  FirstPrimes.Information.full p u - FirstPrimes.Information.coarse g p u =
+    ∑ i, p i * (u i - FirstPrimes.Information.avg g p u (g i)) ^ 2
+FirstPrimes.Information.exact_iff.{u_1, u_2} {A : Type u_1} {B : Type u_2} [Fintype A] [Fintype B] [DecidableEq B]
+  (g : A → B) (p u : A → ℝ) (hp : ∀ (i : A), 0 < p i) :
+  FirstPrimes.Information.full p u = FirstPrimes.Information.coarse g p u ↔ ∀ (i j : A), g i = g j → u i = u j
+FirstPrimes.Information.common_change.{u_1, u_2, u_3} {A : Type u_1} {B : Type u_2} [Fintype A] [Fintype B]
+  [DecidableEq B] {D : Type u_3} (g : A → B) (p u : A → ℝ) (hp : ∀ (i : A), 0 < p i)
+  (he : FirstPrimes.Information.full p u = FirstPrimes.Information.coarse g p u) (d : D → ℝ) (b c : B)
+  (moves : ∀ (f : D), ∃ i j, g i = b ∧ g j = c ∧ u j - u i = d f) (f f' : D) : d f = d f'

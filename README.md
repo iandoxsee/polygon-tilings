@@ -14,6 +14,8 @@ Can two tilings of the same board be trapped forever, with no way to move from o
 
 **Robinson’s primitive Pell squares** · [Dedicated repository](https://github.com/iandoxsee/primitive-pell-squares) · [Current paper (PDF)](https://github.com/iandoxsee/primitive-pell-squares/blob/main/primitive-pell-squares.pdf) · [Verification programs](https://github.com/iandoxsee/primitive-pell-squares/tree/main/paper/anc) · [Earlier working draft](dominoes/pell-manuscript.md)
 
+**[Spatial patterns, quantum measurements and diffraction](working-notes/response/patterns.md)** · [New weighted recurrence families](working-notes/response/weighted.pdf) · [Literature review](working-notes/response/literature.md)
+
 **[Domino tilings as a model of matter](working-notes/response/README.md)** · [Seven-page draft](working-notes/response/response.pdf) · [Lucas extensions at 21, 42, 17 and 19](working-notes/quartic/paired.pdf). Explore how a preference for one orientation changes the fluctuations in a closely packed layer.
 
 ![Three distributions on the same 13 by 20 rectangle](working-notes/response/strip.svg)

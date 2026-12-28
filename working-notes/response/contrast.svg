@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 334" width="1024" height="334" role="img" aria-labelledby="title desc">
+<title id="title">One count, opposite signals</title><desc id="desc">Two reflected tilings have two vertical dominoes each. Subtracting the right count from the left gives plus two and minus two.</desc>
+<rect x="0" y="0" width="1024" height="334" rx="18" fill="#f8fbfc"/>
+<text x="32" y="45" font-family="DejaVu Sans" font-weight="bold" font-size="28" text-anchor="start" fill="#102e44">The same total can hide opposite signals</text>
+<text x="32" y="78" font-family="DejaVu Sans" font-weight="normal" font-size="19" text-anchor="start" fill="#35576c">Two ways to tile a 2 × 6 rectangle. Count the vertical dominoes on each side.</text>
+<rect x="66" y="110" width="57" height="119" rx="6" fill="#00675f"/>
+<rect x="190" y="110" width="119" height="57" rx="6" fill="#c8d6e1"/>
+<rect x="314" y="110" width="119" height="57" rx="6" fill="#c8d6e1"/>
+<rect x="128" y="110" width="57" height="119" rx="6" fill="#00675f"/>
+<rect x="190" y="172" width="119" height="57" rx="6" fill="#c8d6e1"/>
+<rect x="314" y="172" width="119" height="57" rx="6" fill="#c8d6e1"/>
+<path d="M249.5 99 L249.5 104" stroke="#102e44" stroke-width="2.3"/>
+<path d="M249.5 110 L249.5 115" stroke="#102e44" stroke-width="2.3"/>
+<path d="M249.5 121 L249.5 126" stroke="#102e44" stroke-width="2.3"/>
+<path d="M249.5 132 L249.5 137" stroke="#102e44" stroke-width="2.3"/>
+<path d="M249.5 143 L249.5 148" stroke="#102e44" stroke-width="2.3"/>
+<path d="M249.5 154 L249.5 159" stroke="#102e44" stroke-width="2.3"/>
+<path d="M249.5 165 L249.5 170" stroke="#102e44" stroke-width="2.3"/>
+<path d="M249.5 176 L249.5 181" stroke="#102e44" stroke-width="2.3"/>
+<path d="M249.5 187 L249.5 192" stroke="#102e44" stroke-width="2.3"/>
+<path d="M249.5 198 L249.5 203" stroke="#102e44" stroke-width="2.3"/>
+<path d="M249.5 209 L249.5 214" stroke="#102e44" stroke-width="2.3"/>
+<path d="M249.5 220 L249.5 225" stroke="#102e44" stroke-width="2.3"/>
+<path d="M249.5 231 L249.5 236" stroke="#102e44" stroke-width="2.3"/>
+<text x="250" y="266" font-family="DejaVu Sans" font-weight="bold" font-size="20" text-anchor="middle" fill="#102e44">Total vertical   2</text>
+<text x="250" y="303" font-family="DejaVu Sans" font-weight="bold" font-size="22" text-anchor="middle" fill="#00675f">Left minus right   +2</text>
+<rect x="812" y="110" width="57" height="119" rx="6" fill="#00675f"/>
+<rect x="564" y="110" width="119" height="57" rx="6" fill="#c8d6e1"/>
+<rect x="688" y="110" width="119" height="57" rx="6" fill="#c8d6e1"/>
+<rect x="874" y="110" width="57" height="119" rx="6" fill="#00675f"/>
+<rect x="564" y="172" width="119" height="57" rx="6" fill="#c8d6e1"/>
+<rect x="688" y="172" width="119" height="57" rx="6" fill="#c8d6e1"/>
+<path d="M747.5 99 L747.5 104" stroke="#102e44" stroke-width="2.3"/>
+<path d="M747.5 110 L747.5 115" stroke="#102e44" stroke-width="2.3"/>
+<path d="M747.5 121 L747.5 126" stroke="#102e44" stroke-width="2.3"/>
+<path d="M747.5 132 L747.5 137" stroke="#102e44" stroke-width="2.3"/>
+<path d="M747.5 143 L747.5 148" stroke="#102e44" stroke-width="2.3"/>
+<path d="M747.5 154 L747.5 159" stroke="#102e44" stroke-width="2.3"/>
+<path d="M747.5 165 L747.5 170" stroke="#102e44" stroke-width="2.3"/>
+<path d="M747.5 176 L747.5 181" stroke="#102e44" stroke-width="2.3"/>
+<path d="M747.5 187 L747.5 192" stroke="#102e44" stroke-width="2.3"/>
+<path d="M747.5 198 L747.5 203" stroke="#102e44" stroke-width="2.3"/>
+<path d="M747.5 209 L747.5 214" stroke="#102e44" stroke-width="2.3"/>
+<path d="M747.5 220 L747.5 225" stroke="#102e44" stroke-width="2.3"/>
+<path d="M747.5 231 L747.5 236" stroke="#102e44" stroke-width="2.3"/>
+<text x="748" y="266" font-family="DejaVu Sans" font-weight="bold" font-size="20" text-anchor="middle" fill="#102e44">Total vertical   2</text>
+<text x="748" y="303" font-family="DejaVu Sans" font-weight="bold" font-size="22" text-anchor="middle" fill="#00675f">Left minus right   −2</text>
+</svg>

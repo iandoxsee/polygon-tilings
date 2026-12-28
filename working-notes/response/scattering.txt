@@ -1,0 +1,9 @@
+3 6 41 tilings pass all 12 wavevector tests
+4 5 95 tilings pass all 12 wavevector tests
+6 6 6728 tilings pass all 12 wavevector tests
+q     axis intensity / q^4     limit at x=1
+ 0.4       0.0025371167       0.0024867960
+ 0.2       0.0024992663       0.0024867960
+ 0.1       0.0024899067       0.0024867960
+0.05       0.0024875733       0.0024867960
+0.01       0.0024868271       0.0024867960

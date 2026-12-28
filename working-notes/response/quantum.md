@@ -2,6 +2,8 @@
 
 [Classical model and definitions](README.md) · [Recurrence and strip calculation](response.pdf) · [Exact small-board checks](quantum.py)
 
+**[Extension to spatially varying fields](patterns.md)** · The total count can lose all first-order sensitivity when the preference reverses across the board. The [new draft](fields.pdf) gives a criterion using elementary flips and a variational upper bound for the excitation gap.
+
 Suppose an experiment prepares a state with a slightly unknown preference for vertical dimers. How much information about the preference can we get by counting just the vertical dimers? For the ideal state below, that count retains **all** the information available for estimating the preference locally, even compared with general quantum measurements on the state.
 
 ![Two flippable configurations have amplitudes in the ratio one to x and probabilities in the ratio one to x squared](flip.svg)

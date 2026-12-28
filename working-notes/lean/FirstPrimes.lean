@@ -19,3 +19,4 @@ import FirstPrimes.Transfer
 import FirstPrimes.SquareClass
 import FirstPrimes.Base
 import FirstPrimes.CubicNorm
+import FirstPrimes.Information

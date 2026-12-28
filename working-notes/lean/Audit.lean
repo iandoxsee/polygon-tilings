@@ -154,3 +154,6 @@ import FirstPrimes
 #print axioms FirstPrimes.Paired.families
 #print axioms FirstPrimes.Paired.norm_det
 #print axioms FirstPrimes.Paired.nonsquare_pair
+#print axioms FirstPrimes.Information.loss
+#print axioms FirstPrimes.Information.exact_iff
+#print axioms FirstPrimes.Information.common_change

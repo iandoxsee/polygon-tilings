@@ -28,3 +28,6 @@ import FirstPrimes
 #check FirstPrimes.Paired.base42
 #check FirstPrimes.Paired.families
 #check FirstPrimes.Paired.nonsquare_pair
+#check FirstPrimes.Information.loss
+#check FirstPrimes.Information.exact_iff
+#check FirstPrimes.Information.common_change

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 354" width="1024" height="354" role="img" aria-labelledby="title desc">
+<title id="title">Center scattering along a diagonal</title><desc id="desc">For two reflected tilings the center coordinates projected onto a diagonal are the same, so the amplitudes agree along a diagonal.</desc>
+<rect x="0" y="0" width="1024" height="354" rx="18" fill="#f8fbfc"/>
+<text x="32" y="45" font-family="DejaVu Sans" font-weight="bold" font-size="28" text-anchor="start" fill="#102e44">Why a diagonal measurement can miss every flip</text>
+<text x="32" y="78" font-family="DejaVu Sans" font-weight="normal" font-size="19" text-anchor="start" fill="#35576c">A scatterer at each domino center has the same diagonal projection after a flip.</text>
+<rect x="90" y="128" width="166" height="80" rx="7" fill="#3656a0"/>
+<rect x="166" y="161" width="14" height="14" rx="7" fill="white"/>
+<path d="M173 168 L246 95" stroke="#e59147" stroke-width="2.6"/>
+<rect x="240" y="89" width="12" height="12" rx="6" fill="#983812"/>
+<rect x="90" y="214" width="166" height="80" rx="7" fill="#3656a0"/>
+<rect x="166" y="247" width="14" height="14" rx="7" fill="white"/>
+<path d="M173 254 L289 138" stroke="#e59147" stroke-width="2.6"/>
+<rect x="283" y="132" width="12" height="12" rx="6" fill="#983812"/>
+<path d="M236 85 L377 226" stroke="#983812" stroke-width="2.6"/>
+<text x="173" y="328" font-family="DejaVu Sans" font-weight="bold" font-size="19" text-anchor="middle" fill="#102e44">Horizontal</text>
+<text x="385" y="270" font-family="DejaVu Sans" font-weight="normal" font-size="17" text-anchor="middle" fill="#35576c">Same pair of</text>
+<text x="385" y="293" font-family="DejaVu Sans" font-weight="normal" font-size="17" text-anchor="middle" fill="#35576c">projections</text>
+<rect x="555" y="128" width="80" height="166" rx="7" fill="#00675f"/>
+<rect x="588" y="204" width="14" height="14" rx="7" fill="white"/>
+<path d="M595 211 L711 95" stroke="#e59147" stroke-width="2.6"/>
+<rect x="705" y="89" width="12" height="12" rx="6" fill="#983812"/>
+<rect x="641" y="128" width="80" height="166" rx="7" fill="#00675f"/>
+<rect x="674" y="204" width="14" height="14" rx="7" fill="white"/>
+<path d="M681 211 L754 138" stroke="#e59147" stroke-width="2.6"/>
+<rect x="748" y="132" width="12" height="12" rx="6" fill="#983812"/>
+<path d="M701 85 L842 226" stroke="#983812" stroke-width="2.6"/>
+<text x="638" y="328" font-family="DejaVu Sans" font-weight="bold" font-size="19" text-anchor="middle" fill="#102e44">Vertical</text>
+<text x="850" y="270" font-family="DejaVu Sans" font-weight="normal" font-size="17" text-anchor="middle" fill="#35576c">Same pair of</text>
+<text x="850" y="293" font-family="DejaVu Sans" font-weight="normal" font-size="17" text-anchor="middle" fill="#35576c">projections</text>
+</svg>

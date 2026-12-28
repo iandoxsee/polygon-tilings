@@ -1,5 +1,7 @@
 # Domino tilings of rectangles and cylinders
 
+**[Weighted rectangles and odd cylinders](../working-notes/response/weighted.pdf)** · [A guide to the new results and figures](../working-notes/response/patterns.md) · [Literature review](../working-notes/response/literature.md). The proposed classification now includes all powers of 2, 3 and 5 combined in the width plus one.
+
 **[From counts to fluctuations](../working-notes/response/README.md)** · [Physics and recurrence draft](../working-notes/response/response.pdf). At width 13, how do 112 terms become 224 when we count all the vertical dominoes? What changes if vertical dominoes have lower energy?
 
 ![Distribution of vertical domino counts at three weights](../working-notes/response/strip.svg)

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 341" width="1024" height="341" role="img" aria-labelledby="title desc">
+<title id="title">Two recurrence examples</title><desc id="desc">At width 29 the order drops by one fourth at equal weights. At circumference 15 it drops by one sixteenth for even lengths.</desc>
+<rect x="0" y="0" width="1024" height="341" rx="18" fill="#f8fbfc"/>
+<text x="32" y="45" font-family="DejaVu Sans" font-weight="bold" font-size="28" text-anchor="start" fill="#102e44">How much shorter is the recurrence at equal weights?</text>
+<text x="32" y="78" font-family="DejaVu Sans" font-weight="normal" font-size="19" text-anchor="start" fill="#35576c">Proposed orders for two families. The cylinder uses even lengths only.</text>
+<text x="34" y="125" font-family="DejaVu Sans" font-weight="bold" font-size="21" text-anchor="start" fill="#102e44">Rectangle   ·   width 29</text>
+<text x="34" y="166" font-family="DejaVu Sans" font-weight="normal" font-size="18" text-anchor="start" fill="#35576c">Other positive rational weights</text>
+<rect x="34" y="178" width="372" height="30" rx="4" fill="#e9eff1"/>
+<rect x="34" y="178" width="372" height="30" rx="4" fill="#3656a0"/>
+<text x="418" y="201" font-family="DejaVu Sans" font-weight="bold" font-size="19" text-anchor="start" fill="#102e44">32,768</text>
+<text x="34" y="251" font-family="DejaVu Sans" font-weight="normal" font-size="18" text-anchor="start" fill="#35576c">Equal weights</text>
+<rect x="34" y="263" width="372" height="30" rx="4" fill="#e9eff1"/>
+<rect x="34" y="263" width="279.0" height="30" rx="4" fill="#00675f"/>
+<text x="418" y="286" font-family="DejaVu Sans" font-weight="bold" font-size="19" text-anchor="start" fill="#102e44">24,576</text>
+<text x="534" y="125" font-family="DejaVu Sans" font-weight="bold" font-size="21" text-anchor="start" fill="#102e44">Cylinder   ·   circumference 15</text>
+<text x="534" y="166" font-family="DejaVu Sans" font-weight="normal" font-size="18" text-anchor="start" fill="#35576c">Other positive rational weights</text>
+<rect x="534" y="178" width="372" height="30" rx="4" fill="#e9eff1"/>
+<rect x="534" y="178" width="372" height="30" rx="4" fill="#3656a0"/>
+<text x="918" y="201" font-family="DejaVu Sans" font-weight="bold" font-size="19" text-anchor="start" fill="#102e44">128</text>
+<text x="534" y="251" font-family="DejaVu Sans" font-weight="normal" font-size="18" text-anchor="start" fill="#35576c">Equal weights</text>
+<rect x="534" y="263" width="372" height="30" rx="4" fill="#e9eff1"/>
+<rect x="534" y="263" width="348.75" height="30" rx="4" fill="#00675f"/>
+<text x="918" y="286" font-family="DejaVu Sans" font-weight="bold" font-size="19" text-anchor="start" fill="#102e44">120</text>
+</svg>

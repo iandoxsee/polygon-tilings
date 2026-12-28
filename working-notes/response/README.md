@@ -2,6 +2,10 @@
 
 [Seven-page draft](response.pdf) · [Source](response.md) · [Original domino notes](../../dominoes/README.md) · [Lucas proofs](../quartic/README.md)
 
+**[Which patterns can a domino count detect?](patterns.md)** · [Spatial response and boundaries](fields.pdf) · [New weighted recurrence families](weighted.pdf) · [What the literature already says](literature.md)
+
+![Two reflected tilings with equal vertical counts and opposite left-right contrasts](contrast.svg)
+
 Imagine molecules that each occupy two adjacent sites on a square grid, with no gaps or overlaps. A vertical molecule might have slightly lower energy than a horizontal one. How much does this favor vertical alignment? How strongly does the alignment fluctuate? This idealization is the close-packed dimer model.
 
 Give each vertical domino a weight $x$ and each horizontal one weight 1. On a two-by-two board the horizontal tiling has weight 1 and the vertical tiling has weight $x^2$. If $x=2$, the probability of the vertical tiling is $4/5$. The same rule gives the distributions below on a much larger board.
