@@ -104,10 +104,10 @@ Width 13 dominoes          weight 1 → 112         weight 2 → 128
 Five rows of forests       rational weight > 0 → 32 terms
 ~~~
 
-**Two primes.** The [proposed congruence proof](dominoes/pell-pairs.md) and [standalone verifier](dominoes/pell-pairs.cpp) rule out a square at index $pq$ for distinct primes up to $10^{85}$. Some gaps between the primes can be ruled out at every size.
+**Two primes.** For $p<q$ and all positive $a,b$, the [proposed two-prime result](dominoes/pell-pair-powers.md) rules out squares at $p^a q^b$ when $q\le10^{90}$. When both exponents are at least two it works at every size. The [verifier](dominoes/pell-pair-powers.cpp) tests residue classes.
 
 ~~~text
-Prime gap                2               4 through 220        222
+Prime gap                2               4 through 230        232
 Pell square       both primes would       excluded          unresolved
                    exceed 10^100600
 ~~~
@@ -121,12 +121,20 @@ Pell term 7     169 = 13²       new prime, even multiplicity
 Pell term 13    33461 prime     new prime, odd multiplicity
 ~~~
 
-**Further results for repeated primes.** The [twin powers draft](dominoes/pell-twins-powers.md) covers every pair of positive exponents when the smaller twin prime is at most $10^{1000}$. The [Lucas finiteness result](dominoes/lucas-units.md) allows a fixed set of primes and one additional prime in the index.
+**Further results for repeated primes.** The [twin powers draft](dominoes/pell-twins-powers.md) covers every pair of positive exponents when the smaller twin prime is at most $10^{100600}$. The [Lucas finiteness result](dominoes/lucas-units.md) allows a fixed set of primes and one additional prime in the index.
 
 ~~~text
 Twin primes p, q        Exponents a and b       Proposed square exclusion
-p ≤ 10^1000             both positive            all
+p ≤ 10^100600           both positive            all
 any size                both positive, a+b ≥ 4  all
+~~~
+
+**When do extra factors of two help?** The [sum-of-divisors proof](dominoes/pell-shifts.md) gives the following examples for distinct primes $p,q\ge10001$.
+
+~~~text
+Index             Condition          Proposed conclusion
+4p²q              p ≥ 4q             no primitive Pell square
+8p²q              p ≥ q              no primitive Pell square
 ~~~
 
 **How often do repeated primes work?** Pick $t$ distinct primes up to $X$, with $t$ fixed. The [new counting argument](dominoes/lucas-corners.md) proposes at most $O_t(X^{t-0.3}\log X)$ exceptional ordered tuples, even if we test every choice of positive exponents on every nonempty subset. The [internal audit](dominoes/lucas-audit.md) gives a stronger estimate for arbitrary integers too.

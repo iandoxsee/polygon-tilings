@@ -21,13 +21,15 @@ A [refinement for very unequal factors](pell-unbalanced.md) also excludes $m=ap$
 
 ### Two-prime square test
 
-The [finite congruence proof](pell-pairs.md) proposes that for $p<q$ distinct primes, a square $L_{pq}$ requires $q>10^{85}$. It also rules out every gap from 4 through 220 at **any size**. The [standalone verifier](pell-pairs.cpp) takes about a minute on the development machine. This result concerns squares. The counting argument below also handles failures involving a prime times a square.
+The [all-exponent congruence proof](pell-pair-powers.md) proposes that for $p<q$ distinct primes and $a,b\ge1$, a square $L_{p^a q^b}$ requires $q>10^{90}$ and $\min(a,b)=1$. For every gap from 4 through 230 at any size it also establishes the stronger odd-valuation condition. See the [verifier](pell-pair-powers.cpp) and the [earlier first-power argument](pell-pairs.md).
 
 **Gap two.** The [midpoint calculation](pell-twins.md) requires both primes in a twin pair giving a square to exceed $10^{100600}$. The [reflection argument](lucas-gaps.md) bounds their count by $O(X\exp(-c\log X/\log\log X))$ up to midpoint $X$, for an unspecified positive constant $c$. The two results are independent.
 
-For twin primes $p,p+2$, the [second calculation](pell-twins-powers.md) excludes squares for $p^a(p+2)^b$ whenever $a,b\ge1$ and either $p\le10^{1000}$ or $a+b\ge4$. It also verifies the stronger odd-valuation condition in those ranges.
+For twin primes $p,p+2$, the [second calculation](pell-twins-powers.md) excludes squares for $p^a(p+2)^b$ whenever $a,b\ge1$ and either $p\le10^{100600}$ or $a+b\ge4$. It also verifies the stronger odd-valuation condition in those ranges.
 
 **Repeated primes.** The [paired trace argument](pell-next.md) excludes $p q^3$ for every prime $q\ge10001$ and every other odd prime $p$. Combined with the one-extra-prime theorem, it gives effective finiteness at $p^a q^b$ with $a,b\ge1$ and $a+b\ge4$. The remaining two-prime patterns for finiteness are $pq$ and $p^2 q$.
+
+**New trace bounds.** The [sum-of-divisors argument](pell-shifts.md) handles $8p^2q$ for $p>q\ge10001$ prime, among other families. A separate refinement in the same note excludes $p^2q$ for $p\ge0.79(q-1)^2$ and $q-1\ge10^6$.
 
 **Beyond Pell.** The [Lucas and Lehmer theorem](lucas-density.md) generalizes the density argument to new prime multiplicities. It allows both the parameters and the exponent being tested to grow with the index.
 

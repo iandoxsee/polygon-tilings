@@ -3,9 +3,9 @@
 **Proposed computer-assisted theorem.** Suppose $p,p+2=q$ are both prime and $a,b\ge1$. For the [primitive Pell factors](pell-result.md) we get the following conclusions.
 
 * For $a+b\ge4$, $L_{p^aq^b}$ is never square, at any size.
-* For $a+b\le3$ a square requires the midpoint $p+1$ to be divisible by $D(2417)=55440\prod_{13\le r\le2417,\ r\ {\rm prime}}r$.
+* For $a+b\le3$ a square requires the midpoint $p+1$ to be divisible by $D(232000)$, where $D(Y)=55440\prod_{13\le r\le Y,\ r\ {\rm prime}}r$.
 
-Consequently **every twin pair with $p\le10^{1000}$ passes simultaneously for all positive powers**. At first powers alone the [larger midpoint calculation](pell-twins.md) goes substantially further. This separate proof uses its own [Python checker](pell-twins-powers.py) and the earlier trace estimate. We used Astra extensively. Independent review is needed.
+Consequently **every twin pair with $p\le10^{100600}$ passes simultaneously for all positive powers**. This combines the [first-power calculation](pell-twins.md), a [Python checker](pell-twins-powers.py) proving the bound through $10^{1000}$, the repeated-prime mode of the [C++ verifier](pell-twins.cpp) and the earlier trace estimate. We used Astra extensively. Independent review is needed.
 
 ~~~text
 Exponent pair           v                 Argument
@@ -33,7 +33,7 @@ For larger primes set $n=p+1$. This is a multiple of six. Use the even-indexed c
 
 The checker uses ordinary Pell recurrence tables modulo odd primes $\ell$. For a period $H$ it requires $(P_H,P_{H+1})=(0,1)$ modulo $\ell$, so the four-factor test depends only on $n$ modulo $H$ for each version. Exhausting the candidates $n$ modulo $4\cdot55440$ with $6\mid n$ and both neighbors coprime to the modulus leaves exactly the multiples of 55440 for each version. The coprimality holds because both inputs are primes above 2417.
 
-Given $M\mid n$, at the next prime $r$ from 13 through 2417, try all centers $0,M,\ldots,(r-1)M$ whose neighbors remain nonzero modulo $r$. Use Pell tables whose checked periods divide $Mr$. The only survivors for both versions are at zero, proving $Mr\mid n$. This proves the claim by induction. Unlike the faster first-power checker, this implementation uses exact Python integers throughout and stores one full recurrence period per test.
+Given $M\mid n$, at the next prime $r$ from 13 through 2417, try all centers $0,M,\ldots,(r-1)M$ whose neighbors remain nonzero modulo $r$. Use Pell tables whose checked periods divide $Mr$. The only survivors for both versions are at zero, proving $Mr\mid n$. This proves the intermediate modulus $D(2417)$ by induction. Unlike the faster first-power checker, this implementation uses exact Python integers throughout and stores one full recurrence period per test.
 
 ## 3. Replay
 
@@ -46,8 +46,42 @@ Run `python3 dominoes/pell-twins-powers.py` with Python 3.10 or later, without o
 modulus digits 1032
 ~~~
 
-## 4. The stronger odd-valuation conclusion
+## 4. Extending the repeated-prime check to 232,000
+
+For first powers use [the original midpoint proof](pell-twins.md). For total exponent three, the extra C++ mode checks all twin pairs with $p\le232000$ directly using $v=p,q$. Each test uses a verified Pell period modulo an odd prime and a negative character of the four-term product. For larger primes start from $55440\mid n$ proved in Section 2. Work with $v=n-1$. Negating $n$ covers the other orientation, so we test **both signs** of every departure.
+
+For each prime $13\le r\le232000$ assume $D(r-1)\mid n$. A departure $j=n\bmod r$ is nonzero and cannot equal $\pm1$, since both neighbors are primes above the cutoff. As in the first-power proof take an even $k\mid D(r-1)$, a verified period $kr$ and $h=jk^{-1}\bmod r$. This gives $n\equiv kh\bmod kr$. The four exponent calculations use the following identities modulo $kr$.
+
+| Index | Representative |
+|---|---|
+| $p$ | $kh-1$ |
+| $pq$ | $khj-1$ |
+| $p^2$ | $kh(j-2)+1$ |
+| $p^2q$ | $kh(j^2-j-1)+1$ |
+
+In each row reduce the factor multiplying $kh$ modulo $r$. For a row $ku\pm1$, write $\alpha^{ku}=X+P\sqrt2$ for $\alpha=1+\sqrt2$ in the same ring as in the first-power proof. Then $P_{ku+1}=X+P$ and $P_{ku-1}=X-P$. These identities give the four terms without constructing any very large indices. The verifier finds a negative character for every departure, proving $D(r)\mid n$. The size and period checks use the same bounds as the first-power verification. As a cross-check, a build with the macro CHECK_DIRECT enabled also compared every four-term product through $r\le3500$ against direct modular doubling, with undefined-behavior sanitization enabled.
+
+Run both the Python program in Section 3 and the following commands, including the default first-power run if checking the entire theorem.
+
+~~~sh
+g++ -O3 -std=c++17 -fopenmp dominoes/pell-twins.cpp -o pell-twins
+OMP_NUM_THREADS=3 ./pell-twins
+OMP_NUM_THREADS=3 ./pell-twins --powers
+~~~
+
+The extra mode gives
+
+~~~text
+Repeated prime branch
+Small pairs: 2440
+20594 lifts, largest trial prime 239604433, maximum trials in one lift 30
+Modulus digits: 100601
+~~~
+
+The modulus is a multiple of 10 with 100601 digits and is divisible by 3. Hence it exceeds $10^{100600}$ by at least ten. This gives the asserted lower bound for the smaller twin prime. The zero residue still passes every finite periodic test, so this does not exclude all twins at total exponent two or three.
+
+## 5. The stronger odd-valuation conclusion
 
 In every case just excluded an odd prime outside $pq$ occurs to odd valuation in $L_{pqv}$. Indeed, this factor is odd by the displayed Pell quotient. If an odd index prime divides it, the [order calculation](pell-result.md#assembling-all-powers) requires the other prime to divide that index prime plus or minus one. For twin primes only $3\mid 5+1$ is possible, leaving 5 as the only potential exception. At odd indices $j$, the values $P_j\bmod8$ for $j=1,3,5,7\bmod8$ are $1,5,5,1$, respectively. The recurrence repeats after eight and this rule is multiplicative. The quotient therefore gives $L_{pqv}\equiv1\bmod8$. Thus $5L_{pqv}$ cannot be square either.
 
-In particular the [irreducibility criterion](irreducibility.md), combined with the earlier prime-power tests, would give irreducibility of Stanley's explicit polynomial for $n=p^a q^b$ with $p\le10^{1000}$ except at the pair $5,7$, where the seventh block obstructs it. This last implication requires the separate Galois proof.
+In particular the [irreducibility criterion](irreducibility.md), combined with the earlier prime-power tests, would give irreducibility of Stanley's explicit polynomial for $n=p^a q^b$ with $p\le10^{100600}$ except at the pair $5,7$, where the seventh block obstructs it. This last implication requires the separate Galois proof.

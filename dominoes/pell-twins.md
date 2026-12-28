@@ -14,7 +14,7 @@ $$
 
 In particular **both primes exceed $10^{100600}$**. This extends the [two-prime size bound](pell-pairs.md) for the remaining gap of two. It does not rule out arbitrarily large exceptions or address the infinitude of twin primes. We used Astra extensively in designing the argument, implementing the checks and preparing this note. No priority claim is made.
 
-For [repeated prime factors](pell-twins-powers.md) a separate calculation treats all positive exponents simultaneously up to a smaller cutoff, and all twin pairs of any size at total exponent at least four.
+For [repeated prime factors](pell-twins-powers.md) a separate calculation treats all positive exponents simultaneously up to the same cutoff, and all twin pairs of any size at total exponent at least four.
 
 ## 1. Why look at the midpoint?
 

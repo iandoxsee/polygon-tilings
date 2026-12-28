@@ -6,6 +6,7 @@
 #include <iostream>
 #include <numeric>
 #include <utility>
+#include <string>
 #include <vector>
 using namespace std;
 using Word = uint64_t;
@@ -111,11 +112,12 @@ bool available(int k, int r) {
 }
 
 struct Stats { int count, largest; };
-template<bool plus_two>
+template<bool plus_two, bool repeated=false>
 Stats lift(int r) {
     vector<int> a;
     // j is the residue of n in the zero branch or n-2 in the other.
-    for (int j=1; j<=(plus_two ? r-1 : r/2); j++) a.push_back(j);
+    for (int j=1; j<=((plus_two || repeated) ? r-1 : r/2); j++)
+        if (!repeated || (j!=1 && j!=r-1)) a.push_back(j);
     int count=0, largest=0;
     const Reduce mod_r(r);
     for (int k=2; k<=100000 && 1LL*k*r<=800000000; k+=2) {
@@ -145,6 +147,22 @@ Stats lift(int r) {
                 Word z=plus_two ? red(2*b.x+3*b.p) : b.p;
                 Word w=plus_two ? red(5*c.x+7*c.p) : (c.x+l-c.p);
                 Word f=red(red(1+z*z)*w);
+                if constexpr (repeated) {
+                    // p=n-1, q=n+1. Exponents p^2 and p^2 q both have constant 1.
+                    Pair d=at(mod_r(Word(h)*(j+r-2)));
+                    Pair e=at(mod_r(Word(h)*mod_r(Word(j)*(j-1)+r-1)));
+                    f=red(red(b.x+l-b.p)*Word(red(w)));
+                    f=red(f*red(d.x+d.p));
+                    f=red(f*red(e.x+e.p));
+#ifdef CHECK_DIRECT
+                    int H=k*r;
+                    Word p=(Word(k)*h+H-1)%H, q=(p+2)%H;
+                    Word u=pell(p,l).first;
+                    for (Word t:{p*p%H,p*q%H,p*p%H*q%H})
+                        u=u*pell(t,l).first%l;
+                    require(u==f);
+#endif
+                }
                 if (!red.negative(f)) a[left++]=j;
             }
             a.resize(left);
@@ -155,14 +173,14 @@ Stats lift(int r) {
     abort();
 }
 
-template<bool plus_two>
+template<bool plus_two, bool repeated=false>
 void check(int bound, int digits_required) {
     vector<int> slots;
     for (int r:primes) if (r>11 && r<=bound) slots.push_back(r);
     vector<Stats> result(slots.size());
     // Each row proves one implication conditional on the preceding rows.
     #pragma omp parallel for schedule(dynamic,4)
-    for (int i=0; i<int(slots.size()); i++) result[i]=lift<plus_two>(slots[i]);
+    for (int i=0; i<int(slots.size()); i++) result[i]=lift<plus_two,repeated>(slots[i]);
     int peak=0,largest=0;
     // Exact base-10^9 limbs of the final modulus, least significant first.
     vector<int> digits={base};
@@ -185,8 +203,37 @@ void check(int bound, int digits_required) {
     cout << "Modulus digits: " << size << endl;
 }
 
-int main() {
+// Check small twin pairs independently so that the lift can omit n=+/-1 mod r.
+void small_twins() {
+    int pairs=0;
+    for (int p:primes) if (p>2 && prime(p+2)) {
+        ++pairs;
+        for (Word v:{p,p+2}) {
+            bool done=false;
+            for (int l:primes) if (l>2) {
+                int H=period(l);
+                require(pell(H,l)==make_pair(0,1));
+                Word f=1;
+                for (Word j:{v,v*p,v*(p+2),v*p*(p+2)})
+                    f=f*pell(j%H,l).first%l;
+                if (power(f,l/2,l)==l-1) { done=true; break; }
+            }
+            require(done);
+        }
+    }
+    cout << "Small pairs: " << pairs << endl;
+}
+
+int main(int argc, char** argv) {
     sieve();
+    if (argc==2 && string(argv[1])=="--powers") {
+        // Base n=0 (mod 55440) follows from pell-twins-powers.py.
+        cout << "Repeated prime branch" << endl;
+        small_twins();
+        check<false,true>(limit,100601);
+        return 0;
+    }
+    require(argc==1);
     initial();
     cout << "Zero branch" << endl;
     check<false>(limit,100601);

@@ -11,6 +11,12 @@ These are working results developed with extensive assistance from Astra. The co
 5. In the [second proof at 2](local-two-more.md) check the choice of truncation length when one denominator is a nonunit and the argument grouping eight roots modulo 2. The last elimination requires a gcd of all cyclotomic coordinates.
 6. In the [forest calculation](forest-five.md), check the bound on the derivative variation, the nonvanishing of the Laurent polynomial under an angular shift, and the passage from a square in a larger abelian field to a square of a quotient in a smaller one. The two finite-field programs exclude orders and then test arguments. The large test must produce **empty standard output and six completion lines on standard error**.
 
+## New checks on repeated primes
+
+* Audit the [Lucas estimates](lucas-audit.md) and the [corner argument](lucas-corners.md) separately. In particular a product of powers need not be uniformly distributed on all nonzero residues. Check the proper subgroup average and re-run the [3,240 identities](lucas-corners.py).
+* For [two prime powers](pell-pair-powers.md), track which prime is repeated in every lift. Check the Jacobi descent for indices sharing a proper factor with the smaller prime power. In the appendix the derivative order must stop before a diagonal contribution appears.
+* For the [sparse series](pell-shifts.md), check the input window on each side of the product-rule identity and the numerical comparisons in Section 3. The [322 exact coefficient tests](pell-shifts-test.py) use small parameters only.
+
 ## Lucas, twins and paired traces
 
 1. Check [uniformity in the modulus](lucas-density.md#2-uniform-supply-of-auxiliary-primes) before allowing sequences and power exponents to vary. The alternating product over shifts must keep the Möbius signs. The prime witnessing a failure to be a power can depend on the exponent.
