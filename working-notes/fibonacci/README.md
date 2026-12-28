@@ -6,6 +6,14 @@
 
 **[Standalone draft for independent review](unrestricted.pdf)** · [Source](unrestricted.md) · [Exact checks](unrestricted.py) · [Output](unrestricted-checks.txt) · [Partial Lean proofs](../lean/README.md)
 
+### Does the theorem say exactly what we mean?
+
+**[Four-page audit](target-audit/audit.pdf)** · [Reproducible tests](target-audit/README.md) · [Formal target](../lean/FirstPrimes/LucasTarget.lean) · [Equivalent minus-sign formulation](../lean/FirstPrimes/TargetEquivalence.lean)
+
+A single prime must pass all three tests. In this example 13 and 421 both appear for the first time and avoid the discriminant, but only 421 has odd multiplicity. The equivalence with the nonsquare test is formalized. The full theorem is still a research proposal.
+
+![The primitive part of term 14 is 13 squared times 421](target-audit/target.svg)
+
 ### A finite proof for both reduced sign laws
 
 **[Four-page explanation](auxiliary.pdf)** · [Source](auxiliary.md) · [Lean proof map](../lean/README.md#a-finite-contradiction-for-both-reduced-branches) · [Final theorems](../lean/FirstPrimes/NoReducedSigns.lean) · [Checks](auxiliary.py) · [Output](auxiliary-log.txt)

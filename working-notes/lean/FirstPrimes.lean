@@ -89,3 +89,10 @@ import FirstPrimes.UnitPeel
 import FirstPrimes.KernelLifts
 import FirstPrimes.ParityObstruction
 import FirstPrimes.NoReducedSigns
+import FirstPrimes.LucasTarget
+import FirstPrimes.TargetFactors
+import FirstPrimes.TargetEquivalence
+import FirstPrimes.TargetControls
+import FirstPrimes.SignAudit
+import FirstPrimes.PrimeSignAudit
+import FirstPrimes.EarlyResidue

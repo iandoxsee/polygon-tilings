@@ -1,0 +1,11 @@
+Sign tests over all odd m from 5 through 201: 1108176 pairs. Survivors: [(5, 1)]
+actual square or q times square 16
+both B factors 81728
+deleting conjugate reverses prediction 37056
+index prime in norm 10788
+instances 992
+negative C 163456
+negative symbol 141312
+nonunit h 45952
+single B factor 245184
+small norm prime-by-prime checks 12764

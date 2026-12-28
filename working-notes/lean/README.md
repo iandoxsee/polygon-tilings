@@ -1,6 +1,14 @@
 # Lean checks for first appearances of primes
 
-**Partial formalization · Lean 4.24.0 and Mathlib v4.24.0.** This package contains 91 modules checking parts of the [working notes](../README.md). The full Pell, Fibonacci and Lucas classifications remain research proposals. Ian Doxsee used Astra 6.3 extensively in the underlying research. ChatGPT and Codex assisted with the mathematics, code, formal proofs, tests and exposition.
+**Partial formalization · Lean 4.24.0 and Mathlib v4.24.0.** This package contains 98 modules checking parts of the [working notes](../README.md). The full Pell, Fibonacci and Lucas classifications remain research proposals. Ian Doxsee used Astra 6.3 extensively in the underlying research. ChatGPT and Codex assisted with the mathematics, code, formal proofs, tests and exposition.
+
+## Exact target and equivalent formulations
+
+**[Statement audit](../fibonacci/target-audit/README.md)** · [Exact definition](FirstPrimes/LucasTarget.lean) · [Alternative recurrence and nonsquare test](FirstPrimes/TargetEquivalence.lean) · [Controls](FirstPrimes/TargetControls.lean)
+
+The intended theorem is `FirstPrimes.LucasTarget.Target`. It quantifies over odd coprime coefficients with positive first coefficient and positive discriminant, and over all indices from 13 onward. The older `FirstPrimes.Lucas.Covers` quantifies over a larger coefficient class and would fail at 30. The new declaration is a **proposition awaiting a proof**.
+
+Lean verifies the equivalences with a rank test, a nonsquare test and a shortened history using only maximal proper divisors. [TargetFactors](FirstPrimes/TargetFactors.lean) proves the equivalence with the filtered last factor under the divisor-product hypothesis. [SignAudit](FirstPrimes/SignAudit.lean) connects the signed integer equation (1) to the restricted sign tests and builds the required prime lists. It forces the exceptional bit at 5 and rules out both bits at 15 and 25. [PrimeSignAudit](FirstPrimes/PrimeSignAudit.lean) handles primes above five. [EarlyResidue](FirstPrimes/EarlyResidue.lean) checks the residue calculations on the displayed small-factor expressions. See the definitions at the end of [statements.txt](statements.txt).
 
 **[Two general exclusions](FirstPrimes/NoReducedSigns.lean)** · [From signs to (11)](FirstPrimes/SignPeriod.lean) · [Proof of (10)](FirstPrimes/PathTen.lean) · [Two numerical examples](FirstPrimes/PeriodExamples.lean)
 
@@ -184,6 +192,6 @@ lake env lean Audit.lean > local-axioms.txt
 diff -u axioms.txt local-axioms.txt
 ~~~
 
-[Audit.lean](Audit.lean) requests axiom dependencies for 587 declarations. [The saved output](axioms.txt) contains only `propext`, `Classical.choice` and `Quot.sound` or subsets thereof. The project uses no proof placeholders or native decision procedure. A successful build checks the precise statements in the files. It cannot certify that a manuscript supplies the hypotheses of those statements.
+[Audit.lean](Audit.lean) requests axiom dependencies for 646 declarations. [The saved output](axioms.txt) contains only `propext`, `Classical.choice` and `Quot.sound` or subsets thereof. The project uses no proof placeholders or native decision procedure. A successful build checks the precise statements in the files. It cannot certify that a manuscript supplies the hypotheses of those statements.
 
 **Remaining issue for the original route.** The principal ideal property for this ring is still assumed in Lean. The [new reciprocity argument](../reciprocity/README.md) avoids this hypothesis for odd coefficients on paper. It has not been formalized. The paper proposes an integral basis, a discriminant computation, a Minkowski bound, and generators for the small prime ideals. None of these is supplied by a clean axiom report. See [the statements](statements.txt) to distinguish premises from conclusions.

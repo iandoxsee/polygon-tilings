@@ -6,6 +6,8 @@
 
 [One short argument](smooth/smooth.pdf) · [One explicit classification](quartic/paper.pdf) · [Calculations to replay](quartic/README.md) · [What Lean checks](lean/README.md) · [All notes](README.md)
 
+**What counts as a witness?** The [Lucas statement audit](fibonacci/target-audit/README.md) works through an example where two new primes arrive together and only one has odd multiplicity. It explains how the same question can be tested without finding any prime factors of the term.
+
 **A complete example.** [Sixteen ways to make a square](fibonacci/smooth.pdf) proves the Fibonacci product result on all indices built from 2, 3 and 5. The [formal proof](lean/FirstPrimes/FibSmooth.lean) includes the classification and the count.
 
 **A step beyond that example.** [One high exponent](fibonacci/powers.pdf) explains why allowing bigger powers can make a question easier. [The unrestricted reduction](fibonacci/bridge.pdf) identifies what remains to check when many different primes occur together.
@@ -54,7 +56,7 @@ There are two independent ways of making progress. Fix the sequence and cover **
 | All Lucas and Lehmer parameters, even with complex roots, and indices supported on a fixed finite set of primes | [Finitely many exceptions](smooth/README.md) beyond 12, 18 or 30, depending on the class. The boundaries are sharp. | The proof gives no list or computable bound on the exceptions. |
 | All coprime Lucas parameters with distinct real roots, on five families | [An explicit classification](quartic/README.md) with the single exception Pell 30. The [addendum](quartic/eleven.pdf) covers powers of 11 or 13 multiplied by any power of 2, without exception. | The [new proof](quartic/paired.pdf) adds 21, 42 and their families, plus powers of 17 or 19 with arbitrary doublings. Arbitrary prime support remains open. |
 | A square second coefficient in the plus-sign recurrence | [Nine families](nine/README.md) with precisely three exceptional triples, plus an extension after doubling | The application to the entire Pell conic retains the earlier sign hypotheses. |
-| Two odd coefficients and positive discriminant | [A common sign obstruction](reciprocity/README.md) and a bounded computation on the odd part of the index | The unbounded conclusion invokes substantially longer arguments. |
+| Two odd coefficients and positive discriminant | [A proposed unrestricted-index proof](fibonacci/unrestricted.pdf) and [tests of the sign calculation](fibonacci/target-audit/README.md) | The sign obstructions at the reduced levels are formalized. The derivation from a Lucas failure still needs work in Lean. |
 
 These statements have different strengths. A divisor occurring **exactly once** would give more information about repeated prime factors and Wieferich phenomena. [Riasat, Theorem 1.1](https://arxiv.org/abs/2611.20650) studies abundance of such divisors assuming the rational $abc$ conjecture for a fixed sequence, including families with $\varphi(n)/n$ bounded below. None of the proofs here settles the exponent-one question. [Bremner and Tzanakis](https://doi.org/10.4064/aa126-3-4) study squares and almost squares of whole terms with restrictions on index support. Their [work on squares](https://doi.org/10.1016/j.jnt.2006.10.007) also uses elliptic Chabauty. Here arbitrary old factors of the term are allowed. Those comparisons establish a relevant question and a methodological precedent. They do not establish priority.
 

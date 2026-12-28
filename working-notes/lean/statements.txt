@@ -1921,3 +1921,207 @@ FirstPrimes.NoReducedSigns.adjoined {k : ℕ} {ps : List ℕ} {d q : ℕ} [Fact 
 FirstPrimes.NoReducedSigns.paired {k : ℕ} {ps : List ℕ} (l : FirstPrimes.TransferBits.Level k ps)
   (up : FirstPrimes.TransferBits.Level (3 * k) ps) (div : 3 ∣ k) (cover : FirstPrimes.ResidueMoves.Covers (3 * k) ps)
   (full : FirstPrimes.FloorBoundary.Full (3 * k) ps) : ¬FirstPrimes.UnitOrbit.Invariant (3 * k)
+FirstPrimes.LucasTarget.exact_odd {p : ℕ} {x : ℤ} (hp : Nat.Prime p) (hx : x ≠ 0) :
+  (∃ k, ↑p ^ (2 * k + 1) ∣ x ∧ ¬↑p ^ (2 * k + 2) ∣ x) ↔ Odd (x.natAbs.factorization p)
+FirstPrimes.LucasTarget.rank_iff {P C : ℤ} {p n : ℕ} (h : FirstPrimes.LucasTarget.Admissible P C) (hn : 0 < n) :
+  FirstPrimes.Lucas.OddAt P C p n ↔ FirstPrimes.LucasTarget.RankForm P C p n
+FirstPrimes.LucasTarget.non_square (x : ℕ) : ¬IsSquare x ↔ ∃ p, Nat.Prime p ∧ Odd (x.factorization p)
+FirstPrimes.LucasTarget.remove_valuation {p x b : ℕ} (hx : 0 < x) (hb : 0 < b) (hp : Nat.Prime p) :
+  (FirstPrimes.LucasTarget.remove x b).factorization p = if p ∣ b then 0 else x.factorization p
+FirstPrimes.LucasTarget.remove_test {x b : ℕ} (hx : 0 < x) (hb : 0 < b) :
+  ¬IsSquare (FirstPrimes.LucasTarget.remove x b) ↔ ∃ p, Nat.Prime p ∧ ¬p ∣ b ∧ Odd (x.factorization p)
+FirstPrimes.LucasTarget.avoid_prod {p : ℕ} (hp : Nat.Prime p) (s : Finset ℕ) (a : ℕ → ℕ) :
+  ¬p ∣ ∏ i ∈ s, a i ↔ ∀ i ∈ s, ¬p ∣ a i
+FirstPrimes.LucasTarget.test_spec {P C : ℤ} {n : ℕ} (h : FirstPrimes.LucasTarget.Admissible P C) (hn : 0 < n)
+  (s : Finset ℕ) (pos : ∀ i ∈ s, 0 < i) :
+  FirstPrimes.LucasTarget.Test P C n s ↔
+    ∃ p,
+      Nat.Prime p ∧
+        ¬↑p ∣ P ^ 2 + 4 * C ∧
+          (∀ i ∈ s, ¬↑p ∣ FirstPrimes.Lucas.U P C i) ∧ Odd ((FirstPrimes.Lucas.U P C n).natAbs.factorization p)
+FirstPrimes.LucasTarget.test_iff {P C : ℤ} {n : ℕ} (h : FirstPrimes.LucasTarget.Admissible P C) (hn : 0 < n) :
+  (∃ p, FirstPrimes.Lucas.OddAt P C p n) ↔ FirstPrimes.LucasTarget.Test P C n (Finset.Ico 1 n)
+FirstPrimes.LucasTarget.in_range {n : ℕ} (hn : 0 < n) : FirstPrimes.LucasTarget.maximal n ⊆ Finset.Ico 1 n
+FirstPrimes.LucasTarget.compress {P C : ℤ} {p n : ℕ} (hn : 0 < n) (hp : Nat.Prime p) (hd : ¬↑p ∣ P ^ 2 + 4 * C)
+  (du : ↑p ∣ FirstPrimes.Lucas.U P C n) :
+  (∀ i ∈ Finset.Ico 1 n, ¬↑p ∣ FirstPrimes.Lucas.U P C i) ↔
+    ∀ i ∈ FirstPrimes.LucasTarget.maximal n, ¬↑p ∣ FirstPrimes.Lucas.U P C i
+FirstPrimes.LucasTarget.maximal_iff {P C : ℤ} {n : ℕ} (h : FirstPrimes.LucasTarget.Admissible P C) (hn : 0 < n) :
+  (∃ p, FirstPrimes.Lucas.OddAt P C p n) ↔ FirstPrimes.LucasTarget.Test P C n (FirstPrimes.LucasTarget.maximal n)
+FirstPrimes.TargetFactors.bound {P C : ℤ} {n p : ℕ} (hn : 0 < n) (hp : FirstPrimes.Lucas.PrimitiveAt P C p n) :
+  n ∣ p - 1 ∨ n ∣ p + 1
+FirstPrimes.TargetFactors.index_free {P C : ℤ} {n p : ℕ} (hn : 0 < n) (hp : FirstPrimes.Lucas.PrimitiveAt P C p n) :
+  ¬p ∣ n
+FirstPrimes.TargetFactors.hits_last {P C : ℤ} {n p : ℕ} {A : ℕ → ℤ} (fac : FirstPrimes.CycloOrder.Factors P C A)
+  (hn : 1 < n) (hp : FirstPrimes.Lucas.PrimitiveAt P C p n) : ↑p ∣ A n
+FirstPrimes.TargetFactors.last_iff {P C : ℤ} {n p : ℕ} {A : ℕ → ℤ} (h : FirstPrimes.LucasTarget.Admissible P C)
+  (hn : 1 < n) (fac : FirstPrimes.CycloOrder.Factors P C A) :
+  FirstPrimes.Lucas.OddAt P C p n ↔ Nat.Prime p ∧ ¬p ∣ n ∧ Odd ((A n).natAbs.factorization p)
+FirstPrimes.TargetFactors.cyclotomic_iff {P C : ℤ} {n : ℕ} {A : ℕ → ℤ} (h : FirstPrimes.LucasTarget.Admissible P C)
+  (hn : 1 < n) (fac : FirstPrimes.CycloOrder.Factors P C A) :
+  (∃ p, FirstPrimes.Lucas.OddAt P C p n) ↔ ¬IsSquare (FirstPrimes.LucasTarget.remove (A n).natAbs n)
+FirstPrimes.TargetFactors.outside_iff {P C : ℤ} {n : ℕ} {A : ℕ → ℤ} (h : FirstPrimes.LucasTarget.Admissible P C)
+  (hn : 1 < n) (fac : FirstPrimes.CycloOrder.Factors P C A) {m q : ℕ} (hm : m ∣ n) (odd : ¬2 ∣ m) (big : 3 < m)
+  (hq : Nat.Prime q) (hq' : q % 2 = 1) (hqn : q ∣ n) (greatest : ∀ (r : ℕ), Nat.Prime r → r % 2 = 1 → r ∣ n → r ≤ q) :
+  (∃ p, FirstPrimes.Lucas.OddAt P C p n) ↔ ¬FirstPrimes.Lucas.SquareClass q (A n).natAbs
+FirstPrimes.TargetEquivalence.minus (P Q : ℤ) (n : ℕ) :
+  FirstPrimes.TargetEquivalence.W P Q n = FirstPrimes.Lucas.U P (-Q) n
+FirstPrimes.TargetEquivalence.reflect (P C : ℤ) (n : ℕ) :
+  FirstPrimes.Lucas.U (-P) C n = (-1) ^ (n + 1) * FirstPrimes.Lucas.U P C n
+FirstPrimes.TargetEquivalence.reflect_abs (P C : ℤ) (n : ℕ) :
+  (FirstPrimes.Lucas.U (-P) C n).natAbs = (FirstPrimes.Lucas.U P C n).natAbs
+FirstPrimes.TargetEquivalence.reflect_test (P C : ℤ) (n : ℕ) (s : Finset ℕ) :
+  FirstPrimes.LucasTarget.Test (-P) C n s ↔ FirstPrimes.LucasTarget.Test P C n s
+FirstPrimes.TargetEquivalence.translate (P Q : ℤ) (n : ℕ) :
+  FirstPrimes.LucasTarget.Test P (-Q) n (Finset.Ico 1 n) ↔
+    have x := (FirstPrimes.TargetEquivalence.W P Q n).natAbs;
+    have b := (P ^ 2 - 4 * Q).natAbs * ∏ j ∈ Finset.Icc 1 (n - 1), (FirstPrimes.TargetEquivalence.W P Q j).natAbs;
+    ∀ (y : ℕ), x / x.gcd (b ^ x) ≠ y * y
+FirstPrimes.TargetEquivalence.equivalent : FirstPrimes.LucasTarget.Target ↔ FirstPrimes.TargetEquivalence.MinusTarget
+FirstPrimes.TargetEquivalence.maximal :
+  FirstPrimes.LucasTarget.Target ↔
+    ∀ (P C : ℤ),
+      FirstPrimes.LucasTarget.Admissible P C →
+        ∀ (n : ℕ), 13 ≤ n → FirstPrimes.LucasTarget.Test P C n (FirstPrimes.LucasTarget.maximal n)
+FirstPrimes.TargetEquivalence.fib_params : FirstPrimes.LucasTarget.Admissible 1 1
+FirstPrimes.TargetEquivalence.negative_params : FirstPrimes.LucasTarget.Admissible 3 (-1)
+FirstPrimes.TargetEquivalence.fib_classification (t : FirstPrimes.LucasTarget.Target) (s : Finset ℕ)
+  (h : ∀ i ∈ s, 0 < i) : IsSquare (∏ i ∈ s, Nat.fib i) ↔ s ⊆ {1, 2, 3, 6, 12} ∧ (3 ∈ s ↔ 6 ∈ s)
+FirstPrimes.TargetControls.five : ¬∃ p, FirstPrimes.Lucas.OddAt 1 1 p 5
+FirstPrimes.TargetControls.twelve : ¬∃ p, FirstPrimes.Lucas.OddAt 1 1 p 12
+FirstPrimes.TargetControls.thirteen : FirstPrimes.Lucas.OddAt 1 1 233 13
+FirstPrimes.TargetControls.pell_value : FirstPrimes.Lucas.U 2 1 30 = 107578520350
+FirstPrimes.TargetControls.pell_only (p : ℕ) (hp : FirstPrimes.Lucas.PrimitiveAt 2 1 p 30) : p = 31
+FirstPrimes.TargetControls.pell_thirty : ¬∃ p, FirstPrimes.Lucas.OddAt 2 1 p 30
+FirstPrimes.TargetControls.too_broad : ¬FirstPrimes.Lucas.Covers 30
+FirstPrimes.TargetControls.pell_witness :
+  FirstPrimes.Lucas.PrimitiveAt 2 1 31 30 ∧ 31 ^ 2 ∣ FirstPrimes.Lucas.U 2 1 30 ∧ ¬31 ^ 3 ∣ FirstPrimes.Lucas.U 2 1 30
+FirstPrimes.TargetControls.cube_witness :
+  FirstPrimes.LucasTarget.Admissible 31 29 ∧
+    FirstPrimes.Lucas.OddAt 31 29 17 18 ∧ 17 ^ 3 ∣ FirstPrimes.Lucas.U 31 29 18 ∧ ¬17 ^ 4 ∣ FirstPrimes.Lucas.U 31 29 18
+FirstPrimes.TargetControls.mixed :
+  FirstPrimes.LucasTarget.Admissible 1 21 ∧
+    FirstPrimes.Lucas.PrimitiveAt 1 21 13 14 ∧
+      13 ^ 2 ∣ FirstPrimes.Lucas.U 1 21 14 ∧ ¬13 ^ 3 ∣ FirstPrimes.Lucas.U 1 21 14 ∧ FirstPrimes.Lucas.OddAt 1 21 421 14
+FirstPrimes.SignAudit.interval_eq {m : ℕ} (hm : 0 < m) (x : ℤ) :
+  FirstPrimes.SignAudit.interval m x = FirstPrimes.FloorBoundary.J m x
+FirstPrimes.SignAudit.restrict {m d q : ℕ} [Fact (Nat.Prime q)] (hm : 0 < m) {e : ZMod 2}
+  (law : FirstPrimes.SignAudit.SignLaw m d q e) (x : ℤ) (ox : Odd x) (nx : ¬↑m ∣ x) (u : ℕ) (hu : u.Coprime (6 * m)) :
+  FirstPrimes.FloorBoundary.J m (x * ↑u) + FirstPrimes.FloorBoundary.J m x =
+    if ↑d ∣ x then e * FirstPrimes.ThreeCharacter.bit ↑u else 0
+FirstPrimes.SignAudit.invariant {m d q : ℕ} [Fact (Nat.Prime q)] (hm : 0 < m) {e : ZMod 2}
+  (law : FirstPrimes.SignAudit.SignLaw m d q e) (cond : e = 0 ∨ 3 ∣ d) : FirstPrimes.UnitOrbit.Invariant m
+FirstPrimes.SignAudit.either {m d q : ℕ} [Fact (Nat.Prime q)] (hm : 0 < m) {e : ZMod 2}
+  (law : FirstPrimes.SignAudit.SignLaw m d q e) :
+  FirstPrimes.UnitOrbit.Invariant m ∨ FirstPrimes.ExceptionalOrbit.Twist m d q
+FirstPrimes.SignAudit.level {m : ℕ} (hm : 0 < m) (om : Odd m) (size : 2 ≤ m.primeFactors.card) :
+  FirstPrimes.TransferBits.Level m m.primeFactors.toList
+FirstPrimes.SignAudit.full {m : ℕ} (hm : 0 < m) : FirstPrimes.FloorBoundary.Full m m.primeFactors.toList
+FirstPrimes.SignAudit.two_primes {m a b : ℕ} (hm : 0 < m) (pa : Nat.Prime a) (pb : Nat.Prime b) (da : a ∣ m)
+  (db : b ∣ m) (ne : a ≠ b) : 2 ≤ m.primeFactors.card
+FirstPrimes.SignAudit.adjoined {m d q : ℕ} [Fact (Nat.Prime q)] (o : Odd m) (no : ¬3 ∣ m) (eq : m = d * q) (big : 1 < d)
+  (hq : 7 ≤ q) (sf : ∀ (p : ℕ), Nat.Prime p → ¬p * p ∣ m) (e : ZMod 2) : ¬FirstPrimes.SignAudit.SignLaw m d q e
+FirstPrimes.SignAudit.paired {d q : ℕ} [Fact (Nat.Prime q)] {k : ℕ} (o : Odd k) (div : 3 ∣ k) (dq : q ∣ 3 * k)
+  (hq : 3 < q) (dd : 3 ∣ d) (sf : ∀ (p : ℕ), Nat.Prime p → p ≠ 3 → ¬p * p ∣ 3 * k) (e : ZMod 2) :
+  ¬FirstPrimes.SignAudit.SignLaw (3 * k) d q e
+FirstPrimes.SignAudit.fifteen (e : ZMod 2) : ¬FirstPrimes.SignAudit.SignLaw 15 3 5 e
+FirstPrimes.SignAudit.five {e : ZMod 2} (law : FirstPrimes.SignAudit.SignLaw 5 1 5 e) : e = 1
+FirstPrimes.SignAudit.twentyfive (e : ZMod 2) : ¬FirstPrimes.SignAudit.SignLaw 25 1 5 e
+FirstPrimes.PrimeSignAudit.prime_sum {p : ℕ} [Fact (Nat.Prime p)] (big : 5 < p) (v : ℕ) :
+  FirstPrimes.SignAudit.interval p ↑v = ↑(FirstPrimes.PrimeParity.J p v)
+FirstPrimes.PrimeSignAudit.prime_zero {p : ℕ} [Fact (Nat.Prime p)] (big : 5 < p) :
+  FirstPrimes.SignAudit.interval p 1 = 0
+FirstPrimes.PrimeSignAudit.prime {p : ℕ} [Fact (Nat.Prime p)] (big : 5 < p) (e : ZMod 2) :
+  ¬FirstPrimes.SignAudit.SignLaw p 1 p e
+FirstPrimes.EarlyResidue.odd_trace {P C : ℤ} (a : FirstPrimes.LucasTarget.Admissible P C) (j : ℕ) :
+  Odd (FirstPrimes.Lucas.V P C (2 ^ j))
+FirstPrimes.EarlyResidue.mod_square {x : ℤ} (o : Odd x) : ↑x ^ 2 = 1
+FirstPrimes.EarlyResidue.mod_power {x : ℤ} (o : Odd x) (j : ℕ) : ↑x ^ 2 ^ (j + 1) = 1
+FirstPrimes.EarlyResidue.trace_residue {P C : ℤ} (a : FirstPrimes.LucasTarget.Admissible P C) (j : ℕ) :
+  ↑(FirstPrimes.Lucas.V P C (2 ^ (j + 2))) = 7
+FirstPrimes.EarlyResidue.three_residue {P C : ℤ} (a : FirstPrimes.LucasTarget.Admissible P C) (j : ℕ) :
+  ↑(FirstPrimes.Lucas.V P C (2 ^ (j + 1)) ^ 2 - 3 * C ^ 2 ^ (j + 1)) = 6
+FirstPrimes.EarlyResidue.five_residue {P C : ℤ} (a : FirstPrimes.LucasTarget.Admissible P C) (j : ℕ) :
+  ↑(FirstPrimes.Lucas.V P C (2 ^ (j + 1)) ^ 4 - 5 * C ^ 2 ^ (j + 1) * FirstPrimes.Lucas.V P C (2 ^ (j + 1)) ^ 2 +
+        5 * (C ^ 2 ^ (j + 1)) ^ 2) =
+    1
+FirstPrimes.EarlyResidue.five_exclusion {P C : ℤ} (a : FirstPrimes.LucasTarget.Admissible P C) (j : ℕ) (y : ℤ) :
+  FirstPrimes.Lucas.V P C (2 ^ (j + 1)) ^ 4 - 5 * C ^ 2 ^ (j + 1) * FirstPrimes.Lucas.V P C (2 ^ (j + 1)) ^ 2 +
+      5 * (C ^ 2 ^ (j + 1)) ^ 2 ≠
+    5 * y ^ 2
+def FirstPrimes.Lucas.U : {R : Type} → [CommRing R] → R → R → ℕ → R :=
+fun {R} [CommRing R] p c x =>
+  Nat.brecOn x fun x f =>
+    (match (motive := (x : ℕ) → Nat.below x → R) x with
+      | 0 => fun x => 0
+      | 1 => fun x => 1
+      | n.succ.succ => fun x => p * x.1 + c * x.2.1)
+      f
+def FirstPrimes.Lucas.PrimitiveAt : ℤ → ℤ → ℕ → ℕ → Prop :=
+fun P C q n =>
+  Nat.Prime q ∧
+    ¬↑q ∣ P ^ 2 + 4 * C ∧ ↑q ∣ FirstPrimes.Lucas.U P C n ∧ ∀ (i : ℕ), 0 < i → i < n → ¬↑q ∣ FirstPrimes.Lucas.U P C i
+def FirstPrimes.Lucas.OddAt : ℤ → ℤ → ℕ → ℕ → Prop :=
+fun P C q n =>
+  FirstPrimes.Lucas.PrimitiveAt P C q n ∧
+    ∃ k, ↑q ^ (2 * k + 1) ∣ FirstPrimes.Lucas.U P C n ∧ ¬↑q ^ (2 * k + 2) ∣ FirstPrimes.Lucas.U P C n
+structure FirstPrimes.LucasTarget.Admissible (P C : ℤ) : Prop
+number of parameters: 2
+fields:
+  FirstPrimes.LucasTarget.Admissible.pos : 0 < P
+  FirstPrimes.LucasTarget.Admissible.cop : IsCoprime P C
+  FirstPrimes.LucasTarget.Admissible.oddP : Odd P
+  FirstPrimes.LucasTarget.Admissible.oddC : Odd C
+  FirstPrimes.LucasTarget.Admissible.disc : 0 < P ^ 2 + 4 * C
+constructor:
+  FirstPrimes.LucasTarget.Admissible.mk {P C : ℤ} (pos : 0 < P) (cop : IsCoprime P C) (oddP : Odd P) (oddC : Odd C)
+    (disc : 0 < P ^ 2 + 4 * C) : FirstPrimes.LucasTarget.Admissible P C
+def FirstPrimes.LucasTarget.Target : Prop :=
+∀ (P C : ℤ), FirstPrimes.LucasTarget.Admissible P C → ∀ (n : ℕ), 13 ≤ n → ∃ p, FirstPrimes.Lucas.OddAt P C p n
+def FirstPrimes.LucasTarget.RankForm : ℤ → ℤ → ℕ → ℕ → Prop :=
+fun P C p n =>
+  Nat.Prime p ∧
+    ¬p ∣ (P ^ 2 + 4 * C).natAbs ∧
+      (∀ (j : ℕ), p ∣ (FirstPrimes.Lucas.U P C j).natAbs ↔ n ∣ j) ∧
+        Odd ((FirstPrimes.Lucas.U P C n).natAbs.factorization p)
+def FirstPrimes.LucasTarget.remove : ℕ → ℕ → ℕ :=
+fun x b => x / x.gcd (b ^ x)
+def FirstPrimes.LucasTarget.Test : ℤ → ℤ → ℕ → Finset ℕ → Prop :=
+fun P C n s =>
+  ¬IsSquare (FirstPrimes.LucasTarget.remove (FirstPrimes.Lucas.U P C n).natAbs (FirstPrimes.LucasTarget.mask P C s))
+def FirstPrimes.LucasTarget.mask : ℤ → ℤ → Finset ℕ → ℕ :=
+fun P C s => (P ^ 2 + 4 * C).natAbs * ∏ i ∈ s, (FirstPrimes.Lucas.U P C i).natAbs
+def FirstPrimes.LucasTarget.maximal : ℕ → Finset ℕ :=
+fun n => Finset.image (fun q => n / q) n.primeFactors
+def FirstPrimes.TargetEquivalence.W : ℤ → ℤ → ℕ → ℤ :=
+fun P Q x =>
+  Nat.brecOn x fun x f =>
+    (match (motive := (x : ℕ) → Nat.below x → ℤ) x with
+      | 0 => fun x => 0
+      | 1 => fun x => 1
+      | n.succ.succ => fun x => P * x.1 - Q * x.2.1)
+      f
+def FirstPrimes.TargetEquivalence.MinusTarget : Prop :=
+∀ (P Q : ℤ),
+  P.gcd Q = 1 →
+    Odd P →
+      Odd Q →
+        P ^ 2 > 4 * Q →
+          ∀ n > 12,
+            have x := (FirstPrimes.TargetEquivalence.W P Q n).natAbs;
+            have b :=
+              (P ^ 2 - 4 * Q).natAbs * ∏ j ∈ Finset.Icc 1 (n - 1), (FirstPrimes.TargetEquivalence.W P Q j).natAbs;
+            ∀ (y : ℕ), x / x.gcd (b ^ x) ≠ y * y
+def FirstPrimes.CycloOrder.Factors : ℤ → ℤ → (ℕ → ℤ) → Prop :=
+fun P D A => ∀ (n : ℕ), 0 < n → FirstPrimes.Lucas.U P D n = ∏ i ∈ n.divisors.erase 1, A i
+def FirstPrimes.SignAudit.SignLaw : ℕ → ℕ → (q : ℕ) → [Fact (Nat.Prime q)] → ZMod 2 → Prop :=
+fun m d q [Fact (Nat.Prime q)] e =>
+  ∀ (x u : ℤ),
+    Odd x →
+      ¬↑m ∣ x →
+        Odd u →
+          u.natAbs.Coprime m →
+            FirstPrimes.SignAudit.interval m (x * u) + FirstPrimes.SignAudit.interval m x =
+              if ↑d ∣ x ∧ ¬IsSquare ↑u then e else 0
+def FirstPrimes.SignAudit.interval : ℕ → ℤ → ZMod 2 :=
+fun m x => ↑(∑ j ∈ Finset.range m with m.Coprime j ∧ m < 6 * j ∧ 2 * j < m, x * ↑j / ↑m)

@@ -4,6 +4,8 @@
 
 **[Read the standalone paper](fibonacci/unrestricted.pdf)** · [Beginner’s guide](reader-guide.md) · [Checks and review priorities](fibonacci/README.md) · [Partial Lean proofs](lean/README.md)
 
+**[Which theorem is being proved?](fibonacci/target-audit/README.md)** · [Formal target](lean/FirstPrimes/LucasTarget.lean) · [Equivalent tests and remaining gaps](fibonacci/target-audit/audit.pdf)
+
 **[Finite contradiction at every reduced level](fibonacci/auxiliary.pdf)** · [Lean exclusions](lean/FirstPrimes/NoReducedSigns.lean) · [Example at numerator 13](fibonacci/auxiliary.svg)
 
 [From interval signs to path cancellation](fibonacci/finite-laws.pdf) · [What Lean assumes and proves through equation (11)](lean/README.md#from-the-single-level-formula-to-the-periods) · [Worked example](fibonacci/finite-laws.svg)

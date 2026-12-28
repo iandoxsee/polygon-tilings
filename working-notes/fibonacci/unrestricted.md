@@ -18,7 +18,13 @@ $$
 $$
 The standard second Lucas parameter is $Q=-C$. A prime is **new** at $N$ if it divides $U_N$ and no earlier positive term. Call it **primitive** if in addition it does not divide $\Delta$.
 
-**Theorem (proposed).** For every $N\ge13$ there is a primitive prime whose exponent in $U_N$ is odd. There is no restriction on the prime factorization of $N$.
+**Theorem (proposed).** For every $N\ge13$ there is a primitive prime whose exponent in $U_N$ is odd. There is no restriction on the prime factorization of $N$. The prime may depend on $P,C,N$. An odd exponent means an exact valuation $2k+1$, including valuations above one.
+
+**Equivalent test.** Put $X=|U_N|$ and $B=|\Delta|\prod_{1\le j<N}|U_j|$. The assertion at $N$ is equivalent to
+$$
+ X/\gcd(X,B^X)\quad\text{being a nonsquare}.
+$$
+Indeed every valuation of $X>0$ is less than $X$, so the gcd removes the full powers of precisely the forbidden primes. The same test works using only $j=N/r$ for primes $r\mid N$. For a prime dividing $U_N$ away from $\Delta$, the first positive occurrence divides every occurrence by the recurrence, as proved in the [target audit](https://github.com/iandoxsee/polygon-tilings/tree/main/working-notes/fibonacci/target-audit). Any proper divisor of $N$ divides some $N/r$. Also $U_j(-P,C)=(-1)^{j+1}U_j(P,C)$ by induction, so $P>0$ is a normalization. We continue to require odd coefficients and positive discriminant.
 
 **Fibonacci corollary.** For $P=C=1$ the only indices above 2 lacking such a prime are $5,6,12$. If we allow the discriminant prime the only exceptions are $6,12$. Indeed at indices $3,4,7,8,9,10,11$ take $2,3,13,7,17,11,89$, respectively. At 5 the new prime is 5 itself. At 6 and 12 the terms are 8 and 144.
 
@@ -71,7 +77,7 @@ $$
 $$
 For $a\ge1$ use $\Phi_m(\alpha^{2^{a-1}},-\beta^{2^{a-1}})$. All conjugates are positive by $\Delta>0$ and the doubling identity. In the last row $V_r$ is odd by repeated doubling. In every row $B$ is a unit at two since $\xi=1$ in characteristic two would give order 3 for the reduction of $\zeta$, whose order remains $m$.
 
-Each $\ell\mid A_N$ fixes a unique residue for $\xi$ at which $B$ vanishes. Its coefficient is invertible and $\mathcal O_K=\mathbb Z[\xi]$ [3]. Thus precisely one prime ideal over $\ell$ divides $B$, with residue degree one, even if ramified. Among odd primes of $N$ only $q$ can divide $A_N$, since a larger odd prime cannot divide $\ell\pm1$. Failure therefore gives $(B)=\mathfrak a^2$ or $\mathfrak q\mathfrak a^2$, where $\mathfrak q$ is over $q$. The latter implies the extra conditions by norms and the order test.
+Each $\ell\mid A_N$ fixes a unique residue for $\xi$ at which $B$ vanishes. Its coefficient is invertible and $\mathcal O_K=\mathbb Z[\xi]$ [3]. Thus precisely one prime ideal over $\ell$ divides $B$, with residue degree one, even if ramified. Among odd primes of $N$ only $q$ can divide $A_N$, since a larger odd prime cannot divide $\ell\pm1$. Failure therefore gives $(B)=\mathfrak a^2$ or $\mathfrak q\mathfrak a^2$, where $\mathfrak q$ is over $q$. The latter implies the extra conditions by norms and the order test. Conversely a primitive divisor of $U_N$ must occur in $A_N$, since each earlier factor divides an earlier term. Its rank is $N$, hence $N\mid\ell\pm1$ by the same Frobenius bound and $\ell\nmid N$. Thus in this range failure is equivalent to $A_N$ being a square or $q$ times a square.
 
 Put $L=\xi-1$, $M=-1-\xi$, and let $\sigma$ be induced by $\zeta\mapsto\zeta^2$. The identity $L=\zeta^{-1}(1+\zeta^3)/(1+\zeta)$ makes $L$ a global unit, since both roots in the fraction have odd order greater than one. Also $M$ is a unit at two and $\sigma M=LM$. Modulo four $B$ equals $L$ or $M$, using oddness of $P,C,V_r$. Take $W=B$ in the first case and $W=B\sigma B$ in the second. Then $W$ is totally positive and $W/L$ is a square times a unit congruent to 1 modulo four at every dyadic place.
 
@@ -80,6 +86,8 @@ $$
  \prod_{\tau(L)<0}\operatorname{sign}(\tau E)
 $$
 equal to 1 in the square-ideal case. With the extra ideal it equals the residue symbol at $\mathfrak q$ of $E$ in the first case, or of $E\,\sigma^{-1}E$ in the second.
+
+There is a useful way to test this comparison without assuming failure. Write $B=b+v\xi$, and let $\overline E$ denote evaluation in $\mathcal O_K/(B)\cong\mathbb Z/A_N\mathbb Z$, where $\xi$ maps to $-b/v$. Indeed $v$ is invertible modulo $A_N$ as above, so the integer map onto the quotient is surjective and the orders agree. For general $A_N$ the product of the odd local symbols from $B$ is the ordinary Jacobi symbol $(\overline E/A_N)$, since the prime above each divisor has residue degree one and its valuation is the norm valuation. The second case multiplies this by $(\overline{\sigma^{-1}E}/A_N)$. This also explains why omitting the conjugate can change the answer.
 
 Take $E=\zeta^{h(1-u)/2}(1-\zeta^{hu})/(1-\zeta^h)$. This is a real unit by geometric sums in both directions. Its conjugate at $j$ is $\sin(\pi jhu/m)/\sin(\pi jh/m)$. The negative places of $L$ are exactly the interval in $J_m$. This gives the left bit of (1), since the sign of $\sin(\pi x)$ for nonintegral $x$ is $(-1)^{\lfloor x\rfloor}$. At a place over $\mathfrak q$, $\zeta$ reduces to order $d$. When $d\mid h$, $E$ and $\sigma^{-1}E$ each reduce to $u$ by geometric summation. This gives $\epsilon=1$ only for the extra ideal in the first case.
 
@@ -91,7 +99,7 @@ Apply this at $k=d$, $s=q^{v_q(m)}$, $g=h$. Here $d>1$ implies $q>3$. Removing m
 
 # 3. Reductions and prime cases
 
-If $m=sM$ with the same prime divisors as $M$ and $(s,6)=1$, take $h=sg$ in (1). Interval cancellation gives (1) at level $M$ with the corresponding $d$ and the same bit. The divisibility indicator descends prime by prime. If $m=3M$ with $3\nmid M$, $M>3$, take $h=3g$. Before excluding multiples of three the interval $(M/2,3M/2)$ cancels as one full period. The removed terms give exactly the difference at $3g$ at level $M$. This again gives (1), since 3 permutes residues modulo $M$ and every odd unit at $M$ lifts to one at $3M$. We keep track of the *original* extra-prime condition when using it below.
+If $m=sM$ with the same prime divisors as $M$ and $(s,6)=1$, take $h=sg$ in (1). Interval cancellation gives (1) at level $M$ with the corresponding $d$ and the same bit. The divisibility indicator descends prime by prime. If $m=3M$ with $3\nmid M$, $M>3$, take $h=3g$. Before excluding multiples of three the interval $(M/2,3M/2)$ cancels as one full period. The removed terms give exactly the difference at $3g$ at level $M$. This again gives (1), since 3 permutes residues modulo $M$ and every odd unit at $M$ lifts to one at $3M$.
 
 **Prime test.** For a prime $p>5$, $J_p$ is neither zero nor $\chi_p$. This excludes (1) at $h=1$. Here are explicit witnesses. Write $p=3Dh+r$, where $r=\pm1$, $D\ge2$ is a power of two and $h$ is odd. If $D=2$ then $J_p(3)=h\bmod2$. Otherwise take $u=p+D$. The $Dh$ consecutive indices have even sum. For $X=2,6$ count integral heights to get
 $$
@@ -106,14 +114,9 @@ By Eisenstein's form of Gauss's lemma the full sum of $\lfloor ju/p\rfloor$ thro
 $\lfloor2m/5\rfloor-\lfloor m/5\rfloor-\lfloor2m/15\rfloor+\lfloor m/15\rfloor$,
 odd for $m\equiv3,9,21,27\bmod30$.
 
-For $m=5^i$ or $3\cdot5^i$, $i\ge2$, reduce only to 25. Directly $J_{25}(3)=1$ and $J_{25}(7)=0\ne\chi_5(7)$. For $m=5,15$ the test at 5 with $J_5(3)=1$ forces $\epsilon=1$. At $m=5$, $N\ge13$ implies $a\ge2$, so $A_N=V_r^4-5C^rV_r^2+5C^{2r}\equiv1\bmod8$, excluding five times a square. At $m=15$, $2^a3\mid5\pm1$ gives $a=0,1$. The corresponding factors are
-$$
- \begin{aligned}
- A_{15}&=P^8+9P^6C+26P^4C^2+24P^2C^3+C^4,\\
- A_{30}&=P^8+7P^6C+14P^4C^2+8P^2C^3+C^4 .
- \end{aligned}
-$$
-These follow by expanding the cyclotomic polynomials. Both equal 1 modulo 3 by coprimality, again impossible for five times a square.
+For $m=5^i$ or $3\cdot5^i$, $i\ge2$, reduce only to 25. Directly $J_{25}(3)=1$ and $J_{25}(7)=0\ne\chi_5(7)$. At $m=15$ use (1) directly with $h=1,u=11$. Only $j=4,7$ occur. The floors at 11 are 2 and 5, whereas both floors at 1 are zero. The right side vanishes for either bit because $d=3\nmid 1$.
+
+At $m=5$, $J_5(3)=1$ forces $\epsilon=1$. Here $N\ge13$ implies $a\ge2$ and $r=2^{a-1}$ is even. Expanding $\Phi_5(\alpha^r,-\beta^r)$ gives $A_N=V_r^4-5C^rV_r^2+5C^{2r}\equiv1\bmod8$, since $V_r$ is odd and $C^r\equiv1\bmod8$. This excludes five times a square.
 
 Thus after reduction we have either a squarefree $n$ with at least two primes above three and no others, or $m=3^b n$, $b\ge2$, with $n>1$ squarefree and $(n,6)=1$. No restriction on the number or sizes of these primes has been imposed.
 
@@ -281,6 +284,8 @@ $$
  R_L(G)-R_L(G')-\delta(R_l(G)-R_l(G'))\equiv0\pmod{16}.            \tag{11}
 $$
 
+Here the congruence gives ordinary integral divisibility. To see this without a modular transformation, write $M_t=12t\,s(a,t)$. For $(a,t)=1$ one has $M_t\in\mathbb Z$ and $M_t\equiv a+a^{-1}\pmod t$ by Dedekind reciprocity [5]. Indeed reduce $a$ modulo $t$ to $0<b<t$ for $t>1$ and induct from $M_1=0$. The reciprocity formula gives $bM_t=b^2+t^2+1-3bt-t\,12b\,s(t,b)$. The right side is divisible by $b$ by induction (immediate if $b=1$), and reduction modulo $t$ gives the congruence. For $v\mid C$, the weighted summand $12v(s(a,C/v)-v s(a,C))$ is $v(M_{C/v}-M_C)/(C/v)$, an integer. The same argument applies to $2C$.
+
 # 7. A finite contradiction
 
 We may vary the numerator and denominator independently subject to the conditions in §6. Use $n$ locally for the positive odd numerator $a$ and write
@@ -421,7 +426,7 @@ In the remaining product, when $L=3n$ is squarefree the $v=1$ factor gives coeff
 
 # Review and references
 
-The [adversarial checks and revision notes](https://github.com/iandoxsee/polygon-tilings/tree/main/working-notes/fibonacci/adversarial) document two corrections and the scope of the partial Lean verification. The essential review points are the treatment of the possible extra ideal in §2, the effect of adjoining 3 in (6)–(7), and the weights and integral periods in (9)–(11). The accompanying exact-arithmetic checks test examples only. The [Lean development](https://github.com/iandoxsee/polygon-tilings/tree/main/working-notes/lean) proves the impossibility of the reduced sign laws under explicit level conditions, including the finite argument of §7. The general derivation of these inputs from a hypothetical failure in §§2–3 remains to be formalized. The formal proof works directly with the stronger endpoint statement in §6. It uses a finite reciprocity calculation for (10) in place of the cone calculation. There is no end-to-end formal proof or claim of priority.
+The [adversarial checks and revision notes](https://github.com/iandoxsee/polygon-tilings/tree/main/working-notes/fibonacci/adversarial) document two corrections and the scope of the partial Lean verification. The main review priorities are the treatment of the possible extra ideal in §2 and the reduction of levels in §3. The [statement audit](https://github.com/iandoxsee/polygon-tilings/tree/main/working-notes/fibonacci/target-audit) describes exact equivalences and tests of the reciprocity comparison. The accompanying exact-arithmetic checks test examples only. The [Lean development](https://github.com/iandoxsee/polygon-tilings/tree/main/working-notes/lean) proves the impossibility of the reduced sign laws under explicit level conditions, including the finite argument of §7. The general derivation of these inputs from a hypothetical failure in §§2–3 remains to be formalized. The formal proof works directly with the stronger endpoint statement in §6. It uses a finite reciprocity calculation for (10) in place of the cone calculation. There is no end-to-end formal proof or claim of priority.
 
 1. A. Granville, *Primitive prime factors in second-order linear recurrence sequences*, Acta Arith. 155 (2012), §7. [DOI](https://doi.org/10.4064/aa155-4-7).
 2. Y. Bilu, G. Hanrot and P. M. Voutier, *Existence of primitive divisors of Lucas and Lehmer numbers*, J. reine angew. Math. 539 (2001), 75–122.

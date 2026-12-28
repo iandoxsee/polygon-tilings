@@ -1,0 +1,23 @@
+P=1, C=1, n=5, term=5, first-only=5, strict=1
+P=1, C=1, n=6, term=8, first-only=1, strict=1
+P=1, C=1, n=12, term=144, first-only=1, strict=1
+P=1, C=1, n=13, term=233, first-only=233, strict=233
+P=2, C=1, n=30, term=107578520350, first-only=961, strict=961
+P=31, C=29, n=18, primitive prime 17 has exact exponent 3
+P=1, C=21, n=14, primitive prime 13 has exact exponent 2
+P=1, C=21, n=14, primitive prime 421 has exact exponent 1
+Square Fibonacci subsets of 1..20: 16 of 1048576
+failure below cutoff at 10 2
+failure below cutoff at 12 3
+failure below cutoff at 3 33
+failure below cutoff at 5 3
+failure below cutoff at 6 57
+indices 3 through 12 7100
+indices at least 13 59640
+largest odd index prime divides A 3911
+negative C at index at least 13 25704
+parameter pairs 710
+single gcd changed the square decision 23
+single gcd gave wrong primitive part 766
+trial division cross-checks 3672
+Additional sparse comparisons: 45 maximum index 510510
