@@ -50,6 +50,9 @@ Width 13    128 choices   →  112 distinct roots   →    3 distinct factors
 | How far apart can the levels be? | [All differences through ten](pell-levels.md) for distinct primes above 7 with arbitrary positive exponents | [Verifier](pell-levels.py), [counts](pell-levels-counts.txt), [local check](pell-levels-local.py) |
 | What if one of two primes is 2? | [All positive exponents](pell-two.md) and a broader associated Pell quotient | [Finite verification](pell-two.py) |
 | What would settle all pairs of odd primes? | [Sign-list symmetries](pell-symmetry.md) remove the exponents from a necessary condition. The remaining one-prime conjecture is open | [Scaling proof and experiments](pell-symmetry.py) |
+| Can we compute the signs by counting? | [Floor sums and half-circles](pell-floors.md) | [Proof verification](pell-floors.py) |
+| What would an extra symmetry require? | [A large deficiency in circular-unit signatures](pell-rank.md) | [Rank checks](pell-rank.py) |
+| Do the signs arise from a modular form? | [A level-32 period formula](pell-periods.md) | [Exact comparison](pell-periods.py) |
 | Can the weight grow without bound? | [One more than a power of two](pell-weights.md) covers odd indices and their doubles, including some pairs at arbitrary level differences | [Optional checks](pell-weights.py) |
 | What would a further square require? | [Modulo seven](pell-seven.md) forces 49 or a prime congruent to ±1 modulo 7 to divide the index | [Standalone verification](pell-seven.py) |
 | Can the number of primes grow arbitrarily? | [Two signs modulo 13](pell-thirteen.md) cover an infinite family with restricted residues | [Short verification](pell-thirteen.py) |

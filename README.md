@@ -196,6 +196,15 @@ Required for a square        same sign at both positions
 Actual signs                 +                                −
 ~~~
 
+**Three ways to study the sign list.** A [floor formula](dominoes/pell-floors.md) uses ordinary integer divisions. A [rank bound](dominoes/pell-rank.md) shows how many independent signs of circular units would have to be missing for an extra symmetry. A [modular period formula](dominoes/pell-periods.md) computes the same signs from a weight-two modular form. These are proposed reductions. The final symmetry argument is open.
+
+~~~text
+Three examples
+Counting at 17       position 7 gives five hits in a half-circle    → minus
+Rank at 29           3 missing dimensions out of 14                 → too few for symmetry
+Periods at 17        positions 1, 2, 7 give 0, 0, 2 modulo 4       → plus, plus, minus
+~~~
+
 **One more than a power of two.** The [weight rule](dominoes/pell-weights.md) proposes a nonsquare at both an odd index and its double when the distinct odd prime weights add to one more than a power of two of size at least two. For each prime, take the largest power of two dividing its square minus one and divide by eight. [Check the rule](dominoes/pell-weights.py).
 
 ~~~text
