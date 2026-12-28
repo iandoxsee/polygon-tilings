@@ -121,6 +121,14 @@ Pell term 7     169 = 13²       new prime, even multiplicity
 Pell term 13    33461 prime     new prime, odd multiplicity
 ~~~
 
+**Further results for repeated primes.** The [twin powers draft](dominoes/pell-twins-powers.md) covers every pair of positive exponents when the smaller twin prime is at most $10^{1000}$. The [Lucas finiteness result](dominoes/lucas-units.md) allows a fixed set of primes and one additional prime in the index.
+
+~~~text
+Twin primes p, q        Exponents a and b       Proposed square exclusion
+p ≤ 10^1000             both positive            all
+any size                both positive, a+b ≥ 4  all
+~~~
+
 **How often can the Pell test fail?** A [two-prime estimate](dominoes/pell-box.md) leads to a [proposed density-zero result for all indices](dominoes/pell-tail.md). The [consequence for dominoes](dominoes/stanley-density.md) concerns irreducibility of the original polynomial. Its exact density remains open.
 
 ~~~text

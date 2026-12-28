@@ -18,6 +18,8 @@ These are working results developed with extensive assistance from Astra. The co
 3. For the [twin-prime verifier](pell-twins.md), check the starting sign, the two shifted recurrences and the allowed prime factors in each lifting multiplier. The finite argument uses no analytic estimates.
 4. In the [paired trace calculation](pell-next.md), verify that one differential operator acts on both expansions, at zero and infinity, with the same integral coefficients. The coefficient at infinity must be identical for two different retained shifts. The [exact regression](pell-next-test.py) passed ten small cases.
 
+For [all powers of twin primes](pell-twins-powers.md), check the negation that interchanges the two cases of total exponent three. The [real Lucas finiteness note](lucas-units.md) needs the logarithmic argument also for multipliers one and two. Verify separately the Fibonacci scale adjustment and the odd trace error in Section 2.
+
 ## Two-prime square test
 
 The [pair verifier](pell-pairs.md) passed all 47 fixed primes, 43 additional primes and 903 pairs of additional primes. The two key checks are completeness of the equal-residue case with square 1 and the order of the loop using earlier primes. A separate calculation using direct Pell numbers found a negative character at an auxiliary prime at most 83 for each of the 1,081 pairs up to 211. An additional build of the C++ checker passed with the following flags.

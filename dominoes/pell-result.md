@@ -25,6 +25,8 @@ The [finite congruence proof](pell-pairs.md) proposes that for $p<q$ distinct pr
 
 **Gap two.** The [midpoint calculation](pell-twins.md) requires both primes in a twin pair giving a square to exceed $10^{100600}$. The [reflection argument](lucas-gaps.md) bounds their count by $O(X\exp(-c\log X/\log\log X))$ up to midpoint $X$, for an unspecified positive constant $c$. The two results are independent.
 
+For twin primes $p,p+2$, the [second calculation](pell-twins-powers.md) excludes squares for $p^a(p+2)^b$ whenever $a,b\ge1$ and either $p\le10^{1000}$ or $a+b\ge4$. It also verifies the stronger odd-valuation condition in those ranges.
+
 **Repeated primes.** The [paired trace argument](pell-next.md) excludes $p q^3$ for every prime $q\ge10001$ and every other odd prime $p$. Combined with the one-extra-prime theorem, it gives effective finiteness at $p^a q^b$ with $a,b\ge1$ and $a+b\ge4$. The remaining two-prime patterns for finiteness are $pq$ and $p^2 q$.
 
 **Beyond Pell.** The [Lucas and Lehmer theorem](lucas-density.md) generalizes the density argument to new prime multiplicities. It allows both the parameters and the exponent being tested to grow with the index.

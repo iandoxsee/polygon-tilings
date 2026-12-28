@@ -150,6 +150,8 @@ If the assertion fails, every valuation of $C_m$ outside the primes of $2AQDm$ i
 
 Use dyadic boxes for the large primes. Summing $1/m$ over the tuples in a box costs at most the count bound divided by $a\prod H_i$. Summing over $a$ introduces only $1+\log(Y^{0.075})$. The numbers of boxes, parameter choices, exponents, corrections and choices of $r$ together cost $\exp(O_K(W^2))$. The resulting sum for each $j$ is at most $Y^{-1/2}$ for large $X$. We can bound the probability of any such divisor by the reciprocal sum, without conditioning on the successful interval. Sum over $j$, add the discarded probability and then sum the scales $X=B,B^2,B^4,\ldots$ as in the [tail argument](pell-tail.md#4-consequences). This proves the proposed theorem.
 
+For a fixed real Lucas sequence with $|Q|=1$, the [finiteness argument](lucas-units.md) treats indices built from a fixed prime set and one arbitrary additional prime. Its proof uses a separate logarithmic estimate.
+
 For a different kind of estimate in the case of real roots with unit product in absolute value, see the [paired traces](pell-next.md#6-real-lehmer-ratios-with-unit-product). That argument excludes individual indices with sufficiently large repeated factors.
 
 ## 5. Reproduction and review

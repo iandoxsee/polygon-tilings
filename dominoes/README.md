@@ -12,6 +12,8 @@
 |---|---|---|
 | Does the Pell density argument generalize? | [Lucas and Lehmer sequences](lucas-density.md), including Fibonacci, for powers growing up to any fixed power of the logarithm | [Local checks](lucas-check.py), character sums and the divisor estimate |
 | What about twin primes? | [Both would exceed $10^{100600}$](pell-twins.md). The [midpoint reflection](lucas-gaps.md) also bounds the count for each prescribed gap | [Congruence computation](pell-twins.cpp) and a separate analytic proof |
+| What if both twin primes have arbitrary positive exponents? | [All exponents](pell-twins-powers.md) for the smaller prime through $10^{1000}$. Any size for total exponent at least four | [Independent recurrence tables](pell-twins-powers.py) and the trace bound |
+| Are squares finite on restricted prime sets beyond Pell? | [Real Lucas sequences with unit root product in absolute value](lucas-units.md), including Fibonacci | [Trace comparison](lucas-units-test.py), logarithmic bounds and a differential operator |
 | What about large repeated prime factors? | [Quadratic bound](pell-next.md), including nonsquareness for $p q^3$ with $q\ge10001$ and $p$ a different odd prime | [Paired trace checks](pell-next-test.py) |
 | Which [primitive Pell factors](pell-result.md) are squares? | Only indices 7 and 30 in the finite range through $2^{32}-1$ and in the family $ap^b$ for $1\le a\le100$ | [First exponent](pell-prime.md), [second exponent](pell-second.md), [32-bit check](pell-32.cpp) |
 | Can a pair of primes give a Pell square? | The [larger prime would exceed $10^{85}$](pell-pairs.md), and gaps 4 to 220 are excluded at all sizes | [Standalone modular checker](pell-pairs.cpp) |
