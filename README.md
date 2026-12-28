@@ -147,12 +147,12 @@ If L_(p²q) is a square         order p² log p             order p²
 **Two primes.** For $p<q$ and all positive $a,b$, the [proposed two-prime result](dominoes/pell-pair-powers.md) rules out squares at $p^a q^b$ when $q\le10^{90}$. When both exponents are at least two it works at every size. The [verifier](dominoes/pell-pair-powers.cpp) tests residue classes.
 
 ~~~text
-Prime gap                2               4 through 230        232
-Pell square       both primes would       excluded          unresolved
-                   exceed 10^100600
+Prime gap          2                4 through 230        232
+Pell square        excluded         excluded             unresolved
+Method             reciprocity      congruences
 ~~~
 
-The [twin-prime calculation](dominoes/pell-twins.md) tests remainders of the midpoint. A [separate estimate](dominoes/lucas-gaps.md) counts possible exceptions at any prescribed even gap. The [paired trace method](dominoes/pell-next.md) treats repeated prime factors.
+**Twin primes at any size.** The [new reciprocity proof](dominoes/pell-twin-symbol.md) proposes that no positive powers of twin primes give a primitive Pell square. The earlier [midpoint calculation](dominoes/pell-twins.md) gave a lower bound of $10^{100600}$ on the smaller prime. A sign test that changes with the midpoint now reduces the question to a finite list. A [separate estimate](dominoes/lucas-gaps.md) counts possible exceptions at any prescribed even gap. The [paired trace method](dominoes/pell-next.md) treats repeated prime factors.
 
 **Beyond Pell.** For [Lucas and Lehmer sequences](dominoes/lucas-density.md), the new draft studies how many times a prime divides the first term where it appears. The proof would give a new prime of odd multiplicity at almost every index, including in the Fibonacci and Pell sequences.
 
@@ -161,12 +161,13 @@ Pell term 7     169 = 13²       new prime, even multiplicity
 Pell term 13    33461 prime     new prime, odd multiplicity
 ~~~
 
-**Further results for repeated primes.** The [twin powers draft](dominoes/pell-twins-powers.md) covers every pair of positive exponents when the smaller twin prime is at most $10^{100600}$. The [Lucas finiteness result](dominoes/lucas-units.md) allows a fixed set of primes and one additional prime in the index.
+**What if the neighbors are composite?** The same [proposed proof](dominoes/pell-twin-symbol.md) excludes squares in the quotient below for every even midpoint $n\ge4$. The [Lucas finiteness result](dominoes/lucas-units.md) allows a fixed set of primes and one additional prime in the index.
 
 ~~~text
-Twin primes p, q        Exponents a and b       Proposed square exclusion
-p ≤ 10^100600           both positive            all
-any size                both positive, a+b ≥ 4  all
+Neighbors       Pell quotient                         Square?
+3 and 5         P(15) / (P(3) × P(5)) = 1345          no
+5 and 7         P(35) / (P(5) × P(7)) = 1800193921    no
+n−1 and n+1     P(n²−1) / (P(n−1) × P(n+1))           no
 ~~~
 
 **When do extra factors of two help?** The [sum-of-divisors proof](dominoes/pell-shifts.md) gives the following examples for distinct primes $p,q\ge10001$.

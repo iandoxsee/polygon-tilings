@@ -1,5 +1,7 @@
 # The midpoint of a twin-prime Pell square would have over 100,000 digits
 
+**Update.** A [later reciprocity proof](pell-twin-symbol.md) proposes to remove the size cutoff for all positive powers of twin primes. We retain this computation as a separate check.
+
 **Proposed computer-assisted theorem for independent review.** Let $P_0=0,\ P_1=1,\ P_{j+2}=2P_{j+1}+P_j$. If $p,p+2$ are both prime and the [primitive Pell factor](pell-result.md)
 
 $$

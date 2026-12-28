@@ -1,5 +1,7 @@
 # All positive powers of two twin primes
 
+**Update.** A [later reciprocity proof](pell-twin-symbol.md) proposes to remove the size cutoff for all positive powers of twin primes. We retain this computation as a separate check.
+
 **Proposed computer-assisted theorem.** Suppose $p,p+2=q$ are both prime and $a,b\ge1$. For the [primitive Pell factors](pell-result.md) we get the following conclusions.
 
 * For $a+b\ge4$, $L_{p^aq^b}$ is never square, at any size.
