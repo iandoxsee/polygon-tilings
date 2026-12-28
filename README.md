@@ -215,6 +215,14 @@ Rank at 29           3 missing dimensions out of 14                 → too few 
 Periods at 17        positions 1, 2, 7 give 0, 0, 2 modulo 4       → plus, plus, minus
 ~~~
 
+**Do both signs always occur?** The [nonconstancy proof](dominoes/pell-both.md) proposes yes for every prime above 7. [Dedekind sums](dominoes/pell-dedekind.md) give an exact test for any extra symmetry, and [seven equations](dominoes/pell-three.md) exclude families of symmetries of orders three and four. The full conjecture remains open.
+
+~~~text
+Counting at 17            Positions 1 and 7 give crossing differences 0 and 2 mod 4.
+Finding opposite signs    At 23 look at positions 13 and 2. At 73 use 52 and 51.
+Testing symmetries        Order 3 is excluded at 31. Order 4 is excluded at 17.
+~~~
+
 **One more than a power of two.** The [weight rule](dominoes/pell-weights.md) proposes a nonsquare at both an odd index and its double when the distinct odd prime weights add to one more than a power of two of size at least two. For each prime, take the largest power of two dividing its square minus one and divide by eight. [Check the rule](dominoes/pell-weights.py).
 
 ~~~text

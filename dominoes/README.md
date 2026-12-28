@@ -54,6 +54,9 @@ Width 13    128 choices   →  112 distinct roots   →    3 distinct factors
 | Can we compute the signs by counting? | [Floor sums and half-circles](pell-floors.md) | [Proof verification](pell-floors.py) |
 | What would an extra symmetry require? | [A large deficiency in circular-unit signatures](pell-rank.md) | [Rank checks](pell-rank.py) |
 | Do the signs arise from a modular form? | [A level-32 period formula](pell-periods.md) | [Exact comparison](pell-periods.py) |
+| Can we test a multiplier by counting crossings? | [Dedekind sums and twisted values](pell-dedekind.md) | [Checks](pell-dedekind.py) |
+| Could one sign be missing? | [Both signs occur at all primes above seven](pell-both.md) | [Witness search](pell-both.py) |
+| Can short cycles preserve the signs? | [Three-cycle and four-cycle obstructions](pell-three.md) | [Counting identities](pell-dedekind.md) |
 | Can the weight grow without bound? | [One more than a power of two](pell-weights.md) covers odd indices and their doubles, including some pairs at arbitrary level differences | [Optional checks](pell-weights.py) |
 | What would a further square require? | [Modulo seven](pell-seven.md) forces 49 or a prime congruent to ±1 modulo 7 to divide the index | [Standalone verification](pell-seven.py) |
 | Can the number of primes grow arbitrarily? | [Two signs modulo 13](pell-thirteen.md) cover an infinite family with restricted residues | [Short verification](pell-thirteen.py) |
