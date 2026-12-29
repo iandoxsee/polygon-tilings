@@ -109,6 +109,10 @@ A separate [analysis of sign orbits](sieve/orbit-rank.md) shows how few square r
 
 ![The degree is one less than the length, giving a strict inequality even at the threshold.](sieve/gap-power.svg)
 
+**How many index patterns matter?** [A Lean-checked reduction](sieve/index-reduction.md) shows that a universal cutoff of 30 is equivalent to covering every squarefree index above 30 and just 28 additional indices, each over all admissible coefficients. Sampling preserves the witness and changes the coefficients. The cutoff itself remains conjectural.
+
+![Sampling every third term changes the index and coefficients but preserves the new part.](sieve/index-reduction.svg)
+
 **Lehmer sequences.** The [extension beyond Lucas sequences](sieve/lehmer-support.md) gives the same density-one conclusion for prime sets. A stronger bound on multiples still needs extra hypotheses. The example below shows where one proof loses the information it needs.
 
 ![Splitting both places in a larger field can reduce a positive height gap to zero.](sieve/lehmer-support.svg)

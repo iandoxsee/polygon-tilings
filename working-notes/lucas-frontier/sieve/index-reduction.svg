@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="345" viewBox="0 0 850 345" role="img" aria-labelledby="title desc"><title id="title">What survives sampling every third term?</title><desc id="desc">The index changes from 18 to 6. The entire new part stays equal to 19².</desc>
+<rect width="850" height="345" rx="16" fill="#f6f7f2"/>
+<g font-family="DejaVu Sans,sans-serif" fill="#17354b">
+<text x="28" y="42" text-anchor="start" fill="#17354b" font-size="24" font-weight="bold">What survives sampling every third term?</text>
+<text x="28" y="76" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">The index changes from 18 to 6. The entire new part stays equal to 19².</text>
+<text x="152" y="117" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">Coefficients (P, Q)</text>
+<text x="357" y="117" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">Index</text>
+<text x="531" y="117" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">New part</text>
+<text x="723" y="117" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">Witness?</text>
+<rect x="30" y="131" width="244" height="42" rx="8" fill="#e5ebef"/>
+<text x="152.0" y="159.0" text-anchor="middle" fill="#17354b" font-size="20" font-weight="bold">(1, −4)</text>
+<rect x="291" y="131" width="132" height="42" rx="8" fill="#e5ebef"/>
+<text x="357.0" y="159.0" text-anchor="middle" fill="#17354b" font-size="20" font-weight="bold">18</text>
+<rect x="442" y="131" width="178" height="42" rx="8" fill="#f8e0d2"/>
+<text x="531.0" y="159.0" text-anchor="middle" fill="#963c1c" font-size="20" font-weight="bold">19²</text>
+<rect x="635" y="131" width="176" height="42" rx="8" fill="#f8e0d2"/>
+<text x="723.0" y="159.0" text-anchor="middle" fill="#963c1c" font-size="20" font-weight="bold">No</text>
+<rect x="30" y="181" width="244" height="42" rx="8" fill="#e5ebef"/>
+<text x="152.0" y="209.0" text-anchor="middle" fill="#17354b" font-size="20" font-weight="bold">(13, −64)</text>
+<rect x="291" y="181" width="132" height="42" rx="8" fill="#e5ebef"/>
+<text x="357.0" y="209.0" text-anchor="middle" fill="#17354b" font-size="20" font-weight="bold">6</text>
+<rect x="442" y="181" width="178" height="42" rx="8" fill="#f8e0d2"/>
+<text x="531.0" y="209.0" text-anchor="middle" fill="#963c1c" font-size="20" font-weight="bold">19²</text>
+<rect x="635" y="181" width="176" height="42" rx="8" fill="#f8e0d2"/>
+<text x="723.0" y="209.0" text-anchor="middle" fill="#963c1c" font-size="20" font-weight="bold">No</text>
+<rect x="30" y="243" width="244" height="42" rx="8" fill="#e5ebef"/>
+<text x="152.0" y="271.0" text-anchor="middle" fill="#17354b" font-size="20" font-weight="bold">(1, −4)</text>
+<rect x="291" y="243" width="132" height="42" rx="8" fill="#e5ebef"/>
+<text x="357.0" y="271.0" text-anchor="middle" fill="#17354b" font-size="20" font-weight="bold">6</text>
+<rect x="442" y="243" width="178" height="42" rx="8" fill="#d1ebe1"/>
+<text x="531.0" y="271.0" text-anchor="middle" fill="#135750" font-size="20" font-weight="bold">13</text>
+<rect x="635" y="243" width="176" height="42" rx="8" fill="#d1ebe1"/>
+<text x="723.0" y="271.0" text-anchor="middle" fill="#135750" font-size="20" font-weight="bold">Yes</text>
+<text x="31" y="320" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">Keeping the original coefficients at index 6 gives a different answer.</text>
+</g></svg>

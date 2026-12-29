@@ -127,6 +127,10 @@ A separate [analysis of sign orbits](working-notes/lucas-frontier/sieve/orbit-ra
 
 ![The degree is one less than the length, giving a strict inequality even at the threshold.](working-notes/lucas-frontier/sieve/gap-power.svg)
 
+**How many index patterns matter?** [A Lean-checked reduction](working-notes/lucas-frontier/sieve/index-reduction.md) shows that a universal cutoff of 30 is equivalent to covering every squarefree index above 30 and just 28 additional indices, each over all admissible coefficients. Sampling preserves the witness and changes the coefficients. The cutoff itself remains conjectural.
+
+![Sampling every third term changes the index and coefficients but preserves the new part.](working-notes/lucas-frontier/sieve/index-reduction.svg)
+
 **Lehmer sequences.** The [extension beyond Lucas sequences](working-notes/lucas-frontier/sieve/lehmer-support.md) gives the same density-one conclusion for prime sets. A stronger bound on multiples still needs extra hypotheses. The example below shows where one proof loses the information it needs.
 
 ![Splitting both places in a larger field can reduce a positive height gap to zero.](working-notes/lucas-frontier/sieve/lehmer-support.svg)
