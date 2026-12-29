@@ -72,6 +72,10 @@ For [sets of a fixed number of primes](working-notes/lucas-frontier/sieve/few-su
 
 ![Choosing the sign at the prime two when both candidates agree modulo two.](working-notes/lucas-frontier/sieve/gap-branch.svg)
 
+**Odd prime powers for an even first coefficient.** With real roots, $4\mid P$ and $Q$ an odd square, the [quarter-interval draft](working-notes/lucas-frontier/sieve/quarter-lift.md) gives a witness at every odd prime power greater than three. It uses four tests to force one more base-five digit at a time.
+
+![Two tests force the next base-five digit to vanish.](working-notes/lucas-frontier/sieve/quarter-lift.svg)
+
 **Lehmer sequences.** The [extension beyond Lucas sequences](working-notes/lucas-frontier/sieve/lehmer-support.md) gives the same density-one conclusion for prime sets. A stronger bound on multiples still needs extra hypotheses. The example below shows where one proof loses the information it needs.
 
 ![Splitting both places in a larger field can reduce a positive height gap to zero.](working-notes/lucas-frontier/sieve/lehmer-support.svg)

@@ -54,6 +54,10 @@ For [sets of a fixed number of primes](sieve/few-supports.md), a separate count 
 
 ![Choosing the sign at the prime two when both candidates agree modulo two.](sieve/gap-branch.svg)
 
+**Odd prime powers for an even first coefficient.** With real roots, $4\mid P$ and $Q$ an odd square, the [quarter-interval draft](sieve/quarter-lift.md) gives a witness at every odd prime power greater than three. It uses four tests to force one more base-five digit at a time.
+
+![Two tests force the next base-five digit to vanish.](sieve/quarter-lift.svg)
+
 **Lehmer sequences.** The [extension beyond Lucas sequences](sieve/lehmer-support.md) gives the same density-one conclusion for prime sets. A stronger bound on multiples still needs extra hypotheses. The example below shows where one proof loses the information it needs.
 
 ![Splitting both places in a larger field can reduce a positive height gap to zero.](sieve/lehmer-support.svg)
