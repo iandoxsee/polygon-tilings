@@ -1,0 +1,34 @@
+Lean (version 4.24.0, x86_64-unknown-linux-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+'FirstPrimes.HeightGap.mean_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.HeightGap.bessel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.HeightGap.polynomial_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.HeightGap.prefix_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.HeightGap.energy_input' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.HeightGap.choose_factors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.HeightGap.high_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.HeightGap.degree_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.HeightGap.square_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.HeightGap.unit_circle_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.HeightGap.unit_circle_nonsquare' depends on axioms: [propext, Classical.choice, Quot.sound]
+@square_height : ∀ {K : Type u_1} [inst : Field K] [inst_1 : NumberField K] {z c y : K} {F : Polynomial ℤ} {m : ℤ}
+  {C ρ : ℝ},
+  z ≠ 0 →
+    1 ≤ F.natDegree →
+      HasOddRoot F →
+        F.coeff 0 = m →
+          c ^ 2 = ↑m →
+            y ^ 2 = ev z F →
+              0 ≤ C →
+                0 ≤ ρ →
+                  |↑m| = 2 ^ (2 * C) →
+                    (∀ (x : ℂ), ev x F = 0 → ‖x⁻¹‖ ≤ 2 ^ ρ) → height z * gap z ^ 2 ≤ ↑F.natDegree * (3 * (1 + C) + ρ)
+@unit_circle_height : ∀ {K : Type u_1} [inst : Field K] [inst_1 : NumberField K] {z y : K} {F : Polynomial ℤ},
+  z ≠ 0 →
+    1 ≤ F.natDegree →
+      HasOddRoot F →
+        F.coeff 0 = 1 → (∀ (x : ℂ), ev x F = 0 → ‖x‖ = 1) → y ^ 2 = ev z F → height z * gap z ^ 2 ≤ 3 * ↑F.natDegree
+@unit_circle_nonsquare : ∀ {K : Type u_1} [inst : Field K] [inst_1 : NumberField K] {z : K} {F : Polynomial ℤ},
+  z ≠ 0 →
+    1 ≤ F.natDegree →
+      HasOddRoot F →
+        F.coeff 0 = 1 → (∀ (x : ℂ), ev x F = 0 → ‖x‖ = 1) → 3 * ↑F.natDegree < height z * gap z ^ 2 → ¬IsSquare (ev z F)

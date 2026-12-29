@@ -1,5 +1,7 @@
 # From local bounds to the global height inequality in Lean
 
+**Update.** The [complete theorem](gap-theorem.md) discharges the remaining inputs described in this intermediate step.
+
 A square root may agree with one choice of sign at some places of a number field and the opposite sign at others. If no subset carries exactly half of the weight, one global sign must agree on more than half of it. The point of the [height proof](height-gap.md) is to make that excess pay for an approximation.
 
 ![For z equal to 3/32 the real place contributes 3.415 bits below one and the place at 3 contributes 1.585.](gap-lean.svg)

@@ -9,13 +9,25 @@
 | $8a^2$ | None | $P\not\equiv3\bmod8$ |
 | $16a^2$ | None | $P\not\equiv5\bmod8$ |
 | $-16a^2$ | None | $P\equiv\pm1\bmod8$ |
-| $-8a^2$ | $3\nmid a$ | $3\nmid P$ and $P\not\equiv\pm1\bmod24$ |
+| $-8a^2$ | None | If $3\nmid a$, require $3\nmid P$ and $P\not\equiv\pm1\bmod24$. If $3\mid a$, require $P\not\equiv\pm7\bmod24$. |
 
 For example, the fourth row includes every composite odd squarefree index for $P=1,Q=-8$, although $U_3=9$ has no witness. We will also treat indices $2m$ and $4m$. For $P=9,Q=16$ the result covers **both $m$ and $2m$** for every odd squarefree $m>1$.
 
 ![At odd composite squarefree indices, three proposed pairs of square classes all have the wrong sum modulo eight.](squarefree-signs.svg)
 
 **Why factor a second time?** At a failure the cyclotomic factor is a square. Reducing that square directly modulo eight can tell us nothing when $8\mid Q$. Instead write the factor as a difference of two squares with a coefficient, using [the mixed-index splitting](mixed-signs.md#2-the-sign-at-each-coefficient-prime). This gives two coprime integers of known product. Modulo eight their **sum** may now be impossible. The method needs no estimate at infinity and allows arbitrarily many distinct primes in the index.
+
+**Which restrictions matter?** Each row would fail if we simply removed its prime-index condition. Here are counterexamples, without a claim that these conditions are optimal.
+
+| $P$ | $Q$ | $m$ | $U_m$ |
+|---|---|---|---|
+| 19 | 72 | 3 | $17^2$ |
+| 37 | 144 | 3 | $35^2$ |
+| 3 | $-16$ | 3 | $5^2$ |
+| 5 | $-144$ | 3 | $13^2$ |
+| 1 | $-8$ | 3 | $3^2$ |
+| 3 | $-8$ | 5 | $19^2$ |
+| 7 | $-72$ | 3 | $11^2$ |
 
 ## 1. A test including even indices
 
@@ -123,7 +135,7 @@ Write their absolute values in odd-first order as $d,2^{b-2}e$. The residues of 
 
 ## 4. The extra test at three
 
-Take $n=m$ odd and $Q=-8a^2$, $3\nmid a$. Now $R$ is positive and $S$ negative. The coprime absolute values are an odd square and twice an odd square. Thus $u\equiv\pm1\bmod8$ and
+Take $n=m$ odd and $Q=-8a^2$. Now $R$ is positive and $S$ negative. The coprime absolute values are an odd square and twice an odd square. Thus $u\equiv\pm1\bmod8$ and
 $$
  \begin{array}{c|c|c}
  u\bmod8&R&S\\\hline
@@ -135,20 +147,23 @@ for some odd integers $c,d$. Write $\delta=1$ or $-1$ according as $u\equiv1$ or
 
 For composite $m$ we have $\delta=1$. We show $u\equiv1\bmod3$ and $RS\equiv0\bmod3$, a contradiction.
 
-* If $3\nmid P$, then $\Delta\equiv0\bmod3$ because $Q\equiv1\bmod3$. In the residue field $A=B\ne0$ with $A^2=1$. Both square-root factors reduce to $A^{2r}\Phi_m(\pm1)=1$, using $\Phi_m(1)=\Phi_m(-1)=1$ for odd composite squarefree $m$. Thus $u\equiv1$ and $Z\sqrt M v\equiv0$, as needed.
+* If $3\mid a$, then $D=P^2\equiv1$ and $M\equiv0$ modulo three, so $u\equiv D^r\equiv1$ and $RS\equiv0$.
+* If $3\nmid a$ and $3\nmid P$, then $\Delta\equiv0\bmod3$ because $Q\equiv1\bmod3$. In the residue field $A=B\ne0$ with $A^2=1$. Both square-root factors reduce to $A^{2r}\Phi_m(\pm1)=1$, using $\Phi_m(1)=\Phi_m(-1)=1$ for odd composite squarefree $m$. Thus $u\equiv1$ and $Z\sqrt M v\equiv0$, as needed.
 * If $3\mid P$, then $Z\equiv0$ and $u\equiv M^r\prod_i\xi_i=\prod_i\xi_i\bmod3$. This last product is 1. Its square equals $\Phi_m(-1)=1$ by multiplying $\zeta^{-i}(1+\zeta^{2i})$ over all units. Take representatives $1\le i<m/2$. The number of positive factors is
 $$
  \sum_{d\mid m}\mu(m/d)\lfloor d/4\rfloor .
 $$
 It is even because $(-1)^{\lfloor d/4\rfloor}=(-2/d)$ for odd $d$ and each prime of $m$ occurs in an even number of divisors. Since the total number of factors is even, the product is positive.
 
-For $m=p$ prime assume $3\nmid P$ and $P\not\equiv\pm1\bmod24$. As before the two roots coincide modulo three at $P/2=-P$. Therefore
+For $m=p$ prime first take $3\mid a$ and $P\not\equiv\pm7\bmod24$. Then $RS\equiv0\bmod3$ while $u\equiv P^h\bmod3$ since $M\equiv0$. For even $h$ this is $1=\delta$. For odd $h$ we have $P\equiv\delta\bmod8$. Since $P$ is prime to three, the excluded residues $\pm7\bmod24$ give $P\equiv\delta\bmod3$ as well. Thus $u\equiv\delta$ in both cases, impossible.
+
+Finally take $3\nmid a$, $3\nmid P$ and $P\not\equiv\pm1\bmod24$. As before the two roots coincide modulo three at $P/2=-P$. Therefore
 $$
  T_p\equiv p,\quad u\equiv(h+1)(-P)^h,\quad v\equiv h(-P)^{h-1}\pmod3.
 $$
 If $p\equiv2\bmod3$, the value $T_p$ is not a square. For $p\equiv1\bmod3$ we have $3\mid h$, so $RS\equiv0$ and $u\equiv(-P)^h$. This is $\delta$ for even $h$, since $\delta=1$ then. For odd $h$ we have $P\equiv\delta\bmod8$, so the hypotheses give $P\equiv-\delta\bmod3$. Thus $u\equiv\delta$ also in this case, contradicting the permitted residues of $R,S$.
 
-Finally when $p=3$ we have $u=P$ and $Y=y\equiv0\bmod3$, so $R\equiv S\equiv-P\equiv\delta\bmod3$, again impossible.
+When $p=3$ we have $u=P$ and $Y=y\equiv0\bmod3$, so $R\equiv S\equiv-P\equiv\delta\bmod3$, again impossible.
 
 ## Verification and limits
 

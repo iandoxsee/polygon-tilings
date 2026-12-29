@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="389" viewBox="0 0 850 389" role="img" aria-labelledby="title desc"><title id="title">How much energy can the first coefficients use?</title><desc id="desc">Take g(X) = 2 + X + 2X² on the unit circle. Its average squared modulus is 9.</desc>
+<rect width="850" height="389" rx="16" fill="#f6f7f2"/>
+<g font-family="DejaVu Sans,sans-serif" fill="#17354b">
+<text x="28" y="42" text-anchor="start" fill="#17354b" font-size="24" font-weight="bold">How much energy can the first coefficients use?</text>
+<text x="28" y="76" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">Take g(X) = 2 + X + 2X² on the unit circle. Its average squared modulus is 9.</text>
+<text x="28" y="141" text-anchor="start" fill="#17354b" font-size="16" font-weight="bold">Before removing coefficients</text>
+<rect x="327" y="116" width="482" height="38" rx="5" fill="#e5ebef"/>
+<text x="568" y="141" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">9 total</text>
+<text x="28" y="198" text-anchor="start" fill="#17354b" font-size="16" font-weight="bold">After removing the constant</text>
+<rect x="327" y="173" width="212" height="38" rx="5" fill="#b1dfcf"/>
+<text x="433" y="198" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">4</text>
+<rect x="543" y="173" width="266" height="38" rx="5" fill="#e5ebef"/>
+<text x="676" y="198" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">5 left</text>
+<text x="28" y="255" text-anchor="start" fill="#17354b" font-size="16" font-weight="bold">After removing the linear term</text>
+<rect x="327" y="230" width="212" height="38" rx="5" fill="#b1dfcf"/>
+<text x="433" y="255" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">4</text>
+<rect x="543" y="230" width="50" height="38" rx="5" fill="#f0d7b3"/>
+<text x="568" y="255" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">1</text>
+<rect x="597" y="230" width="212" height="38" rx="5" fill="#e5ebef"/>
+<text x="703" y="255" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">4 left</text>
+<text x="28" y="321" text-anchor="start" fill="#17354b" font-size="18" font-weight="bold">The first two coefficients use 2² + 1² = 5 of the 9 units.</text>
+<text x="28" y="355" text-anchor="start" fill="#17354b" font-size="16" font-weight="normal">The same subtraction works on any circle of radius a, with coefficient i weighted by aⁱ.</text>
+</g></svg>

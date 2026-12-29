@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="385" viewBox="0 0 850 385" role="img" aria-labelledby="title desc"><title id="title">Why do two coefficient lists agree?</title><desc id="desc">For F(X) = 1 + X + X² and a gap of 1/2, the degree choice is r = 3 and the scale is 64.</desc>
+<rect width="850" height="385" rx="16" fill="#f6f7f2"/>
+<g font-family="DejaVu Sans,sans-serif" fill="#17354b">
+<text x="28" y="42" text-anchor="start" fill="#17354b" font-size="24" font-weight="bold">Why do two coefficient lists agree?</text>
+<text x="28" y="76" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">For F(X) = 1 + X + X² and a gap of 1/2, the degree choice is r = 3 and the scale is 64.</text>
+<text x="28" y="125" text-anchor="start" fill="#17354b" font-size="18" font-weight="bold">The four integer coefficients range from zero to 1, 4, 16 and 64.</text>
+<text x="28" y="166" text-anchor="start" fill="#17354b" font-size="17" font-weight="bold">Input lists</text>
+<text x="28" y="223" text-anchor="start" fill="#17354b" font-size="17" font-weight="bold">Records</text>
+<rect x="161" y="141" width="628" height="38" rx="5" fill="#b1dfcf"/>
+<rect x="161" y="198" width="116" height="38" rx="5" fill="#e5ebef"/>
+<text x="176" y="167" text-anchor="start" fill="#17354b" font-size="17" font-weight="bold">2 × 5 × 17 × 65 = 11,050 choices</text>
+<text x="298" y="224" text-anchor="start" fill="#17354b" font-size="17" font-weight="bold">At most 2,049 under the energy bound</text>
+<text x="28" y="283" text-anchor="start" fill="#17354b" font-size="18" font-weight="normal">Each record is a single integer between −1,024 and 1,024.</text>
+<text x="28" y="325" text-anchor="start" fill="#17354b" font-size="18" font-weight="bold">Two distinct lists must have the same record.</text>
+<text x="28" y="355" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">Subtracting them removes the unwanted fourth-degree coefficient.</text>
+</g></svg>

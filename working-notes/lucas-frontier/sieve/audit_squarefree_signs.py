@@ -112,11 +112,11 @@ def test(P,Q,m,j,C):
         allowed = {s*h*(1-2**(b-2)*N)%8 for h in H for s in (-1,1)}
     predicted = b==2 or w not in allowed
     additional = False
-    if j==0 and Q<0 and b==3 and isqrt(abs(Q)//8)**2==abs(Q)//8 and Q%3:
+    if j==0 and Q<0 and b==3 and isqrt(abs(Q)//8)**2==abs(Q)//8:
         if len(factors(m))>=2:
-            assert u%3==1 and D*v%3==0
+            assert u%3==1 and M*D*v%3==0
             additional = True
-        elif P%3 and P%24 not in (1,23):
+        elif (Q%3 and P%3 and P%24 not in (1,23)) or (Q%3==0 and P%24 not in (7,17)):
             additional = True
     if predicted or additional:
         while True:
@@ -129,6 +129,9 @@ def test(P,Q,m,j,C):
 
 
 def main():
+    for P,Q,n,y in [(19,72,3,17),(37,144,3,35),(3,-16,3,5),(5,-144,3,13),
+                    (1,-8,3,3),(3,-8,5,19),(7,-72,3,11)]:
+        assert gcd(P,Q)==1 and P*P>4*Q and T(n,P,Q)==y*y
     ms = [m for m in range(3,120,2) if max(factors(m).values())==1] + [165,385]
     cases = [(P,Q) for P in range(1,50,2)
              for b in (2,3,4) for a in (1,3,5,7,9,11,15,25,49)

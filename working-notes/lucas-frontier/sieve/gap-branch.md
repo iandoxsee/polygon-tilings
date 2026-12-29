@@ -1,5 +1,7 @@
 # Matching signs at the finite places
 
+**Update.** The [complete theorem](gap-theorem.md) discharges the remaining inputs described in this intermediate step.
+
 The sign of a square root at a prime above two can be hard to read from a congruence. Both choices may agree modulo two. A rescaling gives enough extra divisibility to choose one without constructing a convergent power series.
 
 ![At T equal to 6, minus 59 differs from 5 by a multiple of 64 and from minus 5 by twice an odd number.](gap-branch.svg)

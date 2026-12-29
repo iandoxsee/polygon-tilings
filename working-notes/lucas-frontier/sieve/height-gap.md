@@ -1,6 +1,6 @@
 # A height bound for square values of a polynomial
 
-[Lean verification](gap-lean.md) covers the global comparison. The [finite-place development](gap-branch.md) also proves degree one in full and specifies the remaining inputs in higher degree.
+[Complete Lean verification](gap-theorem.md) covers both height inequalities over arbitrary number fields. See also the [global comparison](gap-lean.md), [finite places](gap-branch.md) and [polynomial construction](gap-build.md).
 
 **Proof draft for review.** A local square root can agree with one sign at some places and the other sign elsewhere. The [one-sided Padé test](square-index.md) works when one sign is guaranteed more than three quarters of the weight. Here **any guaranteed share above half** works at sufficient height. All logarithms are to base two.
 

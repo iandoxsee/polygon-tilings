@@ -48,7 +48,12 @@ For [sets of a fixed number of primes](sieve/few-supports.md), a separate count 
 
 ![The intermediate terms between the Lucas terms for P equal to 19 and Q equal to 36.](sieve/lehmer-even.svg)
 
-**Verified height estimates.** Lean now checks [the global bound](sieve/gap-lean.md) from local estimates, including the product formula and exact constant. The [next step](sieve/gap-branch.md) closes degree one and the finite-place argument. The approximation and infinite-place bounds for higher degrees remain inputs.
+**Complete Lean proof of the height bound.** For a polynomial of degree $d$ with constant term one, all roots on the unit circle and some root of odd multiplicity, a square value in a number field requires $H\eta^2\le3d$. The [full theorem](sieve/gap-theorem.md) includes the more general inequality. Its proof combines [the product formula](sieve/gap-lean.md), [finite-place estimates](sieve/gap-branch.md), [polynomial construction](sieve/gap-build.md) and a mean-square estimate. Applications to Lucas sequences still require their own arguments.
+
+![Constructing the approximation by matching coefficient lists.](sieve/gap-build.svg)
+
+![Removing coefficients one at a time in the mean-square estimate.](sieve/gap-theorem.svg)
+
 
 ![An example of the height split across two places.](sieve/gap-lean.svg)
 
@@ -68,7 +73,7 @@ For [sets of a fixed number of primes](sieve/few-supports.md), a separate count 
 
 ![Two small sign matrices illustrate the additional test.](sieve/odd-return.svg)
 
-**Squarefree indices.** For real roots and $Q=8a^2$ or $Q=\pm16a^2$ with $a$ odd, [two coprime factors](sieve/squarefree-signs.md) give a witness at **every odd squarefree composite** index. This includes all products $pq$ of distinct odd primes. The draft also covers $v_2(Q)=2$, certain prime indices and some even indices.
+**Squarefree indices.** For real roots and $Q=\pm8a^2$ or $Q=\pm16a^2$ with $a$ odd, [two coprime factors](sieve/squarefree-signs.md) give a witness at **every odd squarefree composite** index. This includes all products $pq$ of distinct odd primes. The draft also covers $v_2(Q)=2$, certain prime indices and some even indices.
 
 ![How reducing the two factors modulo eight rules out a square.](sieve/squarefree-signs.svg)
 
