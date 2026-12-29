@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="274" viewBox="0 0 850 274" role="img" aria-labelledby="title desc">
+<title id="title">Three roots suffice for a height bound</title><desc id="desc">Select three distinct conjugates. Their product gives a cubic in the trace variable.</desc>
+<rect width="850" height="274" rx="15" fill="#f6f7f2"/><g font-family="DejaVu Sans,sans-serif">
+<text x="29" y="41" text-anchor="start" fill="#17354b" font-size="24" font-weight="700">Three roots suffice for a height bound</text>
+<text x="30" y="72" text-anchor="start" fill="#17354b" font-size="16" font-weight="400">Select three distinct conjugates. Their product gives a cubic in the trace variable.</text>
+<rect x="29" y="100" width="56" height="52" rx="5" fill="#e2ebf2"/>
+<text x="57" y="134" text-anchor="middle" fill="#17354b" font-size="18" font-weight="700">1</text>
+<rect x="96" y="100" width="56" height="52" rx="5" fill="#146b61"/>
+<text x="124" y="134" text-anchor="middle" fill="white" font-size="18" font-weight="700">2</text>
+<rect x="163" y="100" width="56" height="52" rx="5" fill="#e2ebf2"/>
+<text x="191" y="134" text-anchor="middle" fill="#17354b" font-size="18" font-weight="700">3</text>
+<rect x="230" y="100" width="56" height="52" rx="5" fill="#e2ebf2"/>
+<text x="258" y="134" text-anchor="middle" fill="#17354b" font-size="18" font-weight="700">4</text>
+<rect x="297" y="100" width="56" height="52" rx="5" fill="#146b61"/>
+<text x="325" y="134" text-anchor="middle" fill="white" font-size="18" font-weight="700">5</text>
+<rect x="364" y="100" width="56" height="52" rx="5" fill="#e2ebf2"/>
+<text x="392" y="134" text-anchor="middle" fill="#17354b" font-size="18" font-weight="700">6</text>
+<rect x="431" y="100" width="56" height="52" rx="5" fill="#e2ebf2"/>
+<text x="459" y="134" text-anchor="middle" fill="#17354b" font-size="18" font-weight="700">7</text>
+<rect x="498" y="100" width="56" height="52" rx="5" fill="#e2ebf2"/>
+<text x="526" y="134" text-anchor="middle" fill="#17354b" font-size="18" font-weight="700">8</text>
+<rect x="565" y="100" width="56" height="52" rx="5" fill="#e2ebf2"/>
+<text x="593" y="134" text-anchor="middle" fill="#17354b" font-size="18" font-weight="700">9</text>
+<rect x="632" y="100" width="56" height="52" rx="5" fill="#146b61"/>
+<text x="660" y="134" text-anchor="middle" fill="white" font-size="18" font-weight="700">10</text>
+<rect x="699" y="100" width="56" height="52" rx="5" fill="#e2ebf2"/>
+<text x="727" y="134" text-anchor="middle" fill="#17354b" font-size="18" font-weight="700">11</text>
+<rect x="766" y="100" width="56" height="52" rx="5" fill="#e2ebf2"/>
+<text x="794" y="134" text-anchor="middle" fill="#17354b" font-size="18" font-weight="700">12</text>
+<text x="425" y="191" text-anchor="middle" fill="#17354b" font-size="18" font-weight="700">Example with 12 conjugates at conductor 35</text>
+<text x="425" y="232" text-anchor="middle" fill="#17354b" font-size="16" font-weight="400">Each selected factor has the same norm. This controls the cost of ramification.</text>
+</g></svg>

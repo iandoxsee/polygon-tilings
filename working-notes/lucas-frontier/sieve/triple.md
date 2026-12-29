@@ -6,6 +6,8 @@ This removes all such squarefree indices prime to 3, with no bound on the sizes 
 
 ![The two quotients are ordered, but the required signs would put them in the opposite order.](triple.svg)
 
+**Update.** The [doubled-exponent comparison](shifted-jacobi.md) uses this theorem to handle all products of three distinct odd primes and their doubles, subject to the indicated inputs.
+
 ## The idea
 
 When $3\nmid h$, reduction modulo 3 forces a multiple of 3 in a neighboring integer. This makes the same character test available on **both** quotients
@@ -81,16 +83,17 @@ Finally [the adjacent-angle test](sqfree.md#4-two-adjacent-exponents) gives $\op
 
 ## Checks
 
-[Lean](PairTriple.lean) checks the two residue-field calculations and the ordered-sign contradiction given the individual prime-divisor tests and residue inputs. The passage from a missing witness to those inputs, the $q\equiv3\bmod4$ argument, and (2) are on paper. The [independent recurrence audit](audit_triple.py) tested 4,209 examples per value of $b$ with $q\le1000$ and $6h\mid q+1$. It computes the quotients from integer recurrence terms and verifies that at least one of the required character identities fails, without assuming the table. A separate check tests (2) on 2,828 rational angle and parameter choices satisfying the input sign conditions.
+[Lean](PairTriple.lean) checks the two residue-field calculations and the ordered-sign contradiction given the individual prime-divisor tests and residue inputs. [TripleTransfer](TripleTransfer.lean) and [TripleSquare](TripleSquare.lean) now prove the divisibility conclusions in both branches from the signed exceptional square, the local nonzero-square criterion, order and divisibility at $q$, and the character of $Q$. In the $q\equiv3\bmod4$ branch one can also apply (1) to $XY$ directly. If $3\mid(q-1)/(2h)$ then the same order argument gives (1) at all its prime divisors. Since $XY\equiv1\bmod4$, (1) gives $(XY/q)=1$ even for negative $XY$, whereas $XY\equiv3(Q^h)^2\bmod q$ gives $-1$. The upstream deductions from a missing witness and (2) remain on paper. [Axiom report](heights-lean.txt). The [independent recurrence audit](audit_triple.py) tested 4,209 examples per value of $b$ with $q\le1000$ and $6h\mid q+1$. It computes the quotients from integer recurrence terms and verifies that at least one of the required character identities fails, without assuming the table. A separate check tests (2) on 2,828 rational angle and parameter choices satisfying the input sign conditions.
 
 ~~~sh
 python3 -B audit_triple.py
+bash verify_heights.sh | diff - heights-lean.txt
 ~~~
 
 ## What remains
 
 The same proof forbids $3\mid(q-e)/(2h)$ even if $3\mid h$. In that case (1) at 3 holds because $3\mid h$, and the proof starting from the divisibility of the quotient is unchanged, with $h\ge3$ sufficient. Hence in any failure $q-e$ has exactly one factor of 3, since $h$ is squarefree.
 
-For composite $h$ it now suffices to retain a pair **$3s$**. The case $h=15$ is covered by the [earlier calculation](bridge.md). When $15\mid h$ and $h>15$, take another prime $s>5$. For prime $h$ see the [two-prime draft](transport.md) with its stated small exceptions. The remaining linear question and formal scope are in [the overview](dual.md). This argument does not decide the separate linear conjecture for pairs avoiding 3.
+The [new comparison](shifted-jacobi.md) handles composite $h$ with just two prime divisors. For more prime divisors one possible route is to retain a pair **$3s$**. The case $h=15$ is covered by the [earlier calculation](bridge.md). When $15\mid h$ and $h>15$, take another prime $s>5$. For prime $h$ see the [two-prime draft](transport.md) with its stated small exceptions. The remaining linear question and formal scope are in [the overview](dual.md). This argument does not decide the separate linear conjecture for pairs avoiding 3.
 
 Research draft for independent review. Ian Doxsee used Astra 6.3 extensively. ChatGPT and Codex assisted with the mathematics, verification and exposition.

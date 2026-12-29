@@ -1,5 +1,7 @@
 # A sieve at prime indices and fixed multiples of primes
 
+**Update.** The later [height argument](free-prime.md) gives a proposed effective finiteness proof for every fixed multiplier. This note records the earlier sieve approach.
+
 **Proof draft for independent review.** Take coprime nonzero integers $P,Q$ with $\Delta=P^2-4Q<0$ and with the ratio of the two roots of $X^2-PX+Q$ of infinite order. In $U_0=0,U_1=1,U_{n+2}=PU_{n+1}-QU_n$, call $n>1$ exceptional if no prime outside $\Delta$ first occurs there with odd multiplicity.
 
 Fix a positive integer $M=2^a D$ with $D$ odd. As $X$ tends to infinity, the number of primes $p\le X$ for which $Mp$ is exceptional is

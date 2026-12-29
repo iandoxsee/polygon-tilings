@@ -1,5 +1,7 @@
 # Pairing test primes for arbitrary fixed multipliers
 
+**Update.** The later [height argument](free-prime.md) gives a proposed effective finiteness proof for every fixed multiplier. This note records the earlier sieve approach.
+
 **Proposed theorem.** Fix coprime nonzero integer coefficients $P,Q$ with $P^2<4Q$ and nontorsion characteristic-root ratio. At an exceptional index of $U_{n+2}=PU_{n+1}-QU_n$, $U_0=0,U_1=1$, no prime outside the discriminant first occurs with odd multiplicity. For every fixed positive $M$,
 $$
  \#\{p\le X:\ p\text{ prime},\ Mp\text{ exceptional}\}

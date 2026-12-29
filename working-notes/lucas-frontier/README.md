@@ -6,6 +6,30 @@ In the Lucas sequence $U_0=0$, $U_1=1$, $U_{n+2}=PU_{n+1}-QU_n$, ask whether a p
 
 An old prime can occur again. A new prime with an odd exponent cannot be cancelled by multiplying by earlier terms. This explains the link to square products. The original [Lean theorem](../lean/proof.md) gives a witness at **every** $n\ge13$ when both coefficients are odd and $P^2>4Q$. Here we investigate what survives when we leave that setting.
 
+**Lucas and Lehmer sequences · One large prime, either sign of the discriminant**
+
+Fix any coprime nondegenerate sequence and any positive integer $M$. Our [height argument](sieve/free-prime.md) gives a proposed effective threshold beyond which **every prime $p$ works at index $Mp$**. Here “works” means a new prime outside the discriminant appears with odd exponent. It also treats sufficiently large indices $n$ with $\operatorname{rad}(n)\le c\log n/\log\log n$ for a sequence-dependent $c>0$. The radical counts each prime factor once. [Lean](sieve/OrderDrop.lean) checks the local order calculation. The height estimates remain on paper.
+
+![At index 15p the lower order can only be 15 after excluding the bad primes.](sieve/free-prime.svg)
+
+[Three trace roots](sieve/trace-height.md) give an effective finiteness argument even as the coefficients vary, when the allowed prime factors of $n$ and $Q$ are fixed and $\varphi(n)\ge6$.
+
+![A cubic equation comes from three conjugate trace roots.](sieve/trace-height.svg)
+
+[Bounding the common exponent](sieve/gcd-height.md) strengthens the fixed-multiplier and fixed-prime-support conclusions. Eventually the new valuations have greatest common divisor one. This still leaves the general question open, including squares of arbitrarily large primes for general coefficients.
+
+![The lists 3,9 and 3,5 illustrate the difference between odd exponents and a greatest common divisor of one.](sieve/gcd-height.svg)
+
+**Lucas sequences · Three odd primes and their doubles**
+
+For coprime nonzero coefficients with $Q\equiv2\pmod4$ and $P^2<4Q$, the [new Jacobi comparison](sieve/shifted-jacobi.md) gives a proposed proof for every product of three distinct odd primes and its double. It compares the signs of two cyclotomic factors at the same angle. [Lean](sieve/TripleSquare.lean) now derives the earlier factor-of-three restriction from the signed square and local inputs. The new comparison uses the earlier squarefree and level-3 arguments and remains on paper.
+
+![The two remaining congruence classes lead to incompatible signs or incompatible angle bounds.](sieve/shifted-jacobi.svg)
+
+The separate [quadratic test at 3s](sieve/decode3.md) recovers both upper rows from the lower answers and one bit for ordinary targets. It is useful for cofactors with more primes. Its unbounded consistency question remains open.
+
+![The two rows differ only on the middle third.](sieve/decode3.svg)
+
 **Lucas sequences · Closing the gap at 105**
 
 For coprime nonzero integers $P,Q$ with $Q\equiv2\bmod4$ and $P^2<4Q$, the [paired test](sieve/bridge.md) gives a proposed proof for **every prime $q>105$** at both $105q$ and $210q$. It removes the last possible exceptions left by the smaller-field density bound below. More generally, the calculation treats every odd cofactor from 11 through 2,999 when $q$ is congruent to $1$ or $-1$ modulo that cofactor. There is no upper bound on the prime.

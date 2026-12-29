@@ -24,6 +24,30 @@ At every Fibonacci index from 13 onward, some prime appears for the first time w
 
 ![Two example indices lead to one parity contradiction](working-notes/fibonacci/unrestricted.svg)
 
+**Lucas and Lehmer sequences · One large prime, either sign of the discriminant**
+
+Fix any coprime nondegenerate sequence and any positive integer $M$. Our [height argument](working-notes/lucas-frontier/sieve/free-prime.md) gives a proposed effective threshold beyond which **every prime $p$ works at index $Mp$**. Here “works” means a new prime outside the discriminant appears with odd exponent. It also treats sufficiently large indices $n$ with $\operatorname{rad}(n)\le c\log n/\log\log n$ for a sequence-dependent $c>0$. The radical counts each prime factor once. [Lean](working-notes/lucas-frontier/sieve/OrderDrop.lean) checks the local order calculation. The height estimates remain on paper.
+
+![At index 15p the lower order can only be 15 after excluding the bad primes.](working-notes/lucas-frontier/sieve/free-prime.svg)
+
+[Three trace roots](working-notes/lucas-frontier/sieve/trace-height.md) give an effective finiteness argument even as the coefficients vary, when the allowed prime factors of $n$ and $Q$ are fixed and $\varphi(n)\ge6$.
+
+![A cubic equation comes from three conjugate trace roots.](working-notes/lucas-frontier/sieve/trace-height.svg)
+
+[Bounding the common exponent](working-notes/lucas-frontier/sieve/gcd-height.md) strengthens the fixed-multiplier and fixed-prime-support conclusions. Eventually the new valuations have greatest common divisor one. This still leaves the general question open, including squares of arbitrarily large primes for general coefficients.
+
+![The lists 3,9 and 3,5 illustrate the difference between odd exponents and a greatest common divisor of one.](working-notes/lucas-frontier/sieve/gcd-height.svg)
+
+**Lucas sequences · Three odd primes and their doubles**
+
+For coprime nonzero coefficients with $Q\equiv2\pmod4$ and $P^2<4Q$, the [new Jacobi comparison](working-notes/lucas-frontier/sieve/shifted-jacobi.md) gives a proposed proof for every product of three distinct odd primes and its double. It compares the signs of two cyclotomic factors at the same angle. [Lean](working-notes/lucas-frontier/sieve/TripleSquare.lean) now derives the earlier factor-of-three restriction from the signed square and local inputs. The new comparison uses the earlier squarefree and level-3 arguments and remains on paper.
+
+![The two remaining congruence classes lead to incompatible signs or incompatible angle bounds.](working-notes/lucas-frontier/sieve/shifted-jacobi.svg)
+
+The separate [quadratic test at 3s](working-notes/lucas-frontier/sieve/decode3.md) recovers both upper rows from the lower answers and one bit for ordinary targets. It is useful for cofactors with more primes. Its unbounded consistency question remains open.
+
+![The two rows differ only on the middle third.](working-notes/lucas-frontier/sieve/decode3.svg)
+
 **Lucas sequences · Why 3 matters**
 
 Our [two-quotient argument](working-notes/lucas-frontier/sieve/triple.md) gives a proposed proof for every squarefree index with at least two odd prime factors and no factor of 3, for coprime coefficients with $Q\equiv2\bmod4$ and $P^2<4Q$. Without a new prime of odd valuation, two Lucas quotients would have to be ordered both ways. Lean verifies the contradiction from the character and residue inputs. The derivation of those inputs remains on paper.

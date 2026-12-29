@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="296" viewBox="0 0 850 296" role="img" aria-labelledby="title desc">
+<title id="title">One bit completes the upper table</title><desc id="desc">At 3s the upper answer follows from two lower indicators and a choice of row.</desc>
+<rect width="850" height="296" rx="15" fill="#f6f7f2"/><g font-family="DejaVu Sans,sans-serif">
+<text x="29" y="41" text-anchor="start" fill="#17354b" font-size="24" font-weight="700">One bit completes the upper table</text>
+<text x="30" y="72" text-anchor="start" fill="#17354b" font-size="16" font-weight="400">At 3s the upper answer follows from two lower indicators and a choice of row.</text>
+<rect x="338" y="96" width="150" height="40" rx="5" fill="#17354b"/>
+<text x="413" y="122" text-anchor="middle" fill="white" font-size="16" font-weight="700">First third</text>
+<rect x="338" y="145" width="150" height="43" rx="5" fill="#e2ebf2"/>
+<text x="413" y="174" text-anchor="middle" fill="#17354b" font-size="19" font-weight="700">0</text>
+<rect x="338" y="195" width="150" height="43" rx="5" fill="#e2ebf2"/>
+<text x="413" y="224" text-anchor="middle" fill="#17354b" font-size="19" font-weight="700">0</text>
+<rect x="500" y="96" width="150" height="40" rx="5" fill="#17354b"/>
+<text x="575" y="122" text-anchor="middle" fill="white" font-size="16" font-weight="700">Middle third</text>
+<rect x="500" y="145" width="150" height="43" rx="5" fill="#e2ebf2"/>
+<text x="575" y="174" text-anchor="middle" fill="#17354b" font-size="19" font-weight="700">0</text>
+<rect x="500" y="195" width="150" height="43" rx="5" fill="#146b61"/>
+<text x="575" y="224" text-anchor="middle" fill="white" font-size="19" font-weight="700">1</text>
+<rect x="662" y="96" width="150" height="40" rx="5" fill="#17354b"/>
+<text x="737" y="122" text-anchor="middle" fill="white" font-size="16" font-weight="700">Last third</text>
+<rect x="662" y="145" width="150" height="43" rx="5" fill="#146b61"/>
+<text x="737" y="174" text-anchor="middle" fill="white" font-size="19" font-weight="700">1</text>
+<rect x="662" y="195" width="150" height="43" rx="5" fill="#146b61"/>
+<text x="737" y="224" text-anchor="middle" fill="white" font-size="19" font-weight="700">1</text>
+<text x="33" y="173" text-anchor="start" fill="#17354b" font-size="17" font-weight="700">Row 2 before normalization</text>
+<text x="33" y="223" text-anchor="start" fill="#17354b" font-size="17" font-weight="700">Row 1 before normalization</text>
+<text x="425" y="270" text-anchor="middle" fill="#17354b" font-size="16" font-weight="400">Only the middle third changes. The identity column sets the constant.</text>
+</g></svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="313" viewBox="0 0 850 313" role="img" aria-labelledby="title desc">
+<title id="title">A growing index, one quartic equation</title><desc id="desc">Example for a fixed sequence at index 15p, where p is a prime above 5.</desc>
+<rect width="850" height="313" rx="15" fill="#f6f7f2"/><g font-family="DejaVu Sans,sans-serif">
+<text x="29" y="41" text-anchor="start" fill="#17354b" font-size="24" font-weight="700">A growing index, one quartic equation</text>
+<text x="30" y="72" text-anchor="start" fill="#17354b" font-size="16" font-weight="400">Example for a fixed sequence at index 15p, where p is a prime above 5.</text>
+<rect x="28" y="103" width="244" height="85" rx="5" fill="#dcf0e7"/>
+<text x="150" y="136" text-anchor="middle" fill="#17354b" font-size="19" font-weight="700">Order 15p</text>
+<text x="150" y="167" text-anchor="middle" fill="#17354b" font-size="15" font-weight="400">A genuinely new prime</text>
+<rect x="294" y="103" width="244" height="85" rx="5" fill="#e2ebf2"/>
+<text x="416" y="136" text-anchor="middle" fill="#17354b" font-size="19" font-weight="700">Order 15</text>
+<text x="416" y="167" text-anchor="middle" fill="#17354b" font-size="15" font-weight="400">A fixed list of old primes</text>
+<rect x="560" y="103" width="262" height="85" rx="5" fill="#e2ebf2"/>
+<text x="691" y="136" text-anchor="middle" fill="#17354b" font-size="19" font-weight="700">Other orders</text>
+<text x="691" y="167" text-anchor="middle" fill="#17354b" font-size="15" font-weight="400">Excluded by reduction</text>
+<text x="425" y="226" text-anchor="middle" fill="#146b61" font-size="17" font-weight="700">If every new exponent is even, the field discriminant stays bounded.</text>
+<text x="425" y="269" text-anchor="middle" fill="#17354b" font-size="17" font-weight="400">The quartic then bounds the height of X, while X = uʲ grows in height.</text>
+<text x="425" y="294" text-anchor="middle" fill="#17354b" font-size="15" font-weight="400">Here p = 4j + b and u is the ratio of the characteristic roots.</text>
+</g></svg>
