@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="438" viewBox="0 0 850 438" role="img" aria-labelledby="title desc"><title id="title">What can escape all fixed cutoffs?</title><desc id="desc">Write n = r × i, where i is squarefree and contains every prime dividing the sampling step r.</desc>
+<rect width="850" height="438" rx="16" fill="#f6f7f2"/>
+<g font-family="DejaVu Sans,sans-serif" fill="#17354b">
+<text x="28" y="42" text-anchor="start" fill="#17354b" font-size="24" font-weight="bold">What can escape all fixed cutoffs?</text>
+<text x="28" y="76" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">Write n = r × i, where i is squarefree and contains every prime dividing the sampling step r.</text>
+<text x="49" y="119" text-anchor="middle" fill="#17354b" font-size="16" font-weight="bold">Step r</text>
+<rect x="89" y="112" width="313" height="254" rx="3" fill="#e5ebef"/>
+<rect x="220" y="112" width="182" height="144" fill="#b1dfcf"/>
+<path d="M89 112V366H402" stroke="#17384c" stroke-width="2" fill="none"/>
+<path d="M220 112V366M89 256H402" stroke="#9a4c22" stroke-width="2" stroke-dasharray="5 4"/>
+<circle cx="137" cy="325.8" r="5" fill="#17384c"/>
+<text x="147" y="330.8" text-anchor="start" fill="#17354b" font-size="14" font-weight="normal">9</text>
+<circle cx="169" cy="299.0" r="5" fill="#17384c"/>
+<text x="179" y="304.0" text-anchor="start" fill="#17354b" font-size="14" font-weight="normal">25</text>
+<circle cx="201" cy="272.2" r="5" fill="#17384c"/>
+<text x="211" y="277.2" text-anchor="start" fill="#17354b" font-size="14" font-weight="normal">49</text>
+<circle cx="265" cy="218.6" r="5" fill="#17384c"/>
+<text x="275" y="223.6" text-anchor="start" fill="#17354b" font-size="14" font-weight="normal">121</text>
+<circle cx="297" cy="191.79999999999998" r="5" fill="#17384c"/>
+<text x="307" y="196.79999999999998" text-anchor="start" fill="#17354b" font-size="14" font-weight="normal">169</text>
+<circle cx="361" cy="138.2" r="5" fill="#17384c"/>
+<text x="371" y="143.2" text-anchor="start" fill="#17354b" font-size="14" font-weight="normal">289</text>
+<text x="63" y="261" text-anchor="middle" fill="#963c1c" font-size="16" font-weight="bold">M</text>
+<text x="220" y="389" text-anchor="middle" fill="#963c1c" font-size="16" font-weight="bold">M</text>
+<text x="287" y="418" text-anchor="middle" fill="#17354b" font-size="16" font-weight="bold">Squarefree index i</text>
+<text x="424" y="146" text-anchor="start" fill="#17354b" font-size="18" font-weight="bold">For each fixed step</text>
+<text x="424" y="175" text-anchor="start" fill="#17354b" font-size="16" font-weight="normal">Look across one row as i grows.</text>
+<text x="424" y="223" text-anchor="start" fill="#17354b" font-size="18" font-weight="bold">For each fixed support</text>
+<text x="424" y="252" text-anchor="start" fill="#17354b" font-size="16" font-weight="normal">Look up one column as r grows.</text>
+<text x="424" y="300" text-anchor="start" fill="#17354b" font-size="18" font-weight="bold">When both grow</text>
+<text x="424" y="329" text-anchor="start" fill="#17354b" font-size="16" font-weight="normal">The green region has r &gt; M and i &gt; M.</text>
+<text x="424" y="358" text-anchor="start" fill="#17354b" font-size="16" font-weight="normal">Large prime squares lie on its diagonal.</text>
+<text x="424" y="400" text-anchor="start" fill="#17354b" font-size="15" font-weight="bold">Dots illustrate possible indices only.</text>
+</g></svg>

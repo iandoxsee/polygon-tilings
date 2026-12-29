@@ -131,6 +131,14 @@ A separate [analysis of sign orbits](working-notes/lucas-frontier/sieve/orbit-ra
 
 ![Sampling every third term changes the index and coefficients but preserves the new part.](working-notes/lucas-frontier/sieve/index-reduction.svg)
 
+**A shared proof for both root types.** The [neighboring-index argument](working-notes/lucas-frontier/sieve/four-complex.md) covers every odd squarefree $m$ with at least two prime factors. It gives witnesses at $m,2m$ if $Q\equiv4\bmod8$, and at $4m$ if $Q\equiv2\bmod4$. This proof draft has no size cutoff.
+
+![The signs at indices 5 and 6 contradict the required sign reversal.](working-notes/lucas-frontier/sieve/four-complex.svg)
+
+**What remains after sampling?** [New Lean equivalences](working-notes/lucas-frontier/sieve/support-tail.md) separate the fixed-sequence question from the uniform cutoff conjecture. Even with eventual results for every fixed sample and every fixed prime set, one must still exclude failures where the sampling step and the squarefree index grow together.
+
+![Prime squares move both the step and the squarefree index.](working-notes/lucas-frontier/sieve/support-tail.svg)
+
 **Lehmer sequences.** The [extension beyond Lucas sequences](working-notes/lucas-frontier/sieve/lehmer-support.md) gives the same density-one conclusion for prime sets. A stronger bound on multiples still needs extra hypotheses. The example below shows where one proof loses the information it needs.
 
 ![Splitting both places in a larger field can reduce a positive height gap to zero.](working-notes/lucas-frontier/sieve/lehmer-support.svg)

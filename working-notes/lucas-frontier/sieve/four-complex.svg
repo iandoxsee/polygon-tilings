@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="342" viewBox="0 0 800 342" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#162a42" role="img" aria-labelledby="title desc">
+<title id="title">Two positive contributions force the sign at the next index</title>
+<desc id="desc">For P=3, Q=20 and n=33 the two positive contributions to twice V6 add to 14818. The value V6=7409 is positive although its residue 6 modulo 11 is a nonsquare.</desc>
+<rect width="800" height="342" rx="16" fill="#f5f8fc"/>
+<text x="32" y="41" font-size="24" font-weight="bold">Two positive terms force the next sign</text>
+<text x="32" y="77">P = 3,  Q = 20,  Δ = −71</text>
+<text x="409" y="77">At index 33,  11 returns from index 3.</text>
+<text x="32" y="126" font-size="19" font-weight="bold" fill="#155987">P V₅ = 3 × 3,543</text>
+<text x="562" y="126" font-size="19" font-weight="bold" fill="#006b59">Δ U₅ = (−71)(−59)</text>
+<rect x="32" y="141" width="528" height="54" fill="#155987"/>
+<rect x="560" y="141" width="208" height="54" fill="#006b59"/>
+<g fill="#fff" font-size="21" font-weight="bold" text-anchor="middle">
+<text x="296" y="175">+10,629</text>
+<text x="664" y="175">+4,189</text>
+</g>
+<path d="M32 201v9h736v-9M400 210v11" stroke="#415574" fill="none" stroke-width="2"/>
+<text x="400" y="249" font-size="21" font-weight="bold" text-anchor="middle">2 V₆ = 14,818, so V₆ is positive.</text>
+<rect x="32" y="268" width="736" height="52" rx="7" fill="#fce8df"/>
+<text x="400" y="300" fill="#91350e" text-anchor="middle" font-weight="bold">But V₆ ≡ 6 (mod 11) is a nonsquare. Failure would require V₆ &lt; 0.</text>
+</svg>
