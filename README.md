@@ -239,7 +239,7 @@ A separate [analysis of sign orbits](working-notes/lucas-frontier/sieve/orbit-ra
 
 **Mixed exponents and returning primes.** Assume nonzero coprime $P,Q$ and $Q\equiv2\bmod4$. Two computer-assisted proof drafts cover the following indices for both signs of the discriminant.
 
-* [Inverse slopes](working-notes/lucas-frontier/sieve/mixed-reflection.md) cover every $n>30$ divisible by four whose distinct odd prime factors have product at most 10,000. Exponents are unrestricted. [C++ certificate](working-notes/lucas-frontier/sieve/audit_mixed_reflection.cpp).
+* [Inverse slopes](working-notes/lucas-frontier/sieve/mixed-reflection.md) cover every $n>30$ divisible by four whose distinct odd prime factors have product at most 10,000. Exponents are unrestricted. [C++ certificate](working-notes/lucas-frontier/sieve/audit_mixed_reflection.cpp). [Lean proof of the floor identity](working-notes/lucas-frontier/sieve/MixedReflection.lean).
 * [Returning primes](working-notes/lucas-frontier/sieve/return-support.md) covers $R^u q^v$ and its double, $R=5,7$, $q>R$ prime, $u,v\ge2$. [Python certificate](working-notes/lucas-frontier/sieve/audit_return_support.py).
 
 ![Two inverse slopes at 180.](working-notes/lucas-frontier/sieve/mixed-reflection.svg)

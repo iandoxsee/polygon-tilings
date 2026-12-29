@@ -1,0 +1,4 @@
+'MixedReflection.reflected_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MixedReflection.inverse_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MixedReflection.expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MixedReflection.inverse_floors' depends on axioms: [propext, Classical.choice, Quot.sound]

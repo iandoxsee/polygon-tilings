@@ -221,7 +221,7 @@ A separate [analysis of sign orbits](sieve/orbit-rank.md) shows how few square r
 
 **Mixed exponents and returning primes.** Assume nonzero coprime $P,Q$ and $Q\equiv2\bmod4$. Two computer-assisted proof drafts cover the following indices for both signs of the discriminant.
 
-* [Inverse slopes](sieve/mixed-reflection.md) cover every $n>30$ divisible by four whose distinct odd prime factors have product at most 10,000. Exponents are unrestricted. [C++ certificate](sieve/audit_mixed_reflection.cpp).
+* [Inverse slopes](sieve/mixed-reflection.md) cover every $n>30$ divisible by four whose distinct odd prime factors have product at most 10,000. Exponents are unrestricted. [C++ certificate](sieve/audit_mixed_reflection.cpp). [Lean proof of the floor identity](sieve/MixedReflection.lean).
 * [Returning primes](sieve/return-support.md) covers $R^u q^v$ and its double, $R=5,7$, $q>R$ prime, $u,v\ge2$. [Python certificate](sieve/audit_return_support.py).
 
 ![Two inverse slopes at 180.](sieve/mixed-reflection.svg)

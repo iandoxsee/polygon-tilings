@@ -107,11 +107,24 @@ Here the prime on the left still restricts to $(j,2m)=1$. To see (3), removing o
 Reduce $k$ to $[0,m]$ by period $2m$ and reflection, since the left summand with its unit filter is even under negation and the middle position is a nonunit. The certificate loops over prime $5\le q\le10000/3$ and odd $3\le h<q$ with $hq\le10000$, imposing the congruences above. This gives 204 pairs, allowing even some nonsquarefree $h$ as a harmless enlargement. For each pair it starts with every $0\le k\le m$ and tests the odd $r<2q$ other than $q$ until no candidate remains. There is no surviving cutoff. This finishes the proof.
 
 
+## The part checked in Lean
+
+[MixedReflection.lean](MixedReflection.lean) checks the reflection in §3 starting with the integer floor sums. Write
+$$
+ S(d,k,a,v)=\sum_{0\le j\le k,\ (j,d)=1}\lfloor aj/v\rfloor.
+$$
+For $d,s>0$, $k<ds$, $d\mid k$, and units $a,b,x,y$ modulo $d$ with $ax=by=-1$ and $x+y=s$ modulo $d$, the theorem **inverse_floors** proves
+$$
+ S(d,k,1+as,ds)-S(d,k,a,d)=S(d,k,1+bs,ds)-S(d,k,b,d).
+$$
+Lean writes this with the subtractions moved across the equality. The proof splits each floor at its possible crossing and reflects the resulting residue class in its closed interval. Put $d=2m$ to recover the exact equality of the corrections. The equality of the base sums modulo two still uses (2). Neither that arithmetic input nor the finite certificates are formalized here.
+
 ## Reproduction and limits
 
 ~~~sh
 g++ -O3 -std=c++17 audit_mixed_reflection.cpp -o /tmp/mixed-reflection
 /tmp/mixed-reflection
+bash verify_mixed_reflection.sh | diff - mixed-reflection-lean.txt
 ~~~
 
 The certificate is part of this paper proof. It checks the two tests on the radical, the four exceptional radicals and the returning primes. The arithmetic comparison relies on earlier drafts. There is no end-to-end Lean verification or claim of priority. For [Granville's question, §7](https://arxiv.org/abs/1212.6306) the bound on the radical and the restriction on the powers of two would also have to be addressed.
