@@ -189,6 +189,14 @@ A separate [analysis of sign orbits](working-notes/lucas-frontier/sieve/orbit-ra
 
 ![Adding a new prime preserves variation on a three-position cycle.](working-notes/lucas-frontier/sieve/odd-orbit.svg)
 
+**The index picks the test prime.** [Inert primes in the companion sequence](working-notes/lucas-frontier/sieve/inert-ladder.md) cover every odd squareful index above one for $(233,64)$. For the complex-root pair $(1,6)$ the draft includes $p^k$ and $2p^k$ for every odd prime $p\not\equiv1\bmod128$ and every $k\ge1$.
+
+![The index selects a companion term and an inert prime.](working-notes/lucas-frontier/sieve/inert-ladder.svg)
+
+**A conditional witness theorem in Lean.** [From character rows to a first divisor](working-notes/lucas-frontier/sieve/orbit-witness.md) formalizes the quotient, the elimination of old factors and the transfer to the original sequence under explicit arithmetic inputs. The construction of the rows still requires a paper argument.
+
+![Two equal quotient characters rule out a factor of eleven times a square.](working-notes/lucas-frontier/sieve/orbit-witness.svg)
+
 **Lehmer sequences.** The [extension beyond Lucas sequences](working-notes/lucas-frontier/sieve/lehmer-support.md) gives the same density-one conclusion for prime sets. A stronger bound on multiples still needs extra hypotheses. The example below shows where one proof loses the information it needs.
 
 ![Splitting both places in a larger field can reduce a positive height gap to zero.](working-notes/lucas-frontier/sieve/lehmer-support.svg)

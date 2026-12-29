@@ -146,7 +146,7 @@ Run [audit_odd_orbit.py](audit_odd_orbit.py) with Python 3. It checks the arithm
 { lean --version; lean OddOrbit.lean; } | diff - odd-orbit.txt
 ```
 
-The [log](odd-orbit.txt) includes five axiom checks. The recurrence identities, arithmetic choice of shifts, local tests, field construction and density arguments remain paper mathematics. No novelty claim is made.
+The [log](odd-orbit.txt) includes five axiom checks. The [conditional witness formalization](orbit-witness.md) now carries the argument from the Legendre symbols and divisor product through to a strict Lucas witness. The arithmetic choice of shifts, construction of the tests, field theory and density arguments remain paper mathematics. No novelty claim is made.
 
 The most direct obstruction to using this proof for Granville is that a prime $p\equiv1\bmod t$ makes $D_p$ identically zero. Every finite list of moduli still misses all primes congruent to one modulo their least common multiple. To go further one needs tests that can vary with the index, or information that survives this cancellation.
 

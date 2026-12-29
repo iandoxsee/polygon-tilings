@@ -171,6 +171,14 @@ A separate [analysis of sign orbits](sieve/orbit-rank.md) shows how few square r
 
 ![Adding a new prime preserves variation on a three-position cycle.](sieve/odd-orbit.svg)
 
+**The index picks the test prime.** [Inert primes in the companion sequence](sieve/inert-ladder.md) cover every odd squareful index above one for $(233,64)$. For the complex-root pair $(1,6)$ the draft includes $p^k$ and $2p^k$ for every odd prime $p\not\equiv1\bmod128$ and every $k\ge1$.
+
+![The index selects a companion term and an inert prime.](sieve/inert-ladder.svg)
+
+**A conditional witness theorem in Lean.** [From character rows to a first divisor](sieve/orbit-witness.md) formalizes the quotient, the elimination of old factors and the transfer to the original sequence under explicit arithmetic inputs. The construction of the rows still requires a paper argument.
+
+![Two equal quotient characters rule out a factor of eleven times a square.](sieve/orbit-witness.svg)
+
 **Lehmer sequences.** The [extension beyond Lucas sequences](sieve/lehmer-support.md) gives the same density-one conclusion for prime sets. A stronger bound on multiples still needs extra hypotheses. The example below shows where one proof loses the information it needs.
 
 ![Splitting both places in a larger field can reduce a positive height gap to zero.](sieve/lehmer-support.svg)

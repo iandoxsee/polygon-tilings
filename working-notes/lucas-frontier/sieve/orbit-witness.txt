@@ -1,0 +1,23 @@
+Lean (version 4.24.0, x86_64-unknown-linux-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+FirstPrimes.OddOrbit.orbit_witness.{u_1, u_2} {P D : ℤ} {A : ℕ → ℤ} {n : ℕ} {X : Type u_1} {I : Type u_2} {q : ℕ}
+  (fac : FirstPrimes.CycloOrder.Factors P D A) (hn : 2 < n) (hu : FirstPrimes.Lucas.U P D n ≠ 0) (cop : IsCoprime P D)
+  (hq : LastOdd q n) (ps : List ℕ) (s : ℕ) (hprod : ps.prod * s = n) (hpr : ∀ p ∈ ps, Nat.Prime p) (hd : ps.Nodup)
+  (hcov : ∀ (p : ℕ), Nat.Prime p → p ∣ n → p ∈ ps) {h : X → X} {f : X → Bool} (ho : OddPeriod h) (hf : ¬Invariant h f)
+  (T : ℕ → X → X) (tag : ℕ → X) (valid : ℕ → Prop) (hs : valid s) (hstep : ∀ p ∈ ps, ContainsStep h (T p))
+  (htags : ∀ p ∈ ps, ∀ (j : ℕ), valid j → valid (p * j) ∧ tag (p * j) = T p (tag j)) (rot : I → X → X) (l : I → ℕ)
+  [∀ (i : I), Fact (Nat.Prime (l i))] (hl : ∀ (i : I), l i % 8 = 1)
+  (hrot : ∀ (i : I), ∀ p ∈ ps, ∀ (x : X), rot i (T p x) = T p (rot i x)) (hcover : ∀ (x : X), ∃ i, rot i (tag s) = x)
+  (hrow :
+    ∀ (i : I),
+      ∃ c b,
+        ∀ (j : ℕ),
+          valid j → legendreSym (l i) (FirstPrimes.Lucas.U P D j) = sign (f (rot i (tag j))) * sign c * sign b ^ j)
+  (hsplit :
+    (∀ (i : I), legendreSym (l i) ↑q = 1) ∨ ∃ i k, rot i = rot k ∧ legendreSym (l i) ↑q ≠ legendreSym (l k) ↑q) :
+  ∃ p, FirstPrimes.Lucas.OddAt P D p n
+'FirstPrimes.OddOrbit.quotient_symbol' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.OddOrbit.one_possible_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.OddOrbit.odd_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.OddOrbit.pair_from_factors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.OddOrbit.witness_of_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.OddOrbit.orbit_witness' depends on axioms: [propext, Classical.choice, Quot.sound]

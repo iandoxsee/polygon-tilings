@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="401" viewBox="0 0 850 401" role="img" aria-labelledby="title desc"><title id="title">The index selects a companion term</title><desc id="desc">For P = 1 and Q = 6, one inert prime in each column tests a whole family.</desc>
+<rect width="850" height="401" rx="16" fill="#f6f7f2"/>
+<g font-family="DejaVu Sans,sans-serif" fill="#17354b">
+<text x="28" y="42" text-anchor="start" fill="#17354b" font-size="24" font-weight="bold">The index selects a companion term</text>
+<text x="28" y="76" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">For P = 1 and Q = 6, one inert prime in each column tests a whole family.</text>
+<text x="28" y="130" text-anchor="start" fill="#17354b" font-size="17" font-weight="bold">Index of V</text>
+<text x="28" y="188" text-anchor="start" fill="#17354b" font-size="17" font-weight="bold">Test prime</text>
+<rect x="179" y="100" width="116" height="46" rx="8" fill="#e5ebef"/>
+<text x="237.0" y="130.0" text-anchor="middle" fill="#17354b" font-size="20" font-weight="bold">2</text>
+<rect x="179" y="158" width="116" height="46" rx="8" fill="#e5ebef"/>
+<text x="237.0" y="188.0" text-anchor="middle" fill="#17354b" font-size="20" font-weight="bold">11</text>
+<rect x="305" y="100" width="116" height="46" rx="8" fill="#d1ebe1"/>
+<text x="363.0" y="130.0" text-anchor="middle" fill="#135750" font-size="20" font-weight="bold">4</text>
+<rect x="305" y="158" width="116" height="46" rx="8" fill="#d1ebe1"/>
+<text x="363.0" y="188.0" text-anchor="middle" fill="#135750" font-size="20" font-weight="bold">7</text>
+<rect x="431" y="100" width="116" height="46" rx="8" fill="#e5ebef"/>
+<text x="489.0" y="130.0" text-anchor="middle" fill="#17354b" font-size="20" font-weight="bold">8</text>
+<rect x="431" y="158" width="116" height="46" rx="8" fill="#e5ebef"/>
+<text x="489.0" y="188.0" text-anchor="middle" fill="#17354b" font-size="20" font-weight="bold">191</text>
+<rect x="557" y="100" width="116" height="46" rx="8" fill="#e5ebef"/>
+<text x="615.0" y="130.0" text-anchor="middle" fill="#17354b" font-size="20" font-weight="bold">16</text>
+<rect x="557" y="158" width="116" height="46" rx="8" fill="#e5ebef"/>
+<text x="615.0" y="188.0" text-anchor="middle" fill="#17354b" font-size="20" font-weight="bold">1759</text>
+<rect x="683" y="100" width="116" height="46" rx="8" fill="#e5ebef"/>
+<text x="741.0" y="130.0" text-anchor="middle" fill="#17354b" font-size="20" font-weight="bold">32</text>
+<rect x="683" y="158" width="116" height="46" rx="8" fill="#e5ebef"/>
+<text x="741.0" y="188.0" text-anchor="middle" fill="#17354b" font-size="20" font-weight="bold">383</text>
+<text x="28" y="253" text-anchor="start" fill="#17354b" font-size="20" font-weight="bold">Example • every positive power of 41</text>
+<text x="28" y="291" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">Half of 41 − 1 is 20 = 4 × 5. Use the column for 4.</text>
+<text x="28" y="328" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">Since 7 divides V₄, it also divides V at 20 times any power of 41.</text>
+<text x="28" y="365" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">The cyclotomic factor is therefore a nonsquare modulo 7.</text>
+</g></svg>
