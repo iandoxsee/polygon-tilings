@@ -255,6 +255,10 @@ A separate [analysis of sign orbits](working-notes/lucas-frontier/sieve/orbit-ra
 
 ![Separating the four denominator steps by direction.](working-notes/lucas-frontier/sieve/quarter-turn.svg)
 
+**All multiplicities with odd radical at most 10,000.** Under $Q\equiv2\bmod4$ and nonzero coprime $P,Q$, the [combined proof draft](working-notes/lucas-frontier/sieve/odd-radical.md) covers every $n>30$ whose distinct odd prime factors have product at most 10,000. The exponents, including that of two, can be arbitrarily large. [C++ verification](working-notes/lucas-frontier/sieve/audit_odd_radical.cpp) and [independent Python implementation](working-notes/lucas-frontier/sieve/check_odd_radical.py) check the finite part. The arithmetic reduction relies on the linked drafts.
+
+![The end and midpoint comparisons at 45.](working-notes/lucas-frontier/sieve/odd-radical.svg)
+
 **Lehmer sequences.** The [extension beyond Lucas sequences](working-notes/lucas-frontier/sieve/lehmer-support.md) gives the same density-one conclusion for prime sets. A stronger bound on multiples still needs extra hypotheses. The example below shows where one proof loses the information it needs.
 
 ![Splitting both places in a larger field can reduce a positive height gap to zero.](working-notes/lucas-frontier/sieve/lehmer-support.svg)

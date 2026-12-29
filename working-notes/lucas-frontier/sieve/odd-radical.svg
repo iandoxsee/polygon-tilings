@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="391" viewBox="0 0 850 391" role="img" aria-labelledby="title desc"><title id="title">One pair rejects both cutoffs at 45</title><desc id="desc">Here m = 15 and s = 3. The two units 1 and 2 add up to s modulo m.</desc>
+<rect width="850" height="391" rx="16" fill="#f6f7f2"/>
+<g font-family="DejaVu Sans,sans-serif" fill="#17354b">
+<text x="28" y="42" text-anchor="start" fill="#17354b" font-size="24" font-weight="bold">One pair rejects both cutoffs at 45</text>
+<text x="28" y="76" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">Here m = 15 and s = 3. The two units 1 and 2 add up to s modulo m.</text>
+<text x="77" y="123" text-anchor="middle" fill="#17354b" font-size="18" font-weight="bold">Unit x</text>
+<text x="214" y="123" text-anchor="middle" fill="#17354b" font-size="18" font-weight="bold">Inverse t</text>
+<text x="357" y="123" text-anchor="middle" fill="#17354b" font-size="18" font-weight="bold">F(t)</text>
+<text x="492" y="123" text-anchor="middle" fill="#17354b" font-size="18" font-weight="bold">F(t/2)</text>
+<text x="628" y="123" text-anchor="middle" fill="#17354b" font-size="18" font-weight="bold">End</text>
+<text x="765" y="123" text-anchor="middle" fill="#17354b" font-size="18" font-weight="bold">Middle</text>
+<rect x="24" y="141" width="117" height="51" rx="8" fill="#e5ebef"/>
+<text x="82.5" y="173.5" text-anchor="middle" fill="#17354b" font-size="20" font-weight="bold">1</text>
+<rect x="160" y="141" width="117" height="51" rx="8" fill="#e5ebef"/>
+<text x="218.5" y="173.5" text-anchor="middle" fill="#17354b" font-size="20" font-weight="bold">1</text>
+<rect x="296" y="141" width="117" height="51" rx="8" fill="#e5ebef"/>
+<text x="354.5" y="173.5" text-anchor="middle" fill="#17354b" font-size="20" font-weight="bold">0</text>
+<rect x="432" y="141" width="117" height="51" rx="8" fill="#e5ebef"/>
+<text x="490.5" y="173.5" text-anchor="middle" fill="#17354b" font-size="20" font-weight="bold">1</text>
+<rect x="568" y="141" width="117" height="51" rx="8" fill="#d1ebe1"/>
+<text x="626.5" y="173.5" text-anchor="middle" fill="#135750" font-size="20" font-weight="bold">0</text>
+<rect x="704" y="141" width="117" height="51" rx="8" fill="#f8e0d2"/>
+<text x="762.5" y="173.5" text-anchor="middle" fill="#963c1c" font-size="20" font-weight="bold">1</text>
+<rect x="24" y="203" width="117" height="51" rx="8" fill="#e5ebef"/>
+<text x="82.5" y="235.5" text-anchor="middle" fill="#17354b" font-size="20" font-weight="bold">2</text>
+<rect x="160" y="203" width="117" height="51" rx="8" fill="#e5ebef"/>
+<text x="218.5" y="235.5" text-anchor="middle" fill="#17354b" font-size="20" font-weight="bold">8</text>
+<rect x="296" y="203" width="117" height="51" rx="8" fill="#e5ebef"/>
+<text x="354.5" y="235.5" text-anchor="middle" fill="#17354b" font-size="20" font-weight="bold">1</text>
+<rect x="432" y="203" width="117" height="51" rx="8" fill="#e5ebef"/>
+<text x="490.5" y="235.5" text-anchor="middle" fill="#17354b" font-size="20" font-weight="bold">1</text>
+<rect x="568" y="203" width="117" height="51" rx="8" fill="#d1ebe1"/>
+<text x="626.5" y="235.5" text-anchor="middle" fill="#135750" font-size="20" font-weight="bold">1</text>
+<rect x="704" y="203" width="117" height="51" rx="8" fill="#f8e0d2"/>
+<text x="762.5" y="235.5" text-anchor="middle" fill="#963c1c" font-size="20" font-weight="bold">0</text>
+<text x="26" y="293" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">F(t) counts positions coprime to 15 through 2t, modulo two.</text>
+<text x="26" y="329" text-anchor="start" fill="#17354b" font-size="17" font-weight="bold">An end would require equal bits in the green column.</text>
+<text x="26" y="363" text-anchor="start" fill="#17354b" font-size="17" font-weight="bold">The middle would require equal sums F(t) + F(t/2) in orange.</text>
+</g></svg>
