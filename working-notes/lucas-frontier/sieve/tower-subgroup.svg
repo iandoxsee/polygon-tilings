@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="304" viewBox="0 0 850 304" role="img" aria-labelledby="title desc"><title id="title">Opposite residues give opposite answers</title><desc id="desc">For P = 1 and Q = 2, use the Jacobi symbol modulo U₇ = 7 at exponent one.</desc>
+<rect width="850" height="304" rx="16" fill="#f6f7f2"/>
+<g font-family="DejaVu Sans,sans-serif" fill="#17354b">
+<text x="28" y="42" text-anchor="start" fill="#17354b" font-size="24" font-weight="bold">Opposite residues give opposite answers</text>
+<text x="28" y="76" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">For P = 1 and Q = 2, use the Jacobi symbol modulo U₇ = 7 at exponent one.</text>
+<text x="29" y="126" text-anchor="start" fill="#17354b" font-size="18" font-weight="bold">p mod 7</text>
+<text x="29" y="181" text-anchor="start" fill="#17354b" font-size="18" font-weight="bold">Test sign</text>
+<rect x="168" y="98" width="90" height="44" rx="8" fill="#e5ebef"/>
+<text x="213.0" y="127.0" text-anchor="middle" fill="#17354b" font-size="20" font-weight="bold">1</text>
+<rect x="168" y="153" width="90" height="44" rx="8" fill="#d1ebe1"/>
+<text x="213.0" y="182.0" text-anchor="middle" fill="#135750" font-size="20" font-weight="bold">+1</text>
+<rect x="272" y="98" width="90" height="44" rx="8" fill="#e5ebef"/>
+<text x="317.0" y="127.0" text-anchor="middle" fill="#17354b" font-size="20" font-weight="bold">6</text>
+<rect x="272" y="153" width="90" height="44" rx="8" fill="#f8e0d2"/>
+<text x="317.0" y="182.0" text-anchor="middle" fill="#963c1c" font-size="20" font-weight="bold">−1</text>
+<rect x="388" y="98" width="90" height="44" rx="8" fill="#e5ebef"/>
+<text x="433.0" y="127.0" text-anchor="middle" fill="#17354b" font-size="20" font-weight="bold">2</text>
+<rect x="388" y="153" width="90" height="44" rx="8" fill="#d1ebe1"/>
+<text x="433.0" y="182.0" text-anchor="middle" fill="#135750" font-size="20" font-weight="bold">+1</text>
+<rect x="492" y="98" width="90" height="44" rx="8" fill="#e5ebef"/>
+<text x="537.0" y="127.0" text-anchor="middle" fill="#17354b" font-size="20" font-weight="bold">5</text>
+<rect x="492" y="153" width="90" height="44" rx="8" fill="#f8e0d2"/>
+<text x="537.0" y="182.0" text-anchor="middle" fill="#963c1c" font-size="20" font-weight="bold">−1</text>
+<rect x="608" y="98" width="90" height="44" rx="8" fill="#e5ebef"/>
+<text x="653.0" y="127.0" text-anchor="middle" fill="#17354b" font-size="20" font-weight="bold">3</text>
+<rect x="608" y="153" width="90" height="44" rx="8" fill="#f8e0d2"/>
+<text x="653.0" y="182.0" text-anchor="middle" fill="#963c1c" font-size="20" font-weight="bold">−1</text>
+<rect x="712" y="98" width="90" height="44" rx="8" fill="#e5ebef"/>
+<text x="757.0" y="127.0" text-anchor="middle" fill="#17354b" font-size="20" font-weight="bold">4</text>
+<rect x="712" y="153" width="90" height="44" rx="8" fill="#d1ebe1"/>
+<text x="757.0" y="182.0" text-anchor="middle" fill="#135750" font-size="20" font-weight="bold">+1</text>
+<text x="265" y="226" text-anchor="middle" fill="#17354b" font-size="16" font-weight="normal">sum = 7</text>
+<text x="485" y="226" text-anchor="middle" fill="#17354b" font-size="16" font-weight="normal">sum = 7</text>
+<text x="705" y="226" text-anchor="middle" fill="#17354b" font-size="16" font-weight="normal">sum = 7</text>
+<text x="29" y="272" text-anchor="start" fill="#17354b" font-size="18" font-weight="normal">For either proposed sign, exactly three of the six residues contradict it.</text>
+</g></svg>

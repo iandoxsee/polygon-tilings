@@ -6,6 +6,18 @@ In the Lucas sequence $U_0=0$, $U_1=1$, $U_{n+2}=PU_{n+1}-QU_n$, ask whether a p
 
 An old prime can occur again. A new prime with an odd exponent cannot be cancelled by multiplying by earlier terms. This explains the link to square products. The original [Lean theorem](../lean/proof.md) gives a witness at **every** $n\ge13$ when both coefficients are odd and $P^2>4Q$. Here we investigate what survives when we leave that setting.
 
+**Lucas sequences · How to reuse one Jacobi test**
+
+[Lean-checked results](sieve/mixed-tower.md) give a transfer rule for any number of repeated primes and three explicit families covering every $p^a q^b$ with $a,b\ge1$ under residue and divisibility conditions. They also cover every power of an odd inert prime for real roots.
+
+![Four terms give a reusable negative sign in the example with P equal to 4 and Q equal to 3.](sieve/mixed-tower.svg)
+
+**Lucas and Lehmer sequences · Fewer exceptional primes**
+
+For complex roots, a [shared exponent period](sieve/tower-subgroup.md) gives a proposed bound of $O(X^{1-c})$ for some absolute $c>0$ on prime bases failing at any power. It also permits multiplication by any power of two from a fixed finite list. The analytic estimates await independent review.
+
+![The test modulo seven rejects one member of each opposite pair.](sieve/tower-subgroup.svg)
+
 **Lucas and Lehmer sequences · One set of primes for every exponent**
 
 For any fixed coprime nondegenerate sequence with complex roots, our [proof draft](sieve/tower-signs.md) gives a new prime outside the discriminant of odd valuation at **every power** of almost every prime $p$. The same set of primes can cover every $2^b p^a$ with $a\ge1$ and $0\le b\le B$ for any fixed $B$. This still allows infinitely many exceptional primes. Both the argument and the quantitative estimate await independent review.

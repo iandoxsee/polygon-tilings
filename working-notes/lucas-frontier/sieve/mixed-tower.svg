@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="390" viewBox="0 0 850 390" role="img" aria-labelledby="title desc">
+<title id="title">One negative sign in a square of residues</title>
+<desc id="desc">Multiplication by thirteen or twenty-nine modulo 168 toggles a coordinate. The residues 1, 29, and 41 give Jacobi symbol plus one against 2857. Thirteen gives minus one. Thus every square has negative product.</desc>
+<rect width="850" height="390" rx="14" fill="#f6f7f2"/>
+<g font-family="DejaVu Sans,sans-serif" fill="#17354b">
+<text x="30" y="40" font-size="24" font-weight="bold">One negative sign certifies every pair of powers</text>
+<text x="30" y="73" font-size="17">P = 4, Q = 3. The signs repeat every 168 indices. Test the term against 2857.</text>
+<g stroke="#617e96" fill="none" stroke-width="2">
+<path d="M190 144h166m-158 -6l-8 6 8 6m150 -12l8 6 -8 6 M190 286h166m-158 -6l-8 6 8 6m150 -12l8 6 -8 6"/>
+<path d="M105 184v62m-6 -54l6 -8 6 8m-12 46l6 8 6 -8 M439 184v62m-6 -54l6 -8 6 8m-12 46l6 8 6 -8"/>
+</g>
+<g fill="#dcece8">
+<rect x="32" y="111" width="148" height="65" rx="7"/>
+<rect x="32" y="253" width="148" height="65" rx="7"/>
+<rect x="365" y="253" width="148" height="65" rx="7"/>
+</g>
+<rect x="365" y="111" width="148" height="65" rx="7" fill="#f5e2d0"/>
+<g text-anchor="middle" font-size="20">
+<text x="75" y="151">1</text><text x="408" y="151">13</text>
+<text x="75" y="293">29</text><text x="408" y="293">41</text>
+<g fill="#136257" font-weight="bold">
+<text x="139" y="151">+1</text><text x="139" y="293">+1</text><text x="473" y="293">+1</text>
+</g>
+<text x="473" y="151" fill="#98471e" font-weight="bold">−1</text>
+<g font-size="17"><text x="273" y="133">× 13</text><text x="273" y="275">× 13</text>
+<text x="145" y="221">× 29</text><text x="399" y="221">× 29</text></g></g>
+<g font-size="17">
+<text x="550" y="133" font-weight="bold">The four signs multiply to −1.</text>
+<text x="550" y="171">Multiplying by 13 or 29</text>
+<text x="550" y="197">twice brings you back to</text>
+<text x="550" y="223">the same residue.</text>
+<text x="550" y="264">A square or its negative</text>
+<text x="550" y="290">cannot give −1 here.</text>
+</g>
+<text x="32" y="358" font-size="16">Each box gives the index modulo 168 and the Jacobi symbol of its term modulo 2857.</text>
+</g></svg>
