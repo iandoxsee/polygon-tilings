@@ -128,3 +128,23 @@ for q in range(7,400,8):
                 assert q*u==z
                 steps += 1
 print("chains and admissible steps",chains,steps)
+
+# Rank-four example and the shorter obstruction at q=199.
+P, Q = 11, 113
+u, v = [0,1], [2,P]
+for j in range(2,15):
+    u.append(P*u[-1]-Q*u[-2])
+    v.append(P*v[-1]-Q*v[-2])
+assert u[1:5]==[1,11,8,-1155] and u[4]%7==0
+assert P*P-4*Q==-331 and 331*u[4]**2>Q**4
+assert v[14] == 1068234028337*v[2] and v[2] == -105
+ls = [2,11,23,109,113,331,631]
+assert all(prime(l) and l%7 in (1,2,4) for l in ls)
+for x in (P,Q,331,u[1],u[2],u[3],u[6],v[1],v[3],v[4]):
+    assert x
+    for l in ls:
+        while x%l==0:
+            x //= l
+    assert abs(x)==1
+assert (1-2*8)%3==0 and pow(3,99,199)==198
+print("rank-four tests and the prime three at q=199 passed")

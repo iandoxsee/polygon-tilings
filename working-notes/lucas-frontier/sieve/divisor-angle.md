@@ -128,6 +128,23 @@ $$
 Thus $|\delta|>1/10$, while (2) at any $b\ge2$ would give $|\delta|<\pi/(8\cdot199)$. This proves the witness statement at every $25\cdot199^b$ with $b\ge2$.
 
 
+In fact this example also admits a shorter proof for all $b\ge1$. Three divides $V_2=-15$ and the order at three is four, dividing $q+1$ and different from $H$. But $(3/199)=-1$, contrary to §1. The next example explains the use of the repeated-power test when these first checks pass.
+
+### A case independent of coefficient parity
+
+Suppose $H=4$, $q\equiv7\bmod8$ and $b\ge2$. For **all coefficient parities** the initial congruence now holds. Indeed for even $Q$ we have $8\mid Q^{n/\operatorname{rad}(n)}$ because $q^2\mid n$, and for odd $Q$ use the even-trace or odd-coefficient case of §1. Take $R=(q+1)/8$. Whenever the consecutive divisors of $R$ have ratios at most four, the second chain comes for free. Use $1,3$, since six divides $q-1$ or $q+1$, four divides neither two nor six, and $q+6=8R+5\le24R$.
+
+In particular take $q=7$. For every complex-root pair in this note for which seven first occurs at four outside $\Delta$, failure at $4\cdot7^b$ for $b\ge2$ requires
+$$
+ 7^{b-1}\frac{\sqrt{-\Delta}\,|U_4|}{2Q^2}<\frac{\pi}{2}
+$$
+by (2) and $|\sin\delta|\le|\delta|$. This leaves a computable finite list of exponents for each such pair.
+
+For $(P,Q)=(11,113)$, $\Delta=-331$ and $(U_1,U_2,U_3,U_4)=(1,11,8,-1155)$. Here $\sin^2\delta=331\cdot1155^2/(4\cdot113^4)>1/4$, which rules out every $b\ge2$. The unscaled tests alone are consistent. The prime factors of $PQ\Delta,U_1,U_2,U_3,U_6,V_1,V_3,V_4$ belong to $\{2,11,23,109,113,331,631\}$, all squares modulo seven. The term $V_2$, where order four can occur, is excluded by the test. At $b=1$ one can check directly that $\Phi_{28}(\alpha,\beta)=V_{14}/V_2=1068234028337$ is positive, whereas failure would require a negative value by §1. Thus this pair has witnesses at every $4\cdot7^b$, $b\ge1$.
+
+![At rank four the two chain entries are one and three. With the example coefficients the sine already exceeds the allowed size for every exponent from two onward.](angle-chain.svg)
+
+
 ## 5. Scope and checks
 
 **Scope.** In particular for a fixed sequence, $B\ll_{P,Q} H^{C(P,Q)}$ by the standard lower bound for a nonzero linear form in logarithms of fixed algebraic numbers, applied to $H\log(\alpha/\beta)-2a\log(-1)=2i\delta$ with principal logarithms. See Baker and Wüstholz, *Logarithmic forms and group varieties*, J. reine angew. Math. 442 (1993), 19–62. This last consequence is separate from the elementary tests. A divisor $B$ can be much smaller than $R$, in which case the chain argument in §4 need not apply. The initial congruence must be checked for each exponent unless it follows from the displayed sufficient conditions. This argument does not handle $q\equiv1\bmod4$ or the case without an old prime.
@@ -136,4 +153,4 @@ Thus $|\delta|>1/10$, while (2) at any $b\ge2$ would give $|\delta|<\pi/(8\cdot1
 
 ![The divisor test at 1319 reaches a negative cosine at multiplier four.](divisor-angle.svg)
 
-Run `python3 -B audit_divisor_angle.py` to check the three examples, the initial congruences by integer recurrence and the angular deductions on finite grids. No priority or Lean verification is claimed. Ian Doxsee used Astra 6.3 extensively. ChatGPT and Codex assisted with the mathematics and checks.
+Run `python3 -B audit_divisor_angle.py` to check the examples, the initial congruences by integer recurrence and the angular deductions on finite grids. No priority or Lean verification is claimed. Ian Doxsee used Astra 6.3 extensively. ChatGPT and Codex assisted with the mathematics and checks.

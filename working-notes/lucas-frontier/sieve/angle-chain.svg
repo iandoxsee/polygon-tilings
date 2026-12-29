@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="343" viewBox="0 0 850 343" role="img" aria-labelledby="title desc"><title id="title">How a second power of seven changes the test</title><desc id="desc">P = 11,   Q = 113.   Seven first divides the sequence at index four.</desc>
+<rect width="850" height="343" rx="16" fill="#f6f7f2"/>
+<g font-family="DejaVu Sans,sans-serif" fill="#17354b">
+<text x="28" y="42" text-anchor="start" fill="#17354b" font-size="24" font-weight="bold">How a second power of seven changes the test</text>
+<text x="28" y="76" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">P = 11,   Q = 113.   Seven first divides the sequence at index four.</text>
+<rect x="30" y="106" width="186" height="54" rx="8" fill="#e5ebef"/>
+<text x="123.0" y="140.0" text-anchor="middle" fill="#17354b" font-size="20" font-weight="bold">b = 2</text>
+<rect x="30" y="179" width="186" height="54" rx="8" fill="#e5ebef"/>
+<text x="123.0" y="213.0" text-anchor="middle" fill="#17354b" font-size="20" font-weight="bold">b = 3</text>
+<rect x="247" y="113" width="146" height="40" rx="4" fill="#bd5932"/>
+<text x="407" y="139" text-anchor="start" fill="#17354b" font-size="17" font-weight="bold">0.224</text>
+<rect x="247" y="186" width="21" height="40" rx="4" fill="#bd5932"/>
+<text x="282" y="212" text-anchor="start" fill="#17354b" font-size="17" font-weight="bold">0.032</text>
+<path d="M572 94V244" stroke="#135750" stroke-width="3" stroke-dasharray="6 5"/>
+<text x="592" y="146" text-anchor="start" fill="#135750" font-size="19" font-weight="bold">The actual |sin δ|</text>
+<text x="592" y="176" text-anchor="start" fill="#135750" font-size="19" font-weight="bold">exceeds 0.5.</text>
+<text x="30" y="278" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">For failure, |sin δ| must be below the orange bound, shown rounded here.</text>
+<text x="30" y="308" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">Each extra factor of seven divides that bound by seven.</text>
+</g></svg>

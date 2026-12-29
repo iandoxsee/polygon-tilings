@@ -155,9 +155,13 @@ A separate [analysis of sign orbits](working-notes/lucas-frontier/sieve/orbit-ra
 
 ![A discriminant prime rules out the last candidate for P equal to 17 and Q equal to 56.](working-notes/lucas-frontier/sieve/discriminant-split.svg)
 
-**A test for complex roots.** For a prime $q$ first appearing at $H$, the [angle argument](working-notes/lucas-frontier/sieve/divisor-angle.md) bounds the possible failing exponents in $Hq^b$ under explicit congruence and divisor conditions. For instance it gives witnesses at every $25\cdot199^b$ with $b\ge2$ when $(P,Q)=(1,8)$.
+**A test for complex roots.** For a prime $q$ first appearing at $H$, the [angle argument](working-notes/lucas-frontier/sieve/divisor-angle.md) bounds the possible failing exponents in $Hq^b$ under explicit congruence and divisor conditions. For instance it gives witnesses at every $25\cdot199^b$ with $b\ge1$ when $(P,Q)=(1,8)$.
 
 ![An angle leaves the required quadrant at the third divisor.](working-notes/lucas-frontier/sieve/divisor-angle.svg)
+
+**When seven first appears at four.** For either parity of each coefficient with complex roots, the [exponent bound](working-notes/lucas-frontier/sieve/divisor-angle.md#a-case-independent-of-coefficient-parity) leaves only finitely many possible failures at $4\cdot7^b$ if seven first occurs at four outside the discriminant. For $(P,Q)=(11,113)$ the argument rules out all failures there for $b\ge1$.
+
+![The allowed size of the sine drops sevenfold at each step.](working-notes/lucas-frontier/sieve/angle-chain.svg)
 
 **Lehmer sequences.** The [extension beyond Lucas sequences](working-notes/lucas-frontier/sieve/lehmer-support.md) gives the same density-one conclusion for prime sets. A stronger bound on multiples still needs extra hypotheses. The example below shows where one proof loses the information it needs.
 
