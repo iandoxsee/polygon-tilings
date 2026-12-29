@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="371" viewBox="0 0 850 371" role="img" aria-labelledby="title desc"><title id="title">Where a returning prime could occur</title><desc id="desc">A return at Rᵘ × qᵛ or twice that index constrains q. Both exponents are at least 2.</desc>
+<rect width="850" height="371" rx="16" fill="#f6f7f2"/>
+<g font-family="DejaVu Sans,sans-serif" fill="#17354b">
+<text x="28" y="42" text-anchor="start" fill="#17354b" font-size="24" font-weight="bold">Where a returning prime could occur</text>
+<text x="28" y="76" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">A return at Rᵘ × qᵛ or twice that index constrains q. Both exponents are at least 2.</text>
+<text x="26" y="126" text-anchor="start" fill="#17354b" font-size="18" font-weight="bold">R</text>
+<text x="110" y="126" text-anchor="start" fill="#17354b" font-size="18" font-weight="bold">Possible q</text>
+<text x="387" y="126" text-anchor="start" fill="#17354b" font-size="18" font-weight="bold">Last slope</text>
+<text x="555" y="126" text-anchor="start" fill="#17354b" font-size="18" font-weight="bold">Remaining cases</text>
+<rect x="26" y="147" width="58" height="52" rx="8" fill="#e5ebef"/>
+<text x="55.0" y="179.65" text-anchor="middle" fill="#17354b" font-size="19" font-weight="bold">5</text>
+<rect x="109" y="147" width="239" height="52" rx="8" fill="#e5ebef"/>
+<text x="228.5" y="179.3" text-anchor="middle" fill="#17354b" font-size="18" font-weight="bold">±1 modulo 200</text>
+<rect x="386" y="147" width="127" height="52" rx="8" fill="#e5ebef"/>
+<text x="449.5" y="179.65" text-anchor="middle" fill="#17354b" font-size="19" font-weight="bold">1/6</text>
+<rect x="554" y="147" width="89" height="52" rx="8" fill="#f8e0d2"/>
+<text x="598.5" y="179.65" text-anchor="middle" fill="#963c1c" font-size="19" font-weight="bold">240</text>
+<text x="661" y="180" text-anchor="start" fill="#17354b" font-size="22" font-weight="bold">→</text>
+<rect x="700" y="147" width="89" height="52" rx="8" fill="#d1ebe1"/>
+<text x="744.5" y="179.65" text-anchor="middle" fill="#135750" font-size="19" font-weight="bold">0</text>
+<rect x="26" y="211" width="58" height="52" rx="8" fill="#e5ebef"/>
+<text x="55.0" y="243.65" text-anchor="middle" fill="#17354b" font-size="19" font-weight="bold">7</text>
+<rect x="109" y="211" width="239" height="52" rx="8" fill="#e5ebef"/>
+<text x="228.5" y="243.3" text-anchor="middle" fill="#17354b" font-size="18" font-weight="bold">±1 modulo 392</text>
+<rect x="386" y="211" width="127" height="52" rx="8" fill="#e5ebef"/>
+<text x="449.5" y="243.65" text-anchor="middle" fill="#17354b" font-size="19" font-weight="bold">1/12</text>
+<rect x="554" y="211" width="89" height="52" rx="8" fill="#f8e0d2"/>
+<text x="598.5" y="243.65" text-anchor="middle" fill="#963c1c" font-size="19" font-weight="bold">112</text>
+<text x="661" y="244" text-anchor="start" fill="#17354b" font-size="22" font-weight="bold">→</text>
+<rect x="700" y="211" width="89" height="52" rx="8" fill="#d1ebe1"/>
+<text x="744.5" y="243.65" text-anchor="middle" fill="#135750" font-size="19" font-weight="bold">0</text>
+<text x="26" y="307" text-anchor="start" fill="#17354b" font-size="16" font-weight="normal">Each case represents an entire range of cutoff positions and prime residues.</text>
+<text x="26" y="339" text-anchor="start" fill="#17354b" font-size="17" font-weight="bold">The final slope eliminates every remaining case in both rows.</text>
+</g></svg>

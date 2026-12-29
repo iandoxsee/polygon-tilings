@@ -237,6 +237,15 @@ A separate [analysis of sign orbits](working-notes/lucas-frontier/sieve/orbit-ra
 
 ![Aligning two periods in blocks of 27.](working-notes/lucas-frontier/sieve/paired-27.svg)
 
+**Mixed exponents and returning primes.** Assume nonzero coprime $P,Q$ and $Q\equiv2\bmod4$. Two computer-assisted proof drafts cover the following indices for both signs of the discriminant.
+
+* [Inverse slopes](working-notes/lucas-frontier/sieve/mixed-reflection.md) cover every $n>30$ divisible by four whose distinct odd prime factors have product at most 10,000. Exponents are unrestricted. [C++ certificate](working-notes/lucas-frontier/sieve/audit_mixed_reflection.cpp).
+* [Returning primes](working-notes/lucas-frontier/sieve/return-support.md) covers $R^u q^v$ and its double, $R=5,7$, $q>R$ prime, $u,v\ge2$. [Python certificate](working-notes/lucas-frontier/sieve/audit_return_support.py).
+
+![Two inverse slopes at 180.](working-notes/lucas-frontier/sieve/mixed-reflection.svg)
+
+![A congruence forced by a returning prime.](working-notes/lucas-frontier/sieve/return-support.svg)
+
 **Lehmer sequences.** The [extension beyond Lucas sequences](working-notes/lucas-frontier/sieve/lehmer-support.md) gives the same density-one conclusion for prime sets. A stronger bound on multiples still needs extra hypotheses. The example below shows where one proof loses the information it needs.
 
 ![Splitting both places in a larger field can reduce a positive height gap to zero.](working-notes/lucas-frontier/sieve/lehmer-support.svg)

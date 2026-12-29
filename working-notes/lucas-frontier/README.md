@@ -219,6 +219,15 @@ A separate [analysis of sign orbits](sieve/orbit-rank.md) shows how few square r
 
 ![Aligning two periods in blocks of 27.](sieve/paired-27.svg)
 
+**Mixed exponents and returning primes.** Assume nonzero coprime $P,Q$ and $Q\equiv2\bmod4$. Two computer-assisted proof drafts cover the following indices for both signs of the discriminant.
+
+* [Inverse slopes](sieve/mixed-reflection.md) cover every $n>30$ divisible by four whose distinct odd prime factors have product at most 10,000. Exponents are unrestricted. [C++ certificate](sieve/audit_mixed_reflection.cpp).
+* [Returning primes](sieve/return-support.md) covers $R^u q^v$ and its double, $R=5,7$, $q>R$ prime, $u,v\ge2$. [Python certificate](sieve/audit_return_support.py).
+
+![Two inverse slopes at 180.](sieve/mixed-reflection.svg)
+
+![A congruence forced by a returning prime.](sieve/return-support.svg)
+
 **Lehmer sequences.** The [extension beyond Lucas sequences](sieve/lehmer-support.md) gives the same density-one conclusion for prime sets. A stronger bound on multiples still needs extra hypotheses. The example below shows where one proof loses the information it needs.
 
 ![Splitting both places in a larger field can reduce a positive height gap to zero.](sieve/lehmer-support.svg)
