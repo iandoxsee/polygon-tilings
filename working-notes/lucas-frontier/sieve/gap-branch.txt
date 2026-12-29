@@ -1,0 +1,12 @@
+Lean (version 4.24.0, x86_64-unknown-linux-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+'FirstPrimes.HeightGap.height_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.HeightGap.relation_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.HeightGap.size_relation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.HeightGap.local_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.HeightGap.radical_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.HeightGap.finite_match' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.HeightGap.finite_basic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.HeightGap.finite_ordinary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.HeightGap.normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.HeightGap.prepared_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.HeightGap.linear_height' depends on axioms: [propext, Classical.choice, Quot.sound]

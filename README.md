@@ -66,6 +66,12 @@ For [sets of a fixed number of primes](working-notes/lucas-frontier/sieve/few-su
 
 ![The intermediate terms between the Lucas terms for P equal to 19 and Q equal to 36.](working-notes/lucas-frontier/sieve/lehmer-even.svg)
 
+**Verified height estimates.** Lean now checks [the global bound](working-notes/lucas-frontier/sieve/gap-lean.md) from local estimates, including the product formula and exact constant. The [next step](working-notes/lucas-frontier/sieve/gap-branch.md) closes degree one and the finite-place argument. The approximation and infinite-place bounds for higher degrees remain inputs.
+
+![An example of the height split across two places.](working-notes/lucas-frontier/sieve/gap-lean.svg)
+
+![Choosing the sign at the prime two when both candidates agree modulo two.](working-notes/lucas-frontier/sieve/gap-branch.svg)
+
 **Lehmer sequences.** The [extension beyond Lucas sequences](working-notes/lucas-frontier/sieve/lehmer-support.md) gives the same density-one conclusion for prime sets. A stronger bound on multiples still needs extra hypotheses. The example below shows where one proof loses the information it needs.
 
 ![Splitting both places in a larger field can reduce a positive height gap to zero.](working-notes/lucas-frontier/sieve/lehmer-support.svg)

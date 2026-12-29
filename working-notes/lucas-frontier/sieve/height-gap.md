@@ -1,5 +1,7 @@
 # A height bound for square values of a polynomial
 
+[Lean verification](gap-lean.md) covers the global comparison. The [finite-place development](gap-branch.md) also proves degree one in full and specifies the remaining inputs in higher degree.
+
 **Proof draft for review.** A local square root can agree with one sign at some places and the other sign elsewhere. The [one-sided Padé test](square-index.md) works when one sign is guaranteed more than three quarters of the weight. Here **any guaranteed share above half** works at sufficient height. All logarithms are to base two.
 
 Let $0\ne z\in K$ for a number field $K$. Use ordinary real absolute values, squared complex moduli and $(N\mathfrak p)^{-v_{\mathfrak p}}$ at finite places. Write $H=h_2(z)>0$ for the absolute logarithmic Weil height in bits. At the small places, those with $|z|_v<1$, put

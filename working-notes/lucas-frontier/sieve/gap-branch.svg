@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="392" viewBox="0 0 850 392" role="img" aria-labelledby="title desc"><title id="title">Which sign matches at 2?</title><desc id="desc">Put F(X) = 1 + X and evaluate at 24 = 4 × 6. The two square roots of F(24) are 5 and −5.</desc>
+<rect width="850" height="392" rx="16" fill="#f6f7f2"/>
+<g font-family="DejaVu Sans,sans-serif" fill="#17354b">
+<text x="28" y="42" text-anchor="start" fill="#17354b" font-size="24" font-weight="bold">Which sign matches at 2?</text>
+<text x="28" y="76" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">Put F(X) = 1 + X and evaluate at 24 = 4 × 6. The two square roots of F(24) are 5 and −5.</text>
+<text x="28" y="125" text-anchor="start" fill="#17354b" font-size="18" font-weight="bold">After two iterations the integral approximation is G(T) = 1 + 2T − 2T².</text>
+<text x="28" y="156" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">At T = 6 it gives −59. Count how many factors of 2 divide each difference.</text>
+<text x="28" y="214" text-anchor="start" fill="#17354b" font-size="19" font-weight="bold">−59 − 5 = −64</text>
+<rect x="240" y="190" width="60" height="34" rx="5" fill="#b1dfcf"/>
+<text x="270" y="214" text-anchor="middle" fill="#17354b" font-size="18" font-weight="bold">2</text>
+<rect x="308" y="190" width="60" height="34" rx="5" fill="#b1dfcf"/>
+<text x="338" y="214" text-anchor="middle" fill="#17354b" font-size="18" font-weight="bold">2</text>
+<rect x="376" y="190" width="60" height="34" rx="5" fill="#b1dfcf"/>
+<text x="406" y="214" text-anchor="middle" fill="#17354b" font-size="18" font-weight="bold">2</text>
+<rect x="444" y="190" width="60" height="34" rx="5" fill="#b1dfcf"/>
+<text x="474" y="214" text-anchor="middle" fill="#17354b" font-size="18" font-weight="bold">2</text>
+<rect x="512" y="190" width="60" height="34" rx="5" fill="#b1dfcf"/>
+<text x="542" y="214" text-anchor="middle" fill="#17354b" font-size="18" font-weight="bold">2</text>
+<rect x="580" y="190" width="60" height="34" rx="5" fill="#b1dfcf"/>
+<text x="610" y="214" text-anchor="middle" fill="#17354b" font-size="18" font-weight="bold">2</text>
+<text x="675" y="214" text-anchor="start" fill="#17354b" font-size="18" font-weight="bold">6 factors</text>
+<text x="28" y="268" text-anchor="start" fill="#17354b" font-size="19" font-weight="bold">−59 + 5 = −54</text>
+<rect x="240" y="244" width="60" height="34" rx="5" fill="#b1dfcf"/>
+<text x="270" y="268" text-anchor="middle" fill="#17354b" font-size="18" font-weight="bold">2</text>
+<rect x="308" y="244" width="60" height="34" rx="5" fill="#e5ebef"/>
+<rect x="376" y="244" width="60" height="34" rx="5" fill="#e5ebef"/>
+<rect x="444" y="244" width="60" height="34" rx="5" fill="#e5ebef"/>
+<rect x="512" y="244" width="60" height="34" rx="5" fill="#e5ebef"/>
+<rect x="580" y="244" width="60" height="34" rx="5" fill="#e5ebef"/>
+<text x="675" y="268" text-anchor="start" fill="#17354b" font-size="18" font-weight="bold">1 factor</text>
+<text x="28" y="329" text-anchor="start" fill="#17354b" font-size="19" font-weight="bold">The sign +5 is closer in the 2-adic absolute value.</text>
+<text x="28" y="361" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">Its error has absolute value 1/64, compared with 1/2 for the other sign.</text>
+</g></svg>
