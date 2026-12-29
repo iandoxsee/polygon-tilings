@@ -205,6 +205,10 @@ A separate [analysis of sign orbits](working-notes/lucas-frontier/sieve/orbit-ra
 
 ![The negative residue correction compared with the possible vectors.](working-notes/lucas-frontier/sieve/signed-cycle.svg)
 
+**A complete Lean proof for both root types.** [Four tests for a congruence family](working-notes/lucas-frontier/sieve/orbit-family.md) give a first prime of odd valuation outside the discriminant at every $n>2$ supported on the eligible primes. These include $2,3,5,11$ and infinitely many others. The theorem requires $Q\equiv54990P^2\bmod126281681$ and coprimality.
+
+![At index 55 the same tests give witnesses for two different root types.](working-notes/lucas-frontier/sieve/orbit-family.svg)
+
 **Lehmer sequences.** The [extension beyond Lucas sequences](working-notes/lucas-frontier/sieve/lehmer-support.md) gives the same density-one conclusion for prime sets. A stronger bound on multiples still needs extra hypotheses. The example below shows where one proof loses the information it needs.
 
 ![Splitting both places in a larger field can reduce a positive height gap to zero.](working-notes/lucas-frontier/sieve/lehmer-support.svg)

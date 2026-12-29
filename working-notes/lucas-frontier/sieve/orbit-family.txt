@@ -1,0 +1,44 @@
+Lean (version 4.24.0, x86_64-unknown-linux-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+FirstPrimes.CyclotomicChain.divisor_product (P Q : ℤ) : FirstPrimes.CycloOrder.Factors P (-Q) (factor P Q)
+FirstPrimes.OddOrbit.certified.{u_1, u_2} {P Q : ℤ} {n : ℕ} {X : Type u_1} {I : Type u_2} (hn : 2 < n)
+  (cop : IsCoprime P (-Q)) {h : X → X} {f : X → Bool} (ho : OddPeriod h) (hf : ¬Invariant h f) (T : ℕ → X → X)
+  (tag : ℕ → X) (valid : ℕ → Prop) (hvalid : ∀ (j : ℕ), j ∣ n → valid j)
+  (hstep : ∀ (p : ℕ), Nat.Prime p → p ∣ n → ContainsStep h (T p))
+  (htags : ∀ (p : ℕ), Nat.Prime p → p ∣ n → ∀ (j : ℕ), valid j → valid (p * j) ∧ tag (p * j) = T p (tag j))
+  (rot : I → X → X) (l : I → ℕ) [∀ (i : I), Fact (Nat.Prime (l i))] (hl : ∀ (i : I), l i % 8 = 1)
+  (hrot : ∀ (i : I) (p : ℕ), Nat.Prime p → p ∣ n → ∀ (x : X), rot i (T p x) = T p (rot i x))
+  (hcover : ∀ (x y : X), ∃ i, rot i x = y)
+  (hrow :
+    ∀ (i : I),
+      ∃ c b,
+        ∀ (j : ℕ),
+          valid j → legendreSym (l i) (FirstPrimes.Lucas.U P (-Q) j) = sign (f (rot i (tag j))) * sign c * sign b ^ j)
+  (hsplit :
+    ∀ (q : ℕ),
+      LastOdd q n →
+        (∀ (i : I), legendreSym (l i) ↑q = 1) ∨ ∃ i k, rot i = rot k ∧ legendreSym (l i) ↑q ≠ legendreSym (l k) ↑q) :
+  ∃ p, FirstPrimes.Lucas.OddAt P (-Q) p n
+def FirstPrimes.OddOrbit.Seven.allowed : ℕ → Prop :=
+fun p => classOK ↑p ∧ ((∀ (i : Fin 4), legendreSym (test i) ↑p = 1) ∨ legendreSym (test 0) ↑p ≠ legendreSym (test 1) ↑p)
+def FirstPrimes.OddOrbit.Seven.test : Fin 4 → ℕ :=
+fun i => if i = 0 then 97 else if i = 1 then 281 else if i = 2 then 41 else 113
+def FirstPrimes.OddOrbit.Seven.classOK : ZMod 7 → Prop :=
+fun a => a = 2 ∨ a = 3 ∨ a = 4 ∨ a = 5
+def FirstPrimes.OddOrbit.Seven.bases : List ℕ :=
+[2, 3, 5, 11, 17, 47, 59, 61, 73, 89]
+def FirstPrimes.OddOrbit.Seven.exampleIndex : (ℕ → ℕ) → ℕ :=
+fun e => (List.map (fun p => p ^ e p) bases).prod
+FirstPrimes.OddOrbit.Seven.family {P Q : ℤ} {n : ℕ} (hc : IsCoprime P Q) (hQ : Q ≡ 54990 * P ^ 2 [ZMOD 126281681])
+  (hn : 2 < n) (hs : ∀ (p : ℕ), Nat.Prime p → p ∣ n → allowed p) : ∃ p, FirstPrimes.Lucas.OddAt P (-Q) p n
+FirstPrimes.OddOrbit.Seven.examples (a : ℤ) (e : ℕ → ℕ) (hn : 2 < exampleIndex e) :
+  ∃ p, FirstPrimes.Lucas.OddAt 1 (-(54990 + 126281681 * a)) p (exampleIndex e)
+'FirstPrimes.CyclotomicChain.scaled_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.CyclotomicChain.scaled_term' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.CyclotomicChain.scaled_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.CyclotomicChain.divisor_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.OddOrbit.certified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.OddOrbit.Seven.seven_from_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.OddOrbit.Seven.extend_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.OddOrbit.Seven.family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.OddOrbit.Seven.example_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.OddOrbit.Seven.examples' depends on axioms: [propext, Classical.choice, Quot.sound]

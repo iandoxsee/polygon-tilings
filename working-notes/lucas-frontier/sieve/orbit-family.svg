@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="414" viewBox="0 0 850 414" role="img" aria-labelledby="title desc"><title id="title">One support, two different witnesses</title><desc id="desc">Take P = 1 and index 55 = 5 × 11. Changing Q by the modulus changes the roots.</desc>
+<rect width="850" height="414" rx="16" fill="#f6f7f2"/>
+<g font-family="DejaVu Sans,sans-serif" fill="#17354b">
+<text x="28" y="42" text-anchor="start" fill="#17354b" font-size="24" font-weight="bold">One support, two different witnesses</text>
+<text x="28" y="76" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">Take P = 1 and index 55 = 5 × 11. Changing Q by the modulus changes the roots.</text>
+<text x="28" y="120" text-anchor="start" fill="#17354b" font-size="20" font-weight="bold">Q = 54,990</text>
+<rect x="28" y="139" width="390" height="48" rx="8" fill="#e5ebef"/>
+<text x="223.0" y="169.3" text-anchor="middle" fill="#17354b" font-size="18" font-weight="bold">Complex roots</text>
+<rect x="28" y="197" width="390" height="54" rx="8" fill="#d1ebe1"/>
+<text x="223.0" y="231.35" text-anchor="middle" fill="#135750" font-size="21" font-weight="bold">Witness  661</text>
+<text x="432" y="120" text-anchor="start" fill="#17354b" font-size="20" font-weight="bold">Q = −126,226,691</text>
+<rect x="432" y="139" width="390" height="48" rx="8" fill="#e5ebef"/>
+<text x="627.0" y="169.3" text-anchor="middle" fill="#17354b" font-size="18" font-weight="bold">Real roots</text>
+<rect x="432" y="197" width="390" height="54" rx="8" fill="#d1ebe1"/>
+<text x="627.0" y="231.35" text-anchor="middle" fill="#135750" font-size="21" font-weight="bold">Witness  109</text>
+<text x="28" y="292" text-anchor="start" fill="#17354b" font-size="16" font-weight="normal">Both sequences have witnesses at every product above two of these primes</text>
+<rect x="28" y="311" width="73" height="42" rx="8" fill="#e5ebef"/>
+<text x="64.5" y="338.3" text-anchor="middle" fill="#17354b" font-size="18" font-weight="bold">2</text>
+<rect x="108" y="311" width="73" height="42" rx="8" fill="#e5ebef"/>
+<text x="144.5" y="338.3" text-anchor="middle" fill="#17354b" font-size="18" font-weight="bold">3</text>
+<rect x="188" y="311" width="73" height="42" rx="8" fill="#f8e0d2"/>
+<text x="224.5" y="338.3" text-anchor="middle" fill="#963c1c" font-size="18" font-weight="bold">5</text>
+<rect x="268" y="311" width="73" height="42" rx="8" fill="#f8e0d2"/>
+<text x="304.5" y="338.3" text-anchor="middle" fill="#963c1c" font-size="18" font-weight="bold">11</text>
+<rect x="348" y="311" width="73" height="42" rx="8" fill="#e5ebef"/>
+<text x="384.5" y="338.3" text-anchor="middle" fill="#17354b" font-size="18" font-weight="bold">17</text>
+<rect x="428" y="311" width="73" height="42" rx="8" fill="#e5ebef"/>
+<text x="464.5" y="338.3" text-anchor="middle" fill="#17354b" font-size="18" font-weight="bold">47</text>
+<rect x="508" y="311" width="73" height="42" rx="8" fill="#e5ebef"/>
+<text x="544.5" y="338.3" text-anchor="middle" fill="#17354b" font-size="18" font-weight="bold">59</text>
+<rect x="588" y="311" width="73" height="42" rx="8" fill="#e5ebef"/>
+<text x="624.5" y="338.3" text-anchor="middle" fill="#17354b" font-size="18" font-weight="bold">61</text>
+<rect x="668" y="311" width="73" height="42" rx="8" fill="#e5ebef"/>
+<text x="704.5" y="338.3" text-anchor="middle" fill="#17354b" font-size="18" font-weight="bold">73</text>
+<rect x="748" y="311" width="73" height="42" rx="8" fill="#e5ebef"/>
+<text x="784.5" y="338.3" text-anchor="middle" fill="#17354b" font-size="18" font-weight="bold">89</text>
+<text x="28" y="389" text-anchor="start" fill="#17354b" font-size="16" font-weight="normal">Any nonnegative exponents are allowed. The theorem permits additional primes.</text>
+</g></svg>
