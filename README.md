@@ -259,6 +259,12 @@ A separate [analysis of sign orbits](working-notes/lucas-frontier/sieve/orbit-ra
 
 ![The end and midpoint comparisons at 45.](working-notes/lucas-frontier/sieve/odd-radical.svg)
 
+**Bounding the inverse-slope symmetry.** A [polynomial argument and a Kloosterman sum](working-notes/lucas-frontier/sieve/reflection-bound.md) show that for any fixed number of distinct odd index primes, the reflection equations can hold at only finitely many odd radicals. A [second counting argument](working-notes/lucas-frontier/sieve/singleton-note.md) treats a large prime occurring once. These are steps in the proof. They assume the earlier cutoff conclusion and do not address returning primes. [Numerical checks](working-notes/lucas-frontier/sieve/audit_reflection_bound.py) and [counting examples](working-notes/lucas-frontier/sieve/check_singleton.py) illustrate the arguments.
+
+![A shift by ten at index 315.](working-notes/lucas-frontier/sieve/reflection-bound.svg)
+
+![Comparing residue classes in a single interval.](working-notes/lucas-frontier/sieve/singleton-note.svg)
+
 **Lehmer sequences.** The [extension beyond Lucas sequences](working-notes/lucas-frontier/sieve/lehmer-support.md) gives the same density-one conclusion for prime sets. A stronger bound on multiples still needs extra hypotheses. The example below shows where one proof loses the information it needs.
 
 ![Splitting both places in a larger field can reduce a positive height gap to zero.](working-notes/lucas-frontier/sieve/lehmer-support.svg)
