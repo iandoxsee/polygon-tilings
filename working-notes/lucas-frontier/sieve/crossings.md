@@ -118,13 +118,46 @@ Take $t=\pm1/2,\pm1/4$. The first count $A(t)$ of §4, now on this $I$, must mak
 
 A hit at $1/4$ requires $4i=s-j$ with $1\le i\le d$ and a hit at $-1/4$ requires $4i=s+j$. These are the only possibilities because $j$ is odd and $4i<2s$. If $4d<s$ the second count is empty. Otherwise the first counts the entire class $j\equiv s\bmod4$ in $I$, an even count. Either case contradicts the required parity.
 
-## 6. Scope and checks
+## 6. Why the old-prime exception matters
+
+Can we just insert the missing local bits in these same tests? Here is a counterexample to that approach. Take
+
+$$
+ (P,Q)=(61,6686),\qquad N=12321=3^2\cdot37^2.
+$$
+
+The prime 37 first divides at 9 and occurs to order one in the cyclotomic factor at $N$. The actual cutoff is $4661$, determined by the sign changes in $U_1,\ldots,U_N$. Indeed if $\theta=\arccos(P/(2\sqrt Q))$ then $U_j$ has the sign of $\sin(j\theta)$ and $k=\lfloor N\theta/\pi\rfloor$. The trace at the old place is $P^2/Q-2\equiv23\pmod{37}$. This lets us compute the quadratic character of each test unit by the trace recurrence.
+
+This cutoff satisfies the selected lower tests at $s=111$ and all eight upper comparisons of §4 when the old bit is included. At $r=12211$ we get
+
+| Level | Real bit | Reference bit | Old bit |
+|---|---|---|---|
+| $N=12321$ | 1 | 0 | 1 |
+| $N/37=333$ | 0 | 0 | 1 |
+
+The first row satisfies the corrected test. The extra row contradicts it. More precisely, the reference at 333 is the relative norm of the top reference, which is 1 modulo four because 37 repeats. The old bits are equal by Frobenius. In the [paired comparison](compression.md#why-the-paired-equation-holds) they cancel, leaving different real and reference parities. Thus this example **has** a witness. It shows that the proof needs more information in the old-prime case. It does not show that pairing at these slopes always suffices.
+
+See [exact calculation](old_crossings.py) and [all the bits](old_crossings.txt).
+
+**Pairing the same slopes still leaves a gap.** A second input is
+
+$$
+ (P,Q)=(5831,8502022),\qquad N=7027801=11^2\cdot241^2.
+$$
+
+Here $k=33281$. The prime 241 first appears at 121 and has valuation one in the cyclotomic factor at $N$. The trace at this prime is 80. The selected lower tests in the audit at $s=2651$ pass with their local bits. At all eight upper tests, both the corrected top comparison and the extra comparison at $N/241$ pass. Their paired versions therefore pass too. The extra test $r=5$ at $N$ gives real, reference and old bits $0,0,1$ respectively, a contradiction under missing witness.
+
+The [reproduction](paired_limit.py) brackets $k$ using rational Taylor bounds and Machin's identity for $\pi$. It checks the cyclotomic valuation by Möbius inversion on valuations of the recurrence terms obtained by binary powering modulo $241^6$. See [the eight comparisons](paired_limit.txt). Both examples concern the finite choices of multipliers used here. Neither satisfies all necessary sign equations.
+
+## 7. Scope and checks
 
 * [Crossings.lean](Crossings.lean) checks the two final contradictions for arbitrary finite filters with the stated parity inputs and comparisons. See [axioms](crossings-lean.txt). The passage from Lucas failure to those inputs, including reciprocity, is outside Lean.
 * [The audit](audit_crossings.py) computes (1) by actual modular inversion and (2) by the unfurled floor sums, for every cutoff on 123 levels. It also checks the reference by Jacobi symbols of $\Phi_N(2)$ through 4000 on these levels. See [output](audit_crossings.txt). On levels admitting an old prime this checks only the equations with the old term set to zero. The proof uses no finite verification bound.
 
 ~~~sh
 python3 -B audit_crossings.py | diff - audit_crossings.txt  # requires SymPy
+python3 -B old_crossings.py | diff - old_crossings.txt  # requires SymPy
+python3 -B paired_limit.py | diff - paired_limit.txt  # requires SymPy
 cd ../../lean
 lake env lean ../lucas-frontier/sieve/Crossings.lean | diff - ../lucas-frontier/sieve/crossings-lean.txt
 ~~~

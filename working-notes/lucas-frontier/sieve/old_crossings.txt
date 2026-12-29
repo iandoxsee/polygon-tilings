@@ -1,0 +1,11 @@
+N 12321 k 4661 old prime 37 first at 9, all selected lower tests pass
+r, real bit, reference bit, old bit
+12433 1 1 0
+37187 0 0 0
+12211 1 0 1
+36743 1 1 0
+6217 1 0 1
+24755 0 0 0
+18427 1 1 0
+49175 1 1 0
+Extra level 333 at 12211 gives 0 0 1

@@ -1,0 +1,11 @@
+N 7027801 k 33281 old prime 241 first at 121, all selected lower tests pass
+r, real bit, reference bit, old bit, real bit downstairs, old bit downstairs
+7030453 0 1 1 1 1
+21088707 1 0 1 1 1
+7025151 1 0 1 1 1
+21078103 0 1 1 1 1
+3515227 1 0 1 1 1
+14058255 0 0 0 0 0
+10540377 0 1 1 1 1
+28108555 1 1 0 0 0
+Additional test 5 at N gives 0 0 1
