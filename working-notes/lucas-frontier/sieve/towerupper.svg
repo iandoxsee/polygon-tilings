@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="325" viewBox="0 0 850 325" role="img" aria-labelledby="title desc">
+<title id="title">How high must we go to guarantee full new rank?</title><desc id="desc">Each bar ends at a sufficient exponent j for a prime power qʲ. Shorter is better.</desc>
+<rect width="850" height="325" rx="15" fill="#f6f7f2"/><g font-family="DejaVu Sans,sans-serif">
+<text x="29" y="41" text-anchor="start" fill="#17354b" font-size="24" font-weight="700">How high must we go to guarantee full new rank?</text>
+<text x="30" y="72" text-anchor="start" fill="#17354b" font-size="16" font-weight="400">Each bar ends at a sufficient exponent j for a prime power qʲ. Shorter is better.</text>
+<text x="30" y="136" text-anchor="start" fill="#17354b" font-size="18" font-weight="700">q = 257</text>
+<text x="154" y="116" text-anchor="start" fill="#17354b" font-size="15" font-weight="400">Previous</text>
+<rect x="237" y="97" width="129.5" height="25" rx="5" fill="#27577b"/>
+<text x="374.5" y="116" text-anchor="start" fill="#17354b" font-size="16" font-weight="700">185</text>
+<text x="154" y="150" text-anchor="start" fill="#17354b" font-size="15" font-weight="400">New</text>
+<rect x="237" y="131" width="81.89999999999999" height="25" rx="5" fill="#146b61"/>
+<text x="326.9" y="150" text-anchor="start" fill="#17354b" font-size="16" font-weight="700">117</text>
+<text x="30" y="231" text-anchor="start" fill="#17354b" font-size="18" font-weight="700">q = 1093</text>
+<text x="154" y="211" text-anchor="start" fill="#17354b" font-size="15" font-weight="400">Previous</text>
+<rect x="237" y="192" width="504.7" height="25" rx="5" fill="#27577b"/>
+<text x="749.7" y="211" text-anchor="start" fill="#17354b" font-size="16" font-weight="700">721</text>
+<text x="154" y="245" text-anchor="start" fill="#17354b" font-size="15" font-weight="400">New</text>
+<rect x="237" y="226" width="216.29999999999998" height="25" rx="5" fill="#146b61"/>
+<text x="461.29999999999995" y="245" text-anchor="start" fill="#17354b" font-size="16" font-weight="700">309</text>
+<text x="30" y="304" text-anchor="start" fill="#17354b" font-size="16" font-weight="400">The estimate leaves open what happens at the square, j = 2, for general primes.</text>
+</g></svg>

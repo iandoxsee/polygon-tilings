@@ -1,0 +1,1 @@
+'FirstPrimes.EvenComparison.lucas' depends on axioms: [propext, Classical.choice, Quot.sound]

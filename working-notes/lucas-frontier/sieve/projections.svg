@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="323" viewBox="0 0 850 323" role="img" aria-labelledby="title desc">
+<title id="title">Exactly how often do the smaller-field tests pass?</title><desc id="desc">Fix h = 105 and let q run over primes congruent to 209 modulo 420.</desc>
+<rect width="850" height="323" rx="15" fill="#f6f7f2"/><g font-family="DejaVu Sans,sans-serif">
+<text x="29" y="41" text-anchor="start" fill="#17354b" font-size="24" font-weight="700">Exactly how often do the smaller-field tests pass?</text>
+<text x="30" y="72" text-anchor="start" fill="#17354b" font-size="16" font-weight="400">Fix h = 105 and let q run over primes congruent to 209 modulo 420.</text>
+<rect x="30" y="96" width="255" height="60" rx="5" fill="#dcf0e7"/>
+<text x="157.5" y="132.0" text-anchor="middle" fill="#146b61" font-size="25" font-weight="700">12 × 12</text>
+<text x="157" y="181" text-anchor="middle" fill="#17354b" font-size="15" font-weight="700">odd and even endpoints</text>
+<rect x="297" y="96" width="255" height="60" rx="5" fill="#dcf0e7"/>
+<text x="424.5" y="132.0" text-anchor="middle" fill="#146b61" font-size="25" font-weight="700">× 24</text>
+<text x="424" y="181" text-anchor="middle" fill="#17354b" font-size="15" font-weight="700">choices of prime above q</text>
+<rect x="564" y="96" width="255" height="60" rx="5" fill="#146b61"/>
+<text x="691.5" y="132.0" text-anchor="middle" fill="white" font-size="25" font-weight="700">= 3,456</text>
+<text x="691" y="181" text-anchor="middle" fill="#17354b" font-size="15" font-weight="700">distinct passing patterns</text>
+<rect x="30" y="204" width="790" height="53" rx="5" fill="#e2ebf2"/>
+<text x="425.0" y="236.5" text-anchor="middle" fill="#27577b" font-size="21" font-weight="700">3,456 out of 4,194,304 possible patterns   ≈   0.0824%</text>
+<text x="30" y="285" text-anchor="start" fill="#17354b" font-size="16" font-weight="400">This is the limiting fraction that survives the projection. A surviving prime</text>
+<text x="30" y="306" text-anchor="start" fill="#17354b" font-size="16" font-weight="400">still has to satisfy the equations from the larger field.</text>
+</g></svg>

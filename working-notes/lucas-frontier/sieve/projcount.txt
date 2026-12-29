@@ -1,0 +1,5 @@
+Reference comparisons: 48
+Orbit entries: 3456
+Distinct restrictions: 3444
+Multiplicity histogram: [(1, 3432), (2, 12)]
+Distinct restrictions including conjugates of E_3: 3456

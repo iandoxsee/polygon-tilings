@@ -1,0 +1,19 @@
+5 extreme subsets checked 4 four-position differences 25
+7 extreme subsets checked 12 four-position differences 125
+11 extreme subsets checked 80 four-position differences 3125
+13 extreme subsets checked 192 four-position differences 15625
+17 extreme subsets checked 1024 four-position differences 390625
+prime, w, new cutoff, previous cutoff
+5 1 6 4
+7 1 6 4
+11 1 9 7
+13 1 9 7
+17 1 13 12
+31 1 14 13
+43 1 19 19
+73 1 29 37
+127 1 45 55
+257 1 117 185
+509 1 236 366
+1093 2 309 721
+839 square deficiency 0 upper bound 838

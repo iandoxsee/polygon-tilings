@@ -24,6 +24,30 @@ At every Fibonacci index from 13 onward, some prime appears for the first time w
 
 ![Two example indices lead to one parity contradiction](working-notes/fibonacci/unrestricted.svg)
 
+**Lucas sequences · How far can the sign tests go?**
+
+These five results concern the Lucas sequence $U_0=0$, $U_1=1$, $U_{n+2}=PU_{n+1}-QU_n$ with coprime nonzero $P,Q$, $Q\equiv2\bmod4$ and $P^2<4Q$. We want a prime outside the discriminant that first appears at a given index and has odd exponent there. The [general conjecture](https://arxiv.org/abs/1212.6306) remains open. These are working drafts for review.
+
+**How much can smaller fields decide?** For an odd squarefree composite $h$, [one equation on all units](working-notes/lucas-frontier/sieve/projections.md) bounds the frequency of possible failures at $hq$ or $2hq$ as the prime $q$ varies, even allowing the coefficients to change. For $h=105$ and primes $q\equiv209\bmod420$, [exactly 27 in 32,768](working-notes/lucas-frontier/sieve/projcount.md) survive this equation in the limit. Actual failures could be rarer or absent.
+
+![The exact count of passing characters at 105](working-notes/lucas-frontier/sieve/projections.svg)
+
+**When do other primes cancel the test?** The [weighted criterion](working-notes/lucas-frontier/sieve/uniformop.md) allows repeated primes previously excluded, including 257. For example, take $N=257^a M$ with $a\ge2$ and $M>1$ odd with up to 98 distinct prime factors, each of order 256 modulo 257. The argument gives the required prime at both $N$ and $2N$.
+
+![The total cost of other prime factors when 257 repeats](working-notes/lucas-frontier/sieve/uniformop.svg)
+
+**Can more multipliers always detect a contradiction?** [One family of cutoffs](working-notes/lucas-frontier/sieve/adaptive.md) passes a growing list of tests, even after shifting by powers of the cofactor in both directions. This identifies a limitation of one projection. It gives no counterexample to the conjecture.
+
+![Two families of shifts handled by one cutoff](working-notes/lucas-frontier/sieve/adaptive.svg)
+
+**What happens at higher prime powers?** The [chain argument](working-notes/lucas-frontier/sieve/towerupper.md) lowers the exponent sufficient for full rank of the new signs at many primes. It gives a separate bound at the square under extra arithmetic hypotheses.
+
+![Sufficient exponents at 257 and 1093](working-notes/lucas-frontier/sieve/towerupper.svg)
+
+**What has Lean checked?** [One cutoff for all sine-unit tests](working-notes/lucas-frontier/sieve/even-comparison.md) gives the arithmetic comparison for every odd conductor above three, including tests at its divisors. The step from a missing prime to the restricted factorization and the density count remain outside this formalization.
+
+![Two choices of index at conductor 15](working-notes/lucas-frontier/sieve/even-comparison.svg)
+
 **Lucas sequences · One repeated prime and arbitrarily many other primes**
 
 For coprime nonzero $P,Q$ with $Q\equiv2\bmod4$ and $P^2<4Q$, the [new criterion](working-notes/lucas-frontier/sieve/support.md) gives a prime appearing for the first time to odd order at both $N$ and $2N$ for a family of odd indices $N$ with **no bound on the number of prime factors**. For example, take any power of 7 from the second onward and multiply it by any nonempty product of odd primes congruent to 2, 3, 4 or 5 modulo 7. The general test passed for 663 choices of the repeated prime. [Lean](working-notes/lucas-frontier/sieve/ShiftProducts.lean) checks the algebra that makes the number of other primes irrelevant.
