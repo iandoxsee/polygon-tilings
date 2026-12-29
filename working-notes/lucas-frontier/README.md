@@ -28,6 +28,10 @@ For real roots the [Padé argument](sieve/balanced-pade.md) compares a putative 
 
 ![Two ways to group the real and 3-adic signs.](sieve/balanced-pade.svg)
 
+The [explicit height estimate](sieve/height-gap.md) gives a second test for square values, uniform over number fields. It can work below a three-quarter share when the input has large enough height.
+
+![Halving the gap from an even split quadruples the required height per degree.](sieve/height-gap.svg)
+
 The [complex-root Padé argument](sieve/complex-pade.md) covers the same range except for specified returns of the largest prime. Among cube-full indices through $X$, the draft bounds possible failures by $O(X^{4/21})$, compared with at least $\lfloor X^{1/3}\rfloor$ cubes.
 
 ![Weights of the two prime powers in 36.](sieve/complex-pade.svg)

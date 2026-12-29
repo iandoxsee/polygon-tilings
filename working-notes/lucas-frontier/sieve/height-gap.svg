@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="360" viewBox="0 0 850 360" role="img" aria-labelledby="title desc"><title id="title">A larger height can offset a smaller gap</title><desc id="desc">The test rules out a square when height divided by degree exceeds the value shown.</desc>
+<rect width="850" height="360" rx="16" fill="#f6f7f2"/>
+<g font-family="DejaVu Sans,sans-serif" fill="#17354b">
+<text x="28" y="42" text-anchor="start" fill="#17354b" font-size="24" font-weight="bold">A larger height can offset a smaller gap</text>
+<text x="28" y="76" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">The test rules out a square when height divided by degree exceeds the value shown.</text>
+<text x="28" y="132" text-anchor="start" fill="#17354b" font-size="17" font-weight="bold">100% share</text>
+<rect x="200" y="106" width="112" height="37" rx="8" fill="#d1ebe1"/>
+<text x="256.0" y="130.1" text-anchor="middle" fill="#135750" font-size="16" font-weight="bold">800</text>
+<text x="790" y="131" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">800 bits</text>
+<text x="28" y="186" text-anchor="start" fill="#17354b" font-size="17" font-weight="bold">75% share</text>
+<rect x="200" y="160" width="112" height="37" rx="8" fill="#d1ebe1"/>
+<text x="256.0" y="184.1" text-anchor="middle" fill="#135750" font-size="16" font-weight="bold">800</text>
+<rect x="320" y="160" width="112" height="37" rx="8" fill="#e5ebef"/>
+<text x="376.0" y="184.1" text-anchor="middle" fill="#17354b" font-size="16" font-weight="bold">× 4</text>
+<text x="790" y="185" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">3,200 bits</text>
+<text x="28" y="240" text-anchor="start" fill="#17354b" font-size="17" font-weight="bold">62.5% share</text>
+<rect x="200" y="214" width="112" height="37" rx="8" fill="#d1ebe1"/>
+<text x="256.0" y="238.1" text-anchor="middle" fill="#135750" font-size="16" font-weight="bold">800</text>
+<rect x="320" y="214" width="112" height="37" rx="8" fill="#e5ebef"/>
+<text x="376.0" y="238.1" text-anchor="middle" fill="#17354b" font-size="16" font-weight="bold">× 4</text>
+<rect x="440" y="214" width="112" height="37" rx="8" fill="#e5ebef"/>
+<text x="496.0" y="238.1" text-anchor="middle" fill="#17354b" font-size="16" font-weight="bold">× 4</text>
+<text x="790" y="239" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">12,800 bits</text>
+<text x="28" y="294" text-anchor="start" fill="#17354b" font-size="17" font-weight="bold">56.25% share</text>
+<rect x="200" y="268" width="112" height="37" rx="8" fill="#d1ebe1"/>
+<text x="256.0" y="292.1" text-anchor="middle" fill="#135750" font-size="16" font-weight="bold">800</text>
+<rect x="320" y="268" width="112" height="37" rx="8" fill="#e5ebef"/>
+<text x="376.0" y="292.1" text-anchor="middle" fill="#17354b" font-size="16" font-weight="bold">× 4</text>
+<rect x="440" y="268" width="112" height="37" rx="8" fill="#e5ebef"/>
+<text x="496.0" y="292.1" text-anchor="middle" fill="#17354b" font-size="16" font-weight="bold">× 4</text>
+<rect x="560" y="268" width="112" height="37" rx="8" fill="#e5ebef"/>
+<text x="616.0" y="292.1" text-anchor="middle" fill="#17354b" font-size="16" font-weight="bold">× 4</text>
+<text x="790" y="293" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">51,200 bits</text>
+<text x="29" y="338" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">Halving the distance from a 50–50 split multiplies the required ratio by four.</text>
+</g></svg>

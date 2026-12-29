@@ -46,6 +46,10 @@ For real roots the [Padé argument](working-notes/lucas-frontier/sieve/balanced-
 
 ![Two ways to group the real and 3-adic signs.](working-notes/lucas-frontier/sieve/balanced-pade.svg)
 
+The [explicit height estimate](working-notes/lucas-frontier/sieve/height-gap.md) gives a second test for square values, uniform over number fields. It can work below a three-quarter share when the input has large enough height.
+
+![Halving the gap from an even split quadruples the required height per degree.](working-notes/lucas-frontier/sieve/height-gap.svg)
+
 The [complex-root Padé argument](working-notes/lucas-frontier/sieve/complex-pade.md) covers the same range except for specified returns of the largest prime. Among cube-full indices through $X$, the draft bounds possible failures by $O(X^{4/21})$, compared with at least $\lfloor X^{1/3}\rfloor$ cubes.
 
 ![Weights of the two prime powers in 36.](working-notes/lucas-frontier/sieve/complex-pade.svg)
