@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="325" viewBox="0 0 850 325" role="img" aria-labelledby="title desc"><title id="title">One jump that survives every cancellation</title><desc id="desc">Each test adds a few shifted interval indicators modulo two.</desc>
+<rect width="850" height="325" rx="16" fill="#f6f7f2"/>
+<g font-family="DejaVu Sans,sans-serif" fill="#17354b">
+<text x="28" y="42" text-anchor="start" fill="#17354b" font-size="24" font-weight="bold">One jump that survives every cancellation</text>
+<text x="28" y="76" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">Each test adds a few shifted interval indicators modulo two.</text>
+<text x="26" y="137" text-anchor="start" fill="#17354b" font-size="17" font-weight="bold">First interval</text>
+<rect x="214" y="114" width="586" height="32" fill="#e2e7e9" rx="4"/>
+<rect x="260" y="114" width="320" height="32" fill="#14695b" rx="3"/>
+<text x="26" y="194" text-anchor="start" fill="#17354b" font-size="17" font-weight="bold">Second interval</text>
+<rect x="214" y="171" width="586" height="32" fill="#e2e7e9" rx="4"/>
+<rect x="447" y="171" width="242" height="32" fill="#14695b" rx="3"/>
+<text x="26" y="251" text-anchor="start" fill="#17354b" font-size="17" font-weight="bold">Parity</text>
+<rect x="214" y="228" width="586" height="32" fill="#e2e7e9" rx="4"/>
+<rect x="260" y="228" width="187" height="32" fill="#14695b" rx="3"/>
+<rect x="580" y="228" width="109" height="32" fill="#14695b" rx="3"/>
+<line x1="260" y1="97" x2="260" y2="270" stroke="#ac4e21" stroke-width="3" stroke-dasharray="5 4"/>
+<text x="26" y="302" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">An irrational endpoint cannot coincide with a rationally shifted copy in the limit.</text>
+</g></svg>

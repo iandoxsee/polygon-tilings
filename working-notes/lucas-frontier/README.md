@@ -18,6 +18,14 @@ A witness is a prime outside the discriminant that first appears at index $n$ an
 | Either | [All sufficiently large $2^b p^a t$ with a dominant exponent](sieve/large-layer.md), for example $p=3$ and odd $t<3^{(a-3)/3}$ prime to 3 | One threshold per sequence for the stated range |
 | Either | [Odd parts passing a bounded sign test](sieve/moving.md), with its coefficient and sampling conditions | Threshold depends on sequence and test weight |
 
+The [interval argument](sieve/sparse-signatures.md) gives another sufficient condition for complex roots. If $Q\not\equiv2\pmod4$ and a unit in the real cyclotomic field has between 1 and a fixed number of negative conjugates, all sufficiently large such indices have witnesses. When $Q\equiv2\pmod4$, two different normalized sequences cannot keep failing together on these indices.
+
+![A jump in interval parity survives at an irrational boundary.](sieve/sparse-signatures.svg)
+
+The [signature survey](sieve/sign-distance.md) found a unit with at most four negative signs at all 980 products of two distinct odd primes through 5000. A larger example with twelve primes needs at least sixteen within the tested family of units. It does not contradict the Lucas conjecture.
+
+![Four independent parity constraints force at least sixteen marked positions.](sieve/sign-distance.svg)
+
 The first result uses the [third](sieve/thirds.md) and [sixth](sieve/sixths.md) intervals, [digit recovery](sieve/lifted-digits.md) and [base two](sieve/two-base.md). At the boundary $U_{13}(1,2)=-1$.
 
 ![The prime-power threshold is strict.](sieve/linear.svg)

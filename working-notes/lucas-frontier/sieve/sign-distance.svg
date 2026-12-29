@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="324" viewBox="0 0 850 324" role="img" aria-labelledby="title desc"><title id="title">Parity along four independent directions</title><desc id="desc">In a nonempty slice, the remaining directions still impose even parity.</desc>
+<rect width="850" height="324" rx="16" fill="#f6f7f2"/>
+<g font-family="DejaVu Sans,sans-serif" fill="#17354b">
+<text x="28" y="42" text-anchor="start" fill="#17354b" font-size="24" font-weight="bold">Parity along four independent directions</text>
+<text x="28" y="76" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">In a nonempty slice, the remaining directions still impose even parity.</text>
+<text x="119" y="121" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">One direction</text>
+<circle cx="103.5" cy="191.0" r="9" fill="#14695b"/>
+<circle cx="134.5" cy="191.0" r="9" fill="#14695b"/>
+<text x="119" y="268" text-anchor="middle" fill="#17354b" font-size="16" font-weight="bold">2 or more</text>
+<text x="320" y="121" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">Two</text>
+<circle cx="304.5" cy="178.5" r="9" fill="#14695b"/>
+<circle cx="335.5" cy="178.5" r="9" fill="#14695b"/>
+<circle cx="304.5" cy="203.5" r="9" fill="#14695b"/>
+<circle cx="335.5" cy="203.5" r="9" fill="#14695b"/>
+<text x="320" y="268" text-anchor="middle" fill="#17354b" font-size="16" font-weight="bold">4 or more</text>
+<text x="521" y="121" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">Three</text>
+<circle cx="474.5" cy="178.5" r="9" fill="#14695b"/>
+<circle cx="505.5" cy="178.5" r="9" fill="#14695b"/>
+<circle cx="536.5" cy="178.5" r="9" fill="#14695b"/>
+<circle cx="567.5" cy="178.5" r="9" fill="#14695b"/>
+<circle cx="474.5" cy="203.5" r="9" fill="#14695b"/>
+<circle cx="505.5" cy="203.5" r="9" fill="#14695b"/>
+<circle cx="536.5" cy="203.5" r="9" fill="#14695b"/>
+<circle cx="567.5" cy="203.5" r="9" fill="#14695b"/>
+<text x="521" y="268" text-anchor="middle" fill="#17354b" font-size="16" font-weight="bold">8 or more</text>
+<text x="722" y="121" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">Four</text>
+<circle cx="675.5" cy="153.5" r="9" fill="#14695b"/>
+<circle cx="706.5" cy="153.5" r="9" fill="#14695b"/>
+<circle cx="737.5" cy="153.5" r="9" fill="#14695b"/>
+<circle cx="768.5" cy="153.5" r="9" fill="#14695b"/>
+<circle cx="675.5" cy="178.5" r="9" fill="#14695b"/>
+<circle cx="706.5" cy="178.5" r="9" fill="#14695b"/>
+<circle cx="737.5" cy="178.5" r="9" fill="#14695b"/>
+<circle cx="768.5" cy="178.5" r="9" fill="#14695b"/>
+<circle cx="675.5" cy="203.5" r="9" fill="#14695b"/>
+<circle cx="706.5" cy="203.5" r="9" fill="#14695b"/>
+<circle cx="737.5" cy="203.5" r="9" fill="#14695b"/>
+<circle cx="768.5" cy="203.5" r="9" fill="#14695b"/>
+<circle cx="675.5" cy="228.5" r="9" fill="#14695b"/>
+<circle cx="706.5" cy="228.5" r="9" fill="#14695b"/>
+<circle cx="737.5" cy="228.5" r="9" fill="#14695b"/>
+<circle cx="768.5" cy="228.5" r="9" fill="#14695b"/>
+<text x="722" y="268" text-anchor="middle" fill="#17354b" font-size="16" font-weight="bold">16 or more</text>
+<text x="26" y="304" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">Each new direction requires at least two nonempty copies of the previous slice.</text>
+</g></svg>
