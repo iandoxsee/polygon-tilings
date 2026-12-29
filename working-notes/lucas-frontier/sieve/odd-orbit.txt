@@ -1,0 +1,13 @@
+Lean (version 4.24.0, x86_64-unknown-linux-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+FirstPrimes.OddOrbit.fold_persists.{u} {X : Type u} {h : X → X} {f : X → Bool} (ho : OddPeriod h) (hf : ¬Invariant h f)
+  (ps : List (X → X)) (hp : ∀ (p : X → X), p ∈ ps → ContainsStep h p) : ¬Invariant h (List.foldl diff f ps)
+FirstPrimes.OddOrbit.exists_row.{u, v} {X : Type u} {h : X → X} {f : X → Bool} {I : Type v} (ho : OddPeriod h)
+  (hf : ¬Invariant h f) (ps : List (X → X)) (hp : ∀ (p : X → X), p ∈ ps → ContainsStep h p) (hne : ps ≠ []) (x : X)
+  (rot : I → X → X) (row : I → X → Bool) (hrot : ∀ (i : I) (p : X → X), p ∈ ps → ∀ (y : X), rot i (p y) = p (rot i y))
+  (hcover : ∀ (y : X), ∃ i, rot i x = y) (hrow : ∀ (i : I), ∃ c, ∀ (y : X), row i y = (f (rot i y) ^^ c)) :
+  ∃ i, List.foldl diff (row i) ps x = true
+'FirstPrimes.OddOrbit.odd_cancel' depends on axioms: [propext, Quot.sound]
+'FirstPrimes.OddOrbit.persists' depends on axioms: [propext, Quot.sound]
+'FirstPrimes.OddOrbit.fold_persists' depends on axioms: [propext, Quot.sound]
+'FirstPrimes.OddOrbit.exists_true' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.OddOrbit.exists_row' depends on axioms: [propext, Classical.choice, Quot.sound]

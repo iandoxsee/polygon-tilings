@@ -181,6 +181,10 @@ A separate [analysis of sign orbits](working-notes/lucas-frontier/sieve/orbit-ra
 
 ![A repeating angle keeps the jump nonzero.](working-notes/lucas-frontier/sieve/finite-tests.svg)
 
+**One set of primes, every product.** [The odd-orbit argument](working-notes/lucas-frontier/sieve/odd-orbit.md) gives a proof draft for both real and complex roots. Fix one coefficient, a finite set of required primes and a target prime density below one. For almost every coprime choice of the other coefficient, a prime set exceeding that density and containing the required primes works for **every** product above two with arbitrary exponents. The set can depend on the sequence. [Lean](working-notes/lucas-frontier/sieve/OddOrbit.lean) verifies the abstract difference argument.
+
+![Adding a new prime preserves variation on a three-position cycle.](working-notes/lucas-frontier/sieve/odd-orbit.svg)
+
 **Lehmer sequences.** The [extension beyond Lucas sequences](working-notes/lucas-frontier/sieve/lehmer-support.md) gives the same density-one conclusion for prime sets. A stronger bound on multiples still needs extra hypotheses. The example below shows where one proof loses the information it needs.
 
 ![Splitting both places in a larger field can reduce a positive height gap to zero.](working-notes/lucas-frontier/sieve/lehmer-support.svg)

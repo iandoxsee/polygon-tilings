@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="419" viewBox="0 0 850 419" role="img" aria-labelledby="title desc"><title id="title">Adding a prime preserves the difference</title><desc id="desc">A three-position example from index 7. Positions are residues up to sign.</desc>
+<rect width="850" height="419" rx="16" fill="#f6f7f2"/>
+<g font-family="DejaVu Sans,sans-serif" fill="#17354b">
+<text x="28" y="42" text-anchor="start" fill="#17354b" font-size="24" font-weight="bold">Adding a prime preserves the difference</text>
+<text x="28" y="76" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">A three-position example from index 7. Positions are residues up to sign.</text>
+<text x="367" y="117" text-anchor="middle" fill="#17354b" font-size="18" font-weight="bold">1</text>
+<text x="475" y="117" text-anchor="middle" fill="#17354b" font-size="18" font-weight="bold">2</text>
+<text x="583" y="117" text-anchor="middle" fill="#17354b" font-size="18" font-weight="bold">4</text>
+<text x="28" y="157" text-anchor="start" fill="#17354b" font-size="18" font-weight="bold">Start with a test word</text>
+<rect x="318" y="129" width="98" height="42" rx="8" fill="#d1ebe1"/>
+<text x="367.0" y="157.0" text-anchor="middle" fill="#135750" font-size="20" font-weight="bold">1</text>
+<rect x="426" y="129" width="98" height="42" rx="8" fill="#d1ebe1"/>
+<text x="475.0" y="157.0" text-anchor="middle" fill="#135750" font-size="20" font-weight="bold">1</text>
+<rect x="534" y="129" width="98" height="42" rx="8" fill="#e5ebef"/>
+<text x="583.0" y="157.0" text-anchor="middle" fill="#17354b" font-size="20" font-weight="bold">0</text>
+<text x="650" y="157" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal"></text>
+<text x="28" y="209" text-anchor="start" fill="#17354b" font-size="18" font-weight="normal">Add prime 11</text>
+<rect x="318" y="181" width="98" height="42" rx="8" fill="#d1ebe1"/>
+<text x="367.0" y="209.0" text-anchor="middle" fill="#135750" font-size="20" font-weight="bold">1</text>
+<rect x="426" y="181" width="98" height="42" rx="8" fill="#e5ebef"/>
+<text x="475.0" y="209.0" text-anchor="middle" fill="#17354b" font-size="20" font-weight="bold">0</text>
+<rect x="534" y="181" width="98" height="42" rx="8" fill="#d1ebe1"/>
+<text x="583.0" y="209.0" text-anchor="middle" fill="#135750" font-size="20" font-weight="bold">1</text>
+<text x="650" y="209" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">Compare at 4x</text>
+<text x="28" y="261" text-anchor="start" fill="#17354b" font-size="18" font-weight="normal">Add prime 5</text>
+<rect x="318" y="233" width="98" height="42" rx="8" fill="#d1ebe1"/>
+<text x="367.0" y="261.0" text-anchor="middle" fill="#135750" font-size="20" font-weight="bold">1</text>
+<rect x="426" y="233" width="98" height="42" rx="8" fill="#d1ebe1"/>
+<text x="475.0" y="261.0" text-anchor="middle" fill="#135750" font-size="20" font-weight="bold">1</text>
+<rect x="534" y="233" width="98" height="42" rx="8" fill="#e5ebef"/>
+<text x="583.0" y="261.0" text-anchor="middle" fill="#17354b" font-size="20" font-weight="bold">0</text>
+<text x="650" y="261" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">Compare at 2x</text>
+<text x="28" y="313" text-anchor="start" fill="#17354b" font-size="18" font-weight="normal">Repeat 5 in the index</text>
+<rect x="318" y="285" width="98" height="42" rx="8" fill="#d1ebe1"/>
+<text x="367.0" y="313.0" text-anchor="middle" fill="#135750" font-size="20" font-weight="bold">1</text>
+<rect x="426" y="285" width="98" height="42" rx="8" fill="#e5ebef"/>
+<text x="475.0" y="313.0" text-anchor="middle" fill="#17354b" font-size="20" font-weight="bold">0</text>
+<rect x="534" y="285" width="98" height="42" rx="8" fill="#d1ebe1"/>
+<text x="583.0" y="313.0" text-anchor="middle" fill="#135750" font-size="20" font-weight="bold">1</text>
+<text x="650" y="313" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">Rotate by 2</text>
+<text x="28" y="368" text-anchor="start" fill="#17354b" font-size="16" font-weight="normal">1 means nonsquare. Adding a distinct prime compares two entries modulo two.</text>
+<text x="28" y="395" text-anchor="start" fill="#17354b" font-size="16" font-weight="normal">A repeated prime only rotates the entries. Both operations preserve variation.</text>
+</g></svg>
