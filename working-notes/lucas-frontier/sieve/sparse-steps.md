@@ -22,6 +22,12 @@ Work over $\mathbb F_2$ on the additive group of the prime field $\mathbb F_q$, 
 
 Form the binary array $A(x,y)=C(x)S(y)+S(x)C(y)$. For each $a\in H$ its sums over $x+ay=z$ all vanish. Writing $(aS)(x)=S(x/a)$, these sums are the coefficients of $C*(aS)+S*(aC)$, zero since $aC=(aS)*F$. If there were a point in the support of $A$, each of the $|H|$ lines through it would need a second point. They are distinct lines, so those points would all be different. Yet the whole array has at most $2uw$ points. Thus $A=0$ and taking $y$ with $S(y)=1$ gives the claim.
 
+[SparseLines.lean](SparseLines.lean) checks precisely the line count over any field, starting with the existence of a second point for every point and direction. The convolution identity and its application to Lucas signs are outside this formalization. Lean 4.24.0 reported only propext, Classical.choice and Quot.sound. To reproduce from the working-notes/lean project with mathlib built, run
+
+~~~sh
+lake env lean ../lucas-frontier/sieve/SparseLines.lean
+~~~
+
 For $S$ a convolution of factors $\delta_0+\delta_d$ with $d\ne0$, the kernel of convolution by $S$ consists of constants. Each factor has exactly this kernel since its step generates the additive group, and its image has sum zero, which excludes the nonzero constant since $q$ is odd. In particular $S\ne0$. Thus $C=0$ or $S$ implies $F$ is constant off zero, by subtracting $0$ or $\delta_0$.
 
 ## 2. The period from a single prime
