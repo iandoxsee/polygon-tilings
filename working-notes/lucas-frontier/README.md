@@ -12,6 +12,12 @@ For coprime nonzero integers $P,Q$ with $Q\equiv2\bmod4$ and $P^2<4Q$, the [pair
 
 ![Twelve tests eliminate all candidate pairs at cofactor 105](sieve/bridge.svg)
 
+**Lucas sequences · When do two lower equations agree?**
+
+The [interval operator theorem](sieve/pair_glue.md) applies to every pair of distinct odd primes. Once each lower level can be solved separately with the prescribed upper output, at most one extra bit decides whether they can be solved together. Lean verifies the criterion even in singular cases. The unrestricted claim about the specific Lucas targets remains open.
+
+![The mixed pair at 65 passes both parity checks but cannot occur](sieve/pair_glue.svg)
+
 **Lucas sequences · Testing two factors at a time**
 
 The [joint test](sieve/pair_span.md) covers an unbounded family. Take an odd squarefree index $N=hq$ with largest prime $q$. If two distinct prime factors of $h$ have product between 21 and 300, the draft gives a prime appearing for the first time with odd exponent at $N$, and another at $2N$. It assumes coprime nonzero $P,Q$ with $Q\equiv2\bmod4$ and $P^2<4Q$. The [Lean proof](sieve/pair-lean.md) rules out the paired floor and inverse equations through product 300. The arithmetic implication from a missing prime to these equations remains a draft.

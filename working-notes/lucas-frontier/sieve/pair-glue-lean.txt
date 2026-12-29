@@ -1,0 +1,13 @@
+Lean (version 4.24.0, x86_64-unknown-linux-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+'FirstPrimes.PairGlue.one_bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.PairGlue.joint_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.PairGlue.convolution_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.PairGlue.convolution_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.PairGlue.interval_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.PairGlue.interval_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.PairGlue.average_alone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.PairGlue.shared_bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.PairGlue.Sharp.planted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.PairGlue.Sharp.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.PairGlue.Sharp.labels' depends on axioms: [propext, Quot.sound]
+'FirstPrimes.PairGlue.Sharp.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]

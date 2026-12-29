@@ -58,7 +58,7 @@ $$
 $$
 These are equations on $Y$ alone. If $A$ is invertible for convolution, (F) and (C) suffice. Take $W=A^{-1}*E|_{G_m}$, then cancel $\pi_r A$ in (C) using $\pi_r(A^{-1})$. For example, if $G_m$ has order a power of two and $A$ has odd support size, raising $A$ to the group order gives the identity by Frobenius in characteristic two.
 
-For singular $A$, the program adds some necessary checks. A zero kernel gives zero output, a constant kernel gives constant output, and all constant-one kernels give the same sum of the $Z_j$. If $A$ has the same parity on every coset of a cyclic subgroup, the sums of $E$ over those cosets are all that parity times $\sum_j Z_j$. This follows by translating the cosets by $j$. The extra checks are not claimed sufficient in general.
+For singular $A$, the program adds some necessary checks. A zero kernel gives zero output, a constant kernel gives constant output, and all constant-one kernels give the same sum of the $Z_j$. If $A$ has the same parity on every coset of a cyclic subgroup, the sums of $E$ over those cosets are all that parity times $\sum_j Z_j$. This follows by translating the cosets by $j$. The extra checks are not claimed sufficient in general. The [one-bit theorem](pair_glue.md) gives an exact criterion for (R), including singular kernels.
 
 ## Evidence and remaining question
 

@@ -1,0 +1,12 @@
+lower group orders | cutoffs | coupled | coupled with nonzero upper projection
+one_odd 15361 848 0
+both_even 3144 60 58
+first nonzero moments (p, s) | coupled cutoffs
+(0, 0) 765
+(0, 1) 45
+(1, 0) 40
+(1, 1) 41
+(1, 2) 6
+(1, 3) 9
+(1, 4) 1
+(1, 7) 1

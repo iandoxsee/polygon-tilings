@@ -1,0 +1,4 @@
+type F upper separate joint
+invertible 132 132 2 2
+singular 6192 23 0 0
+coupled 8 2 0 0
