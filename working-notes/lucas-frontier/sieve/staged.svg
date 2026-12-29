@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="350" viewBox="0 0 850 350" role="img" aria-labelledby="title desc">
+<title id="title">Two primes  /  narrowing the search</title><desc id="desc">Each row adds fractions whose denominators divide D. Bars count residue classes.</desc>
+<rect width="850" height="350" rx="15" fill="#f6f7f2"/><g font-family="DejaVu Sans,sans-serif">
+<text x="29" y="41" text-anchor="start" fill="#17354b" font-size="24" font-weight="700">Two primes  /  narrowing the search</text>
+<text x="30" y="72" text-anchor="start" fill="#17354b" font-size="16" font-weight="400">Each row adds fractions whose denominators divide D. Bars count residue classes.</text>
+<text x="113" y="118" text-anchor="end" fill="#17354b" font-size="16" font-weight="700">start</text>
+<rect x="138" y="99" width="580" height="24" rx="5" fill="#e0e8e9"/>
+<rect x="138" y="99" width="580" height="24" rx="5" fill="#0c6a61"/>
+<text x="794" y="118" text-anchor="end" fill="#214d72" font-size="17" font-weight="700">2,352</text>
+<text x="113" y="157" text-anchor="end" fill="#17354b" font-size="16" font-weight="700">D = 1</text>
+<rect x="138" y="138" width="580" height="24" rx="5" fill="#e0e8e9"/>
+<rect x="138" y="138" width="546" height="24" rx="5" fill="#0c6a61"/>
+<text x="794" y="157" text-anchor="end" fill="#214d72" font-size="17" font-weight="700">2,214</text>
+<text x="113" y="196" text-anchor="end" fill="#17354b" font-size="16" font-weight="700">D = 2</text>
+<rect x="138" y="177" width="580" height="24" rx="5" fill="#e0e8e9"/>
+<rect x="138" y="177" width="438" height="24" rx="5" fill="#0c6a61"/>
+<text x="794" y="196" text-anchor="end" fill="#214d72" font-size="17" font-weight="700">1,776</text>
+<text x="113" y="235" text-anchor="end" fill="#17354b" font-size="16" font-weight="700">D = 4</text>
+<rect x="138" y="216" width="580" height="24" rx="5" fill="#e0e8e9"/>
+<rect x="138" y="216" width="255" height="24" rx="5" fill="#0c6a61"/>
+<text x="794" y="235" text-anchor="end" fill="#214d72" font-size="17" font-weight="700">1,036</text>
+<text x="113" y="274" text-anchor="end" fill="#17354b" font-size="16" font-weight="700">D = 12</text>
+<rect x="138" y="255" width="580" height="24" rx="5" fill="#e0e8e9"/>
+<rect x="138" y="255" width="13" height="24" rx="5" fill="#0c6a61"/>
+<text x="794" y="274" text-anchor="end" fill="#214d72" font-size="17" font-weight="700">54</text>
+<text x="113" y="313" text-anchor="end" fill="#17354b" font-size="16" font-weight="700">D = 60</text>
+<rect x="138" y="294" width="580" height="24" rx="5" fill="#e0e8e9"/>
+<text x="794" y="313" text-anchor="end" fill="#0c6a61" font-size="17" font-weight="700">0</text>
+</g></svg>

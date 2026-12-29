@@ -1,0 +1,4 @@
+projection through 251, cutoffs 17979219
+prime, positive sign deficiency, extra zero cutoffs [(29, 3, 2), (113, 3, 0), (163, 2, 0), (197, 3, 0), (239, 3, 0)]
+direct top slopes, positions 8955818
+inverse pairs, positions 13513046

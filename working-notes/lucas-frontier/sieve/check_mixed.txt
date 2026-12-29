@@ -1,0 +1,1 @@
+Interior zeros up to reflection, excluded by slope 3 at p: [(17, 29, 82)]

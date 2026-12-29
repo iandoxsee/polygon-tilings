@@ -10,6 +10,8 @@ The restriction has a reason. For $P=1,Q=2$, $U_{30}=-5^2\cdot11\cdot89$. These 
 
 ![The same residue, coarse location and fine position preserve a translated prefix when the quotient changes](transport.svg)
 
+The [second calculation](staged.md) reproduces the exclusion directly from residues. [Lean](ThresholdBands.lean) now proves the simultaneous floor-sum transfers of §§3–4. A [filtered extension](trifast.md) treats $3pq$ and $6pq$ for $3<p<q$.
+
 ## 1. The only shift that matters
 
 Suppose one of the two indices lacks a witness. By [the elementary discriminant argument, §§1–2](sqfree.md), the largest prime $q$ occurs to odd order in the cyclotomic factor, and

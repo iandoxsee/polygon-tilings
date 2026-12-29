@@ -1,0 +1,10 @@
+refine -1 82 5 rows 4320
+refine -1 38 115 rows 4320
+initial classes 2016
+denominators dividing, classes, states
+1 2016 27506520
+2 2016 21072960
+4 1836 12975552
+12 116 281988
+60 2 8640
+lifted states 2211840, survivors 0

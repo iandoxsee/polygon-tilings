@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="307" viewBox="0 0 850 307" role="img" aria-labelledby="title desc">
+<title id="title">Three primes  /  why refine the tests?</title><desc id="desc">For 3pq and 6pq, keep multiples of 3 out of both sums. The two remaining primes vary freely.</desc>
+<rect width="850" height="307" rx="15" fill="#f6f7f2"/><g font-family="DejaVu Sans,sans-serif">
+<text x="29" y="41" text-anchor="start" fill="#17354b" font-size="24" font-weight="700">Three primes  /  why refine the tests?</text>
+<text x="30" y="72" text-anchor="start" fill="#17354b" font-size="16" font-weight="400">For 3pq and 6pq, keep multiples of 3 out of both sums. The two remaining primes vary freely.</text>
+<rect x="27" y="104" width="188" height="122" rx="5" fill="#e0e8e9"/>
+<text x="121" y="131" text-anchor="middle" fill="#17354b" font-size="16" font-weight="700">Start</text>
+<text x="121" y="176" text-anchor="middle" fill="#214d72" font-size="26" font-weight="700">2,016</text>
+<text x="121" y="206" text-anchor="middle" fill="#17354b" font-size="15" font-weight="400">residue classes</text>
+<rect x="229" y="104" width="188" height="122" rx="5" fill="#f7e4d5"/>
+<text x="323" y="131" text-anchor="middle" fill="#17354b" font-size="16" font-weight="700">45 tests</text>
+<text x="323" y="176" text-anchor="middle" fill="#994320" font-size="26" font-weight="700">2</text>
+<text x="323" y="206" text-anchor="middle" fill="#17354b" font-size="15" font-weight="400">classes left</text>
+<rect x="431" y="104" width="188" height="122" rx="5" fill="#e0e8e9"/>
+<text x="525" y="131" text-anchor="middle" fill="#17354b" font-size="16" font-weight="700">Refine</text>
+<text x="525" y="176" text-anchor="middle" fill="#214d72" font-size="26" font-weight="700">2,211,840</text>
+<text x="525" y="206" text-anchor="middle" fill="#17354b" font-size="15" font-weight="400">possible lifts</text>
+<rect x="633" y="104" width="188" height="122" rx="5" fill="#d5ebe4"/>
+<text x="727" y="131" text-anchor="middle" fill="#17354b" font-size="16" font-weight="700">63 tests</text>
+<text x="727" y="176" text-anchor="middle" fill="#0c6a61" font-size="26" font-weight="700">0</text>
+<text x="727" y="206" text-anchor="middle" fill="#17354b" font-size="15" font-weight="400">lifts left</text>
+<text x="425" y="266" text-anchor="middle" fill="#17354b" font-size="17" font-weight="400">Both surviving classes had 4,320 records. Each record splits into 256 finer cases.</text>
+</g></svg>

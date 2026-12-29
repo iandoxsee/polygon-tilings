@@ -1,0 +1,3 @@
+small pairs eliminated 22
+top projections checked 9180
+transfers checked, both prefixes 2364

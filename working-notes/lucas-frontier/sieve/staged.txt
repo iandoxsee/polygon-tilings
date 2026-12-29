@@ -1,0 +1,7 @@
+initial classes 2352
+denominators dividing, classes, states
+1 2214 2544488
+2 1776 272382
+4 1036 190560
+12 54 10956
+60 0 0

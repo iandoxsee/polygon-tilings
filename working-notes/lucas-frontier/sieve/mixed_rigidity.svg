@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="372" viewBox="0 0 850 372" role="img" aria-labelledby="title desc">
+<title id="title">Mixed powers  /  three columns cannot agree</title><desc id="desc">End case with p = 5 and q = 11. Each entry is a residue modulo 55. Dark cells exceed 27.</desc>
+<rect width="850" height="372" rx="15" fill="#f6f7f2"/><g font-family="DejaVu Sans,sans-serif">
+<text x="29" y="41" text-anchor="start" fill="#17354b" font-size="24" font-weight="700">Mixed powers  /  three columns cannot agree</text>
+<text x="30" y="72" text-anchor="start" fill="#17354b" font-size="16" font-weight="400">End case with p = 5 and q = 11. Each entry is a residue modulo 55. Dark cells exceed 27.</text>
+<text x="152" y="113" text-anchor="middle" fill="#17354b" font-size="15" font-weight="700">y = 1</text>
+<text x="91" y="147" text-anchor="end" fill="#17354b" font-size="15" font-weight="700">x = 0</text>
+<rect x="110" y="124" width="84" height="36" rx="5" fill="#214d72"/>
+<text x="152" y="148" text-anchor="middle" fill="white" font-size="17" font-weight="700">45</text>
+<text x="91" y="190" text-anchor="end" fill="#17354b" font-size="15" font-weight="700">x = 1</text>
+<rect x="110" y="167" width="84" height="36" rx="5" fill="#e0e8e9"/>
+<text x="152" y="191" text-anchor="middle" fill="#214d72" font-size="17" font-weight="700">1</text>
+<text x="91" y="233" text-anchor="end" fill="#17354b" font-size="15" font-weight="700">x = 2</text>
+<rect x="110" y="210" width="84" height="36" rx="5" fill="#e0e8e9"/>
+<text x="152" y="234" text-anchor="middle" fill="#214d72" font-size="17" font-weight="700">12</text>
+<text x="91" y="276" text-anchor="end" fill="#17354b" font-size="15" font-weight="700">x = 3</text>
+<rect x="110" y="253" width="84" height="36" rx="5" fill="#e0e8e9"/>
+<text x="152" y="277" text-anchor="middle" fill="#214d72" font-size="17" font-weight="700">23</text>
+<text x="91" y="319" text-anchor="end" fill="#17354b" font-size="15" font-weight="700">x = 4</text>
+<rect x="110" y="296" width="84" height="36" rx="5" fill="#214d72"/>
+<text x="152" y="320" text-anchor="middle" fill="white" font-size="17" font-weight="700">34</text>
+<text x="250" y="113" text-anchor="middle" fill="#17354b" font-size="15" font-weight="700">y = 2</text>
+<rect x="208" y="124" width="84" height="36" rx="5" fill="#214d72"/>
+<text x="250" y="148" text-anchor="middle" fill="white" font-size="17" font-weight="700">35</text>
+<rect x="208" y="167" width="84" height="36" rx="5" fill="#214d72"/>
+<text x="250" y="191" text-anchor="middle" fill="white" font-size="17" font-weight="700">46</text>
+<rect x="208" y="210" width="84" height="36" rx="5" fill="#e0e8e9"/>
+<text x="250" y="234" text-anchor="middle" fill="#214d72" font-size="17" font-weight="700">2</text>
+<rect x="208" y="253" width="84" height="36" rx="5" fill="#e0e8e9"/>
+<text x="250" y="277" text-anchor="middle" fill="#214d72" font-size="17" font-weight="700">13</text>
+<rect x="208" y="296" width="84" height="36" rx="5" fill="#e0e8e9"/>
+<text x="250" y="320" text-anchor="middle" fill="#214d72" font-size="17" font-weight="700">24</text>
+<text x="348" y="113" text-anchor="middle" fill="#17354b" font-size="15" font-weight="700">y = 3</text>
+<rect x="306" y="124" width="84" height="36" rx="5" fill="#e0e8e9"/>
+<text x="348" y="148" text-anchor="middle" fill="#214d72" font-size="17" font-weight="700">25</text>
+<rect x="306" y="167" width="84" height="36" rx="5" fill="#214d72"/>
+<text x="348" y="191" text-anchor="middle" fill="white" font-size="17" font-weight="700">36</text>
+<rect x="306" y="210" width="84" height="36" rx="5" fill="#214d72"/>
+<text x="348" y="234" text-anchor="middle" fill="white" font-size="17" font-weight="700">47</text>
+<rect x="306" y="253" width="84" height="36" rx="5" fill="#e0e8e9"/>
+<text x="348" y="277" text-anchor="middle" fill="#214d72" font-size="17" font-weight="700">3</text>
+<rect x="306" y="296" width="84" height="36" rx="5" fill="#e0e8e9"/>
+<text x="348" y="320" text-anchor="middle" fill="#214d72" font-size="17" font-weight="700">14</text>
+<rect x="41" y="141" width="367" height="3" rx="5" fill="#c85822"/>
+<text x="450" y="146" text-anchor="start" fill="#994320" font-size="18" font-weight="700">Delete the row x = 0.</text>
+<text x="450" y="193" text-anchor="start" fill="#17354b" font-size="17" font-weight="400">Read dark as 1 and light as 0.</text>
+<text x="450" y="225" text-anchor="start" fill="#17354b" font-size="17" font-weight="700">The columns give 0001, 1000 and 1100.</text>
+<text x="450" y="257" text-anchor="start" fill="#17354b" font-size="17" font-weight="400">All three are distinct. A single pattern</text>
+<text x="450" y="289" text-anchor="start" fill="#17354b" font-size="17" font-weight="400">and its complement allow at most two.</text>
+</g></svg>

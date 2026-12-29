@@ -1,0 +1,4 @@
+classes 1260
+bad -1 82 5
+bad -1 38 115
+total 1260 bad 2

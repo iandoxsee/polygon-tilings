@@ -1,0 +1,4 @@
+'FirstPrimes.Bands.floors_move' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.Bands.matching_cell' depends on axioms: [propext, Quot.sound]
+'FirstPrimes.Bands.simultaneous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.Bands.first_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]

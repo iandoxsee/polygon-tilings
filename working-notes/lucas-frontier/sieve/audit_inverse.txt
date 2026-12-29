@@ -1,0 +1,3 @@
+frequency entries and compressed numerators checked: 800
+primitive-root pole tests: 459
+including even A, positive cancellation, labels dividing A: 330 9 360

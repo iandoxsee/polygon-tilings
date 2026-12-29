@@ -26,9 +26,29 @@ At every Fibonacci index from 13 onward, some prime appears for the first time w
 
 **Lucas sequences · A witness at products of two distinct odd primes**
 
-For coprime nonzero $P,Q$ with $Q\equiv2\bmod4$ and $P^2<4Q$, the [computer-assisted proof draft](working-notes/lucas-frontier/sieve/transport.md) gives a prime appearing for the first time to odd order at each of $pq$ and $2pq$, for **all distinct odd primes** $p,q$ with $pq>15$. The primes have no upper bound. A hypothetical failure makes one prime a neighbor of a multiple of the other. This permits a finite check of 2,352 residue classes. [Lean](working-notes/lucas-frontier/sieve/Transport.lean) verifies the cancellation behind the reduction.
+For coprime nonzero $P,Q$ with $Q\equiv2\bmod4$ and $P^2<4Q$, the [computer-assisted proof draft](working-notes/lucas-frontier/sieve/transport.md) gives a prime appearing for the first time to odd order at each of $pq$ and $2pq$, for **all distinct odd primes** $p,q$ with $pq>15$. The primes have no upper bound. A hypothetical failure makes one prime a neighbor of a multiple of the other. This permits a finite check of 2,352 residue classes. [Lean](working-notes/lucas-frontier/sieve/ThresholdBands.lean) verifies that one new endpoint preserves every eligible floor sum at once. The [second verifier](working-notes/lucas-frontier/sieve/staged.md) counts from the other end and reproduces the exclusion.
 
 ![Mapping an interval to a larger list while preserving its tested parities](working-notes/lucas-frontier/sieve/transport.svg)
+
+![Classes remaining at five stages of the second verification](working-notes/lucas-frontier/sieve/staged.svg)
+
+**Lucas sequences · Three odd primes, one of them 3**
+
+For the same coefficients, the [three-prime draft](working-notes/lucas-frontier/sieve/trifast.md) gives witnesses at $3pq$ and $6pq$ for **all primes $3<p<q$**. Skipping multiples of 3 leaves just two sums to compare. Two programs find the same two classes after 45 tests and eliminate both after 63 tests. This is a computer-assisted argument awaiting independent review.
+
+![How two remaining residue classes disappear after refinement](working-notes/lucas-frontier/sieve/trifast.svg)
+
+**Lucas sequences · Two primes with arbitrary positive exponents**
+
+When at least one exponent is greater than one, the [mixed-power draft](working-notes/lucas-frontier/sieve/mixed_rigidity.md) gives witnesses at $p^a q^b$ and $2p^a q^b$ for odd primes $p<q$, $q\ge7$, under a condition on how many sign patterns are missing at $q$. A separate finite check removes this condition for $7\le q\le251$. A reflection pairs a multiplier with its inverse. It removes a restriction on the residue of $q$ when $b=1$.
+
+![Three columns remain distinct after deleting one row](working-notes/lucas-frontier/sieve/mixed_rigidity.svg)
+
+**Lucas sequences · How many sign patterns would have to be missing?**
+
+The [inverse-label argument](working-notes/lucas-frontier/sieve/inverse.md) gives a necessary condition for failure in the returning-prime case. At every repeated level of the largest prime, the number of new independent constraints on possible signs would have to grow faster than linearly in that prime, by a fixed power. We still lack a matching upper bound.
+
+![Products of prime labels isolate individual matrix entries](working-notes/lucas-frontier/sieve/inverse.svg)
 
 **Lucas sequences · Why squarefree indices are simpler**
 
