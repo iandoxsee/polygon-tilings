@@ -191,6 +191,10 @@ A separate [analysis of sign orbits](sieve/orbit-rank.md) shows how few square r
 
 ![At index 55 the same tests give witnesses for two different root types.](sieve/orbit-family.svg)
 
+**No coefficient bound at a power of two times an odd prime.** For $Q\equiv2\bmod4$ the [proof draft](sieve/binary-prime.md) covers every $2^b p$ with $b\ge3$ and $p$ odd prime for either sign of the discriminant. Together with earlier work this covers every index above 30 having at most one distinct odd prime factor in this coefficient class.
+
+![Two tests at 136 require incompatible parities.](sieve/binary-prime.svg)
+
 **Lehmer sequences.** The [extension beyond Lucas sequences](sieve/lehmer-support.md) gives the same density-one conclusion for prime sets. A stronger bound on multiples still needs extra hypotheses. The example below shows where one proof loses the information it needs.
 
 ![Splitting both places in a larger field can reduce a positive height gap to zero.](sieve/lehmer-support.svg)
