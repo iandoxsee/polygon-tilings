@@ -117,9 +117,11 @@ A separate [analysis of sign orbits](working-notes/lucas-frontier/sieve/orbit-ra
 
 ![Two short periods in the signature matrix.](working-notes/lucas-frontier/sieve/signature-periods.svg)
 
-**Complex roots and odd coefficients.** In the remaining cube-full case a counterexample would need [many missing unit signatures](working-notes/lucas-frontier/sieve/jump-rank.md). For the largest index prime $q$, the deficiency would be at least a constant times $q^{1/3}$ for large $q$. This is a necessary condition in a proof draft. The required upper bound remains open here.
+**Complex roots and odd coefficients.** In the remaining cube-full case a counterexample would need [many missing unit signatures](working-notes/lucas-frontier/sieve/jump-rank.md). For the largest index prime $q$, the deficiency would be at least a constant times $q^{1/3}$ for large $q$. At the cube alone, the number of additional missing dimensions would be at least a constant times $q^{4/3}$. This is a necessary condition in a proof draft. The required upper bound remains open here.
 
 ![Four rows distinguished by jumps in the sign pattern.](working-notes/lucas-frontier/sieve/jump-rank.svg)
+
+![A sign change that cannot be explained by the lower level.](working-notes/lucas-frontier/sieve/jump-layer.svg)
 
 **Lean application to prime powers.** [The checked geometric-sum theorem](working-notes/lucas-frontier/sieve/gap-power.md) handles both signs and all lengths over number fields. For a positive height and weight gap, one cutoff in the exponent suffices for all prime bases. It proves nonsquareness of the factors. First occurrence still needs an arithmetic argument.
 

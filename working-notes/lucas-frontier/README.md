@@ -99,9 +99,11 @@ A separate [analysis of sign orbits](sieve/orbit-rank.md) shows how few square r
 
 ![Two short periods in the signature matrix.](sieve/signature-periods.svg)
 
-**Complex roots and odd coefficients.** In the remaining cube-full case a counterexample would need [many missing unit signatures](sieve/jump-rank.md). For the largest index prime $q$, the deficiency would be at least a constant times $q^{1/3}$ for large $q$. This is a necessary condition in a proof draft. The required upper bound remains open here.
+**Complex roots and odd coefficients.** In the remaining cube-full case a counterexample would need [many missing unit signatures](sieve/jump-rank.md). For the largest index prime $q$, the deficiency would be at least a constant times $q^{1/3}$ for large $q$. At the cube alone, the number of additional missing dimensions would be at least a constant times $q^{4/3}$. This is a necessary condition in a proof draft. The required upper bound remains open here.
 
 ![Four rows distinguished by jumps in the sign pattern.](sieve/jump-rank.svg)
+
+![A sign change that cannot be explained by the lower level.](sieve/jump-layer.svg)
 
 **Lean application to prime powers.** [The checked geometric-sum theorem](sieve/gap-power.md) handles both signs and all lengths over number fields. For a positive height and weight gap, one cutoff in the exponent suffices for all prime bases. It proves nonsquareness of the factors. First occurrence still needs an arithmetic argument.
 

@@ -7,7 +7,7 @@ $$
  \frac{q-1}{2}-\operatorname{rank}_{\mathbb F_2}(\text{unit signatures})
  \gg \sqrt{q/k}\gg q^{1/3}.
 $$
-A signature records one bit per real embedding, one for a negative value. A small deficiency for the explicit circular units suffices to exclude failure since they are among the units. **We have no uniform upper bound adequate for this purpose.**
+At every higher level $q^j$ through $q^{v_q(n)}$, §3 forces at least a constant times $\sqrt{q^j/k}$ **new** missing dimensions. A signature records one bit per real embedding, one for a negative value. A small deficiency for the explicit circular units suffices to exclude failure since they are among the units. **We have no uniform upper bound adequate for this purpose.**
 
 The difficulty with odd $P,Q$ is a unit factor at two. Keep it. Dividing by the unit gives an unramified extension at every finite place. At infinity the same unit contributes a known pattern of signs. We show that its difference from the actual signs has many independent translates, even when the two patterns almost coincide.
 
@@ -65,6 +65,54 @@ The other possible positions are their negatives. If $k\nmid h$, choose a prime 
 If $k\mid h$, every snapped jump cancels. The snapped value is one off the grid by evaluation at zero, using the pairing $j,-j$. Hence $F+1$ is supported on $O(kB)$ samples near the moved endpoints. It is nonzero since $|G|$ is odd and $F$ has even weight. The supports of any basis chosen from its translates cover $G$, as all translates together do. The dimension is therefore $\gg q/(kB)\gg B$. Replacing $F+1$ by $F$ loses at most one dimension, as required.
 
 For $k=2u$, $u>1$ odd, squarefree and prime to three, one can first replace $k$ by $u$, $x$ by $1/2-x$ and $l$ by the other choice in $\{3,6\}$. The primitive $2u$-th roots are negatives of the primitive $u$-th roots, and complementary intervals give the same parity since $\varphi(u)$ is even. This reduction uses the assumption that no sample lies on an endpoint.
+
+## 3. The deficit must grow at every higher level
+
+Write $M=q^j$, $2\le j\le v_q(n)$, and let $\delta_j$ be the deficiency for **all units** of $\mathbb Q(\zeta_M)^+$. Under the hypotheses of §1 a failure would force, simultaneously,
+$$
+ \delta_j-\delta_{j-1}\gg\sqrt{q^j/k}.
+$$
+In particular at the cube the increase alone is $\gg q^{4/3}$. The implied constant is independent of $j$. Full units can also be replaced throughout by the circular signatures of the [prime-power test](windows.md). We give the argument because a lower bound on total deficiency need not be a lower bound on its increase.
+
+**Arithmetic at level $j$.** In §1 keep $h=\operatorname{rad}(H)$ and replace $\zeta_q$ by $\zeta_M$, $m$ by $Mh$, and the exponent $t$ by $n/(Mh)$. The product of the $D_i$ is still $C_n$ by cyclotomic substitution. The product of the $R_i$ is still one since $w^{q^{j-1}}=w^{\pm1}$ and $\Phi_{Mh}(X)=\Phi_{qh}(X^{q^{j-1}})$. The degree $\varphi(M)/2$ remains odd. Away from $q$, two distinct pieces cannot vanish at the same prime. Indeed a prime divisor avoids $Q$, and reducing in a common splitting field would equate two products $\zeta_M^{\pm i}\xi$ with equal $M$-parts, forcing equal labels since $q\nmid h$. Comparing valuations in the product thus gives the same even valuations away from $q$. At $q$ total ramification gives equal valuations. All remaining steps of §1 apply. We obtain $F(i)=f(i/M)$ on unit labels, of even weight and perpendicular under translation to every unit signature.
+
+**What to count.** The old subspace consists of words constant on every fiber of reduction modulo $M/q$. Summing on fibers and lifting back is the orthogonal projection onto that space since $q$ is odd. It preserves the signature space by the field norm and inclusion, and the projected signatures are precisely the old signatures. For circular signatures the same assertion follows by taking the norm of the sine unit $E_a(\zeta_M)$, giving $E_a(\zeta_{M/q})$ by multiplication over the $q$ lifts. Conversely the lifted lower unit is that product. Hence the dimension of the translated span of $F$ **modulo old words** is at most $\delta_j-\delta_{j-1}$.
+
+**Isolating a jump twice.** Use §2 with $M$ in the grid spacing and in $B=\lfloor 10^{-3}\sqrt{M/k}\rfloor$. Keep just $q\nmid b$ in $[B,2B)$, still $\gg B$ choices. In the first two cases of that proof it supplies $\gg B$ rows with isolating centers
+$$
+ a_b=\frac{r_b}{lk b},\qquad \gcd(r_b,b)=1.
+$$
+In the first case $r_b=1$. Each center lies strictly between zero and one with denominator prime to $q$, hence off the grid. Choose the two samples on either side to be units. In the first case this may take a distance up to $2/M$, already allowed by the edge condition. In the second case the intervals of distances from $12/M$ to $14/M$ each contain a unit sample. Their difference isolates row $b$.
+
+We need the same pair translated by $u/q$ for some integer $0\le u<q$, now with **no** difference in any selected row. Subtracting the two differences then annihilates every old word, as the translated samples have the same residues modulo $M/q$ as their originals.
+
+![A four-point test isolates dilation seven after removing everything inherited from the preceding level.](jump-layer.svg)
+
+The figure transposes the table to put the four sample points down the left. The first two straddle $1/(15\cdot7)$ and the other two use the shift $1/503$.
+
+A jump in row $b'$ near the translated center requires, for one of the four choices $v=\pm kx,\pm k/l$,
+$$
+ \left\|\frac{b'r_b}{lb}+\frac{kb'u}{q}-v\right\|\le 28kB/M.
+$$
+For fixed $b'$ and $v$ this excludes at most $1+56kBq/M$ choices of $u$ by spacing. If $B<q/10$ the total excluded is at most $4B+224kB^2q/M<q$.
+
+For $B\ge q/10$ we first count the rows that could exclude even one choice. Multiplying by $lbq$ and reducing modulo $b$ forces $qb'r_b$ within circular distance $28lkBbq/M$ of $lbqv$ modulo $b$. Since $qr_b$ is invertible modulo $b$ and $B\le b$, there are at most
+$$
+ 1+56lkBbq/M \le 1+672\cdot10^{-6}q
+$$
+such rows per $v$. Each excludes at most one shift since $56kBq/M\le56\cdot10^{-6}q/B<1$. Again some shift remains. This proves independence modulo the old space.
+
+**Complete cancellation after snapping.** In the last case of §2 the nonzero vector $F+1$ is supported in at most $2k$ arcs of radius $10B/M$, each shorter than $1/q$ since $j\ge2$. On the full grid a fiber has $q$ positions equally spaced by $1/q$, so no fiber can be entirely in this support. The same holds modulo reflection by representing a fiber above $\{\pm i\}$ with the lifts of $i$ alone. If $\tau$ generates the reduction kernel, $(1+\tau)F$ is thus nonzero, with support $O(kB)$. The covering argument in §2 gives translate rank $\gg M/(kB)$. As $1+\tau$ kills all old words, this proves the desired bound in the final case as well.
+
+This argument leaves the actual size of the new deficiency open. In particular, it does not prove that the increase vanishes already at $q^3$.
+
+### Beyond cube-full indices
+
+The **higher-level** inequality holds more generally if $n$ is prime to three with at least two distinct odd prime factors and $t\ge C(P,Q)\varphi(m)$ for $m=\operatorname{rad}(n)$, $t=n/m$, and sufficiently large $q$. Keep the odd coefficient and complex-root assumptions. The [return theorem](quartic-return.md) then gives $q\equiv-1\bmod24$, $C_n=-qY^2$, $v_q(n)\ge2$ and $k\le H\le(q+1)/2$ under failure. Apply it just once to the original $m,t$.
+
+Indeed the argument at $M=q^j$, $j\ge2$, needs $B\to\infty$, $kB/M=o(1)$, $20B/M<1/q$ and $2\varphi(k)<q$. All hold even with this larger $k$ since $M\ge q^2$, $k\ge5$ and $2\varphi(k)\le2(k-1)$. For the last case of §3 use the precise count $2\varphi(k)$ of moved endpoints. The level-one estimate in §1 still uses the smaller bound on $k$.
+
+**Reproducible checks.** Run [audit_layers.py](audit_layers.py) with Python 3. On 1,576 even vectors from small interval examples the rank after quotienting out old words equals the rank of the differences along fibers. At $q=503$, $k=5$, $l=3$ and $x=61/500$, the two ranges of the shift count give $B=5$ at the cube and $B=113$ at the fourth power. At most one and two shifts respectively were excluded at any first reference jump. These tests concern the combinatorics alone. They do not assume a Lucas failure at these parameters.
 
 Ian Doxsee used Astra 6.3 extensively. ChatGPT and Codex assisted with this draft. No priority or formal verification is claimed.
 
