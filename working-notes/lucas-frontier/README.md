@@ -12,6 +12,10 @@ Fix a coprime nondegenerate sequence with complex roots, a multiplier $M\ge1$ an
 
 ![Four rotated residue pairs give a negative product.](sieve/rotation-cube.svg)
 
+A [further draft](sieve/growing-cube.md) allows up to $\kappa\log\log X$ bases, all their nonempty subsets, and every multiplier through $(\log X)^\nu$ simultaneously, for sufficiently small positive constants. [Lean checks the rotations and exclusion](sieve/RotationTable.lean) for general sign tables. The analytic estimates are on paper.
+
+![Counting short gaps among the reduced residues protects both signs as the multiplier grows.](sieve/growing-cube.svg)
+
 **Lucas sequences · How to reuse one Jacobi test**
 
 [Lean-checked results](sieve/mixed-tower.md) give a transfer rule for any number of repeated primes and three explicit families covering every $p^a q^b$ with $a,b\ge1$ under residue and divisibility conditions. They also cover every power of an odd inert prime for real roots.

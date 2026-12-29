@@ -14,7 +14,7 @@ ordered tuples of distinct primes $p_1,\ldots,p_r\le X$ have the following prope
 $$
  n=M p_1^{a_1}\cdots p_r^{a_r},\qquad a_i\ge1,
 $$
-has a witness. The witness can change with the exponents. The same assertion holds for the Lehmer sequences specified below. Any fixed finite list of multipliers works simultaneously.
+has a witness. The witness can change with the exponents. The same assertion holds for the Lehmer sequences specified below. Any fixed finite list of multipliers works simultaneously. A [further draft](growing-cube.md) allows the list and the dimension to grow.
 
 Thus, for example, almost every pair of primes through the **same** bound works at every $p^a q^b$ with $a,b\ge1$. This reverses the order of choosing the primes and exponents in [the earlier estimate](power-box.md). That estimate also works for real roots and has other advantages. Here we allow arbitrary exponents even after the primes have been chosen.
 
@@ -134,11 +134,11 @@ With $m=\lfloor\log X/(4\log Y)\rfloor$ the second term is $X^{-1/2+o(1)}$, and 
 
 ## Verification and provenance
 
-* [Lean 4.24.0](RotationCube.lean) checks §2 in bits. The [axiom output](rotation-cube-lean.txt) covers the shift identity, a single corner, and the final sum. With the [project dependencies](../../lean/README.md) installed, run the following from this folder.
+* [Lean 4.24.0](RotationCube.lean) checks §2 in bits. The [group formulation](RotationTable.lean) checks the product identity for the actual rotated inputs, their count and the existence of a contradiction for either prescribed bit. It takes the sign reversal and the dyadic weights as hypotheses. The counting argument for the fraction excluded is on paper. The [axiom output](rotation-cube-lean.txt) records all six declarations. With the [project dependencies](../../lean/README.md) installed, run the following from this folder.
 
 ~~~sh
 set -o pipefail
-(cd ../../lean && lake env lean ../lucas-frontier/sieve/RotationCube.lean) | diff - rotation-cube-lean.txt
+bash verify_rotation.sh | diff - rotation-cube-lean.txt
 ~~~
 
 * Run [audit_cube.py](audit_cube.py) with Python 3.10+ and SymPy. It checks 210 arbitrary sign tables through seven dimensions, 1,908 recurrence cubes, and 3,961 comparisons with independently divided integer cyclotomic factors for $M=1$. Here the factor $Q^{\varphi(N)/2}$ in the integer normalization is a square for $r\ge2$.
