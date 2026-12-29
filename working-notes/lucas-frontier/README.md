@@ -32,7 +32,11 @@ The [explicit height estimate](sieve/height-gap.md) gives a second test for squa
 
 ![Halving the gap from an even split quadruples the required height per degree.](sieve/height-gap.svg)
 
-**All exponents on most supports.** Fix any coprime nondegenerate Lucas sequence, real or complex. [A new proof draft](sieve/supports.md) gives a witness for every index built from a given set of primes with all exponents at least two, apart from a density-zero set of prime sets ordered by their product. A single unsuccessful exponent choice counts against the entire set.
+**All positive exponents on most prime sets.** [The latest proof draft](sieve/all-supports.md) counts a set of primes as bad if even one choice of positive exponents lacks a witness. Ordered by the product of their primes, almost all sets pass for **every** exponent choice, including exponent one. The argument allows real and complex roots and even [a growing range of coefficients](sieve/all-supports.md#7-the-coefficients-may-vary-too). It leaves open whether infinitely many sets fail for a fixed sequence.
+
+![At indices 30, 60 and 90 the same prime set produces different answers.](sieve/all-supports.svg)
+
+**A second argument for exponents at least two.** Fix any coprime nondegenerate Lucas sequence, real or complex. [A new proof draft](sieve/supports.md) gives a witness for every index built from a given set of primes with all exponents at least two, apart from a density-zero set of prime sets ordered by their product. A single unsuccessful exponent choice counts against the entire set.
 
 ![One qualifying support covers an entire grid of exponents.](sieve/supports.svg)
 

@@ -1,5 +1,7 @@
 # Almost every squarefree support, all exponents at once
 
+The [all-positive-exponent draft](all-supports.md) now includes exponent one by a different argument. This note gives a separate construction via a useful prime in the support.
+
 **Proof draft for review.** Fix nonzero coprime integers $P,Q$ such that the characteristic roots of $X^2-PX+Q$ have nontorsion ratio. Use $U_0=0,U_1=1,U_{n+2}=PU_{n+1}-QU_n$. A witness is a prime not dividing $\Delta=P^2-4Q$ whose first appearance at a positive index is at $n$, to odd valuation.
 
 **Claim.** For some $\rho>0$ depending on the sequence, all but
