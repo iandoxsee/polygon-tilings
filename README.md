@@ -177,6 +177,10 @@ A separate [analysis of sign orbits](working-notes/lucas-frontier/sieve/orbit-ra
 
 ![The factor at index 21 tested modulo 8 and 17.](working-notes/lucas-frontier/sieve/cyclotomic-chain.svg)
 
+**A limitation of finite tests.** [One more prime can change the answer](working-notes/lucas-frontier/sieve/finite-tests.md) constructs complex-root sequences passing any fixed finite list of local square tests and any finite number of the indicated angular tests. A further prime proves that all the returning indices in the example have witnesses. The coefficients vary with the tests.
+
+![A repeating angle keeps the jump nonzero.](working-notes/lucas-frontier/sieve/finite-tests.svg)
+
 **Lehmer sequences.** The [extension beyond Lucas sequences](working-notes/lucas-frontier/sieve/lehmer-support.md) gives the same density-one conclusion for prime sets. A stronger bound on multiples still needs extra hypotheses. The example below shows where one proof loses the information it needs.
 
 ![Splitting both places in a larger field can reduce a positive height gap to zero.](working-notes/lucas-frontier/sieve/lehmer-support.svg)

@@ -121,7 +121,7 @@ A weaker conclusion is available if $b\ge3$. For $i\le b-3$ we know $|x_{i+1}|<1
 $$
  q^{b-2}|\delta|<\frac{\pi}{4RL}.
 $$
-These criteria remain valid using just $L=1$. They leave open cases with admissible jumps.
+These criteria remain valid using just $L=1$. They leave open cases with admissible jumps. In fact the [fixed-list construction](finite-tests.md) produces actual Lucas sequences imitating a nonzero jump for an arbitrarily long finite time, even after imposing any prescribed finite list of local square tests.
 
 ## Examples and scope
 

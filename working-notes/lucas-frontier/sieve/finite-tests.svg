@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="375" viewBox="0 0 850 375" role="img" aria-labelledby="title desc"><title id="title">How a nonzero jump can repeat</title><desc id="desc">At the target angle, multiplication by 3623 reverses the 45° part only.</desc>
+<rect width="850" height="375" rx="16" fill="#f6f7f2"/>
+<g font-family="DejaVu Sans,sans-serif" fill="#17354b">
+<text x="28" y="42" text-anchor="start" fill="#17354b" font-size="24" font-weight="bold">How a nonzero jump can repeat</text>
+<text x="28" y="76" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">At the target angle, multiplication by 3623 reverses the 45° part only.</text>
+<circle cx="149" cy="209" r="80" stroke="#c3d1df" stroke-width="1.5" fill="white"/>
+<path d="M63 209h172 M149 123v172" stroke="#c3d1df" fill="none"/>
+<path d="M149 209 l56.568542494923804 -56.5685424949238" stroke="#a5b2c4" stroke-width="2.5"/>
+<path d="M149 209 l54.16505844751305 -58.873987833146614" stroke="#135750" stroke-width="2.5"/>
+<circle cx="203.16505844751305" cy="150.1260121668534" r="5" fill="#135750"/>
+<text x="149" y="320" text-anchor="middle" fill="#17354b" font-size="18" font-weight="bold">45° + 2.39°</text>
+<circle cx="431" cy="209" r="80" stroke="#c3d1df" stroke-width="1.5" fill="white"/>
+<path d="M345 209h172 M431 123v172" stroke="#c3d1df" fill="none"/>
+<path d="M431 209 l56.568542494923804 56.5685424949238" stroke="#a5b2c4" stroke-width="2.5"/>
+<path d="M431 209 l58.87398783314662 54.16505844751305" stroke="#135750" stroke-width="2.5"/>
+<circle cx="489.8739878331466" cy="263.16505844751305" r="5" fill="#135750"/>
+<text x="431" y="320" text-anchor="middle" fill="#17354b" font-size="18" font-weight="bold">−45° + 2.39°</text>
+<text x="289" y="205" text-anchor="middle" fill="#17354b" font-size="32" font-weight="bold">⇄</text>
+<text x="289" y="235" text-anchor="middle" fill="#17354b" font-size="15" font-weight="bold">× 3623</text>
+<rect x="556" y="122" width="267" height="51" rx="8" fill="#d1ebe1"/>
+<text x="689.5" y="153.8" text-anchor="middle" fill="#135750" font-size="18" font-weight="bold">Integer part  24</text>
+<rect x="556" y="181" width="267" height="51" rx="8" fill="#d1ebe1"/>
+<text x="689.5" y="212.8" text-anchor="middle" fill="#135750" font-size="18" font-weight="bold">Jump  48</text>
+<rect x="556" y="240" width="267" height="51" rx="8" fill="#f8e0d2"/>
+<text x="689.5" y="271.1" text-anchor="middle" fill="#963c1c" font-size="16" font-weight="bold">Extra prime detects it</text>
+<text x="28" y="354" text-anchor="start" fill="#17354b" font-size="16" font-weight="normal">Actual Lucas angles can follow this pattern for any prescribed finite number of steps.</text>
+</g></svg>

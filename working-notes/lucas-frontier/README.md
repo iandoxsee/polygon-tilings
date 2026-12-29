@@ -159,6 +159,10 @@ A separate [analysis of sign orbits](sieve/orbit-rank.md) shows how few square r
 
 ![The factor at index 21 tested modulo 8 and 17.](sieve/cyclotomic-chain.svg)
 
+**A limitation of finite tests.** [One more prime can change the answer](sieve/finite-tests.md) constructs complex-root sequences passing any fixed finite list of local square tests and any finite number of the indicated angular tests. A further prime proves that all the returning indices in the example have witnesses. The coefficients vary with the tests.
+
+![A repeating angle keeps the jump nonzero.](sieve/finite-tests.svg)
+
 **Lehmer sequences.** The [extension beyond Lucas sequences](sieve/lehmer-support.md) gives the same density-one conclusion for prime sets. A stronger bound on multiples still needs extra hypotheses. The example below shows where one proof loses the information it needs.
 
 ![Splitting both places in a larger field can reduce a positive height gap to zero.](sieve/lehmer-support.svg)
