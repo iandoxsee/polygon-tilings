@@ -1,0 +1,6 @@
+3 primes, first successful bound in list 33
+12 primes, first successful bound in list 65
+32 primes, first successful bound in list 155
+64 primes, first successful bound in list 219
+100 primes, first successful bound in list 309
+41073785576173351 squared times 5 squared at bounds 41 and 115 False True

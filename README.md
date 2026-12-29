@@ -24,6 +24,16 @@ At every Fibonacci index from 13 onward, some prime appears for the first time w
 
 ![Two example indices lead to one parity contradiction](working-notes/fibonacci/unrestricted.svg)
 
+**Lucas sequences · How much of a large index do we need?**
+
+For $Q\equiv2\bmod4$ and $P^2<4Q$ with coprime nonzero $P,Q$, the [factored-index test](working-notes/lucas-frontier/sieve/compression.md) works directly on primes and binary exponents. A successful test certifies a prime away from $P^2-4Q$ that first appears at the specified index with odd multiplicity. An unsuccessful test leaves the index undecided.
+
+![Why two levels can use the same parity](working-notes/lucas-frontier/sieve/compression.svg)
+
+The [product theorem under review](working-notes/lucas-frontier/sieve/products.md) gives families with arbitrarily many distinct primes, squarefree products included. Choose one of nine pairs of residue classes and take any positive powers of any two or more distinct odd primes from that pair. Other examples use fixed primes and let all the exponents vary. The general conjecture remains open.
+
+![Three possible residue sets no matter how many factors are used](working-notes/lucas-frontier/sieve/products.svg)
+
 **Lucas sequences with complex roots · Two primes and unbounded exponents**
 
 For $Q\equiv2\bmod4$ and $P^2<4Q$ with $P,Q$ coprime nonzero integers, a witness is a prime away from $P^2-4Q$ appearing for the first time with odd multiplicity in the Lucas term at the given index.

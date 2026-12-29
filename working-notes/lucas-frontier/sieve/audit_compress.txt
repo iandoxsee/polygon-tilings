@@ -1,0 +1,2 @@
+direct tests 5729
+paired reciprocity tests 62700 including old primes 2708

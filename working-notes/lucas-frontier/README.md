@@ -6,6 +6,16 @@ In the Lucas sequence $U_0=0$, $U_1=1$, $U_{n+2}=PU_{n+1}-QU_n$, ask whether a p
 
 An old prime can occur again. A new prime with an odd exponent cannot be cancelled by multiplying by earlier terms. This explains the link to square products. The original [Lean theorem](../lean/proof.md) gives a witness at **every** $n\ge13$ when both coefficients are odd and $P^2>4Q$. Here we investigate what survives when we leave that setting.
 
+## How much of a large index do we need?
+
+For $Q\equiv2\bmod4$ and $P^2<4Q$ under the opening hypotheses, the [factored-index test](sieve/compression.md) works directly on primes and binary exponents. A successful test rules out every possible cutoff for all such coefficients. An unsuccessful test leaves the index undecided.
+
+![Why two levels can use the same parity](sieve/compression.svg)
+
+The [product theorem under review](sieve/products.md) gives families with arbitrarily many distinct primes, squarefree products included. Choose one of nine pairs of residue classes and take any positive powers of any two or more distinct odd primes from that pair. Other examples use fixed primes and let all the exponents vary. The general conjecture remains open.
+
+![Three possible residue sets no matter how many factors are used](sieve/products.svg)
+
 ## Two primes and unbounded exponents
 
 For $Q\equiv2\bmod4$ and $P^2<4Q$ under the opening hypotheses, two research drafts give the following results.

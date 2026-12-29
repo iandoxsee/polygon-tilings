@@ -17,6 +17,8 @@ The final check is whether a reader can reconstruct the argument, explain why it
 
 | Review | Main check |
 |---|---|
+| [Two-level comparison](../sieve/compression.md) | [Actual Lucas norms and sine signs](../sieve/audit_compress.py), [Lean horizontal counts](../sieve/Compress.lean) |
+| [Variable prime support](../sieve/products.md) | [Finite closure](../sieve/classes.py), [direct three-state check](../sieve/cubic.py) and [independent grid sweep](../sieve/grid.py) |
 | [Paired tests](../sieve/half-step.md) | [Lean parity proof](../sieve/HalfStep.lean) and [small-prime computation](../sieve/dyadic.py) |
 | [Odd prime pairs](../sieve/odd-pairs.md) | [Direct comparisons](../sieve/audit_pairs.py) against Jacobi symbols and checks on replacing a prime by a residue representative |
 | [Prime powers](../sieve/digits.md) | [Lean block proof](../sieve/Block.lean), [kernel-checked tables](../sieve/Digits.lean), and [checks of the transition from original symbols to digit tests](../sieve/audit_digits.py) |

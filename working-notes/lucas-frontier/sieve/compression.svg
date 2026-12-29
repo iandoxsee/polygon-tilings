@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="355" viewBox="0 0 850 355" role="img" aria-labelledby="title desc">
+<title id="title">One cutoff, two levels, the same parity</title><desc id="desc">N = 2,525    ·    M = 25    ·    Test slope 7    ·    Positions divisible by 5 are omitted.</desc>
+<rect width="850" height="355" rx="15" fill="#f6f7f2"/><g font-family="DejaVu Sans,sans-serif">
+<text x="29" y="41" text-anchor="start" fill="#17354b" font-size="24" font-weight="700">One cutoff, two levels, the same parity</text>
+<text x="30" y="72" text-anchor="start" fill="#17354b" font-size="16" font-weight="400">N = 2,525    ·    M = 25    ·    Test slope 7    ·    Positions divisible by 5 are omitted.</text>
+<text x="30" y="128" text-anchor="start" fill="#17354b" font-size="17" font-weight="700">1,007 / 2,525</text>
+<text x="30" y="153" text-anchor="start" fill="#17354b" font-size="16" font-weight="400">806 positions</text>
+<rect x="202" y="129" width="452" height="12" rx="5" fill="#d3dedf"/>
+<rect x="202" y="129" width="180.2629702970297" height="12" rx="5" fill="#14776c"/>
+<rect x="265.57142857142856" y="122" width="2" height="26" rx="5" fill="#17354b"/>
+<text x="266.57142857142856" y="170" text-anchor="middle" fill="#17354b" font-size="13" font-weight="400">1/7</text>
+<rect x="330.1428571428571" y="122" width="2" height="26" rx="5" fill="#17354b"/>
+<text x="331.1428571428571" y="170" text-anchor="middle" fill="#17354b" font-size="13" font-weight="400">2/7</text>
+<rect x="394.7142857142857" y="122" width="2" height="26" rx="5" fill="#17354b"/>
+<text x="395.7142857142857" y="170" text-anchor="middle" fill="#17354b" font-size="13" font-weight="400">3/7</text>
+<rect x="459.2857142857143" y="122" width="2" height="26" rx="5" fill="#17354b"/>
+<text x="460.2857142857143" y="170" text-anchor="middle" fill="#17354b" font-size="13" font-weight="400">4/7</text>
+<rect x="523.8571428571429" y="122" width="2" height="26" rx="5" fill="#17354b"/>
+<text x="524.8571428571429" y="170" text-anchor="middle" fill="#17354b" font-size="13" font-weight="400">5/7</text>
+<rect x="588.4285714285714" y="122" width="2" height="26" rx="5" fill="#17354b"/>
+<text x="589.4285714285714" y="170" text-anchor="middle" fill="#17354b" font-size="13" font-weight="400">6/7</text>
+<rect x="379.2629702970297" y="118" width="6" height="34" rx="5" fill="#c05229"/>
+<text x="682" y="141" text-anchor="start" fill="#17354b" font-size="17" font-weight="700">2 crossings</text>
+<text x="30" y="229" text-anchor="start" fill="#17354b" font-size="17" font-weight="700">7 / 25</text>
+<text x="30" y="254" text-anchor="start" fill="#17354b" font-size="16" font-weight="400">6 positions</text>
+<rect x="202" y="230" width="452" height="12" rx="5" fill="#d3dedf"/>
+<rect x="202" y="230" width="126.56000000000002" height="12" rx="5" fill="#14776c"/>
+<rect x="265.57142857142856" y="223" width="2" height="26" rx="5" fill="#17354b"/>
+<text x="266.57142857142856" y="271" text-anchor="middle" fill="#17354b" font-size="13" font-weight="400">1/7</text>
+<rect x="330.1428571428571" y="223" width="2" height="26" rx="5" fill="#17354b"/>
+<text x="331.1428571428571" y="271" text-anchor="middle" fill="#17354b" font-size="13" font-weight="400">2/7</text>
+<rect x="394.7142857142857" y="223" width="2" height="26" rx="5" fill="#17354b"/>
+<text x="395.7142857142857" y="271" text-anchor="middle" fill="#17354b" font-size="13" font-weight="400">3/7</text>
+<rect x="459.2857142857143" y="223" width="2" height="26" rx="5" fill="#17354b"/>
+<text x="460.2857142857143" y="271" text-anchor="middle" fill="#17354b" font-size="13" font-weight="400">4/7</text>
+<rect x="523.8571428571429" y="223" width="2" height="26" rx="5" fill="#17354b"/>
+<text x="524.8571428571429" y="271" text-anchor="middle" fill="#17354b" font-size="13" font-weight="400">5/7</text>
+<rect x="588.4285714285714" y="223" width="2" height="26" rx="5" fill="#17354b"/>
+<text x="589.4285714285714" y="271" text-anchor="middle" fill="#17354b" font-size="13" font-weight="400">6/7</text>
+<rect x="325.56" y="219" width="6" height="34" rx="5" fill="#c05229"/>
+<text x="682" y="242" text-anchor="start" fill="#17354b" font-size="17" font-weight="700">1 crossing</text>
+<rect x="28" y="292" width="792" height="44" rx="5" fill="#e1eee8"/>
+<text x="44" y="320" text-anchor="start" fill="#17354b" font-size="16" font-weight="400">The first 40 complete periods contribute 800 positions. Removing them keeps parity even.</text>
+</g></svg>

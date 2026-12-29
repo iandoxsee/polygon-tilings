@@ -1,0 +1,3 @@
+'LucasCompression.thresholds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LucasCompression.parity' depends on axioms: [propext, Quot.sound]
+'LucasCompression.rotate' depends on axioms: [propext, Quot.sound]

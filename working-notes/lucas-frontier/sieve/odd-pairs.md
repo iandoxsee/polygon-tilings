@@ -126,6 +126,8 @@ python3 -B audit_pairs.py | diff - audit_pairs.txt
 
 The [audit](audit_pairs.py) recomputes the first pass without hashing through $p=47$, compares the general formula to original Jacobi symbols at ten levels and checks residue substitutions and the second test on samples. See [counts](audit_pairs.txt). These are cross-checks. The finite search is part of the proof and has no Lean certificate yet.
 
+**Subsequent progress.** The [two-level test](compression.md) removes the unknown old-prime bit even for $q\equiv\pm1\bmod p$. It gives [all-exponent examples](products.md) in this range. The test can still be inconclusive.
+
 **Where the argument stops.** If $q\equiv\pm1\bmod p$, the first two lists can match by symmetry alone. Even if $p^a\nmid q\pm1$ excludes the old prime $q$, those matches persist. If $p^a\mid q\pm1$ the local contribution from $q$ also needs attention. Squarefree indices lack $N\mid D^2$. The bound 2000 is a computation limit.
 
 This draft addresses [Granville, §7](https://arxiv.org/abs/1212.6306) and awaits independent review. Ian Doxsee used Astra 6.3 extensively. ChatGPT and Codex assisted with the argument, implementation and writing.
