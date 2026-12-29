@@ -30,12 +30,17 @@ A witness is a prime outside the discriminant that first appears at index $n$ an
 
 | Roots | Indices guaranteed a witness in the drafts | What still depends on the sequence |
 |---|---|---|
+| Real | [Every sufficiently large $2^b p^a$](working-notes/lucas-frontier/sieve/twisted-prime.md) with odd prime $p$, $a\ge1$, $b\ge0$, for all sufficiently large $\lvert P\rvert$ at fixed $Q$ | The threshold on the index depends on the sequence |
 | Real | [Every sufficiently large index with each prime exponent at least three](working-notes/lucas-frontier/sieve/balanced-pade.md), and more generally $n/\operatorname{rad}(n)\ge C\varphi(\operatorname{rad}(n))$ | $C$ and the threshold depend on the sequence |
 | Complex | [Every prime power $N$ and its double](working-notes/lucas-frontier/sieve/linear.md) when $N>13Q/2$ | Sharp uniform coefficient in this paired statement |
 | Complex | [Every $n=2^b p^a$](working-notes/lucas-frontier/sieve/mixed-binary.md) above $13Q$, for any odd prime $p$, $a\ge1$, $b\ge0$ | Explicit bound in $Q$ |
 | Either | [Every $4p$](working-notes/lucas-frontier/sieve/four-prime.md) with prime $p\ge5$ if $Q\equiv2\pmod4$ | No further threshold |
 | Either | [All sufficiently large $2^b p^a t$ with a dominant exponent](working-notes/lucas-frontier/sieve/large-layer.md), for example $p=3$ and odd $t<3^{(a-3)/3}$ prime to 3 | One threshold per sequence for the stated range |
 | Either | [Odd parts passing a bounded sign test](working-notes/lucas-frontier/sieve/moving.md), with its coefficient and sampling conditions | Threshold depends on sequence and test weight |
+
+**One moving prime with arbitrary exponents.** For $U_n=5^n-4^n$, the [root-of-unity argument](working-notes/lucas-frontier/sieve/twisted-prime.md) gives witnesses for every sufficiently large $n=2^b3^c5^d p^a$ with $p>5$ prime. For $(P,Q)=(7,12),(13,32),(21,4),(23,128),(14,45)$ it gives all sufficiently large $2^b3^c p^a$ with $p>3$. The underlying criterion also gives some [two-prime examples](working-notes/lucas-frontier/sieve/twisted-prime.md#5-two-moving-primes) with restrictions on one prime.
+
+![Splitting degree twelve into two factors of degree six.](working-notes/lucas-frontier/sieve/twisted-prime.svg)
 
 For real roots the [Padé argument](working-notes/lucas-frontier/sieve/balanced-pade.md) compares a putative square root in the real numbers and at primes dividing a fixed integer. At least one sign gets enough weight to force a contradiction. This leaves general prime squares open.
 

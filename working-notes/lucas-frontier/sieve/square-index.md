@@ -7,7 +7,7 @@
 | Irrational | No unitary divisor of $\lvert Q\rvert$ belongs to $[\sqrt\alpha,\alpha^{3/2}]$. |
 | Integral | No unitary divisor of $\lvert\beta\rvert$ belongs to $[\alpha^{1/4},\alpha^{3/4}]$. |
 
-Here a unitary divisor $u$ of a positive integer $N$ means $u>0$, $u\mid N$ and $\gcd(u,N/u)=1$. For a prime power only 1 and the prime power itself need to be tested. The threshold depends on the sequence. These conditions include all sufficiently large $P$ for each fixed $Q$, and also some sequences with a large smaller root. For example $P=2,Q=-11$ gives $\alpha=1+2\sqrt3$ and $\alpha^{3/2}<11$. The conditions are sufficient only. For $P=2,Q=-15$, the roots are $5,-3$, and the divisor 3 lies in the indicated interval.
+Here a unitary divisor $u$ of a positive integer $N$ means $u>0$, $u\mid N$ and $\gcd(u,N/u)=1$. For a prime power only 1 and the prime power itself need to be tested. The threshold depends on the sequence. These conditions include all sufficiently large $P$ for each fixed $Q$, and also some sequences with a large smaller root. For example $P=2,Q=-11$ gives $\alpha=1+2\sqrt3$ and $\alpha^{3/2}<11$. The conditions are sufficient only. For $P=2,Q=-15$, the roots are $5,-3$, and the divisor 3 lies in the indicated interval. The [reversed-root test](twisted-prime.md#4-checking-the-examples) settles this example since 5 is prime. The diagram shows just the original orientation.
 
 ![For the two example sequences, the guaranteed shares are 80.1% and 68.3%.](square-index.svg)
 
