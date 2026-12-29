@@ -6,6 +6,12 @@ In the Lucas sequence $U_0=0$, $U_1=1$, $U_{n+2}=PU_{n+1}-QU_n$, ask whether a p
 
 An old prime can occur again. A new prime with an odd exponent cannot be cancelled by multiplying by earlier terms. This explains the link to square products. The original [Lean theorem](../lean/proof.md) gives a witness at **every** $n\ge13$ when both coefficients are odd and $P^2>4Q$. Here we investigate what survives when we leave that setting.
 
+**Lucas and Lehmer sequences · All exponents at once, for almost every prime tuple**
+
+Fix a coprime nondegenerate sequence with complex roots, a multiplier $M\ge1$ and any number $r\ge1$ of prime bases. Our [proof draft](sieve/rotation-cube.md) gives a new prime of odd valuation outside the discriminant at **every** $M p_1^{a_1}\cdots p_r^{a_r}$ with $a_i\ge1$ for almost every tuple of distinct primes through $X$. [Lean](sieve/RotationCube.lean) checks the sign identity. The number theory and density estimate await independent review. Exceptional tuples remain possible.
+
+![Four rotated residue pairs give a negative product.](sieve/rotation-cube.svg)
+
 **Lucas sequences · How to reuse one Jacobi test**
 
 [Lean-checked results](sieve/mixed-tower.md) give a transfer rule for any number of repeated primes and three explicit families covering every $p^a q^b$ with $a,b\ge1$ under residue and divisibility conditions. They also cover every power of an odd inert prime for real roots.

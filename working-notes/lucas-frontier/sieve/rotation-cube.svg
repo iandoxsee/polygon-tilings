@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="333" viewBox="0 0 850 333" role="img" aria-labelledby="title desc"><title id="title">One of these four tests has to disagree</title><desc id="desc">Modulo 17, multiplying twice by 13 negates a residue. Try it in each coordinate.</desc>
+<rect width="850" height="333" rx="16" fill="#f6f7f2"/>
+<g font-family="DejaVu Sans,sans-serif" fill="#17354b">
+<text x="28" y="42" text-anchor="start" fill="#17354b" font-size="24" font-weight="bold">One of these four tests has to disagree</text>
+<text x="28" y="76" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">Modulo 17, multiplying twice by 13 negates a residue. Try it in each coordinate.</text>
+<rect x="52" y="105" width="308" height="59" rx="8" fill="#d1ebe1"/>
+<text x="206.0" y="141.85" text-anchor="middle" fill="#135750" font-size="21" font-weight="bold">(2, 3)     test   +1</text>
+<rect x="445" y="105" width="308" height="59" rx="8" fill="#d1ebe1"/>
+<text x="599.0" y="141.85" text-anchor="middle" fill="#135750" font-size="21" font-weight="bold">(9, 3)     test   +1</text>
+<rect x="52" y="209" width="308" height="59" rx="8" fill="#d1ebe1"/>
+<text x="206.0" y="245.85" text-anchor="middle" fill="#135750" font-size="21" font-weight="bold">(2, 5)     test   +1</text>
+<rect x="445" y="209" width="308" height="59" rx="8" fill="#f8e0d2"/>
+<text x="599.0" y="245.85" text-anchor="middle" fill="#963c1c" font-size="21" font-weight="bold">(9, 5)     test   −1</text>
+<text x="402" y="142" text-anchor="middle" fill="#17354b" font-size="29" font-weight="bold">→</text>
+<text x="402" y="246" text-anchor="middle" fill="#17354b" font-size="29" font-weight="bold">→</text>
+<text x="206" y="197" text-anchor="middle" fill="#17354b" font-size="28" font-weight="bold">↓</text>
+<text x="599" y="197" text-anchor="middle" fill="#17354b" font-size="28" font-weight="bold">↓</text>
+<text x="425" y="304" text-anchor="middle" fill="#17354b" font-size="18" font-weight="bold">The product is −1. A single required sign cannot fit all four pairs.</text>
+</g></svg>

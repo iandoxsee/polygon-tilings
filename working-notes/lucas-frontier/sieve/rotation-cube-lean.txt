@@ -1,0 +1,3 @@
+'FirstPrimes.RotationCube.dyadic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.RotationCube.corner_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.RotationCube.rotation_cube' depends on axioms: [propext, Classical.choice, Quot.sound]

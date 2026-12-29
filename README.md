@@ -24,6 +24,12 @@ At every Fibonacci index from 13 onward, some prime appears for the first time w
 
 ![Two example indices lead to one parity contradiction](working-notes/fibonacci/unrestricted.svg)
 
+**Lucas and Lehmer sequences · All exponents at once, for almost every prime tuple**
+
+Fix a coprime nondegenerate sequence with complex roots, a multiplier $M\ge1$ and any number $r\ge1$ of prime bases. Our [proof draft](working-notes/lucas-frontier/sieve/rotation-cube.md) gives a new prime of odd valuation outside the discriminant at **every** $M p_1^{a_1}\cdots p_r^{a_r}$ with $a_i\ge1$ for almost every tuple of distinct primes through $X$. [Lean](working-notes/lucas-frontier/sieve/RotationCube.lean) checks the sign identity. The number theory and density estimate await independent review. Exceptional tuples remain possible.
+
+![Four rotated residue pairs give a negative product.](working-notes/lucas-frontier/sieve/rotation-cube.svg)
+
 **Lucas sequences · How to reuse one Jacobi test**
 
 [Lean-checked results](working-notes/lucas-frontier/sieve/mixed-tower.md) give a transfer rule for any number of repeated primes and three explicit families covering every $p^a q^b$ with $a,b\ge1$ under residue and divisibility conditions. They also cover every power of an odd inert prime for real roots.
