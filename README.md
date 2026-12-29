@@ -41,6 +41,14 @@ For real roots the [Padé argument](working-notes/lucas-frontier/sieve/balanced-
 
 ![Two ways to group the real and 3-adic signs.](working-notes/lucas-frontier/sieve/balanced-pade.svg)
 
+The [complex-root Padé argument](working-notes/lucas-frontier/sieve/complex-pade.md) covers the same range except for specified returns of the largest prime. Among cube-full indices through $X$, the draft bounds possible failures by $O(X^{4/21})$, compared with at least $\lfloor X^{1/3}\rfloor$ cubes.
+
+![Weights of the two prime powers in 36.](working-notes/lucas-frontier/sieve/complex-pade.svg)
+
+The [quarter-turn proof](working-notes/lucas-frontier/sieve/old-turn.md) rules out some of those returns by a condition on the largest prime alone.
+
+![A square lattice relates additive and multiplicative symmetries of the signs.](working-notes/lucas-frontier/sieve/old-turn.svg)
+
 For complex roots with $Q\not\equiv2\pmod4$, a large failure requires [at least a constant times $\varphi(n)/\sqrt n$ independent missing unit sign patterns](working-notes/lucas-frontier/sieve/first-jumps.md). A separate [test with a growing number of negative signs](working-notes/lucas-frontier/sieve/growing-signs.md) allows up to $c\log n/\log\log n$ negatives for sufficiently small sequence-dependent $c$. For $Q\equiv2\pmod4$ these tests concern simultaneous failures of two distinct normalized sequences.
 
 ![First jumps give independent sign patterns.](working-notes/lucas-frontier/sieve/first-jumps.svg)
@@ -67,6 +75,14 @@ The [reflected-grid proof](working-notes/lucas-frontier/sieve/reflected-grids.md
 
 ![A short binary word illustrating the entropy bound.](working-notes/lucas-frontier/sieve/reflected-grids.svg)
 
+The [quantitative version](working-notes/lucas-frontier/sieve/growing-cutoffs.md) allows the number of negative signs at $m=n/p$ to grow as $c\sqrt{\log m/\log\log m}$ for sufficiently small $c$.
+
+![One progression isolates a single change of sign.](working-notes/lucas-frontier/sieve/growing-cutoffs.svg)
+
+The [character refinement](working-notes/lucas-frontier/sieve/partial-characters.md) restricts the rank calculation to certain components of the unit signs.
+
+![One leading term yields 21 independent products in a space of dimension 32.](working-notes/lucas-frontier/sieve/partial-characters.svg)
+
 The [interval argument](working-notes/lucas-frontier/sieve/sparse-signatures.md) gives another sufficient condition for complex roots. If $Q\not\equiv2\pmod4$ and a unit in the real cyclotomic field has between 1 and a fixed number of negative conjugates, all sufficiently large such indices have witnesses. When $Q\equiv2\pmod4$, two different normalized sequences cannot keep failing together on these indices.
 
 ![A jump in interval parity survives at an irrational boundary.](working-notes/lucas-frontier/sieve/sparse-signatures.svg)
@@ -85,7 +101,7 @@ At a doubled index the angle can land in either of two halves. A second comparis
 
 ![Doubling and comparing the two halves at 28.](working-notes/lucas-frontier/sieve/mixed-binary.svg)
 
-[Lean also checks a filtered doubling test](working-notes/lucas-frontier/sieve/dyadic-sieve.md) with extra primes satisfying explicit orbit conditions. Its arithmetic application requires a separate comparison.
+[Lean also checks a filtered doubling test](working-notes/lucas-frontier/sieve/dyadic-sieve.md) with extra primes satisfying explicit orbit conditions. The paper argument excludes a wrong cutoff under those conditions. The preceding reduction to two cutoffs remains open in that generality.
 
 ![Filtering out further primes can preserve or erase the test.](working-notes/lucas-frontier/sieve/dyadic-sieve.svg)
 

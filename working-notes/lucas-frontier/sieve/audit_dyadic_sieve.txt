@@ -1,0 +1,6 @@
+M =    14, p = 7, c = 3, bits 101
+M =    70, p = 7, c = 3, bits 110
+M =   770, p = 7, c = 3, bits 101
+M = 10010, p = 7, c = 3, bits 000
+M = 34238, p = 17, c = 3, invariant under doubling
+142 pairs (p,B), 2144 projected parity checks

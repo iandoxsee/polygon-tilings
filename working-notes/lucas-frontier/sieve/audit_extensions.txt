@@ -1,0 +1,4 @@
+ideal ranks checked 1383
+low-weight leading terms 1128
+primitive progressions 16083
+nontrivial offsets 1773

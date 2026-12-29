@@ -1,0 +1,5 @@
+instances 1242
+multiple_short 837
+nontrivial_offsets 378
+remaining_relations 8937
+short_relations 5751

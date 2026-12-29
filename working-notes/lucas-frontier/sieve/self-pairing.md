@@ -65,6 +65,8 @@ To assemble the single-sequence conclusion, observe that a bounded cost passes t
 
 All arithmetic conclusions here are proposed proofs for independent review. No general bound on the smallest suitable $L$ is claimed. Ian Doxsee used Astra 6.3 extensively. ChatGPT and Codex assisted with the research and checks.
 
+The [quantitative moving-cutoff proof](growing-cutoffs.md) also permits $B\le c\sqrt{\log n/\log\log n}$ in this single-sequence conclusion. Indeed the cost passes to $n/p$ and $n/p\ge\sqrt n$, so the relation in §3 is short enough after adjusting $c$. For the odd-part test, there is a further [refinement using only the relevant characters](partial-characters.md).
+
 ## Why the exponent test matters
 
 On the cyclic group of order seven, the set $\{0,1,2,4\}$ has even overlap with every translate. Each nonzero shift gives overlap two. Here the powers of two are just $1,2,4$ modulo seven. Thus zero autocorrelation alone cannot imply the odd-order vanishing used in §2. This example concerns abstract sign patterns. It does not produce a Lucas counterexample.

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="330" role="img" aria-label="One translate crosses the boundary, the other stays inside"><title>One translate crosses the boundary, the other stays inside</title><rect width="880" height="330" rx="12" fill="#f8faf9"/><g font-family="DejaVu Sans,Arial,sans-serif" text-anchor="middle" fill="#173047"><text x="440" y="40" font-size="22" font-weight="bold">One translate crosses the boundary, the other stays inside</text>
+<text x="70" y="115" font-size="21" fill="#173047">j</text>
+<rect x="112" y="87" width="86" height="44" rx="4" fill="#d9ecef"/>
+<text x="155" y="116" font-size="18" fill="#173047">98</text>
+<rect x="203" y="87" width="86" height="44" rx="4" fill="#d9ecef"/>
+<text x="246" y="116" font-size="18" fill="#173047">99</text>
+<rect x="294" y="87" width="86" height="44" rx="4" fill="#d9ecef"/>
+<text x="337" y="116" font-size="18" fill="#173047">100</text>
+<rect x="385" y="87" width="86" height="44" rx="4" fill="#f1d8cd"/>
+<text x="428" y="116" font-size="18" fill="#173047">101</text>
+<rect x="476" y="87" width="86" height="44" rx="4" fill="#f1d8cd"/>
+<text x="519" y="116" font-size="18" fill="#173047">102</text>
+<rect x="567" y="87" width="86" height="44" rx="4" fill="#f1d8cd"/>
+<text x="610" y="116" font-size="18" fill="#173047">103</text>
+<rect x="658" y="87" width="86" height="44" rx="4" fill="#f1d8cd"/>
+<text x="701" y="116" font-size="18" fill="#173047">104</text>
+<rect x="749" y="87" width="86" height="44" rx="4" fill="#f1d8cd"/>
+<text x="792" y="116" font-size="18" fill="#173047">105</text>
+<path d="M337,80 h273 l-9,-6 m9,6 l-9,6" stroke="#076675" stroke-width="3" fill="none"/>
+<text x="70" y="208" font-size="21" fill="#173047">203j</text>
+<rect x="112" y="180" width="86" height="44" rx="4" fill="#d9ecef"/>
+<text x="155" y="209" font-size="18" fill="#173047">300</text>
+<rect x="203" y="180" width="86" height="44" rx="4" fill="#d9ecef"/>
+<text x="246" y="209" font-size="18" fill="#173047">301</text>
+<rect x="294" y="180" width="86" height="44" rx="4" fill="#d9ecef"/>
+<text x="337" y="209" font-size="18" fill="#173047">302</text>
+<rect x="385" y="180" width="86" height="44" rx="4" fill="#d9ecef"/>
+<text x="428" y="209" font-size="18" fill="#173047">0</text>
+<rect x="476" y="180" width="86" height="44" rx="4" fill="#d9ecef"/>
+<text x="519" y="209" font-size="18" fill="#173047">1</text>
+<rect x="567" y="180" width="86" height="44" rx="4" fill="#d9ecef"/>
+<text x="610" y="209" font-size="18" fill="#173047">2</text>
+<rect x="658" y="180" width="86" height="44" rx="4" fill="#d9ecef"/>
+<text x="701" y="209" font-size="18" fill="#173047">3</text>
+<rect x="749" y="180" width="86" height="44" rx="4" fill="#d9ecef"/>
+<text x="792" y="209" font-size="18" fill="#173047">4</text>
+<path d="M337,173 h273 l-9,-6 m9,6 l-9,6" stroke="#076675" stroke-width="3" fill="none"/>
+<text x="440" y="267" font-size="17" fill="#173047">At modulus 303 the shift from 100 to 103 crosses the boundary at 101.</text>
+<text x="440" y="298" font-size="17" fill="#173047">Multiplication by 203 moves 302 to 2. Both residues stay in the centered interval.</text>
+</g></svg>

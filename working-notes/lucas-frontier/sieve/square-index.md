@@ -4,10 +4,10 @@
 
 | Characteristic roots | Condition |
 |---|---|
-| Irrational | No positive divisor of $\lvert Q\rvert$ belongs to $[\sqrt\alpha,\alpha^{3/2}]$. |
-| Integral | No positive divisor of $\lvert\beta\rvert$ belongs to $[\alpha^{1/4},\alpha^{3/4}]$. |
+| Irrational | No unitary divisor of $\lvert Q\rvert$ belongs to $[\sqrt\alpha,\alpha^{3/2}]$. |
+| Integral | No unitary divisor of $\lvert\beta\rvert$ belongs to $[\alpha^{1/4},\alpha^{3/4}]$. |
 
-The threshold depends on the sequence. These conditions include all sufficiently large $P$ for each fixed $Q$, and also some sequences with a large smaller root. For example $P=2,Q=-11$ gives $\alpha=1+2\sqrt3$ and $\alpha^{3/2}<11$. The conditions are sufficient only. For $P=2,Q=-15$, the roots are $5,-3$, and the divisor 3 lies in the indicated interval.
+Here a unitary divisor $u$ of a positive integer $N$ means $u>0$, $u\mid N$ and $\gcd(u,N/u)=1$. For a prime power only 1 and the prime power itself need to be tested. The threshold depends on the sequence. These conditions include all sufficiently large $P$ for each fixed $Q$, and also some sequences with a large smaller root. For example $P=2,Q=-11$ gives $\alpha=1+2\sqrt3$ and $\alpha^{3/2}<11$. The conditions are sufficient only. For $P=2,Q=-15$, the roots are $5,-3$, and the divisor 3 lies in the indicated interval.
 
 ![For the two example sequences, the guaranteed shares are 80.1% and 68.3%.](square-index.svg)
 
@@ -50,7 +50,7 @@ In $K=\mathbb Q(\alpha)$ take absolute values with ordinary absolute value at ea
 * For integral roots the finite weights are $v_q(\beta)\log q$ at $q\mid\beta$, and $W=\log\alpha$.
 * For irrational roots, $(\alpha)$ and $(\beta)$ are coprime since a common prime would be above a divisor of $P,Q$. At the primes of $(\beta)$ the finite weights are $v_{\mathfrak q}(\beta)\log N\mathfrak q$ and sum to $\log|Q|$. The other real embedding exchanges the roots. Thus $W=2\log\alpha$.
 
-In either case a subset of the small places has weight $\log u$ or $W-\log u$, where $u$ divides $|\beta|$ or $|Q|$ as appropriate. The table excludes every subset weight in $[W/4,3W/4]$.
+In the irrational case each rational prime of $Q$ has exactly one prime above it dividing $(\beta)$. Indeed if it split and both primes divided $(\beta)$, both would divide $(\alpha)$ by conjugation as well. Thus in either case a subset of the small places has weight $\log u$ or $W-\log u$, where $u$ is a unitary divisor of $|\beta|$ or $|Q|$ as appropriate. The table excludes every subset weight in $[W/4,3W/4]$.
 
 At each small place and large $p$ the power series
 $$

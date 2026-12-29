@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="305" viewBox="0 0 880 305" role="img" aria-labelledby="title desc">
+<title id="title">Why square Q does not force a tie</title>
+<desc id="desc">For Q equal to 36 the place above two has weight log 4, and the place above three has weight log 9. The only possible totals for the matching sign are log 1, log 4, log 9 and log 36, excluding log 6.</desc>
+<rect width="880" height="305" rx="17" fill="#f5f8fb"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#17344d">
+<text x="31" y="42" font-size="24" font-weight="bold">Why square Q does not force a tie</text>
+<text x="32" y="76" font-size="17">P = 5, Q = 36  ·  The powers 4 and 9 each go to one sign in full.</text>
+<rect x="65" y="102" width="289" height="48" rx="6" fill="#046567"/>
+<rect x="357" y="102" width="458" height="48" rx="6" fill="#9b4821"/>
+<g fill="#fff" font-size="17" text-anchor="middle" font-weight="bold">
+<text x="210" y="132">Above 2  ·  log 4</text><text x="625" y="132">Above 3  ·  log 9</text>
+</g>
+<path d="M440 94 V210" stroke="#14293b" stroke-width="4"/>
+<path d="M440 94 V210" stroke="white" stroke-width="2" stroke-dasharray="5 5"/>
+<path d="M65 198 H815" stroke="#7792ab" stroke-width="2"/>
+<g fill="#17344d">
+<circle cx="65" cy="198" r="6"/><circle cx="355" cy="198" r="6"/><circle cx="525" cy="198" r="6"/><circle cx="815" cy="198" r="6"/>
+</g>
+<g font-size="17" text-anchor="middle">
+<text x="65" y="230">log 1</text><text x="355" y="230">log 4</text><text x="525" y="230">log 9</text><text x="815" y="230">log 36</text>
+<text x="440" y="272" font-weight="bold">No subset has weight log 6, the halfway point.</text>
+</g></g></svg>
