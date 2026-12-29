@@ -34,7 +34,7 @@ For instance for any fixed finite list of primes, almost every sufficiently larg
 
 **More uniformity.** [Section 7](#7-the-coefficients-may-vary-too) allows every admissible pair $|P|,|Q|\le(\log R)^A$ simultaneously, for any fixed $A>0$. The bound is in terms of the original support.
 
-See the [sharper bound for few primes](few-supports.md) and the [application to domino tilings](support-domino.md).
+See the [sharper bound for few primes](few-supports.md), the [Lehmer extension](lehmer-support.md) and the [application to domino tilings](support-domino.md).
 
 ## What changes in the sieve
 

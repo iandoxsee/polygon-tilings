@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="395" viewBox="0 0 850 395" role="img" aria-labelledby="title desc"><title id="title">Extending the field can erase the height gap</title><desc id="desc">At A = 73 and Q = 4, the two places where the ratio is small both split.</desc>
+<rect width="850" height="395" rx="16" fill="#f6f7f2"/>
+<g font-family="DejaVu Sans,sans-serif" fill="#17354b">
+<text x="28" y="42" text-anchor="start" fill="#17354b" font-size="24" font-weight="bold">Extending the field can erase the height gap</text>
+<text x="28" y="76" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">At A = 73 and Q = 4, the two places where the ratio is small both split.</text>
+<text x="28" y="118" text-anchor="start" fill="#17354b" font-size="18" font-weight="bold">In the field of the ratio</text>
+<text x="673" y="118" text-anchor="start" fill="#963c1c" font-size="16" font-weight="bold">Gap 16.76%</text>
+<rect x="28" y="133" width="261.92446472339503" height="48" rx="5" fill="#d1ebe1"/>
+<text x="158.96223236169752" y="163" text-anchor="middle" fill="#135750" font-size="16" font-weight="bold">2-adic  33.24%</text>
+<rect x="293.92446472339503" y="133" width="528.075535276605" height="48" rx="5" fill="#e5ebef"/>
+<text x="557.9622323616975" y="163" text-anchor="middle" fill="#17354b" font-size="16" font-weight="bold">Real  66.76%</text>
+<path d="M425 126 V188" stroke="#963c1c" stroke-width="2.5" stroke-dasharray="5 3"/>
+<text x="425" y="209" text-anchor="middle" fill="#963c1c" font-size="16" font-weight="bold">half</text>
+<text x="28" y="247" text-anchor="start" fill="#17354b" font-size="18" font-weight="bold">In the field of both roots</text>
+<text x="673" y="247" text-anchor="start" fill="#135750" font-size="16" font-weight="bold">Gap 0%</text>
+<rect x="28" y="262" width="129.96223236169752" height="48" rx="5" fill="#135750"/>
+<text x="92.98111618084876" y="292" text-anchor="middle" fill="#ffffff" font-size="16" font-weight="bold">16.62%</text>
+<rect x="161.96223236169752" y="262" width="261.0377676383025" height="48" rx="5" fill="#17354b"/>
+<text x="292.48111618084874" y="292" text-anchor="middle" fill="#ffffff" font-size="16" font-weight="bold">33.38%</text>
+<rect x="425" y="262" width="129.96223236169752" height="48" rx="5" fill="#d1ebe1"/>
+<text x="489.98111618084874" y="292" text-anchor="middle" fill="#135750" font-size="16" font-weight="bold">16.62%</text>
+<rect x="558.9622323616975" y="262" width="261.0377676383025" height="48" rx="5" fill="#e5ebef"/>
+<text x="689.4811161808487" y="292" text-anchor="middle" fill="#17354b" font-size="16" font-weight="bold">33.38%</text>
+<text x="226" y="334" text-anchor="middle" fill="#17354b" font-size="16" font-weight="bold">Selected</text>
+<text x="624" y="334" text-anchor="middle" fill="#17354b" font-size="16" font-weight="bold">Remaining</text>
+<text x="28" y="373" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">Choose one place over 2 and one real place. Their combined weight is exactly half.</text>
+</g></svg>
