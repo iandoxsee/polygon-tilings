@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="296" viewBox="0 0 850 296" role="img" aria-labelledby="title desc">
+<title id="title">Why a remaining exception needs a factor of 3</title><desc id="desc">If 3 is missing, the two Lucas quotients would have to satisfy incompatible orders.</desc>
+<rect width="850" height="296" rx="15" fill="#f6f7f2"/><g font-family="DejaVu Sans,sans-serif">
+<text x="29" y="41" text-anchor="start" fill="#17354b" font-size="24" font-weight="700">Why a remaining exception needs a factor of 3</text>
+<text x="30" y="72" text-anchor="start" fill="#17354b" font-size="16" font-weight="400">If 3 is missing, the two Lucas quotients would have to satisfy incompatible orders.</text>
+<rect x="28" y="96" width="793" height="73" rx="5" fill="#dcf0e7"/>
+<text x="45" y="125" text-anchor="start" fill="#17354b" font-size="18" font-weight="700">From the recurrence</text>
+<text x="45" y="150" text-anchor="start" fill="#17354b" font-size="16" font-weight="400">Y − X = 2Qʰ is positive</text>
+<text x="575" y="144" text-anchor="middle" fill="#146b61" font-size="28" font-weight="700">X   &lt;   Y</text>
+<rect x="28" y="181" width="793" height="73" rx="5" fill="#f9e6db"/>
+<text x="45" y="210" text-anchor="start" fill="#17354b" font-size="18" font-weight="700">From the prime tests</text>
+<text x="45" y="235" text-anchor="start" fill="#17354b" font-size="16" font-weight="400">Y is negative and X is positive</text>
+<text x="575" y="229" text-anchor="middle" fill="#974225" font-size="28" font-weight="700">Y   &lt;   X</text>
+<text x="425" y="280" text-anchor="middle" fill="#17354b" font-size="17" font-weight="700">X = V(3h) / V(h)                    Y = U(3h) / U(h)</text>
+</g></svg>

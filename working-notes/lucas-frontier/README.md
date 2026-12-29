@@ -12,9 +12,23 @@ For coprime nonzero integers $P,Q$ with $Q\equiv2\bmod4$ and $P^2<4Q$, the [pair
 
 ![Twelve tests eliminate all candidate pairs at cofactor 105](sieve/bridge.svg)
 
+**Lucas sequences · Why 3 matters**
+
+Our [two-quotient argument](sieve/triple.md) gives a proposed proof for every squarefree index with at least two odd prime factors and no factor of 3, for coprime coefficients with $Q\equiv2\bmod4$ and $P^2<4Q$. Without a new prime of odd valuation, two Lucas quotients would have to be ordered both ways. Lean verifies the contradiction from the character and residue inputs. The derivation of those inputs remains on paper.
+
+![Two opposite orders for the Lucas quotients](sieve/triple.svg)
+
+For the remaining composite cofactors, the [two-direction test](sieve/dual.md) reduces to one direction at products $3s$. [Polynomial elimination](sieve/split3.md) halves the number of unknowns at every cutoff. The [middle](sieve/center3.md), [third and quarter](sieve/quarterrank.md) cutoffs have additional restrictions. Two independent calculations exclude every eligible pair through product 2,000. The unbounded problem is open.
+
+![Fixing the residue modulo s leaves exactly two possible targets](sieve/dual.svg)
+
+[Which parity vectors can really occur?](sieve/realization.md) Two exact examples pass at 15 and fail at 21. A construction explains how much freedom remains when we retain only one divisor, even after [local square tests](sieve/circle.md).
+
+![The same selected positions pass at 15 and fail at 21](sieve/realization.svg)
+
 **Lucas sequences · What does one zero tell us?**
 
-[Lean verifies the exact recognition test](sieve/pair_zero.md) for every pair of distinct odd primes. A single position can force two columns to agree in any one chosen row. Matching the rest of the table is essential. Two independent computations rule out the complete system for all 233 eligible pairs through product 1,200. The unbounded exclusion is open.
+[Lean verifies the exact recognition test](sieve/pair_zero.md) for every pair of distinct odd primes. A single position can force two columns to agree in any one chosen row. Matching the rest of the table is essential. The initial range through 1,200 included a useful false positive at 77 for one direction.
 
 ![Two intervals leave just one gap at product 77](sieve/pair_zero.svg)
 

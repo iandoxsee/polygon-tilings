@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="296" viewBox="0 0 850 296" role="img" aria-labelledby="title desc">
+<title id="title">After the factor of 3 is forced</title><desc id="desc">For a retained product 3s, fixing the residue modulo s leaves two possible targets.</desc>
+<rect width="850" height="296" rx="15" fill="#f6f7f2"/><g font-family="DejaVu Sans,sans-serif">
+<text x="29" y="41" text-anchor="start" fill="#17354b" font-size="24" font-weight="700">After the factor of 3 is forced</text>
+<text x="30" y="72" text-anchor="start" fill="#17354b" font-size="16" font-weight="400">For a retained product 3s, fixing the residue modulo s leaves two possible targets.</text>
+<rect x="30" y="109" width="230" height="92" rx="5" fill="#e2ebf2"/>
+<text x="145.0" y="145" text-anchor="middle" fill="#17354b" font-size="19" font-weight="700">Two choices</text>
+<text x="145.0" y="177" text-anchor="middle" fill="#17354b" font-size="16" font-weight="400">1 or 2 modulo 3</text>
+<text x="285" y="165" text-anchor="middle" fill="#146b61" font-size="28" font-weight="700">→</text>
+<rect x="310" y="109" width="230" height="92" rx="5" fill="#e2ebf2"/>
+<text x="425.0" y="145" text-anchor="middle" fill="#17354b" font-size="19" font-weight="700">Odd selection</text>
+<text x="425.0" y="177" text-anchor="middle" fill="#17354b" font-size="16" font-weight="400">Choose exactly one</text>
+<text x="565" y="165" text-anchor="middle" fill="#146b61" font-size="28" font-weight="700">→</text>
+<rect x="590" y="109" width="230" height="92" rx="5" fill="#dcf0e7"/>
+<text x="705.0" y="145" text-anchor="middle" fill="#17354b" font-size="19" font-weight="700">One target</text>
+<text x="705.0" y="177" text-anchor="middle" fill="#17354b" font-size="16" font-weight="400">Test s − 1 unknowns</text>
+<text x="425" y="242" text-anchor="middle" fill="#146b61" font-size="18" font-weight="700">For s = 7 the system shrinks from 12 unknown bits to 6.</text>
+<text x="425" y="273" text-anchor="middle" fill="#17354b" font-size="16" font-weight="400">The same elimination works at every cutoff, including singular cases.</text>
+</g></svg>

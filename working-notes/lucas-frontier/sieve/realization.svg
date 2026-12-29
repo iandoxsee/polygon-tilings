@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="290" viewBox="0 0 850 290" role="img" aria-labelledby="title desc">
+<title id="title">One interval, two different verdicts</title><desc id="desc">At h = 105 and q = 211, both examples select the same four classes modulo 15.</desc>
+<rect width="850" height="290" rx="15" fill="#f6f7f2"/><g font-family="DejaVu Sans,sans-serif">
+<text x="29" y="41" text-anchor="start" fill="#17354b" font-size="24" font-weight="700">One interval, two different verdicts</text>
+<text x="30" y="72" text-anchor="start" fill="#17354b" font-size="16" font-weight="400">At h = 105 and q = 211, both examples select the same four classes modulo 15.</text>
+<rect x="30" y="98" width="89" height="55" rx="5" fill="#e2ebf2"/>
+<text x="74" y="134" text-anchor="middle" fill="#17354b" font-size="23" font-weight="700">1</text>
+<rect x="130" y="98" width="89" height="55" rx="5" fill="#e2ebf2"/>
+<text x="174" y="134" text-anchor="middle" fill="#17354b" font-size="23" font-weight="700">2</text>
+<rect x="230" y="98" width="89" height="55" rx="5" fill="#146b61"/>
+<text x="274" y="134" text-anchor="middle" fill="white" font-size="23" font-weight="700">4</text>
+<rect x="330" y="98" width="89" height="55" rx="5" fill="#146b61"/>
+<text x="374" y="134" text-anchor="middle" fill="white" font-size="23" font-weight="700">7</text>
+<rect x="430" y="98" width="89" height="55" rx="5" fill="#146b61"/>
+<text x="474" y="134" text-anchor="middle" fill="white" font-size="23" font-weight="700">8</text>
+<rect x="530" y="98" width="89" height="55" rx="5" fill="#e2ebf2"/>
+<text x="574" y="134" text-anchor="middle" fill="#17354b" font-size="23" font-weight="700">11</text>
+<rect x="630" y="98" width="89" height="55" rx="5" fill="#146b61"/>
+<text x="674" y="134" text-anchor="middle" fill="white" font-size="23" font-weight="700">13</text>
+<rect x="730" y="98" width="89" height="55" rx="5" fill="#e2ebf2"/>
+<text x="774" y="134" text-anchor="middle" fill="#17354b" font-size="23" font-weight="700">14</text>
+<text x="425" y="181" text-anchor="middle" fill="#17354b" font-size="16" font-weight="400">Highlighted classes contain an odd number of selected positions.</text>
+<rect x="30" y="204" width="384" height="62" rx="5" fill="#dcf0e7"/>
+<text x="222" y="242" text-anchor="middle" fill="#146b61" font-size="18" font-weight="700">15   ·   All equations pass</text>
+<rect x="435" y="204" width="384" height="62" rx="5" fill="#f9e6db"/>
+<text x="627" y="242" text-anchor="middle" fill="#974225" font-size="18" font-weight="700">21   ·   A contradiction appears</text>
+</g></svg>
