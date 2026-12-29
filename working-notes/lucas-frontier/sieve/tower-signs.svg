@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="351" viewBox="0 0 850 351" role="img" aria-labelledby="title desc">
+<title id="title">Two signs certify every power of 43</title>
+<desc id="desc">For P equal to one and Q equal to two, the quotient at each power of 43 has opposite Jacobi symbols modulo 7 and 23. The two signs would agree for a square of either sign.</desc>
+<rect width="850" height="351" rx="16" fill="#f6f7f2"/>
+<g font-family="DejaVu Sans,sans-serif" fill="#17354b">
+<text x="30" y="42" font-size="25" font-weight="bold">Two signs certify every power of 43</text>
+<text x="30" y="75" font-size="17">For P = 1 and Q = 2, test each term divided by the preceding term in this list.</text>
+<g text-anchor="middle" font-size="21" font-weight="bold">
+<text x="288" y="121">1</text><text x="436" y="121">43</text><text x="584" y="121">43²</text><text x="732" y="121">43³</text>
+<text x="812" y="121">…</text>
+</g>
+<text x="31" y="121" font-size="18">Index</text>
+<g fill="none" stroke="#59758b" stroke-width="2">
+<path d="M316 114h79l-8 -6m8 6l-8 6 M466 114h79l-8 -6m8 6l-8 6 M616 114h79l-8 -6m8 6l-8 6"/>
+</g>
+<rect x="28" y="139" width="794" height="55" rx="6" fill="#dbeee8"/>
+<rect x="28" y="201" width="794" height="55" rx="6" fill="#f6e4d4"/>
+<g font-size="18">
+<text x="43" y="173">Modulo U₇ = 7</text><text x="43" y="235">Modulo U₁₁ = 23</text>
+</g>
+<g font-size="22" font-weight="bold" text-anchor="middle">
+<g fill="#14645a"><text x="355" y="174">+1</text><text x="505" y="174">+1</text><text x="655" y="174">+1</text><text x="781" y="174">…</text></g>
+<g fill="#94401b"><text x="355" y="236">−1</text><text x="505" y="236">−1</text><text x="655" y="236">−1</text><text x="781" y="236">…</text></g></g>
+<text x="30" y="293" font-size="17">43 is one above a multiple of 7 and one below a multiple of 11.</text>
+<text x="30" y="323" font-size="17" font-weight="bold">For a square or a negative square, the two signs would agree.</text>
+</g></svg>

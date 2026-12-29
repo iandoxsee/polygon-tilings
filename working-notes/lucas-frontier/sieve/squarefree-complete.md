@@ -60,6 +60,16 @@ $$
 
 At $v=q$ the reduced root is 1, so the local contribution is the Legendre bit of $r$. For $E_r(\zeta_{3q})E_r(\zeta_3)$ it vanishes since the second reduction is the $q$th power of the first. The reference contributions with $w=3$ cancel because $q\equiv\pm1\pmod3$ and negation complements both bits. Finally we may restore all positions $j=qi$ prime to $h$. The $q$ signs vanish and $S_{3q}(qi;r)=S_3(i;r)=S_3(qi;r)$ by periodicity and evenness in the argument. This proves (3)–(4).
 
+### Independent calculation of the reference
+
+One can avoid the norm projection. The [Lean comparison](even-comparison.md) supplies the reference as a Jacobi symbol at $\Phi_N(2)$. Its multiplier is required to be coprime to $N$. When a lower test is only specified modulo $2v$, first choose a positive odd lift coprime to $N$ by the Chinese remainder theorem. The real unit is unchanged. At the reference, write $z=2^{N/v}$, so $z^v=1$ modulo $\Phi_N(2)$. The full sum $1+z+\cdots+z^{v-1}$ vanishes there since $\Phi_N(X)$ divides $(X^N-1)/(X^{N/v}-1)$ in $\mathbb Z[X]$. Thus changing the lift preserves the value even if $z-1$ is not invertible.
+
+In fact the following calculation also handles $v=3$ and repeated primes. Put $R_u(B)=\sum_{j=0}^{u-1}B^j$ and $c=N/v$, where $N$ is odd, $v>1$ and $(r,v)=1$. The power of two in the unit has symbol one since $\Phi_N(2)\equiv\pm1\bmod8$ by the Möbius product. We need
+$$
+ \left(\frac{R_r(2^c)}{\Phi_N(2)}\right).
+$$
+Use [identity (3)](jacobi-table.md#1-first-cancel-the-common-subscript) there with roots 2 and 1. At the denominator $\Phi_v(B)$ with $B=2^{c/a}$ and $a\mid c$, $(a,v)=1$, replace the numerator by $R_{ar}(B)/R_a(B)$. Both are units there, by strong divisibility of repunits. If $c/a>1$, the two symbols are one. Indeed all nonempty repunits in a base divisible by four are 1 modulo four, so the Euclidean algorithm for the exponents and quadratic reciprocity give symbol one at every repunit denominator of coprime index. Then expand $\Phi_v(B)$ by Möbius inversion. This leaves only $a=c$, present only if $c$ is squarefree and prime to $v$. In that case the [inverse formula](seven.md#an-existing-inverse-formula) at base two gives exactly the sum over $w\mid v$ above when $v$ is squarefree. For general $v$ restrict to $v/w$ squarefree. This verifies the reference used in (3)–(4), including $m=1$.
+
 ### Why level 3 suffices
 
 Use (4) at $r=1+uq$, taking $u=4$ for $e=1$ and $u=2$ for $e=-1$. Thus $r\equiv1\bmod q$ and $r\equiv-1\bmod3$. At $q$ the two bits cancel. Modulo $3q$ the two inverses are $iq-6eD$ for $i=1,2$ in some order. Indeed they agree modulo $q$, and take opposite nonzero values modulo 3. They lie in opposite halves since $q>12D$, giving target one.

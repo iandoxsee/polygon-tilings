@@ -24,6 +24,18 @@ At every Fibonacci index from 13 onward, some prime appears for the first time w
 
 ![Two example indices lead to one parity contradiction](working-notes/fibonacci/unrestricted.svg)
 
+**Lucas and Lehmer sequences · One set of primes for every exponent**
+
+For any fixed coprime nondegenerate sequence with complex roots, our [proof draft](working-notes/lucas-frontier/sieve/tower-signs.md) gives a new prime outside the discriminant of odd valuation at **every power** of almost every prime $p$. The same set of primes can cover every $2^b p^a$ with $a\ge1$ and $0\le b\le B$ for any fixed $B$. This still allows infinitely many exceptional primes. Both the argument and the quantitative estimate await independent review.
+
+![Why two signs certify every power of 43 for the sequence with P equal to 1 and Q equal to 2.](working-notes/lucas-frontier/sieve/tower-signs.svg)
+
+**Real roots · What information do the Jacobi symbols retain?**
+
+For coprime coefficients with $P>0$, $P^2>4Q$, $Q\ne0$ and either $P$ even or $4\mid Q$, a [table of symbols](working-notes/lucas-frontier/sieve/jacobi-table.md) treats any odd index with at least two distinct prime factors. It reduces all the Lucas term tests away from multiples of the index to one entry per distinct prime, including subscripts with common factors. The paper argument builds on Granville’s Corollaries 6.3–6.4.
+
+![The fifteen possible residues give a simple pattern of Jacobi symbols in the Pell example.](working-notes/lucas-frontier/sieve/jacobi-table.svg)
+
 **Lucas sequences · Every squarefree index above 30 in one complex-root family**
 
 A [proof draft](working-notes/lucas-frontier/sieve/squarefree-complete.md) gives a new prime outside the discriminant with odd exponent whenever $P,Q$ are coprime nonzero integers, $Q\equiv2\pmod4$, $P^2<4Q$, and the index is squarefree and greater than 30. The example $P=1,Q=2$ fails at 30. The number of prime factors is unrestricted. Lean verifies the final counting contradictions for [one missing position](working-notes/lucas-frontier/sieve/MissingBlock.lean) and [one extra position](working-notes/lucas-frontier/sieve/ReturnBlocks.lean), conditional on the arithmetic inputs.
