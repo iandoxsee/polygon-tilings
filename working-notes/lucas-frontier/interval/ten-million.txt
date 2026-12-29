@@ -1,0 +1,2 @@
+period subgroup generator: m=15 t=4 order=2 unit bit=1
+max=10000000 levels=4999998 prime order subgroups=45076460 surviving subgroups=1 largest first disagreement=52 at m=3147183

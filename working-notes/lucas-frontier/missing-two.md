@@ -57,4 +57,4 @@ $$
 $$
 Adding the first three increments gives $I(1,4)\equiv J+6J\equiv-J$, since $4J$ is even. But $I(1,4)=I(1/4,1)$ by scaling, and two applications of the doubling rule give $I(1/4,1)\equiv J$. Hence $2J$ is even. All unit pairs now have the same residue as $J$, so $T(x,u)=0$. This contradicts §§4–5 of the square proof with zero right side in (A).
 
-See [the exact checks](missing-two.py) and [output](missing-two.txt). This remains a written proof.
+See [the exact checks](missing-two.py) and [output](missing-two.txt). The [composite doubling obstruction](../lean/FirstPrimes/QuarterTwoThree.lean) is proved in Lean. The arithmetic reduction and prime branch remain written proofs.

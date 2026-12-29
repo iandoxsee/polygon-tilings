@@ -4,6 +4,8 @@ These are separate AI-assisted reviews of working drafts, preserved to show wher
 
 | Review | Main check |
 |---|---|
+| [Descent and prime levels](descent.md) | Norm certificates, class number, sign projection and correction at 33. The later [composite extension](../interval/composite.md) and [joint comparison](../interval/joint.md) are outside this review. |
+| [Density-one argument](density-one.md) | Uniform cofactor estimates and a needed separate discard at the lower endpoint |
 | [Two square-coefficient proofs](squares.md) | Signed four-term identity, prime-level paths, Frobenius shift and extra prime |
 | [Even indices](even.md) | A counterexample at conductor 16 to an integrality claim, [Hensel repair](../even-indices.md) and signed paths |
 | [Nonsquare odd multiples](quadratic.md) | Separate the vanishing residue before using Frobenius. Compute the norm sign by a permutation. |

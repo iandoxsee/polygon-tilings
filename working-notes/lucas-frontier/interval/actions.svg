@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="305" viewBox="0 0 900 305" role="img" aria-labelledby="title desc">
+<title id="title">Two ways of using the primes 29 and 41 at level 35</title>
+<desc id="desc">Both act like 6 up to sign. Two identical differences erase the test. Taking the difference by 6 only once, then by 16, gives opposite bits at 1 and 4.</desc>
+<rect width="900" height="305" rx="14" fill="#f4f7fb"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#162c44">
+<text x="34" y="42" font-weight="bold" font-size="24">At level 35, two primes have the same action</text>
+<text x="34" y="78" font-size="19">29 ≡ −6 and 41 ≡ 6. The sign does not matter, and 6² ≡ 1.</text>
+<rect x="28" y="100" width="844" height="82" rx="9" fill="#ffead8"/>
+<rect x="28" y="195" width="844" height="82" rx="9" fill="#d9f4ee"/>
+<g font-size="18">
+<text x="48" y="133" font-weight="bold" fill="#89340f">One step per prime</text>
+<text x="48" y="160">Compare by 6, then by 6 again</text>
+<text x="48" y="228" font-weight="bold" fill="#005849">Shared local condition</text>
+<text x="48" y="255">Compare by 6 once, then by 16</text>
+<text x="554" y="132" font-weight="bold">Both bits are zero</text>
+<text x="554" y="160">Every input gives zero.</text>
+<text x="554" y="228" font-weight="bold">The bits disagree</text>
+<text x="554" y="255">Inputs 1 and 4, multiplier 3</text>
+</g>
+<g stroke-width="2">
+<circle cx="408" cy="141" r="23" fill="white" stroke="#943d19"/><circle cx="486" cy="141" r="23" fill="white" stroke="#943d19"/>
+<circle cx="408" cy="236" r="23" fill="white" stroke="#006654"/><circle cx="486" cy="236" r="23" fill="#006654" stroke="#006654"/>
+</g>
+<g font-size="22" text-anchor="middle" font-weight="bold"><text x="408" y="149">0</text><text x="486" y="149">0</text><text x="408" y="244">0</text><text x="486" y="244" fill="white">1</text></g>
+</g></svg>

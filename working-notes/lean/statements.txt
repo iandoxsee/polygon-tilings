@@ -3389,3 +3389,75 @@ FirstPrimes.QuarterTransport.no_period {t : ℤ} {m d q : ℕ} [Fact (Nat.Prime 
   (eq : m = d * q) (big : 1 < d) (hq : 7 ≤ q) (sf : ∀ (p : ℕ), Nat.Prime p → ¬p * p ∣ m) (ot : Odd t)
   (ct : t.natAbs.Coprime m) (n : ℕ) (p : t ^ n ≡ 3 [ZMOD ↑m] ∨ t ^ n ≡ -3 [ZMOD ↑m]) :
   ¬FirstPrimes.QuarterTransport.Period m t
+FirstPrimes.QuarterTwo.stable {k : ℕ} {ps : List ℕ} {t : ℤ} (l : FirstPrimes.TransferBits.Level k ps)
+  (full : FirstPrimes.FloorBoundary.Full k ps) (ot : Odd t) (ct : t.natAbs.Coprime k)
+  (period : FirstPrimes.QuarterTransport.Period k t) (n : ℕ) (p : t ^ n ≡ 2 [ZMOD ↑k] ∨ t ^ n ≡ -2 [ZMOD ↑k]) :
+  FirstPrimes.QuarterTwo.Stable k ps
+FirstPrimes.QuarterTwo.class_eq {k : ℕ} {ps : List ℕ} (l : FirstPrimes.TransferBits.Level k ps)
+  (s : FirstPrimes.QuarterTwo.Stable k ps) {a b : ℤ} (e : a.natAbs.gcd k = b.natAbs.gcd k) :
+  FirstPrimes.QuarterTwo.diff k ps a = FirstPrimes.QuarterTwo.diff k ps b
+FirstPrimes.QuarterTwo.primitive_twice {k : ℕ} {ps : List ℕ} (l : FirstPrimes.TransferBits.Level k ps) {a b : ℤ}
+  (pr : FirstPrimes.LeafParity.Prim k a b) : FirstPrimes.LeafParity.Prim k (2 * a) b
+FirstPrimes.QuarterTwo.pair_delta {k : ℕ} {ps : List ℕ} (l : FirstPrimes.TransferBits.Level k ps)
+  (full : FirstPrimes.FloorBoundary.Full k ps) (sf : Squarefree k) (s : FirstPrimes.QuarterTwo.Stable k ps) (a b : ℤ)
+  (pr : FirstPrimes.LeafParity.Prim k a b) :
+  FirstPrimes.VanishingBridge.extendJ k ps a b + FirstPrimes.VanishingBridge.extendJ k ps (2 * a) b =
+    FirstPrimes.QuarterTwo.diff k ps (a * b)
+FirstPrimes.QuarterTwo.two_cop {k : ℕ} {ps : List ℕ} (l : FirstPrimes.TransferBits.Level k ps) :
+  (Int.natAbs 2).Coprime k
+FirstPrimes.QuarterTwo.diff_unit {k : ℕ} {ps : List ℕ} {x : ℤ} (s : FirstPrimes.QuarterTwo.Stable k ps)
+  (cx : x.natAbs.Coprime k) : FirstPrimes.QuarterTwo.diff k ps x = 0
+FirstPrimes.QuarterTwo.increment {k : ℕ} {ps : List ℕ} (l : FirstPrimes.TransferBits.Level k ps)
+  (full : FirstPrimes.FloorBoundary.Full k ps) (sf : Squarefree k) (s : FirstPrimes.QuarterTwo.Stable k ps) (y : ℤ) :
+  FirstPrimes.VanishingBridge.extendJ k ps 1 y + FirstPrimes.VanishingBridge.extendJ k ps 1 (y + 1) =
+    FirstPrimes.QuarterTwo.diff k ps (y * (y + 1))
+FirstPrimes.QuarterTwo.double {k : ℕ} {ps : List ℕ} (l : FirstPrimes.TransferBits.Level k ps)
+  (s : FirstPrimes.QuarterTwo.Stable k ps) (y : ℤ) :
+  FirstPrimes.VanishingBridge.extendJ k ps 1 (2 * y) + FirstPrimes.VanishingBridge.extendJ k ps 1 y =
+    FirstPrimes.QuarterTwo.diff k ps y
+FirstPrimes.QuarterTwo.merge {k : ℕ} {ps : List ℕ} (l : FirstPrimes.TransferBits.Level k ps)
+  (full : FirstPrimes.FloorBoundary.Full k ps) (sf : Squarefree k) (s : FirstPrimes.QuarterTwo.Stable k ps) (y : ℤ) :
+  FirstPrimes.QuarterTwo.diff k ps (y * (2 * y + 1)) + FirstPrimes.QuarterTwo.diff k ps ((y + 1) * (2 * y + 1)) =
+    FirstPrimes.QuarterTwo.diff k ps y + FirstPrimes.QuarterTwo.diff k ps (y + 1) +
+      FirstPrimes.QuarterTwo.diff k ps (y * (y + 1))
+FirstPrimes.QuarterTwo.vanish_at {k : ℕ} {ps : List ℕ} (l : FirstPrimes.TransferBits.Level k ps)
+  (full : FirstPrimes.FloorBoundary.Full k ps) (sf : Squarefree k) (s : FirstPrimes.QuarterTwo.Stable k ps) (y : ℤ)
+  (g : 3 ∣ k → y ≡ 2 * y [ZMOD 3]) : FirstPrimes.QuarterTwo.diff k ps y = 0
+FirstPrimes.QuarterTwo.all_zero {k : ℕ} {ps : List ℕ} (l : FirstPrimes.TransferBits.Level k ps)
+  (full : FirstPrimes.FloorBoundary.Full k ps) (sf : Squarefree k) (s : FirstPrimes.QuarterTwo.Stable k ps)
+  (z : ∀ (x : ℤ), FirstPrimes.QuarterTwo.diff k ps x = 0) : False
+FirstPrimes.QuarterTwo.no_period {k : ℕ} {t : ℤ} (hk : 0 < k) (o : Odd k) (sf : Squarefree k)
+  (size : 2 ≤ k.primeFactors.card) (no : ¬3 ∣ k) (ot : Odd t) (ct : t.natAbs.Coprime k) (n : ℕ)
+  (p : t ^ n ≡ 2 [ZMOD ↑k] ∨ t ^ n ≡ -2 [ZMOD ↑k]) : ¬FirstPrimes.QuarterTransport.Period k t
+FirstPrimes.QuarterTwo.vanish_three {k : ℕ} {ps : List ℕ} (l : FirstPrimes.TransferBits.Level k ps)
+  (full : FirstPrimes.FloorBoundary.Full k ps) (sf : Squarefree k) (s : FirstPrimes.QuarterTwo.Stable k ps) {x : ℤ}
+  (h : x % 3 = 0) : FirstPrimes.QuarterTwo.diff k ps x = 0
+FirstPrimes.QuarterTwo.split_div {k : ℕ} {ps : List ℕ} (l : FirstPrimes.TransferBits.Level k ps)
+  (full : FirstPrimes.FloorBoundary.Full k ps) (sf : Squarefree k) (s : FirstPrimes.QuarterTwo.Stable k ps)
+  (three : 3 ∣ k) (a b : ℕ) (dv : a * b ∣ k) (no : ¬3 ∣ a * b) :
+  FirstPrimes.QuarterTwo.diff k ps (↑a * ↑b) = FirstPrimes.QuarterTwo.diff k ps ↑a + FirstPrimes.QuarterTwo.diff k ps ↑b
+FirstPrimes.QuarterTwo.expand {k : ℕ} {ps : List ℕ} (l : FirstPrimes.TransferBits.Level k ps)
+  (full : FirstPrimes.FloorBoundary.Full k ps) (sf : Squarefree k) (s : FirstPrimes.QuarterTwo.Stable k ps)
+  (three : 3 ∣ k) (a : ℕ) (dv : a ∣ k) (no : ¬3 ∣ a) :
+  FirstPrimes.QuarterTwo.diff k ps ↑a = ∑ p ∈ a.primeFactors, FirstPrimes.QuarterTwo.diff k ps ↑p
+FirstPrimes.QuarterTwo.change {k : ℕ} {ps : List ℕ} (l : FirstPrimes.TransferBits.Level k ps)
+  (full : FirstPrimes.FloorBoundary.Full k ps) (sf : Squarefree k) (s : FirstPrimes.QuarterTwo.Stable k ps)
+  (three : 3 ∣ k) (y : ℕ) :
+  FirstPrimes.VanishingBridge.extendJ k ps 1 ↑y + FirstPrimes.VanishingBridge.extendJ k ps 1 (↑y + 1) =
+    ∑ p ∈ k.primeFactors.erase 3, if y % 3 = 1 ∧ p ∣ y * (y + 1) then FirstPrimes.QuarterTwo.diff k ps ↑p else 0
+FirstPrimes.QuarterTwo.jump_change {p : ℕ} (hp : Nat.Prime p) (big : 5 ≤ p) (y : ℕ) (d : FirstPrimes.Adjacent.Bit) :
+  ((if FirstPrimes.QuarterTwo.jumps p y then d else 0) + if FirstPrimes.QuarterTwo.jumps p (y + 1) then d else 0) =
+    if y % 3 = 1 ∧ p ∣ y * (y + 1) then d else 0
+FirstPrimes.QuarterTwo.bound {k : ℕ} {ps : List ℕ} (l : FirstPrimes.TransferBits.Level k ps) {p : ℕ}
+  (h : p ∈ k.primeFactors.erase 3) : Nat.Prime p ∧ 5 ≤ p
+FirstPrimes.QuarterTwo.row {k : ℕ} {ps : List ℕ} (l : FirstPrimes.TransferBits.Level k ps)
+  (full : FirstPrimes.FloorBoundary.Full k ps) (sf : Squarefree k) (s : FirstPrimes.QuarterTwo.Stable k ps)
+  (three : 3 ∣ k) (y : ℕ) :
+  FirstPrimes.VanishingBridge.extendJ k ps 1 ↑y =
+    ∑ p ∈ k.primeFactors.erase 3, if FirstPrimes.QuarterTwo.jumps p y then FirstPrimes.QuarterTwo.diff k ps ↑p else 0
+FirstPrimes.QuarterTwo.isolate {k : ℕ} {ps : List ℕ} (l : FirstPrimes.TransferBits.Level k ps)
+  (full : FirstPrimes.FloorBoundary.Full k ps) (sf : Squarefree k) (s : FirstPrimes.QuarterTwo.Stable k ps)
+  (three : 3 ∣ k) {p : ℕ} (hp : p ∈ k.primeFactors.erase 3) : FirstPrimes.QuarterTwo.diff k ps ↑p = 0
+FirstPrimes.QuarterTwo.no_period_all {k : ℕ} {t : ℤ} (hk : 0 < k) (o : Odd k) (sf : Squarefree k)
+  (size : 2 ≤ k.primeFactors.card) (ot : Odd t) (ct : t.natAbs.Coprime k) (n : ℕ)
+  (p : t ^ n ≡ 2 [ZMOD ↑k] ∨ t ^ n ≡ -2 [ZMOD ↑k]) : ¬FirstPrimes.QuarterTransport.Period k t

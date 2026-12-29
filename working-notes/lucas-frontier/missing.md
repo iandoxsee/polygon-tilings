@@ -88,4 +88,4 @@ For $s=2$ the [prime-level argument for a missing factor of four](missing-two.md
 
 ## Verification
 
-[QuarterTransport.no_period](../lean/FirstPrimes/QuarterTransport.lean) checks the finite contradiction for the composite $s=3$ branch, including passage from a power of the multiplier to the sixth interval. The remaining branches and the arithmetic reduction are written arguments. See the [check script](missing.py) and [output](missing.txt).
+[QuarterTransport.no_period](../lean/FirstPrimes/QuarterTransport.lean) checks the finite contradiction for the composite $s=3$ branch, including passage from a power of the multiplier to the sixth interval. [QuarterTwo.no_period_all](../lean/FirstPrimes/QuarterTwoThree.lean) checks the composite $s=2$ branch, including $3\mid m$. The arithmetic and prime-level steps remain written arguments. See also the [finite extension to ten million](interval/README.md) and [joint differences for several primes](interval/joint.md). See the [check script](missing.py) and [output](missing.txt).

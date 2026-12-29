@@ -16,7 +16,7 @@ Can two tilings of the same board be trapped forever, with no way to move from o
 
 **[Lucas and Fibonacci theorem in Lean](working-notes/lean/proof.md)** · [Formal proof](working-notes/lean/FirstPrimes/Unrestricted.lean) · [Research draft](working-notes/fibonacci/unrestricted.pdf) · [Read the argument and reproduce the checks](working-notes/fibonacci/README.md) · [What Lean verifies](working-notes/lean/README.md)
 
-[**Lucas extensions**](working-notes/lucas-frontier/README.md) · [Quarter intervals in Lean](working-notes/lean/FirstPrimes/QuarterObstruction.lean) · [Missing primes](working-notes/lucas-frontier/missing.md) · [Complex-root density](working-notes/lucas-frontier/sieve/uniform.md) · [Search above 30](working-notes/lucas-frontier/threshold/README.md)
+[**Lucas extensions**](working-notes/lucas-frontier/README.md) · [Quarter intervals in Lean](working-notes/lean/FirstPrimes/QuarterObstruction.lean) · [Missing primes](working-notes/lucas-frontier/missing.md) · [Interval tests and cancellation](working-notes/lucas-frontier/interval/README.md) · [Complex-root density](working-notes/lucas-frontier/sieve/density-one.md) · [Search above 30](working-notes/lucas-frontier/threshold/README.md)
 
 At every Fibonacci index from 13 onward, some prime appears for the first time with odd exponent. The Lean proof covers every index in a family of Lucas sequences with coprime odd coefficients and positive discriminant. The [kernel replay](working-notes/lean/replay.txt) includes the final theorem. Independent review is pending.
 

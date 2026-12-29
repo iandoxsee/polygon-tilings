@@ -1,0 +1,9 @@
+{'binary polynomials': 65535, 'polar tables': 187, 'with Jacobi term': 25, 'surviving bounds': 3296, 'Jacobi factorizations': 3300, 'high multiplicity': 4900}
+D S V bound zeros ones
+1 0 31 32 96 96
+5 1 32 2 90 102
+7 8 39 16 104 88
+35 9 40 4 80 112
+105 13 44 8 96 96
+1155 14 45 16 92 100
+15015 15 46 16 100 92

@@ -1,0 +1,2 @@
+m=15 t=4 unit bit=1
+total 3647166 periods 1

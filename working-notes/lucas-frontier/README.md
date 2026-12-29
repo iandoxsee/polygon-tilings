@@ -6,6 +6,14 @@ In the Lucas sequence $U_0=0$, $U_1=1$, $U_{n+2}=PU_{n+1}-QU_n$, ask whether a p
 
 An old prime can occur again. A new prime with an odd exponent cannot be cancelled by multiplying by earlier terms. This explains the link to square products. The original [Lean theorem](../lean/proof.md) gives a witness at **every** $n\ge13$ when both coefficients are odd and $P^2>4Q$. Here we investigate what survives when we leave that setting.
 
+## How two missing primes can cancel
+
+![At level 35 two differences by 6 give zero everywhere. One difference by 6 and one by 16 give different bits at 1 and 4.](interval/actions.svg)
+
+For $P=72,Q=29\cdot41$, the two coefficient primes impose the same condition at level 35. Comparing twice loses the information. [Quadratic descent](descent.md) lets one unit meet both conditions at once. The two surviving bits above predict a witness at **every** $5^a7^b$ with $a,b\ge1$.
+
+The [general interval test](interval/general.md) explains which comparisons vanish. For [prime levels](interval/binary.md) the calculation becomes a polynomial gcd. This leads to an [infinite family](interval/tower.md) and a [composite extension](interval/composite.md). Under the latter's real-root coefficient hypotheses, fix any finite set of odd primes. A positive proportion of additional primes $p$ should work simultaneously for every index built from that set and $p$, provided $p$ occurs. This is a draft and the additional prime is essential to the statement.
+
 ## Results and evidence
 
 | Scope | Conclusion | Status |
@@ -18,10 +26,14 @@ An old prime can occur again. A new prime with an odd exponent cannot be cancell
 | $4\mid P$, $Q=H^2$ odd, $\lvert P\rvert>2\lvert H\rvert$ | Every $n\ge4$ by the [odd](even/all-odd.md) and [even](even-indices.md) arguments. | Proof drafts |
 | $4\mid P$, $Q=h^2D$ odd, $D>1$ squarefree, $D\equiv1\bmod4$, $P^2>4Q$ | Every multiple $n>5$ of $D$, [odd](quadratic.md) or [even](even-quadratic.md). | Proof drafts |
 | [All positive odd $Q=h^2D$](four-d.md) with $D$ squarefree, $4\mid P$, $P^2>4Q$ | Every multiple of $8D$. The new case uses the quadratic character of conductor $4D$ for $D\equiv3\bmod4$. | Proof draft |
-| [One missing odd prime](missing.md), $4\mid P$, $P^2>4Q$, $Q=h^2D$ odd, $D$ squarefree and $1\bmod4$ | For odd $n$ with $m=\operatorname{rad}(n)\ge5$, if $D/\gcd(D,m)=\ell$ is prime and powers of $\ell$ reach $\pm2$ or $\pm3$ modulo $m$. | Proof draft with [composite period obstruction for 3 in Lean](../lean/FirstPrimes/QuarterTransport.lean) |
+| [One missing odd prime](missing.md), $4\mid P$, $P^2>4Q$, $Q=h^2D$ odd, $D$ squarefree and $1\bmod4$ | For odd $n$ with $m=\operatorname{rad}(n)\ge5$, if $D/\gcd(D,m)=\ell$ is prime and powers of $\ell$ reach $\pm2$ or $\pm3$ modulo $m$. | Proof draft with composite obstructions in Lean for [2](../lean/FirstPrimes/QuarterTwoThree.lean) and [3](../lean/FirstPrimes/QuarterTransport.lean) |
+| [One missing prime through ten million](interval/README.md) | In the preceding row with $m\le10^7$, replace the power condition by $\ell\not\equiv\pm1$ modulo $m$, excluding $\pm4$ at 15. | Written reduction and exhaustive calculation |
+| [Several missing primes](interval/joint.md) | The same real-root hypotheses with $D\equiv1\bmod4$ and a surviving product of differences. | Proof draft |
+| [Quadratic descent](descent.md) | Ten radicals including 35, both odd classes of $D$, unbounded numbers of prime factors of $D$ subject to the stated residue test. | Written proof and [independent checks](review/descent.md) |
 | [Missing factor of four](missing-two.md), same coefficient assumptions except $D\equiv3\bmod4$ | Every odd multiple of $D$. | Proof draft |
 | [Complex roots, fixed multiplier](sieve/pairs.md) | At most $O_{P,Q,M}(\sqrt X(\log X)^2)$ exceptions among indices $Mp$ with $p\le X$ prime. For powers of two including 1, [one log suffices](sieve/prime-sieve.md). | Proof draft |
 | [Complex roots, growing multipliers](sieve/uniform.md) | For each fixed sequence and sufficiently small $\varepsilon>0$, almost every index with a prime factor greater than $n^{1-\varepsilon}$ has a witness. This gives a positive lower density of successful indices. | Proof draft |
+| [Complex roots, all indices](sieve/density-one.md) | For each fixed sequence, $o(X)$ exceptions up to $X$. The same method covers irrational endpoints of finite type with rational cuts. | Proof draft with [internal review](review/density-one.md) |
 | [Threshold search](threshold/README.md) | 18 failures in 140,068,747,776 tests. None above 30. | Finite calculation |
 
 These are research drafts. No claim of priority or of a solution in general. Ian Doxsee used **Astra 6.3 extensively**, including for mathematical discovery, proof attempts, code and exposition. ChatGPT and Codex assisted with further mathematical exploration, formal proofs, testing and writing.
@@ -30,9 +42,9 @@ These are research drafts. No claim of priority or of a solution in general. Ian
 
 ![For P=16 and Q=21, every odd multiple of 7 in the range is covered. Only those divisible by 21 were in the earlier progression.](missing.svg)
 
-For real roots, the [new argument](missing.md) enlarges the number field while keeping the original index. The extra embeddings compare two quarter intervals. A failure would force the sign changes to repeat after multiplying the input by the missing prime. [Lean rules out this repetition](../lean/FirstPrimes/QuarterTransport.lean) when the squarefree level has at least two primes, is coprime to 6 and a power of the multiplier reaches 3 or its negative. The field reduction, other periods and prime-level reasoning remain written mathematics.
+For real roots, the [new argument](missing.md) enlarges the number field while keeping the original index. The extra embeddings compare two quarter intervals. A failure would force the sign changes to repeat after multiplying the input by the missing prime. [Lean rules out this repetition](../lean/FirstPrimes/QuarterTransport.lean) when the squarefree level has at least two primes, is coprime to 6 and a power of the multiplier reaches 3 or its negative. [Doubling in Lean](../lean/FirstPrimes/QuarterTwoThree.lean) handles powers reaching 2 or its negative at every odd squarefree composite level, including multiples of 3. The arithmetic application remains on paper.
 
-For complex roots, [two test primes](sieve/pairs.md) can be chosen to disagree on a residue. Counting these disagreements gives a stronger sieve. The [uniform argument](sieve/uniform.md) lets the multiplier grow. For each sufficiently small fixed $\varepsilon>0$, the successful indices **within the indicated large-prime-factor range** have natural density $\log(1/(1-\varepsilon))$ among all integers. The proof can require a very small $\varepsilon$. It allows infinitely many exceptions. A [square-product corollary](sieve/uniform.md#5-square-products) gives a linearly growing set of terms whose nonempty products of absolute values are never squares.
+For complex roots, [two test primes](sieve/pairs.md) can be chosen to disagree on a residue. Counting these disagreements gives a stronger sieve. The [uniform argument](sieve/uniform.md) lets the multiplier grow. A [further draft](sieve/density-one.md) averages over the multiplier and gives density one by this route. The [earlier Lucas and Lehmer draft](../../dominoes/lucas-density.md) already proposes a stronger density estimate by a different method. The interval proof also applies to a moving irrational endpoint without any sequence. Neither density argument rules out infinitely many exceptional indices.
 
 ## Why the quarter matters
 
