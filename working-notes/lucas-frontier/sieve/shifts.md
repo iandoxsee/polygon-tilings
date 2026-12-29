@@ -83,6 +83,6 @@ python3 -B shifts.py | diff - shifts.txt
 python3 -B audit_shifts.py | diff - audit_shifts.txt
 ~~~
 
-Use Python 3.10 or later with SymPy. The [earlier descent check](descent.md) already covered the two-prefix test through modulus 3,000. The present method gives a different proof there. The central open question is a uniform lower bound above eight in the consistent two-interval case. The crude weight bound grows too fast to handle unrestricted support by itself.
+Use Python 3.10 or later with SymPy. The [earlier descent check](descent.md) already covered the two-prefix test through modulus 3,000. The present method gives a different proof there. The abstract question of a uniform lower bound above eight in the consistent two-interval case is open. The [new transport draft](transport.md) bypasses it for the two-prime Lucas problem. The crude weight bound grows too fast to handle unrestricted support by itself.
 
 This draft concerns [Granville, §7](https://arxiv.org/abs/1212.6306). It awaits independent review and has no end-to-end Lean verification. Ian Doxsee used Astra 6.3 extensively. ChatGPT and Codex assisted with the mathematics, implementation and verification.

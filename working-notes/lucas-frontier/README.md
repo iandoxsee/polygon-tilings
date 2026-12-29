@@ -6,6 +6,28 @@ In the Lucas sequence $U_0=0$, $U_1=1$, $U_{n+2}=PU_{n+1}-QU_n$, ask whether a p
 
 An old prime can occur again. A new prime with an odd exponent cannot be cancelled by multiplying by earlier terms. This explains the link to square products. The original [Lean theorem](../lean/proof.md) gives a witness at **every** $n\ge13$ when both coefficients are odd and $P^2>4Q$. Here we investigate what survives when we leave that setting.
 
+## A witness at products of two distinct odd primes
+
+For coprime nonzero $P,Q$ with $Q\equiv2\bmod4$ and $P^2<4Q$, the [computer-assisted proof draft](sieve/transport.md) gives a prime appearing for the first time to odd order at each of $pq$ and $2pq$, for **all distinct odd primes** $p,q$ with $pq>15$. The primes have no upper bound. A hypothetical failure makes one prime a neighbor of a multiple of the other. This permits a finite check of 2,352 residue classes. [Lean](sieve/Transport.lean) verifies the cancellation behind the reduction.
+
+![Mapping an interval to a larger list while preserving its tested parities](sieve/transport.svg)
+
+## Why squarefree indices are simpler
+
+In the same family, [an elementary argument](sieve/sqfree.md) at any squarefree index with at least two odd prime factors forces the largest prime to have appeared earlier if no witness exists. Further congruences restrict that possibility. [Lean](sieve/Squarefree.lean) checks the discriminant obstruction given the residue inputs.
+
+![At index 35 two congruences exclude both a square and a negative square](sieve/sqfree.svg)
+
+## When every prime repeats and the largest one can return
+
+Write $N=hq^e$ with every prime repeated, $q$ largest, $q\nmid h$ and $h$ divisible by an odd prime. In the same coefficient family the [divisor criterion](sieve/joint.md) gives a witness for every prime $q$ in an explicit progression for each such $h$, at $N$ and also at $2N$ when $N$ is odd.
+
+![Eight classes represented by divisors of a neighbor of the largest prime](sieve/joint.svg)
+
+[An explicit bound](sieve/rank.md) also treats sufficiently large $e$ for each $q$, without any progression requirement. It gives a threshold beyond which no additional sign dimensions can go missing.
+
+![The bound on missing signs for six primes](sieve/rank.svg)
+
 ## A contradiction at 113 without finding the cutoff
 
 For coprime $P,Q$ with $Q\equiv2\bmod4$ and $P^2<4Q$, [32 paired comparisons](sieve/shifts.md) give witnesses at $N$ and $2N$ for odd squarefree $N$ divisible by 113 and at least one other prime, provided 113 is largest or the congruence in (A) excludes a returning prime. The note extends the test to 89 other primes. Taking differences also handles every product of two distinct odd primes whose larger prime is between 73 and 10,000, and some products of three.

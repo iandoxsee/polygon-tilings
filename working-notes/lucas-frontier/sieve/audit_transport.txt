@@ -1,0 +1,2 @@
+small pairs tested 40 surviving products [15]
+transported pairs of prefix vectors 1195

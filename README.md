@@ -24,6 +24,28 @@ At every Fibonacci index from 13 onward, some prime appears for the first time w
 
 ![Two example indices lead to one parity contradiction](working-notes/fibonacci/unrestricted.svg)
 
+**Lucas sequences · A witness at products of two distinct odd primes**
+
+For coprime nonzero $P,Q$ with $Q\equiv2\bmod4$ and $P^2<4Q$, the [computer-assisted proof draft](working-notes/lucas-frontier/sieve/transport.md) gives a prime appearing for the first time to odd order at each of $pq$ and $2pq$, for **all distinct odd primes** $p,q$ with $pq>15$. The primes have no upper bound. A hypothetical failure makes one prime a neighbor of a multiple of the other. This permits a finite check of 2,352 residue classes. [Lean](working-notes/lucas-frontier/sieve/Transport.lean) verifies the cancellation behind the reduction.
+
+![Mapping an interval to a larger list while preserving its tested parities](working-notes/lucas-frontier/sieve/transport.svg)
+
+**Lucas sequences · Why squarefree indices are simpler**
+
+In the same family, [an elementary argument](working-notes/lucas-frontier/sieve/sqfree.md) at any squarefree index with at least two odd prime factors forces the largest prime to have appeared earlier if no witness exists. Further congruences restrict that possibility. [Lean](working-notes/lucas-frontier/sieve/Squarefree.lean) checks the discriminant obstruction given the residue inputs.
+
+![At index 35 two congruences exclude both a square and a negative square](working-notes/lucas-frontier/sieve/sqfree.svg)
+
+**Lucas sequences · When every prime repeats and the largest one can return**
+
+Write $N=hq^e$ with every prime repeated, $q$ largest, $q\nmid h$ and $h$ divisible by an odd prime. In the same coefficient family the [divisor criterion](working-notes/lucas-frontier/sieve/joint.md) gives a witness for every prime $q$ in an explicit progression for each such $h$, at $N$ and also at $2N$ when $N$ is odd.
+
+![Eight classes represented by divisors of a neighbor of the largest prime](working-notes/lucas-frontier/sieve/joint.svg)
+
+[An explicit bound](working-notes/lucas-frontier/sieve/rank.md) also treats sufficiently large $e$ for each $q$, without any progression requirement. It gives a threshold beyond which no additional sign dimensions can go missing.
+
+![The bound on missing signs for six primes](working-notes/lucas-frontier/sieve/rank.svg)
+
 **Lucas sequences · Testing an old prime at its own powers**
 
 For coprime nonzero $P,Q$ with $Q\equiv2\bmod4$ and $P^2<4Q$, [a proof draft](working-notes/lucas-frontier/sieve/windows.md) gives a primitive prime of odd multiplicity outside the discriminant at $N$ and, for odd $N$, also at $2N$. Here $N$ has at least two distinct odd prime factors, every prime repeats, and its largest prime $q$ is at most 100,000. All exponents can grow independently. For larger $q$ the draft gives two criteria and quantifies how many sign patterns would have to be missing for a counterexample.

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="423" viewBox="0 0 850 423" role="img" aria-labelledby="title desc">
+<title id="title">Moving a cutoff preserves all 45 tests</title><desc id="desc">Example with p = 13 and q = 14 × 13 − 1. The two lists may have very different lengths.</desc>
+<rect width="850" height="423" rx="15" fill="#f6f7f2"/><g font-family="DejaVu Sans,sans-serif">
+<text x="29" y="41" text-anchor="start" fill="#17354b" font-size="24" font-weight="700">Moving a cutoff preserves all 45 tests</text>
+<text x="30" y="72" text-anchor="start" fill="#17354b" font-size="16" font-weight="400">Example with p = 13 and q = 14 × 13 − 1. The two lists may have very different lengths.</text>
+<rect x="29" y="95" width="325" height="40" rx="5" fill="#26557c"/>
+<text x="192.0" y="121" text-anchor="middle" fill="white" font-size="16" font-weight="700">Quantity</text>
+<rect x="359" y="95" width="202" height="40" rx="5" fill="#26557c"/>
+<text x="460.5" y="121" text-anchor="middle" fill="white" font-size="16" font-weight="700">Original list</text>
+<rect x="566" y="95" width="255" height="40" rx="5" fill="#26557c"/>
+<text x="694.0" y="121" text-anchor="middle" fill="white" font-size="16" font-weight="700">Auxiliary list</text>
+<rect x="29" y="141" width="325" height="40" rx="5" fill="#e2ebf2"/>
+<text x="192.0" y="167" text-anchor="middle" fill="#26557c" font-size="16" font-weight="400">Modulus</text>
+<rect x="359" y="141" width="202" height="40" rx="5" fill="#e2ebf2"/>
+<text x="460.5" y="167" text-anchor="middle" fill="#26557c" font-size="16" font-weight="400">181</text>
+<rect x="566" y="141" width="255" height="40" rx="5" fill="#e2ebf2"/>
+<text x="694.0" y="167" text-anchor="middle" fill="#26557c" font-size="16" font-weight="400">52,034,581</text>
+<rect x="29" y="187" width="325" height="40" rx="5" fill="#e2ebf2"/>
+<text x="192.0" y="213" text-anchor="middle" fill="#26557c" font-size="16" font-weight="400">Cutoff</text>
+<rect x="359" y="187" width="202" height="40" rx="5" fill="#e2ebf2"/>
+<text x="460.5" y="213" text-anchor="middle" fill="#26557c" font-size="16" font-weight="400">63</text>
+<rect x="566" y="187" width="255" height="40" rx="5" fill="#e2ebf2"/>
+<text x="694.0" y="213" text-anchor="middle" fill="#26557c" font-size="16" font-weight="400">17,346,303</text>
+<rect x="29" y="233" width="325" height="40" rx="5" fill="#dceee6"/>
+<text x="192.0" y="259" text-anchor="middle" fill="#116958" font-size="16" font-weight="700">Cutoff modulo 120</text>
+<rect x="359" y="233" width="202" height="40" rx="5" fill="#dceee6"/>
+<text x="460.5" y="259" text-anchor="middle" fill="#116958" font-size="16" font-weight="700">63</text>
+<rect x="566" y="233" width="255" height="40" rx="5" fill="#dceee6"/>
+<text x="694.0" y="259" text-anchor="middle" fill="#116958" font-size="16" font-weight="700">63</text>
+<rect x="29" y="279" width="325" height="40" rx="5" fill="#dceee6"/>
+<text x="192.0" y="305" text-anchor="middle" fill="#116958" font-size="16" font-weight="700">Coarse cell (out of 60)</text>
+<rect x="359" y="279" width="202" height="40" rx="5" fill="#dceee6"/>
+<text x="460.5" y="305" text-anchor="middle" fill="#116958" font-size="16" font-weight="700">20</text>
+<rect x="566" y="279" width="255" height="40" rx="5" fill="#dceee6"/>
+<text x="694.0" y="305" text-anchor="middle" fill="#116958" font-size="16" font-weight="700">20</text>
+<rect x="29" y="325" width="325" height="40" rx="5" fill="#dceee6"/>
+<text x="192.0" y="351" text-anchor="middle" fill="#116958" font-size="16" font-weight="700">Fine cell modulo 7,200</text>
+<rect x="359" y="325" width="202" height="40" rx="5" fill="#dceee6"/>
+<text x="460.5" y="351" text-anchor="middle" fill="#116958" font-size="16" font-weight="700">292</text>
+<rect x="566" y="325" width="255" height="40" rx="5" fill="#dceee6"/>
+<text x="694.0" y="351" text-anchor="middle" fill="#116958" font-size="16" font-weight="700">292</text>
+<text x="30" y="400" text-anchor="start" fill="#17354b" font-size="17" font-weight="700">The last three rows agree. This is enough to preserve the translated prefix.</text>
+</g></svg>

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="343" viewBox="0 0 850 343" role="img" aria-labelledby="title desc">
+<title id="title">Eight residue classes from one neighbor</title><desc id="desc">With h = 49 and q = 217,169 each required class has an odd divisor of q + 1.</desc>
+<rect width="850" height="343" rx="15" fill="#f6f7f2"/><g font-family="DejaVu Sans,sans-serif">
+<text x="29" y="41" text-anchor="start" fill="#17354b" font-size="24" font-weight="700">Eight residue classes from one neighbor</text>
+<text x="30" y="72" text-anchor="start" fill="#17354b" font-size="16" font-weight="400">With h = 49 and q = 217,169 each required class has an odd divisor of q + 1.</text>
+<text x="29" y="124" text-anchor="start" fill="#17354b" font-size="17" font-weight="700">Odd divisors of 217,170</text>
+<rect x="29" y="141" width="92" height="40" rx="5" fill="#e2ebf2"/>
+<text x="75" y="167" text-anchor="middle" fill="#26557c" font-size="17" font-weight="700">5</text>
+<text x="75" y="208" text-anchor="middle" fill="#26557c" font-size="22" font-weight="700">↓</text>
+<rect x="29" y="219" width="92" height="40" rx="5" fill="#dceee6"/>
+<text x="75" y="245" text-anchor="middle" fill="#116958" font-size="18" font-weight="700">5</text>
+<rect x="129" y="141" width="92" height="40" rx="5" fill="#e2ebf2"/>
+<text x="175" y="167" text-anchor="middle" fill="#26557c" font-size="17" font-weight="700">1905</text>
+<text x="175" y="208" text-anchor="middle" fill="#26557c" font-size="22" font-weight="700">↓</text>
+<rect x="129" y="219" width="92" height="40" rx="5" fill="#dceee6"/>
+<text x="175" y="245" text-anchor="middle" fill="#116958" font-size="18" font-weight="700">6</text>
+<rect x="229" y="141" width="92" height="40" rx="5" fill="#e2ebf2"/>
+<text x="275" y="167" text-anchor="middle" fill="#26557c" font-size="17" font-weight="700">57</text>
+<text x="275" y="208" text-anchor="middle" fill="#26557c" font-size="22" font-weight="700">↓</text>
+<rect x="229" y="219" width="92" height="40" rx="5" fill="#dceee6"/>
+<text x="275" y="245" text-anchor="middle" fill="#116958" font-size="18" font-weight="700">8</text>
+<rect x="329" y="141" width="92" height="40" rx="5" fill="#e2ebf2"/>
+<text x="375" y="167" text-anchor="middle" fill="#26557c" font-size="17" font-weight="700">9</text>
+<text x="375" y="208" text-anchor="middle" fill="#26557c" font-size="22" font-weight="700">↓</text>
+<rect x="329" y="219" width="92" height="40" rx="5" fill="#dceee6"/>
+<text x="375" y="245" text-anchor="middle" fill="#116958" font-size="18" font-weight="700">9</text>
+<rect x="429" y="141" width="92" height="40" rx="5" fill="#e2ebf2"/>
+<text x="475" y="167" text-anchor="middle" fill="#26557c" font-size="17" font-weight="700">2413</text>
+<text x="475" y="208" text-anchor="middle" fill="#26557c" font-size="22" font-weight="700">↓</text>
+<rect x="429" y="219" width="92" height="40" rx="5" fill="#dceee6"/>
+<text x="475" y="245" text-anchor="middle" fill="#116958" font-size="18" font-weight="700">12</text>
+<rect x="529" y="141" width="92" height="40" rx="5" fill="#e2ebf2"/>
+<text x="575" y="167" text-anchor="middle" fill="#26557c" font-size="17" font-weight="700">1143</text>
+<text x="575" y="208" text-anchor="middle" fill="#26557c" font-size="22" font-weight="700">↓</text>
+<rect x="529" y="219" width="92" height="40" rx="5" fill="#dceee6"/>
+<text x="575" y="245" text-anchor="middle" fill="#116958" font-size="18" font-weight="700">16</text>
+<rect x="629" y="141" width="92" height="40" rx="5" fill="#e2ebf2"/>
+<text x="675" y="167" text-anchor="middle" fill="#26557c" font-size="17" font-weight="700">127</text>
+<text x="675" y="208" text-anchor="middle" fill="#26557c" font-size="22" font-weight="700">↓</text>
+<rect x="629" y="219" width="92" height="40" rx="5" fill="#dceee6"/>
+<text x="675" y="245" text-anchor="middle" fill="#116958" font-size="18" font-weight="700">20</text>
+<rect x="729" y="141" width="92" height="40" rx="5" fill="#e2ebf2"/>
+<text x="775" y="167" text-anchor="middle" fill="#26557c" font-size="17" font-weight="700">855</text>
+<text x="775" y="208" text-anchor="middle" fill="#26557c" font-size="22" font-weight="700">↓</text>
+<rect x="729" y="219" width="92" height="40" rx="5" fill="#dceee6"/>
+<text x="775" y="245" text-anchor="middle" fill="#116958" font-size="18" font-weight="700">22</text>
+<text x="29" y="302" text-anchor="start" fill="#17354b" font-size="17" font-weight="700">Reduce modulo 49 and identify a class with its negative.</text>
+</g></svg>

@@ -1,0 +1,7 @@
+first occurrence at 49 for P=1, Q= 300146 mod 217169
+modulus 7 used classes up to sign [1, 2, 3]
+modulus 49 used classes up to sign [5, 6, 8, 9, 12, 16, 20, 22]
+first occurrence at 100 for P=1, Q= 273202 mod 129401
+modulus 5 used classes up to sign [1, 2]
+modulus 20 used classes up to sign [1, 9]
+modulus 100 used classes up to sign [19, 21, 39, 41]

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="355" viewBox="0 0 850 355" role="img" aria-labelledby="title desc">
+<title id="title">A discriminant rules out both signs</title><desc id="desc">For P = 1 and Q = 2, the discriminant is −7. Take the squarefree index 35.</desc>
+<rect width="850" height="355" rx="15" fill="#f6f7f2"/><g font-family="DejaVu Sans,sans-serif">
+<text x="29" y="41" text-anchor="start" fill="#17354b" font-size="24" font-weight="700">A discriminant rules out both signs</text>
+<text x="30" y="72" text-anchor="start" fill="#17354b" font-size="16" font-weight="400">For P = 1 and Q = 2, the discriminant is −7. Take the squarefree index 35.</text>
+<rect x="29" y="93" width="388" height="199" rx="5" fill="#e2ebf2"/>
+<text x="223" y="128" text-anchor="middle" fill="#17354b" font-size="20" font-weight="700">Positive square</text>
+<text x="223" y="159" text-anchor="middle" fill="#17354b" font-size="16" font-weight="400">Squares modulo 4</text>
+<rect x="163" y="175" width="52" height="40" rx="5" fill="white"/>
+<text x="189" y="202" text-anchor="middle" fill="#26557c" font-size="19" font-weight="700">0</text>
+<rect x="223" y="175" width="52" height="40" rx="5" fill="white"/>
+<text x="249" y="202" text-anchor="middle" fill="#26557c" font-size="19" font-weight="700">1</text>
+<text x="223" y="259" text-anchor="middle" fill="#a84226" font-size="17" font-weight="700">Cyclotomic factor gives 3</text>
+<rect x="431" y="93" width="388" height="199" rx="5" fill="#dceee6"/>
+<text x="625" y="128" text-anchor="middle" fill="#17354b" font-size="20" font-weight="700">Negative square</text>
+<text x="625" y="159" text-anchor="middle" fill="#17354b" font-size="16" font-weight="400">Negated squares modulo 7</text>
+<rect x="505" y="175" width="52" height="40" rx="5" fill="white"/>
+<text x="531" y="202" text-anchor="middle" fill="#116958" font-size="19" font-weight="700">0</text>
+<rect x="565" y="175" width="52" height="40" rx="5" fill="white"/>
+<text x="591" y="202" text-anchor="middle" fill="#116958" font-size="19" font-weight="700">3</text>
+<rect x="625" y="175" width="52" height="40" rx="5" fill="white"/>
+<text x="651" y="202" text-anchor="middle" fill="#116958" font-size="19" font-weight="700">5</text>
+<rect x="685" y="175" width="52" height="40" rx="5" fill="white"/>
+<text x="711" y="202" text-anchor="middle" fill="#116958" font-size="19" font-weight="700">6</text>
+<text x="625" y="259" text-anchor="middle" fill="#a84226" font-size="17" font-weight="700">Cyclotomic factor gives 1</text>
+<text x="31" y="329" text-anchor="start" fill="#17354b" font-size="16" font-weight="700">The factor must contain a prime to odd order. Only the largest index prime can be old.</text>
+</g></svg>
