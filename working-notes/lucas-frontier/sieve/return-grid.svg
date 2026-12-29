@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="453" viewBox="0 0 850 453" role="img" aria-labelledby="title desc"><title id="title">A finite list of possible orders</title><desc id="desc">As x varies, the thresholds switch order only where two lines meet.</desc>
+<rect width="850" height="453" rx="16" fill="#f6f7f2"/>
+<g font-family="DejaVu Sans,sans-serif" fill="#17354b">
+<text x="28" y="42" text-anchor="start" fill="#17354b" font-size="24" font-weight="bold">A finite list of possible orders</text>
+<text x="28" y="76" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">As x varies, the thresholds switch order only where two lines meet.</text>
+<rect x="75" y="105" width="414" height="270" fill="#fff" stroke="#8fa8b2"/>
+<text x="43" y="381.0" text-anchor="middle" fill="#17354b" font-size="15" font-weight="normal">0</text>
+<path d="M75 375.0H489" stroke="#ccd6dd" fill="none"/>
+<text x="43" y="291.0" text-anchor="middle" fill="#17354b" font-size="15" font-weight="normal">1/4</text>
+<path d="M75 285.0H489" stroke="#ccd6dd" fill="none"/>
+<text x="43" y="201.0" text-anchor="middle" fill="#17354b" font-size="15" font-weight="normal">1/2</text>
+<path d="M75 195.0H489" stroke="#ccd6dd" fill="none"/>
+<text x="43" y="111.0" text-anchor="middle" fill="#17354b" font-size="15" font-weight="normal">3/4</text>
+<path d="M75 105.0H489" stroke="#ccd6dd" fill="none"/>
+<text x="75" y="399" text-anchor="middle" fill="#17354b" font-size="15" font-weight="normal">0</text>
+<text x="213.0" y="399" text-anchor="middle" fill="#17354b" font-size="15" font-weight="normal">1/6</text>
+<text x="489.0" y="399" text-anchor="middle" fill="#17354b" font-size="15" font-weight="normal">1/2</text>
+<path d="M213 105V375" stroke="#8fa8b2" stroke-width="2" stroke-dasharray="5 5" fill="none"/>
+<text x="282" y="428" text-anchor="middle" fill="#17354b" font-size="16" font-weight="bold">x = b / p</text>
+<path d="M75 135.0L489 195.0 M530 180H575" fill="none" stroke-width="4" stroke="#095d82"/>
+<text x="593" y="186" text-anchor="start" fill="#095d82" font-size="19" font-weight="bold">2/3 − x/3</text>
+<path d="M75 195.0L489 375 M530 226H575" fill="none" stroke-width="4" stroke="#98552c"/>
+<text x="593" y="232" text-anchor="start" fill="#98552c" font-size="19" font-weight="bold">1/2 − x</text>
+<path d="M75 285.0L489 195.0 M530 272H575" fill="none" stroke-width="4" stroke="#047453"/>
+<text x="593" y="278" text-anchor="start" fill="#047453" font-size="19" font-weight="bold">1/4 + x/2</text>
+<circle cx="213" cy="255" r="6" fill="#17354b"/>
+<text x="529" y="129" text-anchor="start" fill="#17354b" font-size="18" font-weight="bold">Three thresholds for θ</text>
+<text x="529" y="334" text-anchor="start" fill="#17354b" font-size="16" font-weight="normal">One sample in each interval</text>
+<text x="529" y="357" text-anchor="start" fill="#17354b" font-size="16" font-weight="normal">captures both line orders.</text>
+</g></svg>

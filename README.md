@@ -246,6 +246,15 @@ A separate [analysis of sign orbits](working-notes/lucas-frontier/sieve/orbit-ra
 
 ![A congruence forced by a returning prime.](working-notes/lucas-frontier/sieve/return-support.svg)
 
+**Two ways to test mixed prime powers.** Take coprime nonzero $P,Q$ with $Q\equiv2\bmod4$ and odd primes $p<q$. These drafts cover the stated indices and their doubles.
+
+* [Fourteen rational slopes](working-notes/lucas-frontier/sieve/return-grid.md) handle $p^a q$ with $p\ge5$, $a\ge2$, $q\equiv\pm1\bmod p^a$. Together with the [result at three](working-notes/lucas-frontier/sieve/paired-27.md) this covers every case in which the larger prime can return at this index shape. [C++ certificate](working-notes/lucas-frontier/sieve/return_grid.cpp).
+* [Quarter turns](working-notes/lucas-frontier/sieve/quarter-turn.md) handle $p^a q^b$ for all $a,b\ge1$ if $q>65536$, $p^2\not\equiv-1\bmod q$ and a power of two is $-1$ modulo the odd part of $(q-1)/2$. This paper argument uses a symmetry of two intervals. [Illustrative check](working-notes/lucas-frontier/sieve/audit_quarter_turn.py).
+
+![Three lines used to partition the possible cutoffs.](working-notes/lucas-frontier/sieve/return-grid.svg)
+
+![Separating the four denominator steps by direction.](working-notes/lucas-frontier/sieve/quarter-turn.svg)
+
 **Lehmer sequences.** The [extension beyond Lucas sequences](working-notes/lucas-frontier/sieve/lehmer-support.md) gives the same density-one conclusion for prime sets. A stronger bound on multiples still needs extra hypotheses. The example below shows where one proof loses the information it needs.
 
 ![Splitting both places in a larger field can reduce a positive height gap to zero.](working-notes/lucas-frontier/sieve/lehmer-support.svg)
