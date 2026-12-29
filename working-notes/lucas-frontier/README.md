@@ -32,6 +32,18 @@ The [explicit height estimate](sieve/height-gap.md) gives a second test for squa
 
 ![Halving the gap from an even split quadruples the required height per degree.](sieve/height-gap.svg)
 
+**Squareful indices.** A [coefficient density argument](sieve/coefficient-density.md) gives witnesses at every sufficiently large squareful index for almost every real-root sequence in the boxes $|P|\le B$, $|Q|\le B^2$. The threshold may depend on the sequence. For complex roots an old prime can still intervene.
+
+![A divisor near the square root forces two large primes into restricted ranges.](sieve/coefficient-density.svg)
+
+For individual sequences, a [determinant identity](sieve/normal.md) gives exact Padé approximations to every order when the linear coefficient under the square root is odd and the constant is one.
+
+![Only one choice of rows has the lowest valuation.](sieve/normal.svg)
+
+The [two-ended argument](sieve/reciprocal.md) applies to all sufficiently large squareful indices for $(P,Q)=(46,429)$ and $(18,5)$ among other real examples. It bounds the possible failures among squareful indices up to $X$ by $O_{P,Q}(X^{3/10})$ for complex roots with $Q$ a prime power.
+
+![Matching the signs at both ends for roots 33 and 13.](sieve/reciprocal.svg)
+
 The [complex-root Padé argument](sieve/complex-pade.md) covers the same range except for specified returns of the largest prime. Among cube-full indices through $X$, the draft bounds possible failures by $O(X^{4/21})$, compared with at least $\lfloor X^{1/3}\rfloor$ cubes.
 
 ![Weights of the two prime powers in 36.](sieve/complex-pade.svg)

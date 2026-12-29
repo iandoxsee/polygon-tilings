@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="422" viewBox="0 0 880 422" role="img" aria-labelledby="title desc">
+<title id="title">The two weight splits for 33 and 13</title>
+<desc id="desc">For the ratio 13 over 33 the small-place weights are 73.36 percent at 13 and 26.64 percent at the real place. Reversing the ratio gives 68.58 percent at 11 and 31.42 percent at 3. Their average gap above one half is 0.2097.</desc>
+<rect width="880" height="422" rx="16" fill="#f5f8f8"/>
+<g font-family="DejaVu Sans,sans-serif" fill="#17354b">
+<text x="34" y="43" font-size="25" font-weight="bold">Combining two views of the same ratio</text>
+<text x="34" y="77" font-size="17">The earlier test needs one share above 75%. Both directions fall short.</text>
+<g font-size="15" font-weight="bold" text-anchor="middle">
+<text x="410" y="127">50%</text>
+<text x="540" y="127" fill="#9b3c29">75%</text>
+<text x="778" y="127">Gap above ½</text>
+</g>
+<g font-size="19" font-weight="bold">
+<text x="34" y="180">13 / 33</text>
+<text x="34" y="258">33 / 13</text>
+</g>
+<rect x="150" y="149" width="520" height="48" rx="6" fill="#dce6eb"/>
+<rect x="150" y="227" width="520" height="48" rx="6" fill="#dce6eb"/>
+<rect x="150" y="149" width="260" height="48" fill="#24556c"/>
+<rect x="150" y="227" width="260" height="48" fill="#24556c"/>
+<rect x="410" y="149" width="121.46" height="48" fill="#138273"/>
+<rect x="410" y="227" width="96.62" height="48" fill="#138273"/>
+<path d="M410 136 V287" stroke="#b4c6cc" stroke-width="2" stroke-dasharray="4 4"/>
+<path d="M540 136 V287" stroke="#9b3c29" stroke-width="2" stroke-dasharray="4 4"/>
+<g font-size="16" font-weight="bold" text-anchor="middle">
+<text x="278" y="179" fill="white">At 13 · 73.36%</text>
+<text x="278" y="257" fill="white">At 11 · 68.58%</text>
+<text x="606" y="179">Real place</text>
+<text x="606" y="257">At 3</text>
+<text x="778" y="179" fill="#106858">0.2336</text>
+<text x="778" y="257" fill="#106858">0.1858</text>
+</g>
+<path d="M34 308 H846" stroke="#b6cbd1"/>
+<rect x="34" y="328" width="16" height="16" rx="3" fill="#138273"/>
+<text x="63" y="342" font-size="18" font-weight="bold">Average gap ≈ 0.2097</text>
+<text x="34" y="382" font-size="17">Multiply its square by log₂ 33. The result is about 0.222, above the new test’s ⅛.</text>
+</g>
+</svg>
