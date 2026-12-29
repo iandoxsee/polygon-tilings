@@ -1,0 +1,26 @@
+3 D empty
+4 D empty
+5 D empty
+7 D empty
+8 D empty
+9 D empty
+11 D 1 2
+12 D empty
+13 D empty
+15 D empty
+16 D 3 3
+17 D 19 4
+19 D 23 3
+20 D 3 1
+21 D 25 2
+23 D empty
+24 D empty
+25 D 27 7
+27 D 5 1
+35 D 51 9
+36 D 1 5
+40 D 7 9
+48 D 5 11
+56 D 1 9
+72 D 5 17
+through 3000 from 3

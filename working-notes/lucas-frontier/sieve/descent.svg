@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="374" viewBox="0 0 850 374" role="img" aria-labelledby="title desc">
+<title id="title">What happens when we remove one prime?</title><desc id="desc">Write N = p × m. A missing witness at N would force an equation at the smaller level m.</desc>
+<rect width="850" height="374" rx="15" fill="#f6f7f2"/><g font-family="DejaVu Sans,sans-serif">
+<text x="29" y="41" text-anchor="start" fill="#17354b" font-size="24" font-weight="700">What happens when we remove one prime?</text>
+<text x="30" y="72" text-anchor="start" fill="#17354b" font-size="16" font-weight="400">Write N = p × m. A missing witness at N would force an equation at the smaller level m.</text>
+<rect x="26" y="102" width="390" height="239" rx="5" fill="#dceee9"/>
+<text x="45" y="139" text-anchor="start" fill="#17354b" font-size="21" font-weight="700">p occurs once</text>
+<text x="45" y="173" text-anchor="start" fill="#17354b" font-size="16" font-weight="400">The filter removes multiples of p.</text>
+<text x="45" y="204" text-anchor="start" fill="#17354b" font-size="16" font-weight="400">The reference must equal the sum</text>
+<text x="45" y="227" text-anchor="start" fill="#17354b" font-size="16" font-weight="400">of two prefixes, one translated.</text>
+<rect x="47" y="250" width="25" height="17" rx="5" fill="#12736b"/>
+<rect x="47" y="272" width="25" height="17" rx="5" fill="#245174"/>
+<rect x="76" y="250" width="25" height="17" rx="5" fill="#12736b"/>
+<rect x="76" y="272" width="25" height="17" rx="5" fill="#245174"/>
+<rect x="105" y="250" width="25" height="17" rx="5" fill="#12736b"/>
+<rect x="105" y="272" width="25" height="17" rx="5" fill="#245174"/>
+<rect x="134" y="250" width="25" height="17" rx="5" fill="#12736b"/>
+<rect x="134" y="272" width="25" height="17" rx="5" fill="#245174"/>
+<rect x="163" y="250" width="25" height="17" rx="5" fill="#12736b"/>
+<rect x="163" y="272" width="25" height="17" rx="5" fill="#245174"/>
+<rect x="192" y="250" width="25" height="17" rx="5" fill="#ffffff"/>
+<rect x="192" y="272" width="25" height="17" rx="5" fill="#245174"/>
+<rect x="221" y="250" width="25" height="17" rx="5" fill="#ffffff"/>
+<rect x="221" y="272" width="25" height="17" rx="5" fill="#245174"/>
+<rect x="250" y="250" width="25" height="17" rx="5" fill="#ffffff"/>
+<rect x="250" y="272" width="25" height="17" rx="5" fill="#245174"/>
+<rect x="279" y="250" width="25" height="17" rx="5" fill="#ffffff"/>
+<rect x="279" y="272" width="25" height="17" rx="5" fill="#ffffff"/>
+<rect x="308" y="250" width="25" height="17" rx="5" fill="#ffffff"/>
+<rect x="308" y="272" width="25" height="17" rx="5" fill="#ffffff"/>
+<rect x="337" y="250" width="25" height="17" rx="5" fill="#ffffff"/>
+<rect x="337" y="272" width="25" height="17" rx="5" fill="#ffffff"/>
+<rect x="366" y="250" width="25" height="17" rx="5" fill="#ffffff"/>
+<rect x="366" y="272" width="25" height="17" rx="5" fill="#ffffff"/>
+<text x="46" y="320" text-anchor="start" fill="#17354b" font-size="16" font-weight="700">D asks whether two prefixes can match.</text>
+<rect x="432" y="102" width="390" height="239" rx="5" fill="#f6e7d6"/>
+<text x="451" y="139" text-anchor="start" fill="#17354b" font-size="21" font-weight="700">p occurs at least twice</text>
+<text x="451" y="173" text-anchor="start" fill="#17354b" font-size="16" font-weight="400">The filter stays the same.</text>
+<text x="451" y="204" text-anchor="start" fill="#17354b" font-size="16" font-weight="400">The reference disappears. One</text>
+<text x="451" y="227" text-anchor="start" fill="#17354b" font-size="16" font-weight="400">prefix must give zero after projection.</text>
+<rect x="453" y="250" width="25" height="17" rx="5" fill="#12736b"/>
+<rect x="482" y="250" width="25" height="17" rx="5" fill="#12736b"/>
+<rect x="511" y="250" width="25" height="17" rx="5" fill="#12736b"/>
+<rect x="540" y="250" width="25" height="17" rx="5" fill="#12736b"/>
+<rect x="569" y="250" width="25" height="17" rx="5" fill="#12736b"/>
+<rect x="598" y="250" width="25" height="17" rx="5" fill="#12736b"/>
+<rect x="627" y="250" width="25" height="17" rx="5" fill="#12736b"/>
+<rect x="656" y="250" width="25" height="17" rx="5" fill="#ffffff"/>
+<rect x="685" y="250" width="25" height="17" rx="5" fill="#ffffff"/>
+<rect x="714" y="250" width="25" height="17" rx="5" fill="#ffffff"/>
+<rect x="743" y="250" width="25" height="17" rx="5" fill="#ffffff"/>
+<rect x="772" y="250" width="25" height="17" rx="5" fill="#ffffff"/>
+<text x="452" y="320" text-anchor="start" fill="#17354b" font-size="16" font-weight="700">H asks whether only the ends work.</text>
+</g></svg>

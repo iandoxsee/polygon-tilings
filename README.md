@@ -24,6 +24,12 @@ At every Fibonacci index from 13 onward, some prime appears for the first time w
 
 ![Two example indices lead to one parity contradiction](working-notes/fibonacci/unrestricted.svg)
 
+**Lucas sequences · A route through two sign equations**
+
+For $Q\equiv2\bmod4$ and $P^2<4Q$ with coprime nonzero coefficients, [removing one prime](working-notes/lucas-frontier/sieve/descent.md) reduces the eventual existence of a primitive prime of odd multiplicity to two questions about prefixes of sign vectors. Both questions remain open for unbounded moduli. A [finite check](working-notes/lucas-frontier/sieve/descent.txt) through 3,000 already covers infinitely many extensions of the checked levels by a new prime. The draft gives the exact conditions and explains why a collision need not imply a Lucas exception.
+
+![How removing a singleton and removing a repeated prime lead to different equations](working-notes/lucas-frontier/sieve/descent.svg)
+
 **Lucas sequences · How much of a large index do we need?**
 
 For $Q\equiv2\bmod4$ and $P^2<4Q$ with coprime nonzero $P,Q$, the [factored-index test](working-notes/lucas-frontier/sieve/compression.md) works directly on primes and binary exponents. A successful test certifies a prime away from $P^2-4Q$ that first appears at the specified index with odd multiplicity. An unsuccessful test leaves the index undecided.

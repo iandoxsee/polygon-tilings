@@ -6,6 +6,12 @@ In the Lucas sequence $U_0=0$, $U_1=1$, $U_{n+2}=PU_{n+1}-QU_n$, ask whether a p
 
 An old prime can occur again. A new prime with an odd exponent cannot be cancelled by multiplying by earlier terms. This explains the link to square products. The original [Lean theorem](../lean/proof.md) gives a witness at **every** $n\ge13$ when both coefficients are odd and $P^2>4Q$. Here we investigate what survives when we leave that setting.
 
+## A route through two sign equations
+
+For $Q\equiv2\bmod4$ and $P^2<4Q$ under the opening assumptions, [removing one prime](sieve/descent.md) reduces the eventual witness claim to two questions about prefixes of sign vectors. Both questions remain open for unbounded moduli. A [finite check](sieve/descent.txt) through 3,000 already covers infinitely many extensions of the checked levels by a new prime. The draft gives the exact conditions and explains why a collision need not imply a Lucas exception.
+
+![How removing a singleton and removing a repeated prime lead to different equations](sieve/descent.svg)
+
 ## How much of a large index do we need?
 
 For $Q\equiv2\bmod4$ and $P^2<4Q$ under the opening hypotheses, the [factored-index test](sieve/compression.md) works directly on primes and binary exponents. A successful test rules out every possible cutoff for all such coefficients. An unsuccessful test leaves the index undecided.

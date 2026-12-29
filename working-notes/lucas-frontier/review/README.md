@@ -17,6 +17,7 @@ The final check is whether a reader can reconstruct the argument, explain why it
 
 | Review | Main check |
 |---|---|
+| [Removing one prime](../sieve/descent.md) | [Direct arithmetic checks](../sieve/audit_descent.py) and [all coordinates through 150](../sieve/reference_descent.py). Both uniform sign questions remain open. |
 | [Two-level comparison](../sieve/compression.md) | [Actual Lucas norms and sine signs](../sieve/audit_compress.py), [Lean horizontal counts](../sieve/Compress.lean) |
 | [Variable prime support](../sieve/products.md) | [Finite closure](../sieve/classes.py), [direct three-state check](../sieve/cubic.py) and [independent grid sweep](../sieve/grid.py) |
 | [Paired tests](../sieve/half-step.md) | [Lean parity proof](../sieve/HalfStep.lean) and [small-prime computation](../sieve/dyadic.py) |

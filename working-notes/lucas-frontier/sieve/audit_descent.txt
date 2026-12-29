@@ -1,0 +1,3 @@
+singleton 13424 with index primes 382
+repeated 13888 with index primes 348
+boundary comparisons 214
