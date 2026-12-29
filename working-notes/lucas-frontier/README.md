@@ -259,6 +259,10 @@ A separate [analysis of sign orbits](sieve/orbit-rank.md) shows how few square r
 
 ![Two lifts at 29 that become identical after projection.](sieve/oriented.svg)
 
+**Two odd primes, every positive exponent.** For $Q\equiv2\bmod4$, the [sparse difference draft](sieve/sparse-steps.md) covers $p^a q^b$ and $2p^a q^b$ above 30 for every odd prime pair $p<q\le104976$. It also gives a period criterion with no size cap. The finite check concerns the signs shared by all exponents.
+
+![Counting partners on different lines.](sieve/sparse-steps.svg)
+
 **More Lucas sign tests, proof drafts.** For $Q\equiv2\bmod4$, [short rotations](sieve/small-rotation.md) weaken the condition on powers of two. For example every smaller odd prime works with $q=26874031$ at $p^a q^b$ and twice that index, for arbitrary positive exponents.
 
 ![Three rotations.](sieve/small-rotation.svg)

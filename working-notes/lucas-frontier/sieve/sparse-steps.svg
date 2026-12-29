@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="310" viewBox="0 0 850 310" role="img" aria-labelledby="title desc"><title id="title">Each direction needs its own partner</title><desc id="desc">A line through a marked point must contain an even number of marked points.</desc>
+<rect width="850" height="310" rx="16" fill="#f6f7f2"/>
+<g font-family="DejaVu Sans,sans-serif" fill="#17354b">
+<text x="28" y="42" text-anchor="start" fill="#17354b" font-size="24" font-weight="bold">Each direction needs its own partner</text>
+<text x="28" y="76" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">A line through a marked point must contain an even number of marked points.</text>
+<line x1="75.5" y1="193.0" x2="350.5" y2="193.0" stroke="#9aafbd" stroke-width="2"/>
+<circle cx="323" cy="193" r="7" fill="#167562"/>
+<line x1="98.0" y1="118.0" x2="328.0" y2="268.0" stroke="#9aafbd" stroke-width="2"/>
+<circle cx="305" cy="253" r="7" fill="#167562"/>
+<line x1="156.75" y1="286.75" x2="269.25" y2="99.25" stroke="#9aafbd" stroke-width="2"/>
+<circle cx="258" cy="118" r="7" fill="#167562"/>
+<line x1="119.25" y1="255.5" x2="306.75" y2="130.5" stroke="#9aafbd" stroke-width="2"/>
+<circle cx="288" cy="143" r="7" fill="#167562"/>
+<circle cx="213" cy="193" r="9" fill="#a24319"/>
+<rect x="392" y="106" width="426" height="48" rx="8" fill="#e5ebef"/>
+<text x="605.0" y="135.6" text-anchor="middle" fill="#17354b" font-size="16" font-weight="bold">Two differences leave at most 8 points.</text>
+<rect x="392" y="164" width="426" height="48" rx="8" fill="#e5ebef"/>
+<text x="605.0" y="193.6" text-anchor="middle" fill="#17354b" font-size="16" font-weight="bold">The array has at most 2 × 4 × 8 = 64.</text>
+<rect x="392" y="222" width="426" height="48" rx="8" fill="#d1ebe1"/>
+<text x="605.0" y="251.6" text-anchor="middle" fill="#135750" font-size="16" font-weight="bold">64 directions need at least 65 points.</text>
+<text x="213" y="292" text-anchor="middle" fill="#17354b" font-size="14" font-weight="normal">Four directions shown schematically</text>
+</g></svg>

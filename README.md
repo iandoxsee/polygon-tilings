@@ -277,6 +277,10 @@ A separate [analysis of sign orbits](working-notes/lucas-frontier/sieve/orbit-ra
 
 ![Two lifts at 29 that become identical after projection.](working-notes/lucas-frontier/sieve/oriented.svg)
 
+**Two odd primes, every positive exponent.** For $Q\equiv2\bmod4$, the [sparse difference draft](working-notes/lucas-frontier/sieve/sparse-steps.md) covers $p^a q^b$ and $2p^a q^b$ above 30 for every odd prime pair $p<q\le104976$. It also gives a period criterion with no size cap. The finite check concerns the signs shared by all exponents.
+
+![Counting partners on different lines.](working-notes/lucas-frontier/sieve/sparse-steps.svg)
+
 **More Lucas sign tests, proof drafts.** For $Q\equiv2\bmod4$, [short rotations](working-notes/lucas-frontier/sieve/small-rotation.md) weaken the condition on powers of two. For example every smaller odd prime works with $q=26874031$ at $p^a q^b$ and twice that index, for arbitrary positive exponents.
 
 ![Three rotations.](working-notes/lucas-frontier/sieve/small-rotation.svg)
