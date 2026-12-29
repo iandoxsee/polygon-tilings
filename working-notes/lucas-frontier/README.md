@@ -8,7 +8,7 @@ An old prime can occur again. A new prime with an odd exponent cannot be cancell
 
 ## Every large prime and several fixed multiples
 
-For $Q\equiv2\bmod4$ and $P^2<4Q$ under the opening hypotheses, [seven tests](sieve/seven.md) give a proposed proof for $p,2p$ for every prime $p\ge29$. This strengthens the earlier exceptional-set estimate below. A [computer-assisted extension](sieve/multiples.md) covers all multipliers from 1 through 14 and also 18, 22, 26 with the same bound on $p$. Lean checks the [finite contradiction](sieve/Seven.lean) in the first argument. The general complex-root assertion at all sufficiently large indices is open.
+For $Q\equiv2\bmod4$ and $P^2<4Q$ under the opening hypotheses, [seven tests](sieve/seven.md) give a proposed proof for $p,2p$ for every prime $p\ge29$. The [common arithmetic lemma](sieve/comparison.md) explains why one cutoff must pass every test. Five tests determine it modulo 24. The last two contradict each other. A [computer-assisted extension](sieve/multiples.md) covers all multipliers from 1 through 14 and also 18, 22, 26 with the same bound on $p$. Lean checks the [finite contradiction](sieve/Seven.lean) in the first argument. The general complex-root assertion at all sufficiently large indices is open.
 
 ![How seven simultaneous tests narrow the field to zero](sieve/seven.svg)
 

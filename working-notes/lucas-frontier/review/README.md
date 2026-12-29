@@ -2,8 +2,22 @@
 
 These are separate AI-assisted reviews of working drafts, preserved to show where the arguments were challenged. They share mathematical inputs and are not external referee reports. The drafts incorporate the corrections described below. None of these checks establishes priority.
 
+## How we review a proof
+
+Start with the exact claim in the author's notation. Explain the idea in a few sentences, then work one example by hand before introducing the general machinery. A reader should be able to see what each lemma buys, why the next step is natural and which hypotheses it spends.
+
+* **Try to disprove it.** Vary a sign, remove a hypothesis and try the first excluded case. Check that necessity has not become sufficiency. At [23](../sieve/seven.md#where-the-proof-stops), a surviving cutoff is compatible with a term that has a primitive prime.
+* **Trace the dependencies.** Check the conventions and hypotheses of each cited theorem. Distinguish the borrowed fact from the step being proposed. Trace every quantifier back to its source. In the [comparison lemma](../sieve/comparison.md), one cutoff must serve all tests.
+* **Make the difficult calculation reproducible.** Compress routine algebra. Expand steps where cancellation, a boundary or an exceptional prime could change the answer. When a table carries the proof, [check the printed entries](../sieve/check_tables.py) as well as the program that produced them.
+* **State the limits.** Identify what is proved on paper, what a program enumerates, what Lean proves, and what was only sampled. Name any gap and the lemma or evidence needed to close it.
+
+The final check is whether a reader can reconstruct the argument, explain why it works and tell which parts can be reused in a different problem.
+
+## Reviews
+
 | Review | Main check |
 |---|---|
+| [Seven tests and fixed multiples](../sieve/comparison.md) | [Checks on actual sequences](../sieve/check_comparison.py), [the prime 23 and the hand proof](../sieve/seven.md#where-the-proof-stops), and [exhaustiveness of the fixed-multiple search](../sieve/multiples.md#4-why-the-finite-search-is-exhaustive) |
 | [Composite and joint arguments](../interval/cross.md) | Field intersections, class number, valuation transfer and direct tests |
 | [Odd prime towers](../interval/vertical-review.md) | Bounded deficiency, sign patterns and telescoping of square classes |
 | [Individual complex-root indices](../sieve/assessment.md) | Endpoint uniformity, finite test and a stronger sieve estimate |

@@ -1,0 +1,3 @@
+cutoffs checked 10761
+distinct residue and lift pairs 24
+p=23 passes at k=6 and e=0, yet U_23(1,2) = 967

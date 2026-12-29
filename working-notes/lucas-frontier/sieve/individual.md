@@ -1,6 +1,6 @@
 # A coefficient-independent test at individual indices
 
-**Update.** [Seven fractions](seven.md) remove the prime exceptional set from 29 onward in a new proof draft. See also the [fixed-multiple extension](multiples.md). Section 1 below supplies the original arithmetic reduction.
+**Update.** [Seven fractions](seven.md) remove the prime exceptional set from 29 onward in a new proof draft. See also the [fixed-multiple extension](multiples.md). Section 1 below records the earlier arithmetic reduction. The [comparison lemma](comparison.md) gives the derivation used for the two new results.
 
 **Proposed theorem for independent review.** Let $P,Q$ be coprime nonzero integers with $Q\equiv2\bmod4$, $P^2<4Q$ and nontorsion ratio of the roots of $X^2-PX+Q$. In the Lucas sequence $U_0=0,U_1=1,U_{n+2}=PU_{n+1}-QU_n$, a witness at $n$ is a prime outside $P^2-4Q$ first appearing at $n$ with odd exponent.
 

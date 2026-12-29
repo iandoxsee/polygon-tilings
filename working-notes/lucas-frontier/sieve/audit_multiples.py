@@ -1,7 +1,6 @@
 """Cross-check reduced test bits with exact integer symbols and direct floors.
 Python 3.10+ and SymPy. Run alongside multiples.py with assertions on.
 """
-from fractions import Fraction
 from math import gcd
 from sympy import jacobi_symbol, cyclotomic_poly
 from multiples import CASES, tests, cells, make_test
@@ -10,8 +9,6 @@ from multiples import CASES, tests, cells, make_test
 def check(m,H):
     count = 0
     for p in (29,31,37,41,43,47,53,59,61,67,71,73):
-        if p <= 2*H:
-            continue
         n = m*p
         R = int(cyclotomic_poly(n, 2))
         N = n//2

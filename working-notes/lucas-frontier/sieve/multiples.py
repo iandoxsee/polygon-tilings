@@ -75,6 +75,10 @@ def make_test(m, a, b, z):
 
 
 def search(m, limit):
+    # Need p>H and t*p>2H for every t=m/w (w squarefree).
+    # Here p>=29. In particular for m=12 the minimum t is 2.
+    if limit >= 29 or 29*min(m//w for w in squarefree_divisors(m)) <= 2*limit:
+        raise ValueError("Height exceeds the proved range")
     # State consists of p residue, k residue, interval, and the old-prime
     # correction bits already forced on classes modulo 2m.
     P, K = 1, m
