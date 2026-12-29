@@ -1,0 +1,6 @@
+old prime, first index, signed prime mod 8 37 9 5
+old prime, first index, signed prime mod 8 241 121 1
+old prime, first index, signed prime mod 8 73 9 1
+73 survives the coefficient and V2 tests but fails at 5 dividing V219
+direct cyclotomic evaluations 654
+nonconstant words and endpoint identities 9763

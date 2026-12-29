@@ -6,6 +6,18 @@ In the Lucas sequence $U_0=0$, $U_1=1$, $U_{n+2}=PU_{n+1}-QU_n$, ask whether a p
 
 An old prime can occur again. A new prime with an odd exponent cannot be cancelled by multiplying by earlier terms. This explains the link to square products. The original [Lean theorem](../lean/proof.md) gives a witness at **every** $n\ge13$ when both coefficients are odd and $P^2>4Q$. Here we investigate what survives when we leave that setting.
 
+## A contradiction at 113 without finding the cutoff
+
+For coprime $P,Q$ with $Q\equiv2\bmod4$ and $P^2<4Q$, [32 paired comparisons](sieve/shifts.md) give witnesses at $N$ and $2N$ for odd squarefree $N$ divisible by 113 and at least one other prime, provided 113 is largest or the congruence in (A) excludes a returning prime. The note extends the test to 89 other primes. Taking differences also handles every product of two distinct odd primes whose larger prime is between 73 and 10,000, and some products of three.
+
+![Two intervals leave very few positions after taking both differences](sieve/shifts.svg)
+
+## Two restrictions on a returning prime
+
+In the same coefficient family, suppose every prime of $N$ repeats and there are at least two odd prime factors. [Two preliminary arguments](sieve/two-routes.md) restrict a possible counterexample. Certain earlier terms can only have prime factors that are squares modulo the largest prime. At the same time the number of missing sign dimensions would have to grow faster than that prime along any sequence where it tends to infinity. Neither restriction yet excludes every case.
+
+![A residue check at 73 and a small matrix from repeated sign patterns](sieve/two-routes.svg)
+
 ## Testing an old prime at its own powers
 
 For coprime nonzero $P,Q$ with $Q\equiv2\bmod4$ and $P^2<4Q$, [a proof draft](sieve/windows.md) gives a primitive prime of odd multiplicity outside the discriminant at $N$ and, for odd $N$, also at $2N$. Here $N$ has at least two distinct odd prime factors, every prime repeats, and its largest prime $q$ is at most 100,000. All exponents can grow independently. For larger $q$ the draft gives two criteria and quantifies how many sign patterns would have to be missing for a counterexample.

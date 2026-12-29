@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="413" viewBox="0 0 850 413" role="img" aria-labelledby="title desc">
+<title id="title">Two tests for a returning prime</title><desc id="desc">The residue test uses the coefficients. The sign test compares copies of one pattern.</desc>
+<rect width="850" height="413" rx="15" fill="#f6f7f2"/><g font-family="DejaVu Sans,sans-serif">
+<text x="29" y="41" text-anchor="start" fill="#17354b" font-size="24" font-weight="700">Two tests for a returning prime</text>
+<text x="30" y="72" text-anchor="start" fill="#17354b" font-size="16" font-weight="400">The residue test uses the coefficients. The sign test compares copies of one pattern.</text>
+<rect x="28" y="95" width="387" height="290" rx="5" fill="#e3efea"/>
+<rect x="435" y="95" width="387" height="290" rx="5" fill="#e2ebf2"/>
+<text x="48" y="129" text-anchor="start" fill="#146b61" font-size="21" font-weight="700">Residues at 73</text>
+<text x="48" y="162" text-anchor="start" fill="#17354b" font-size="17" font-weight="400">P = 41,  Q = 622,  H = 9</text>
+<text x="48" y="195" text-anchor="start" fill="#17354b" font-size="16" font-weight="700">Initial prime factors</text>
+<rect x="48" y="210" width="43" height="32" rx="5" fill="#146b61"/>
+<text x="69" y="232" text-anchor="middle" fill="white" font-size="16" font-weight="700">2</text>
+<rect x="97" y="210" width="43" height="32" rx="5" fill="#146b61"/>
+<text x="118" y="232" text-anchor="middle" fill="white" font-size="16" font-weight="700">3</text>
+<rect x="146" y="210" width="43" height="32" rx="5" fill="#146b61"/>
+<text x="167" y="232" text-anchor="middle" fill="white" font-size="16" font-weight="700">19</text>
+<rect x="195" y="210" width="43" height="32" rx="5" fill="#146b61"/>
+<text x="216" y="232" text-anchor="middle" fill="white" font-size="16" font-weight="700">23</text>
+<rect x="244" y="210" width="43" height="32" rx="5" fill="#146b61"/>
+<text x="265" y="232" text-anchor="middle" fill="white" font-size="16" font-weight="700">41</text>
+<rect x="293" y="210" width="43" height="32" rx="5" fill="#146b61"/>
+<text x="314" y="232" text-anchor="middle" fill="white" font-size="16" font-weight="700">269</text>
+<rect x="342" y="210" width="43" height="32" rx="5" fill="#146b61"/>
+<text x="363" y="232" text-anchor="middle" fill="white" font-size="16" font-weight="700">311</text>
+<text x="48" y="270" text-anchor="start" fill="#17354b" font-size="16" font-weight="400">All seven are squares modulo 73.</text>
+<rect x="48" y="292" width="43" height="32" rx="5" fill="#a63d21"/>
+<text x="69" y="314" text-anchor="middle" fill="white" font-size="16" font-weight="700">5</text>
+<text x="102" y="314" text-anchor="start" fill="#17354b" font-size="16" font-weight="400">divides the companion term V₃.</text>
+<text x="48" y="354" text-anchor="start" fill="#9d371f" font-size="17" font-weight="700">5 is a nonsquare modulo 73.</text>
+<text x="455" y="129" text-anchor="start" fill="#22547b" font-size="21" font-weight="700">One pattern, three speeds</text>
+<text x="455" y="162" text-anchor="start" fill="#17354b" font-size="16" font-weight="400">Rows and columns multiply the index.</text>
+<text x="609" y="200" text-anchor="middle" fill="#17354b" font-size="17" font-weight="700">× 1</text>
+<text x="728" y="200" text-anchor="middle" fill="#17354b" font-size="17" font-weight="700">× 2</text>
+<text x="506" y="242" text-anchor="middle" fill="#17354b" font-size="18" font-weight="700">y</text>
+<rect x="555" y="214" width="108" height="42" rx="5" fill="#22547b"/>
+<text x="609" y="241" text-anchor="middle" fill="white" font-size="20" font-weight="700">z</text>
+<rect x="674" y="214" width="108" height="42" rx="5" fill="#316c88"/>
+<text x="728" y="241" text-anchor="middle" fill="white" font-size="20" font-weight="700">√z</text>
+<text x="506" y="297" text-anchor="middle" fill="#17354b" font-size="18" font-weight="700">2y</text>
+<rect x="555" y="269" width="108" height="42" rx="5" fill="#316c88"/>
+<text x="609" y="296" text-anchor="middle" fill="white" font-size="20" font-weight="700">√z</text>
+<rect x="674" y="269" width="108" height="42" rx="5" fill="#3d798a"/>
+<text x="728" y="296" text-anchor="middle" fill="white" font-size="20" font-weight="700">⁴√z</text>
+<text x="455" y="353" text-anchor="start" fill="#22547b" font-size="17" font-weight="700">Rank two unless z is zero or one.</text>
+</g></svg>
