@@ -95,6 +95,10 @@ A separate [analysis of sign orbits](sieve/orbit-rank.md) shows how few square r
 
 ![The seven nonzero linear forms in three dimensions and their possible orbits.](sieve/orbit-rank.svg)
 
+**Two elementary tests.** [Short periods](sieve/signature-periods.md) give independent unit signatures of rank $\gg q^{3/5}/(\log q)^{2/5}$, lowering the repeated part needed for the complex-root result. For real roots with $4\mid Q$ and $Q\equiv\pm2\bmod5$, the [modulo five test](sieve/squarefree-signs.md) gives every $p^a>3$ with $p\equiv3\bmod4$. Both are proof drafts.
+
+![Two short periods in the signature matrix.](sieve/signature-periods.svg)
+
 **Lehmer sequences.** The [extension beyond Lucas sequences](sieve/lehmer-support.md) gives the same density-one conclusion for prime sets. A stronger bound on multiples still needs extra hypotheses. The example below shows where one proof loses the information it needs.
 
 ![Splitting both places in a larger field can reduce a positive height gap to zero.](sieve/lehmer-support.svg)

@@ -165,6 +165,22 @@ If $p\equiv2\bmod3$, the value $T_p$ is not a square. For $p\equiv1\bmod3$ we ha
 
 When $p=3$ we have $u=P$ and $Y=y\equiv0\bmod3$, so $R\equiv S\equiv-P\equiv\delta\bmod3$, again impossible.
 
+## 5. Additional prime powers from reducing modulo five
+
+Take the same real coprime recurrence with $4\mid Q$ and suppose $Q\equiv\pm2\bmod5$. Every $p^k>3$ with $p$ an odd prime congruent to 3 modulo four has a witness, $k\ge1$.
+
+Put $s=p^{k-1}$, $Z=\alpha^s+\beta^s$ and $M=Q^s$. Use the Lucas sequence $T_i$ with these sampled coefficients and $h=(p-1)/2$. A prime different from $p$ in $T_p$ has order $p^k$ in the original sequence by cyclotomic reduction, with unchanged valuation. The prime-index Jacobi descent of §2 applies since $4\mid M$ and $\gcd(Z,M)=1$. Thus failure requires $T_p$ to be a square.
+
+But $M$ is a nonsquare modulo five and $h$ is odd. In $\mathbb F_5$ put $x=Z^2/M\in\{0,2,-2\}$ and $f_i=T_{2i+1}/M^i$. The recurrence gives
+$$
+ f_0=1,\quad f_1=x-1,\quad f_{i+2}=(x-2)f_{i+1}-f_i.
+$$
+When $x=0$, $f_i=(-1)^i$. For $x=2$ the period is $1,1,-1,-1$. For $x=-2$ the period is $1,2,1,-1,-2,-1$. Consequently $f_h=\pm1$, a square modulo five, unless $x=-2$ and $h\equiv1\bmod3$, which requires $p=3$.
+
+If $p=3$ and $k\ge2$, put $W=\alpha^{s/3}+\beta^{s/3}$, $N=Q^{s/3}$. Then $Z=W(W^2-3N)$ and $x=(W^2/N)(W^2/N-3)^2$. As $W^2/N\in\{0,2,-2\}$, the new $x$ is either 0 or 2. This excludes the last case. Thus $T_p=M^h f_h$ is a nonsquare modulo five.
+
+In particular if $Q=8a^2$ with $a$ odd and $5\nmid a$, every odd squarefree $m>3$ has a witness. Indeed composite $m$ and primes $1\bmod4$ are covered by the sum test. The same conclusion holds for $Q=-8a^2$ with $a$ odd, $5\nmid a$ and $3\nmid P$. For primes $1\bmod4$ the extra condition on $P$ modulo eight in §4 was unnecessary because $h$ is even. In either family the remaining prime $m=3$ has a witness exactly when $P^2-Q$ is not a square by the old-prime argument.
+
 ## Verification and limits
 
 Run [audit_squarefree_signs.py](audit_squarefree_signs.py) with Python 3. This paper argument has no Lean verification. It relies on the linked return proof in the composite case. The congruence test does not rule out all coefficients or all powers of two in the index. We make no priority claim. Ian Doxsee used Astra 6.3 extensively. ChatGPT and Codex assisted with the proof, computation and exposition.

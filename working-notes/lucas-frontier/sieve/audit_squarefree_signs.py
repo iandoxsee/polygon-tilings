@@ -128,7 +128,21 @@ def test(P,Q,m,j,C):
     return predicted,additional
 
 
+def check_five():
+    count = 0
+    for P in range(5):
+        for Q in [2,3]:
+            for p,k in [(3,2),(3,3),(3,4),(7,1),(7,2),(11,1),(19,1),(23,2)]:
+                s = p**(k-1)
+                Z = (2*T(s+1,P,Q)-P*T(s,P,Q))%5
+                M = pow(Q,s,5)
+                assert T(p,Z,M)%5 in (2,3)
+                count += 1
+    print('Residue checks modulo five',count)
+
+
 def main():
+    check_five()
     for P,Q,n,y in [(19,72,3,17),(37,144,3,35),(3,-16,3,5),(5,-144,3,13),
                     (1,-8,3,3),(3,-8,5,19),(7,-72,3,11)]:
         assert gcd(P,Q)==1 and P*P>4*Q and T(n,P,Q)==y*y
