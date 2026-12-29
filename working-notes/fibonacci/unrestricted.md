@@ -1,7 +1,10 @@
 ---
 title: "Primitive prime factors of odd multiplicity"
 subtitle: "All Fibonacci indices and Lucas sequences with two odd coefficients"
-author: "Ian Doxsee · Proposed proof for independent review"
+author: "Ian Doxsee"
+date: "Research draft for independent review"
+abstract: |
+  We give a proof that for coprime odd integers $P,Q$ with $P^2>4Q$, every term of the Lucas sequence $U_{n+2}=PU_{n+1}-QU_n$, $U_0=0$, $U_1=1$ at index $n\ge13$ has a primitive prime factor of odd multiplicity. This answers a case of Granville's question with a sharp uniform threshold. The proof uses reciprocity, sign patterns of cyclotomic units and finite differences. We deduce the classification of square products of distinct positive-index Fibonacci numbers. An accompanying Lean 4 development proves the theorem using a matrix version of the reciprocity step.
 geometry: margin=0.82in
 fontsize: 11pt
 colorlinks: true
@@ -18,7 +21,7 @@ $$
 $$
 The standard second Lucas parameter is $Q=-C$. A prime is **new** at $N$ if it divides $U_N$ and no earlier positive term. Call it **primitive** if in addition it does not divide $\Delta$.
 
-**Theorem (proposed).** For every $N\ge13$ there is a primitive prime whose exponent in $U_N$ is odd. There is no restriction on the prime factorization of $N$. The prime may depend on $P,C,N$. An odd exponent means an exact valuation $2k+1$, including valuations above one.
+**Theorem.** For every $N\ge13$ there is a primitive prime whose exponent in $U_N$ is odd. There is no restriction on the prime factorization of $N$. The prime may depend on $P,C,N$. An odd exponent means an exact valuation $2k+1$, including valuations above one.
 
 **Equivalent test.** Put $X=|U_N|$ and $B=|\Delta|\prod_{1\le j<N}|U_j|$. The assertion at $N$ is equivalent to
 $$
@@ -38,7 +41,9 @@ Take the largest selected index outside these blocks if one exists. Its new prim
 
 * §§2–3 use Hilbert reciprocity to turn a possible failure into a pattern of parities of floor sums. The pattern allows for one old prime.
 * §§4–5 turn the pattern into a statement about pairs of residues. When 3 is absent we **adjoin** it to the modulus. When 9 divides the modulus we compare two adjacent powers of 3. This gives the same local cancellation in both cases.
-* §§6–7 sum along one path and its half. A comparison of the resulting Dedekind sums forces a binary correlation identity at every power of an auxiliary prime. Projection to a group of odd order and finite differences give the contradiction. Appendix A retains a separate modular proof.
+* §§6–7 sum along one path and its half. A comparison of the resulting Dedekind sums forces a binary correlation identity at every power of an auxiliary prime. Projection to a group of odd order and finite differences give the contradiction.
+
+**Relation to earlier work.** Results about individual squares [6] and square classes of pairs [7] concern products with restricted support. Here a prime first appearing at the largest selected index obstructs a square even with arbitrarily many smaller indices. Compare also Kym [8] on products with coprime indices and Riasat [9] on multiplicity one for almost all indices under the $abc$ conjecture. Odd multiplicity suffices for a square obstruction. We do not prove multiplicity one.
 
 The proof uses standard results listed below. It requires no numerical bound, search certificate or conjecture from an earlier project note. Its correctness remains open to independent review.
 
@@ -382,58 +387,20 @@ L&a&b&C&d&\text{period}\\ \hline
 $$
 Each period is 8 modulo 16. The matrices belong to $\Gamma(2L)$. Thus in each of these two examples a single path already contradicts (11). Section 7 supplies the general contradiction without a search.
 
-# Appendix A. A second contradiction at infinity
+# Verification and references
 
-For this independent ending restrict (11) to the principal congruence subgroup $\Gamma(2L)$, starting with $C>0$. The finite argument in §7 does not require the analytic inputs in this appendix.
+The [Lean 4 proof](https://github.com/iandoxsee/polygon-tilings/tree/main/working-notes/fibonacci/release) proves the theorem and the Fibonacci classification. In Check.lean the recurrence is defined afresh using $Q=-C$. The conclusion explicitly excludes the discriminant and every earlier positive index. This checks the translation of the final theorem independently of the project's definitions.
 
-Put
-$$
- V_k(z)=\left(\frac{\eta(z/2)}{\eta(z)}\right)^{J_2(k)}
- \prod_{v\mid k}\left(\frac{\eta(vz)}{\eta(vz/2)}\right)^{v\mu(k/v)},
- \qquad Z=V_L/V_l^\delta.
-$$
-Use the canonical logarithm of Dedekind's eta function,
-$\log\eta(z)=\pi iz/12+\sum_{r\ge1}\log(1-\exp(2\pi irz))$,
-and add logarithms with the indicated weights. Recall the logarithmic eta transformation law [5,6] for positive lower left entry:
-$$
- \log\eta(Gz)-\log\eta(z)
- =\tfrac12\log((Cz+d)/i)+\tfrac{\pi i}{12}\Phi(G),\qquad
- \Phi(G)=(a+d)/C-12s(a,C)\in\mathbb Z .
-$$
-The logarithm on the right uses the right half-plane. In the usual version $s(d,C)=s(a,C)$ by inversion. For $G_v=\left(\begin{smallmatrix}a&vb\\ C/v&d\end{smallmatrix}\right)$ we have
-$$
- R_k(G)=\sum_{v\mid k}\mu(k/v)v\Phi(G_v)-J_2(k)\Phi(G).
-$$
-Thus these periods are integers. The matrix $G_v$ acts on $vz$ as $vGz$, and $(G')_v$ acts on $vz/2$ as $vGz/2$. The half-logarithms cancel and the change in $\log Z$ is $\pi i/12$ times the left side of (11). Consequently
-$$
- W=\exp\left(\tfrac32\log Z\right)
-$$
-is invariant on $\Gamma(2L)$. For $C<0$ use inversion. For $C=0$ the action is translation by a multiple of $2L$ and the leading eta exponents cancel by the definition of $J_2(k)$.
+The formal and written arguments differ in implementation. The formalization uses integral matrix reciprocity to obtain the comparison of §§2–3, a stronger endpoint form of §6 and finite reciprocity for (10). It does not verify the Hilbert symbol or cone calculations printed here line by line. For those calculations the main review questions concern the possible extra ideal in §2, the level reduction in §3 and the signs in §6. The [statement audit](https://github.com/iandoxsee/polygon-tilings/tree/main/working-notes/fibonacci/target-audit) gives further tests. No claim of priority is made.
 
-The function is holomorphic on the upper half-plane and meromorphic at the cusps. Indeed $W^{16}=Z^{24}$ is a weight-zero quotient of products of the modular discriminant at rational dilations. At any cusp $\gamma\infty$, for each such dilation $t$ take $\rho\in\mathrm{SL}_2(\mathbb Z)$ with $\rho\infty=t\gamma\infty$. Then $\rho^{-1}\operatorname{diag}(t,1)\gamma$ is upper triangular. The weight-12 transform of the dilated discriminant is therefore a constant times the discriminant at $uz+v$ for rational $u>0,v$. This gives a Laurent expansion with finite principal part in fractional powers of the local parameter. Thus $W$ is single-valued in a punctured cusp disk by invariance and grows at most as a fixed power of the reciprocal local parameter by the bound on its sixteenth power. This gives meromorphy.
-
-By the integral basis theorem for congruence cusp forms [7, Thm. 3.52], as applied in [6, Lemma 6.1], the rational Fourier expansion of $W$ at infinity must have bounded denominators. More explicitly multiply by a sufficiently large power of the discriminant to get a cusp form on $\Gamma(2L)$. A basis with algebraic integer coefficients bounds the denominators of its expansion by solving a nonsingular finite coefficient minor over a number field and clearing the finitely many resulting denominators. Rational algebraic integers are integers. The discriminant has an integral Laurent inverse, so division preserves this bound. This use of a modular root obstruction follows the method discussed in [6].
-
-Take $x=\exp(2\pi iz/(2L))$, $X=x^L$ and $P_+(X)=\prod_{r\ge1}(1+X^r)$. At infinity
-$$
- V_k=P_+(X)^{-J_2(k)}\prod_{v\mid k} P_+(X^v)^{v\mu(k/v)} .
-$$
-In particular $W$ has rational coefficients and constant one, and $W^2=Z^3$ has integral coefficients. A bounded denominator for $W$ implies all coefficients are integral at two: otherwise scale by a minimal positive power of two clearing their dyadic denominators. Its square reduces to zero modulo two and the series itself does not, impossible in $\mathbb F_2[[x]]$.
-
-A square modulo two has no odd-degree coefficients. But $Z^3$ does. Work in $\mathbb F_2[[X]]$ and extract all factors with exponents from the $J_2(k)$ terms of $Z^3$. Together they are a series in $X^2$ with constant term one, since those exponents are even. Multiplying by such a series preserves the first nonzero **odd** degree. Every positive even shift at that degree uses a smaller odd coefficient, hence contributes zero.
-
-In the remaining product, when $L=3n$ is squarefree the $v=1$ factor gives coefficient one at $X$. In the paired case $L=3^b n$, the smallest divisor with nonzero weight at the denominator level is $v_0=3^{b-2}$, with odd weight $v_0\mu(3n)$. The smallest such divisor at the numerator level is $3v_0$. Taking the reciprocal and cubing preserve the first coefficient after one modulo two. Thus the first odd degree is $v_0$. Earlier even terms in the full series are harmless. For example at $L=3645$ the factor $V_L$ has a term of degree 64, while the first odd term of $Z^3$ has degree 81. Since $X=x^L$ with $L$ odd, either branch gives an odd degree in $x$. This contradicts (11) and proves the proposed theorem.
-
-# Review and references
-
-The [adversarial checks and revision notes](https://github.com/iandoxsee/polygon-tilings/tree/main/working-notes/fibonacci/adversarial) document two corrections and the scope of the partial Lean verification. The main review priorities are the treatment of the possible extra ideal in §2 and the reduction of levels in §3. The [statement audit](https://github.com/iandoxsee/polygon-tilings/tree/main/working-notes/fibonacci/target-audit) describes exact equivalences and tests of the reciprocity comparison. The accompanying exact-arithmetic checks test examples only. The [Lean development](https://github.com/iandoxsee/polygon-tilings/tree/main/working-notes/lean) proves the impossibility of the reduced sign laws under explicit level conditions, including the finite argument of §7. The general derivation of these inputs from a hypothetical failure in §§2–3 remains to be formalized. The formal proof works directly with the stronger endpoint statement in §6. It uses a finite reciprocity calculation for (10) in place of the cone calculation. There is no end-to-end formal proof or claim of priority.
-
-1. A. Granville, *Primitive prime factors in second-order linear recurrence sequences*, Acta Arith. 155 (2012), §7. [DOI](https://doi.org/10.4064/aa155-4-7).
+1. A. Granville, *Primitive prime factors in second-order linear recurrence sequences*, Acta Arith. 155 (2012), 431–452, Theorem 3 and §7. [DOI](https://doi.org/10.4064/aa155-4-7).
 2. Y. Bilu, G. Hanrot and P. M. Voutier, *Existence of primitive divisors of Lucas and Lehmer numbers*, J. reine angew. Math. 539 (2001), 75–122.
 3. L. C. Washington, *Introduction to Cyclotomic Fields*, 2nd ed., Springer, 1997.
 4. J. Neukirch, *Algebraic Number Theory*, Springer, 1999, Chapters V and VI. We use quadratic Hilbert reciprocity and the local norm criterion.
 5. H. Rademacher and E. Grosswald, *Dedekind Sums*, Carus Mathematical Monographs 16, 1972.
-6. A. Lägeler, *The values of Dedekind sums: a proof of Girstmair's conjecture*, [arXiv:2612.03767v1](https://arxiv.org/abs/2612.03767v1), §1.3, equation (1.1) and Lemmas 6.1–6.2.
-7. G. Shimura, *Introduction to the Arithmetic Theory of Automorphic Functions*, Princeton University Press, 1971.
+6. P. Ribenboim and W. L. McDaniel, *The Square Terms in Lucas Sequences*, J. Number Theory 58 (1996), 104–123. [DOI](https://doi.org/10.1006/jnth.1996.0068).
+7. W. L. McDaniel and P. Ribenboim, *Square-Classes in Lucas Sequences Having Odd Parameters*, J. Number Theory 73 (1998), 14–27. [DOI](https://doi.org/10.1006/jnth.1998.2280).
+8. D. Kym, *Valuation Separation for Coprime Lucas Products*, [arXiv:2605.24909](https://arxiv.org/abs/2605.24909).
+9. S. Riasat, *On Primitive Divisor Multiplicities of Lucas Sequences*, [arXiv:2611.20650](https://arxiv.org/abs/2611.20650).
 
 **Provenance.** This draft consolidates the Fibonacci and Lucas arguments in the [polygon-tilings working notes](https://github.com/iandoxsee/polygon-tilings/tree/main/working-notes). Ian Doxsee used Astra 6.3 extensively. ChatGPT and Codex assisted with the mathematical arguments, checks, formalization and writing.

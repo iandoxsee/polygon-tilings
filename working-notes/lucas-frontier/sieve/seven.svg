@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="438" viewBox="0 0 800 438" role="img" aria-labelledby="title desc">
+<title id="title">Seven tests leave no possible sign pattern</title>
+<desc id="desc">Starting with 1536 patterns, the seven tests leave 960, 672, 480, 368, 40, 20 and zero.</desc>
+<rect width="800" height="438" rx="14" fill="#f6f7f2"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#17354b">
+<text x="30" y="42" font-size="24" font-weight="bold">Seven tests rule out every possible cutoff</text>
+<text x="30" y="72" font-size="16">Each test adds a parity condition for the same prime and cutoff.</text>
+<text x="30" y="109" font-size="14" font-weight="bold">Test</text>
+<text x="116" y="109" font-size="14" font-weight="bold">Remaining patterns</text>
+<text x="30" y="142" font-size="17">Start</text><rect x="116" y="125" width="560" height="20" rx="3" fill="#e0e7e6"/><rect x="116" y="125" width="560.0" height="20" rx="3" fill="#2a5067"/><text x="764" y="142" text-anchor="end" font-size="18" fill="#2a5067" font-weight="bold">1,536</text>
+<text x="30" y="178" font-size="17">1/2</text><rect x="116" y="161" width="560" height="20" rx="3" fill="#e0e7e6"/><rect x="116" y="161" width="350.0" height="20" rx="3" fill="#00766a"/><text x="764" y="178" text-anchor="end" font-size="18" fill="#00766a" font-weight="bold">960</text>
+<text x="30" y="214" font-size="17">1/4</text><rect x="116" y="197" width="560" height="20" rx="3" fill="#e0e7e6"/><rect x="116" y="197" width="245.0" height="20" rx="3" fill="#00766a"/><text x="764" y="214" text-anchor="end" font-size="18" fill="#00766a" font-weight="bold">672</text>
+<text x="30" y="250" font-size="17">1/6</text><rect x="116" y="233" width="560" height="20" rx="3" fill="#e0e7e6"/><rect x="116" y="233" width="175.0" height="20" rx="3" fill="#00766a"/><text x="764" y="250" text-anchor="end" font-size="18" fill="#00766a" font-weight="bold">480</text>
+<text x="30" y="286" font-size="17">1/12</text><rect x="116" y="269" width="560" height="20" rx="3" fill="#e0e7e6"/><rect x="116" y="269" width="134.16666666666666" height="20" rx="3" fill="#00766a"/><text x="764" y="286" text-anchor="end" font-size="18" fill="#00766a" font-weight="bold">368</text>
+<text x="30" y="322" font-size="17">2/1</text><rect x="116" y="305" width="560" height="20" rx="3" fill="#e0e7e6"/><rect x="116" y="305" width="14.583333333333334" height="20" rx="3" fill="#00766a"/><text x="764" y="322" text-anchor="end" font-size="18" fill="#00766a" font-weight="bold">40</text>
+<text x="30" y="358" font-size="17">4/1</text><rect x="116" y="341" width="560" height="20" rx="3" fill="#e0e7e6"/><rect x="116" y="341" width="7.291666666666667" height="20" rx="3" fill="#00766a"/><text x="764" y="358" text-anchor="end" font-size="18" fill="#00766a" font-weight="bold">20</text>
+<text x="30" y="394" font-size="17">4/3</text><rect x="116" y="377" width="560" height="20" rx="3" fill="#e0e7e6"/><rect x="116" y="377" width="0.0" height="20" rx="3" fill="#ae4026"/><text x="764" y="394" text-anchor="end" font-size="18" fill="#ae4026" font-weight="bold">0</text>
+</g></svg>

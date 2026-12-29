@@ -16,11 +16,19 @@ Can two tilings of the same board be trapped forever, with no way to move from o
 
 **[Lucas and Fibonacci theorem in Lean](working-notes/lean/proof.md)** · [Formal proof](working-notes/lean/FirstPrimes/Unrestricted.lean) · [Research draft](working-notes/fibonacci/unrestricted.pdf) · [Read the argument and reproduce the checks](working-notes/fibonacci/README.md) · [What Lean verifies](working-notes/lean/README.md)
 
+[**Standalone proof package**](working-notes/fibonacci/release/README.md) · [Reader's version of the theorem](working-notes/fibonacci/release/Check.lean) · [Literature and review questions](working-notes/fibonacci/release/REVIEW.md)
+
 [**Lucas extensions**](working-notes/lucas-frontier/README.md) · [Quarter intervals in Lean](working-notes/lean/FirstPrimes/QuarterObstruction.lean) · [Missing primes](working-notes/lucas-frontier/missing.md) · [Prime powers and periods](working-notes/lucas-frontier/interval/README.md) · [Individual indices](working-notes/lucas-frontier/sieve/individual.md) · [Complex-root density](working-notes/lucas-frontier/sieve/density-one.md) · [Search above 30](working-notes/lucas-frontier/threshold/README.md)
 
 At every Fibonacci index from 13 onward, some prime appears for the first time with odd exponent. The Lean proof covers every index in a family of Lucas sequences with coprime odd coefficients and positive discriminant. The [kernel replay](working-notes/lean/replay.txt) includes the final theorem. Independent review is pending.
 
 ![Two example indices lead to one parity contradiction](working-notes/fibonacci/unrestricted.svg)
+
+**[Complex roots and seven fractions](working-notes/lucas-frontier/sieve/seven.md)** · [Fixed multiples and verification programs](working-notes/lucas-frontier/sieve/multiples.md)
+
+For $Q\equiv2\bmod4$ and complex roots under the stated hypotheses, a new proof draft covers $n=Mp$ for every prime $p\ge29$ and $M=1,\ldots,14,18,22,26$. Lean checks the seven-test table for $p,2p$. The arithmetic reduction and the fixed-multiple extension await review.
+
+![Seven parity tests eliminate all 1,536 possible patterns](working-notes/lucas-frontier/sieve/seven.svg)
 
 **[Fibonacci indices with arbitrarily many primes](working-notes/fibonacci/README.md)** · [High powers](working-notes/fibonacci/powers.pdf) · [General reduction for review](working-notes/fibonacci/bridge.pdf) · [New parity proofs in Lean](working-notes/lean/README.md)
 

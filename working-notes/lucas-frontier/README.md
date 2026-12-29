@@ -6,6 +6,12 @@ In the Lucas sequence $U_0=0$, $U_1=1$, $U_{n+2}=PU_{n+1}-QU_n$, ask whether a p
 
 An old prime can occur again. A new prime with an odd exponent cannot be cancelled by multiplying by earlier terms. This explains the link to square products. The original [Lean theorem](../lean/proof.md) gives a witness at **every** $n\ge13$ when both coefficients are odd and $P^2>4Q$. Here we investigate what survives when we leave that setting.
 
+## Every large prime and several fixed multiples
+
+For $Q\equiv2\bmod4$ and $P^2<4Q$ under the opening hypotheses, [seven tests](sieve/seven.md) give a proposed proof for $p,2p$ for every prime $p\ge29$. This strengthens the earlier exceptional-set estimate below. A [computer-assisted extension](sieve/multiples.md) covers all multipliers from 1 through 14 and also 18, 22, 26 with the same bound on $p$. Lean checks the [finite contradiction](sieve/Seven.lean) in the first argument. The general complex-root assertion at all sufficiently large indices is open.
+
+![How seven simultaneous tests narrow the field to zero](sieve/seven.svg)
+
 ## Results from the five follow-up questions
 
 | Question | What the new argument gives |

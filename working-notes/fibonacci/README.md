@@ -6,6 +6,8 @@
 
 **[Standalone draft for independent review](unrestricted.pdf)** · [Source](unrestricted.md) · [Exact checks](unrestricted.py) · [Output](unrestricted-checks.txt) · [Lean proof](../lean/README.md)
 
+[**Standalone Lean project and reproducibility instructions**](release/README.md) · [Literature comparison and review questions](release/REVIEW.md)
+
 ## The complete proof in Lean
 
 **[Guide to the argument](../lean/proof.md)** · [Final theorem](../lean/FirstPrimes/Unrestricted.lean) · [Scope check](../lean/CheckScope.lean) · [Kernel replay](../lean/replay.txt) · [Axioms](../lean/axioms.txt)
