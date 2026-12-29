@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="306" viewBox="0 0 850 306" role="img" aria-labelledby="title desc">
+<title id="title">Two ways to test the same units</title>
+<desc id="desc">At conductor 29, real signatures detect 9 dimensions. Finite residues at prime 59 detect all 12. Combining the tests forces a square of four factors at a hypothetical failure.</desc>
+<rect width="850" height="306" rx="16" fill="#f6f7f2"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#17354b" font-size="17">
+<text x="30" y="42" font-size="25" font-weight="bold">Two ways to test the same units</text>
+<text x="30" y="77">At conductor 29 the ordinary class-group argument needs 12 independent bits.</text>
+<text x="30" y="136" font-weight="bold">Real signatures</text>
+<text x="30" y="196" font-weight="bold">Residues modulo 59</text>
+<path d="M249 130H729 M249 190H729" stroke="#e5ebef" stroke-width="36" stroke-dasharray="35 5"/>
+<path d="M249 130H609 M249 190H729" stroke="#14695b" stroke-width="36" stroke-dasharray="35 5"/>
+<text x="748" y="136" font-size="19" font-weight="bold">9 / 12</text>
+<text x="748" y="196" font-size="19" font-weight="bold">12 / 12</text>
+<text x="30" y="259">Together they force a square product on the four positions</text>
+<text x="544" y="259" font-weight="bold" fill="#14695b">20, 23, 24 and 25.</text>
+</g>
+</svg>

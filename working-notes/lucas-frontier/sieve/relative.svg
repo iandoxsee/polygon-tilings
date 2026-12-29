@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="334" viewBox="0 0 850 334" role="img" aria-labelledby="title desc">
+<title id="title">The same verdict with different ranks</title>
+<desc id="desc">For conductor 252, the target dimension is 24. One top unit and its translates attain 20 dimensions, while all levels together attain 22. Both tests fall short.</desc>
+<rect width="850" height="334" rx="16" fill="#f6f7f2"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#17354b" font-size="17">
+<text x="30" y="42" font-size="25" font-weight="bold">The same verdict with different ranks</text>
+<text x="30" y="77">At conductor 252 the symmetry of order 3 requires 24 independent signs.</text>
+<text x="28" y="137" font-weight="bold">One unit and its translates</text>
+<text x="28" y="197" font-weight="bold">All levels together</text>
+<rect x="303" y="111" width="456" height="38" rx="5" fill="#f8e0d2"/>
+<rect x="303" y="171" width="456" height="38" rx="5" fill="#f8e0d2"/>
+<rect x="303" y="111" width="380" height="38" rx="5" fill="#14695b"/>
+<rect x="303" y="171" width="418" height="38" rx="5" fill="#14695b"/>
+<path d="M759 98V225" stroke="#963c1c" stroke-width="3"/>
+<text x="780" y="137" font-size="20" font-weight="bold">20</text>
+<text x="780" y="197" font-size="20" font-weight="bold">22</text>
+<text x="303" y="245" text-anchor="middle">0</text>
+<text x="531" y="245" text-anchor="middle">12</text>
+<text x="759" y="245" text-anchor="middle" fill="#963c1c">24</text>
+<text x="30" y="296">The extra signs reduce the gap. The proof shows they can never close it.</text>
+</g>
+</svg>

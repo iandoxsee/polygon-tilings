@@ -1,0 +1,26 @@
+w, a, triples (p,a,t), direct inner transforms, residue columns
+1 2 34 26970 1618
+1 3 11 16657 161
+1 4 6 10288 36
+2 4 6 1532 36
+p, t, first layer meeting bound at w=1, independent columns
+3 1 3 1
+5 3 5 6
+7 5 6 15
+11 9 11 45
+13 7 10 42
+17 15 20 120
+19 17 16 153
+23 21 25 231
+Additional examples: p,t,w,a,inner,outer,first layer,independent columns
+3 2 1 3 18 2 3 2
+3 7 1 3 63 7 4 7
+3 8 1 3 72 8 4 8
+3 19 2 5 513 19 7 19
+3 35 1 3 315 35 6 35
+5 12 1 3 600 24 7 24
+5 23 2 5 5750 46 11 46
+5 27 1 3 1350 54 8 54
+7 16 1 3 2352 48 7 48
+7 29 1 3 4263 87 8 87
+11 15 1 3 9075 75 12 75

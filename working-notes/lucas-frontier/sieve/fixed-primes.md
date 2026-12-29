@@ -1,5 +1,7 @@
 # Every fixed finite set of primes, with arbitrary exponents
 
+**Scope update.** The [earlier finiteness argument](../../smooth/smooth.md) using Faltings already gives an eventual bound for fixed support, even uniformly over coefficients. The value of this different proof is the action on unramified characters. It leads to a [test for varying supports](moving.md) and a [growing cofactor theorem](large-layer.md). The [earlier height argument](free-prime.md) also covers every fixed multiple of a varying prime.
+
 **Proof draft for independent review.** Fix coprime nonzero integers $P,Q$ such that the ratio of the roots of $X^2-PX+Q$ is not a root of unity. Write $U_0=0,U_1=1,U_{j+2}=PU_{j+1}-QU_j$.
 
 **Proposed theorem.** For every finite set $S$ of primes there is an $N(P,Q,S)$ such that for every $n\ge N(P,Q,S)$ all of whose prime divisors lie in $S$, some prime outside $P^2-4Q$ first divides the sequence at $n$ and does so to odd order.
@@ -56,4 +58,4 @@ Finally take $Q\equiv2\pmod4$. Along infinitely many failures supported on $S$ o
 
 See E. Friedman, *Ideal class groups in basic $\mathbb Z_{p_1}\times\cdots\times\mathbb Z_{p_s}$-extensions of abelian number fields*, Invent. Math. 65 (1981/82), 425–440, as applied above, and B. Ferrero and L. C. Washington, *The Iwasawa invariant $\mu_p$ vanishes for abelian number fields*, Ann. of Math. 109 (1979), 377–395, together with the Iwasawa growth formula.
 
-The [computational audit](audit_class_growth.py) checks parts of the square-class argument. This proof needs independent human review. No Lean verification or priority claim is made here. Ian Doxsee used Astra 6.3 extensively. ChatGPT and Codex assisted with the mathematics, checks and writing.
+The [computational audit](audit_class_growth.py) checks parts of the square-class argument. This proof needs independent human review. The [finite action lemmas](fixed-actions.md) are verified in Lean. The number-theoretic argument remains on paper. No priority claim is made. Ian Doxsee used Astra 6.3 extensively. ChatGPT and Codex assisted with the mathematics, checks and writing.

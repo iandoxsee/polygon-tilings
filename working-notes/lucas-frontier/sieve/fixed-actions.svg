@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="290" viewBox="0 0 850 290" role="img" aria-labelledby="title desc"><title id="title">An odd symmetry can use every nonzero vector</title><desc id="desc">On a binary space of dimension 3, multiply by x modulo x³ + x + 1.</desc>
+<rect width="850" height="290" rx="16" fill="#f6f7f2"/>
+<g font-family="DejaVu Sans,sans-serif" fill="#17354b">
+<text x="28" y="42" text-anchor="start" fill="#17354b" font-size="24" font-weight="bold">An odd symmetry can use every nonzero vector</text>
+<text x="28" y="76" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">On a binary space of dimension 3, multiply by x modulo x³ + x + 1.</text>
+<text x="30" y="116" text-anchor="start" fill="#17354b" font-size="18" font-weight="bold">The map (a, b, c) ↦ (c, a + c, b) has order seven.</text>
+<rect x="30" y="146" width="85" height="48" rx="8" fill="#d1ebe1"/>
+<text x="72.5" y="177.0" text-anchor="middle" fill="#135750" font-size="20" font-weight="bold">100</text>
+<text x="131" y="177" text-anchor="middle" fill="#17354b" font-size="22" font-weight="bold">→</text>
+<rect x="144" y="146" width="85" height="48" rx="8" fill="#d1ebe1"/>
+<text x="186.5" y="177.0" text-anchor="middle" fill="#135750" font-size="20" font-weight="bold">010</text>
+<text x="245" y="177" text-anchor="middle" fill="#17354b" font-size="22" font-weight="bold">→</text>
+<rect x="258" y="146" width="85" height="48" rx="8" fill="#d1ebe1"/>
+<text x="300.5" y="177.0" text-anchor="middle" fill="#135750" font-size="20" font-weight="bold">001</text>
+<text x="359" y="177" text-anchor="middle" fill="#17354b" font-size="22" font-weight="bold">→</text>
+<rect x="372" y="146" width="85" height="48" rx="8" fill="#d1ebe1"/>
+<text x="414.5" y="177.0" text-anchor="middle" fill="#135750" font-size="20" font-weight="bold">110</text>
+<text x="473" y="177" text-anchor="middle" fill="#17354b" font-size="22" font-weight="bold">→</text>
+<rect x="486" y="146" width="85" height="48" rx="8" fill="#d1ebe1"/>
+<text x="528.5" y="177.0" text-anchor="middle" fill="#135750" font-size="20" font-weight="bold">011</text>
+<text x="587" y="177" text-anchor="middle" fill="#17354b" font-size="22" font-weight="bold">→</text>
+<rect x="600" y="146" width="85" height="48" rx="8" fill="#d1ebe1"/>
+<text x="642.5" y="177.0" text-anchor="middle" fill="#135750" font-size="20" font-weight="bold">111</text>
+<text x="701" y="177" text-anchor="middle" fill="#17354b" font-size="22" font-weight="bold">→</text>
+<rect x="714" y="146" width="85" height="48" rx="8" fill="#d1ebe1"/>
+<text x="756.5" y="177.0" text-anchor="middle" fill="#135750" font-size="20" font-weight="bold">101</text>
+<text x="815" y="177" text-anchor="middle" fill="#17354b" font-size="22" font-weight="bold">↺</text>
+<text x="30" y="240" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">The next step returns to 100. The vector 000 stays fixed.</text>
+</g></svg>

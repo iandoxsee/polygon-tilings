@@ -1,5 +1,7 @@
 # Extending the comparison past one third
 
+**Follow-up.** The [one-third](thirds.md) and [one-sixth](sixths.md) arguments close the remaining angle ranges. See [the digit argument](lifted-digits.md) and [the resulting linear bound](linear.md).
+
 Draft for independent review. Ian Doxsee used Astra 6.3 extensively. This note supplements the [dyadic prefix argument](dyadic.md) at $N=q^e$, $q\ge5$ prime. It is a paper argument, with no Lean verification claimed.
 
 Let $h=(q-1)/2$, $s=\lfloor q/3\rfloor$, $t=\lfloor q/6\rfloor$. Fold each cutoff as in that argument to $[0,h]$. With odd $PQ$ the reference cutoff folds to $s$ or $t$ respectively, because $q^{e-1}\equiv\pm1\pmod6$. Write $k$ for the folded variable cutoff.

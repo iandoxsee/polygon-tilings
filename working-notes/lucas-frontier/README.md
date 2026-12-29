@@ -6,9 +6,51 @@ In the Lucas sequence $U_0=0$, $U_1=1$, $U_{n+2}=PU_{n+1}-QU_n$, ask whether a p
 
 An old prime can occur again. A new prime with an odd exponent cannot be cancelled by multiplying by earlier terms. This explains the link to square products. The original [Lean theorem](../lean/proof.md) gives a witness at **every** $n\ge13$ when both coefficients are odd and $P^2>4Q$. Here we investigate what survives when we leave that setting.
 
+**Lucas sequences · When the primes in the index can change**
+
+A witness is a prime outside the discriminant that first appears at index $n$ and divides the term an odd number of times. Take coprime nonzero integer coefficients $P,Q$ in $U_{k+2}=PU_{k+1}-QU_k$, with $U_0=0,U_1=1$ and nontorsion root ratio. These are **proof drafts for independent review**. Ian Doxsee used Astra 6.3 extensively.
+
+| Roots | Indices guaranteed a witness in the drafts | What still depends on the sequence |
+|---|---|---|
+| Complex | [Every prime power $N$ and its double](sieve/linear.md) when $N>13Q/2$ | Sharp uniform coefficient in this paired statement |
+| Complex | [Every $n=2^b p^a$](sieve/mixed-binary.md) above $13Q$, for any odd prime $p$, $a\ge1$, $b\ge0$ | Explicit bound in $Q$ |
+| Either | [Every $4p$](sieve/four-prime.md) with prime $p\ge5$ if $Q\equiv2\pmod4$ | No further threshold |
+| Either | [All sufficiently large $2^b p^a t$ with a dominant exponent](sieve/large-layer.md), for example $p=3$ and odd $t<3^{(a-3)/3}$ prime to 3 | One threshold per sequence for the stated range |
+| Either | [Odd parts passing a bounded sign test](sieve/moving.md), with its coefficient and sampling conditions | Threshold depends on sequence and test weight |
+
+The first result uses the [third](sieve/thirds.md) and [sixth](sieve/sixths.md) intervals, [digit recovery](sieve/lifted-digits.md) and [base two](sieve/two-base.md). At the boundary $U_{13}(1,2)=-1$.
+
+![The prime-power threshold is strict.](sieve/linear.svg)
+
+At a doubled index the angle can land in either of two halves. A second comparison rules out the wrong half.
+
+![Doubling and comparing the two halves at 28.](sieve/mixed-binary.svg)
+
+At $4p$ for $Q\equiv2\pmod4$ a single unit suffices.
+
+![The Lucas factor and the test unit have disjoint negative signs in the middle case.](sieve/four-prime.svg)
+
+The general large-exponent proof keeps the cofactor in [the character calculation](sieve/cofactor-derivation.md) and [rules out cancellation between rows](sieve/weighted-chain.md).
+
+![The allowed cofactor grows with the power of three.](sieve/large-layer.svg)
+
+For a changing odd part the [sign test](sieve/moving.md) looks for a short relation. In a search over 980 products of two distinct odd primes through 5000, 952 passed at weight at most four. This is a count of sufficient tests, not a density theorem or a check of the Lucas claim at those small indices.
+
+![Four positions for the odd part 91.](sieve/moving.svg)
+
+[One circular unit and its translates](sieve/relative.md) decide a relative rank condition. [Finite primes](sieve/auxiliary.md) can give information when the real signs fall short.
+
+![A comparison of the two ranks at conductor 252.](sieve/relative.svg)
+
+![An extra finite prime at conductor 29.](sieve/auxiliary.svg)
+
+[Lean verifies the finite group actions](sieve/fixed-actions.md). The arithmetic deductions above remain on paper.
+
+![An odd-order linear map on seven nonzero vectors.](sieve/fixed-actions.svg)
+
 **Lucas sequences · Arbitrary exponents on a fixed set of primes**
 
-For any fixed coprime nondegenerate sequence with real or complex roots, our [proof draft](sieve/fixed-primes.md) gives a primitive prime outside the discriminant of odd valuation at all sufficiently large indices formed from any **fixed finite set of primes**. The threshold depends on the set. Granville asks for one threshold across all sets. The new proof awaits independent review.
+The [earlier Faltings argument](../smooth/smooth.md) gives a threshold uniform over coefficients for each fixed finite support. The [alternative proof](sieve/fixed-primes.md) uses symmetries that also help when the support varies. The [height argument](sieve/free-prime.md) already handles fixed multiples of a growing prime. [Granville’s question](https://arxiv.org/abs/1212.6306) asks for one eventual threshold per sequence over **all** indices. It remains open here.
 
 ![Bounding the odd exponents first leaves a single tower at two.](sieve/fixed-primes.svg)
 
@@ -16,7 +58,7 @@ The [square-class argument](sieve/class-growth.md) explains why a failure forces
 
 ![Four conjugate factors would form a square.](sieve/class-growth.svg)
 
-For complex roots [inverse powers of two](sieve/dyadic.md) test the signs directly at prime conductors. The [angle ranges](sieve/sectors.md) show when both the prime and twice the prime work for all large primes.
+For complex roots [inverse powers of two](sieve/dyadic.md) test the signs directly at prime conductors. The earlier [angle ranges](sieve/sectors.md) were sufficient conditions before the full prime-power argument above.
 
 ![Two parity changes modulo 29.](sieve/dyadic.svg)
 

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="353" viewBox="0 0 850 353" role="img" aria-labelledby="title desc"><title id="title">Doubling leaves a choice of two halves</title><desc id="desc">At N = 28, these are the odd positions below 14 with no factor of 7.</desc>
+<rect width="850" height="353" rx="16" fill="#f6f7f2"/>
+<g font-family="DejaVu Sans,sans-serif" fill="#17354b">
+<text x="28" y="42" text-anchor="start" fill="#17354b" font-size="24" font-weight="bold">Doubling leaves a choice of two halves</text>
+<text x="28" y="76" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">At N = 28, these are the odd positions below 14 with no factor of 7.</text>
+<text x="260" y="113" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">1</text>
+<rect x="220" y="124" width="80" height="40" rx="8" fill="#d1ebe1"/>
+<text x="260.0" y="151.0" text-anchor="middle" fill="#135750" font-size="20" font-weight="bold">1</text>
+<rect x="220" y="175" width="80" height="40" rx="8" fill="#d1ebe1"/>
+<text x="260.0" y="202.0" text-anchor="middle" fill="#135750" font-size="20" font-weight="bold">1</text>
+<rect x="220" y="226" width="80" height="40" rx="8" fill="#e5ebef"/>
+<text x="260.0" y="253.0" text-anchor="middle" fill="#17354b" font-size="20" font-weight="bold">0</text>
+<text x="359" y="113" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">3</text>
+<rect x="319" y="124" width="80" height="40" rx="8" fill="#d1ebe1"/>
+<text x="359.0" y="151.0" text-anchor="middle" fill="#135750" font-size="20" font-weight="bold">1</text>
+<rect x="319" y="175" width="80" height="40" rx="8" fill="#e5ebef"/>
+<text x="359.0" y="202.0" text-anchor="middle" fill="#17354b" font-size="20" font-weight="bold">0</text>
+<rect x="319" y="226" width="80" height="40" rx="8" fill="#f8e0d2"/>
+<text x="359.0" y="253.0" text-anchor="middle" fill="#963c1c" font-size="20" font-weight="bold">1</text>
+<text x="458" y="113" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">5</text>
+<rect x="418" y="124" width="80" height="40" rx="8" fill="#d1ebe1"/>
+<text x="458.0" y="151.0" text-anchor="middle" fill="#135750" font-size="20" font-weight="bold">1</text>
+<rect x="418" y="175" width="80" height="40" rx="8" fill="#e5ebef"/>
+<text x="458.0" y="202.0" text-anchor="middle" fill="#17354b" font-size="20" font-weight="bold">0</text>
+<rect x="418" y="226" width="80" height="40" rx="8" fill="#f8e0d2"/>
+<text x="458.0" y="253.0" text-anchor="middle" fill="#963c1c" font-size="20" font-weight="bold">1</text>
+<text x="557" y="113" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">9</text>
+<rect x="517" y="124" width="80" height="40" rx="8" fill="#e5ebef"/>
+<text x="557.0" y="151.0" text-anchor="middle" fill="#17354b" font-size="20" font-weight="bold">0</text>
+<rect x="517" y="175" width="80" height="40" rx="8" fill="#d1ebe1"/>
+<text x="557.0" y="202.0" text-anchor="middle" fill="#135750" font-size="20" font-weight="bold">1</text>
+<rect x="517" y="226" width="80" height="40" rx="8" fill="#f8e0d2"/>
+<text x="557.0" y="253.0" text-anchor="middle" fill="#963c1c" font-size="20" font-weight="bold">1</text>
+<text x="656" y="113" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">11</text>
+<rect x="616" y="124" width="80" height="40" rx="8" fill="#e5ebef"/>
+<text x="656.0" y="151.0" text-anchor="middle" fill="#17354b" font-size="20" font-weight="bold">0</text>
+<rect x="616" y="175" width="80" height="40" rx="8" fill="#d1ebe1"/>
+<text x="656.0" y="202.0" text-anchor="middle" fill="#135750" font-size="20" font-weight="bold">1</text>
+<rect x="616" y="226" width="80" height="40" rx="8" fill="#f8e0d2"/>
+<text x="656.0" y="253.0" text-anchor="middle" fill="#963c1c" font-size="20" font-weight="bold">1</text>
+<text x="755" y="113" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">13</text>
+<rect x="715" y="124" width="80" height="40" rx="8" fill="#e5ebef"/>
+<text x="755.0" y="151.0" text-anchor="middle" fill="#17354b" font-size="20" font-weight="bold">0</text>
+<rect x="715" y="175" width="80" height="40" rx="8" fill="#e5ebef"/>
+<text x="755.0" y="202.0" text-anchor="middle" fill="#17354b" font-size="20" font-weight="bold">0</text>
+<rect x="715" y="226" width="80" height="40" rx="8" fill="#e5ebef"/>
+<text x="755.0" y="253.0" text-anchor="middle" fill="#17354b" font-size="20" font-weight="bold">0</text>
+<text x="24" y="150" text-anchor="start" fill="#17354b" font-size="17" font-weight="bold">Quarter prefix</text>
+<text x="24" y="201" text-anchor="start" fill="#17354b" font-size="17" font-weight="bold">After tripling</text>
+<text x="24" y="252" text-anchor="start" fill="#17354b" font-size="17" font-weight="bold">Difference mod 2</text>
+<text x="24" y="301" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">The same difference appears in reflected pairs. Read just the left half at 14.</text>
+<text x="24" y="328" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">Positions 3 and 5 remain, exactly the units above 14/6 and below 7.</text>
+</g></svg>

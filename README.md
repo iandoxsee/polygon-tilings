@@ -24,9 +24,51 @@ At every Fibonacci index from 13 onward, some prime appears for the first time w
 
 ![Two example indices lead to one parity contradiction](working-notes/fibonacci/unrestricted.svg)
 
+**Lucas sequences · When the primes in the index can change**
+
+A witness is a prime outside the discriminant that first appears at index $n$ and divides the term an odd number of times. Take coprime nonzero integer coefficients $P,Q$ in $U_{k+2}=PU_{k+1}-QU_k$, with $U_0=0,U_1=1$ and nontorsion root ratio. These are **proof drafts for independent review**. Ian Doxsee used Astra 6.3 extensively.
+
+| Roots | Indices guaranteed a witness in the drafts | What still depends on the sequence |
+|---|---|---|
+| Complex | [Every prime power $N$ and its double](working-notes/lucas-frontier/sieve/linear.md) when $N>13Q/2$ | Sharp uniform coefficient in this paired statement |
+| Complex | [Every $n=2^b p^a$](working-notes/lucas-frontier/sieve/mixed-binary.md) above $13Q$, for any odd prime $p$, $a\ge1$, $b\ge0$ | Explicit bound in $Q$ |
+| Either | [Every $4p$](working-notes/lucas-frontier/sieve/four-prime.md) with prime $p\ge5$ if $Q\equiv2\pmod4$ | No further threshold |
+| Either | [All sufficiently large $2^b p^a t$ with a dominant exponent](working-notes/lucas-frontier/sieve/large-layer.md), for example $p=3$ and odd $t<3^{(a-3)/3}$ prime to 3 | One threshold per sequence for the stated range |
+| Either | [Odd parts passing a bounded sign test](working-notes/lucas-frontier/sieve/moving.md), with its coefficient and sampling conditions | Threshold depends on sequence and test weight |
+
+The first result uses the [third](working-notes/lucas-frontier/sieve/thirds.md) and [sixth](working-notes/lucas-frontier/sieve/sixths.md) intervals, [digit recovery](working-notes/lucas-frontier/sieve/lifted-digits.md) and [base two](working-notes/lucas-frontier/sieve/two-base.md). At the boundary $U_{13}(1,2)=-1$.
+
+![The prime-power threshold is strict.](working-notes/lucas-frontier/sieve/linear.svg)
+
+At a doubled index the angle can land in either of two halves. A second comparison rules out the wrong half.
+
+![Doubling and comparing the two halves at 28.](working-notes/lucas-frontier/sieve/mixed-binary.svg)
+
+At $4p$ for $Q\equiv2\pmod4$ a single unit suffices.
+
+![The Lucas factor and the test unit have disjoint negative signs in the middle case.](working-notes/lucas-frontier/sieve/four-prime.svg)
+
+The general large-exponent proof keeps the cofactor in [the character calculation](working-notes/lucas-frontier/sieve/cofactor-derivation.md) and [rules out cancellation between rows](working-notes/lucas-frontier/sieve/weighted-chain.md).
+
+![The allowed cofactor grows with the power of three.](working-notes/lucas-frontier/sieve/large-layer.svg)
+
+For a changing odd part the [sign test](working-notes/lucas-frontier/sieve/moving.md) looks for a short relation. In a search over 980 products of two distinct odd primes through 5000, 952 passed at weight at most four. This is a count of sufficient tests, not a density theorem or a check of the Lucas claim at those small indices.
+
+![Four positions for the odd part 91.](working-notes/lucas-frontier/sieve/moving.svg)
+
+[One circular unit and its translates](working-notes/lucas-frontier/sieve/relative.md) decide a relative rank condition. [Finite primes](working-notes/lucas-frontier/sieve/auxiliary.md) can give information when the real signs fall short.
+
+![A comparison of the two ranks at conductor 252.](working-notes/lucas-frontier/sieve/relative.svg)
+
+![An extra finite prime at conductor 29.](working-notes/lucas-frontier/sieve/auxiliary.svg)
+
+[Lean verifies the finite group actions](working-notes/lucas-frontier/sieve/fixed-actions.md). The arithmetic deductions above remain on paper.
+
+![An odd-order linear map on seven nonzero vectors.](working-notes/lucas-frontier/sieve/fixed-actions.svg)
+
 **Lucas sequences · Arbitrary exponents on a fixed set of primes**
 
-For any fixed coprime nondegenerate sequence with real or complex roots, our [proof draft](working-notes/lucas-frontier/sieve/fixed-primes.md) gives a primitive prime outside the discriminant of odd valuation at all sufficiently large indices formed from any **fixed finite set of primes**. The threshold depends on the set. Granville asks for one threshold across all sets. The new proof awaits independent review.
+The [earlier Faltings argument](working-notes/smooth/smooth.md) gives a threshold uniform over coefficients for each fixed finite support. The [alternative proof](working-notes/lucas-frontier/sieve/fixed-primes.md) uses symmetries that also help when the support varies. The [height argument](working-notes/lucas-frontier/sieve/free-prime.md) already handles fixed multiples of a growing prime. [Granville’s question](https://arxiv.org/abs/1212.6306) asks for one eventual threshold per sequence over **all** indices. It remains open here.
 
 ![Bounding the odd exponents first leaves a single tower at two.](working-notes/lucas-frontier/sieve/fixed-primes.svg)
 
@@ -34,7 +76,7 @@ The [square-class argument](working-notes/lucas-frontier/sieve/class-growth.md) 
 
 ![Four conjugate factors would form a square.](working-notes/lucas-frontier/sieve/class-growth.svg)
 
-For complex roots [inverse powers of two](working-notes/lucas-frontier/sieve/dyadic.md) test the signs directly at prime conductors. The [angle ranges](working-notes/lucas-frontier/sieve/sectors.md) show when both the prime and twice the prime work for all large primes.
+For complex roots [inverse powers of two](working-notes/lucas-frontier/sieve/dyadic.md) test the signs directly at prime conductors. The earlier [angle ranges](working-notes/lucas-frontier/sieve/sectors.md) were sufficient conditions before the full prime-power argument above.
 
 ![Two parity changes modulo 29.](working-notes/lucas-frontier/sieve/dyadic.svg)
 

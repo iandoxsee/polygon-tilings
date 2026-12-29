@@ -1,5 +1,7 @@
 # A power of two detects every proper prefix
 
+**Follow-up.** The [one-third](thirds.md) and [one-sixth](sixths.md) arguments close the remaining angle ranges. See [the digit argument](lifted-digits.md) and [the resulting linear bound](linear.md).
+
 **Proof draft for independent review.** At a prime conductor the signs of the cyclotomic units need not span the entire space. We only want to detect a prefix. A single unit and its translates by inverse powers of two suffice.
 
 ## The interval theorem

@@ -1,0 +1,4 @@
+Products of two distinct odd primes up to 5000
+One shift, additional two shifts, inconclusive: 909 43 28
+Smallest two-shift examples: [(91, (16, 22)), (155, (16, 36)), (203, (30, 36)), (301, (130, 15)), (671, (474, 245)), (679, (352, 449)), (703, (581, 229)), (791, (114, 106))]
+Independent full sign checks through 500 passed.

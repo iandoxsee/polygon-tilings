@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="316" viewBox="0 0 850 316" role="img" aria-labelledby="title desc"><title id="title">A four-term test at odd part 91</title><desc id="desc">Each shift doubles the list, with repetitions cancelling in pairs.</desc>
+<rect width="850" height="316" rx="16" fill="#f6f7f2"/>
+<g font-family="DejaVu Sans,sans-serif" fill="#17354b">
+<text x="28" y="42" text-anchor="start" fill="#17354b" font-size="24" font-weight="bold">A four-term test at odd part 91</text>
+<text x="28" y="76" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">Each shift doubles the list, with repetitions cancelling in pairs.</text>
+<rect x="28" y="148" width="112" height="46" rx="8" fill="#e5ebef"/>
+<text x="84.0" y="178.0" text-anchor="middle" fill="#17354b" font-size="20" font-weight="bold">1</text>
+<rect x="258" y="120" width="126" height="46" rx="8" fill="#e5ebef"/>
+<text x="321.0" y="150.0" text-anchor="middle" fill="#17354b" font-size="20" font-weight="bold">1</text>
+<rect x="258" y="185" width="126" height="46" rx="8" fill="#e5ebef"/>
+<text x="321.0" y="215.0" text-anchor="middle" fill="#17354b" font-size="20" font-weight="bold">16</text>
+<rect x="530" y="120" width="123" height="46" rx="8" fill="#d1ebe1"/>
+<text x="591.5" y="150.0" text-anchor="middle" fill="#135750" font-size="20" font-weight="bold">1</text>
+<rect x="675" y="120" width="123" height="46" rx="8" fill="#d1ebe1"/>
+<text x="736.5" y="150.0" text-anchor="middle" fill="#135750" font-size="20" font-weight="bold">22</text>
+<rect x="530" y="185" width="123" height="46" rx="8" fill="#d1ebe1"/>
+<text x="591.5" y="215.0" text-anchor="middle" fill="#135750" font-size="20" font-weight="bold">16</text>
+<rect x="675" y="185" width="123" height="46" rx="8" fill="#d1ebe1"/>
+<text x="736.5" y="215.0" text-anchor="middle" fill="#135750" font-size="20" font-weight="bold">79</text>
+<text x="196" y="179" text-anchor="middle" fill="#17354b" font-size="27" font-weight="bold">→</text>
+<text x="454" y="179" text-anchor="middle" fill="#17354b" font-size="27" font-weight="bold">→</text>
+<text x="320" y="104" text-anchor="middle" fill="#17354b" font-size="16" font-weight="bold">add ×16</text>
+<text x="660" y="104" text-anchor="middle" fill="#17354b" font-size="16" font-weight="bold">add ×22</text>
+<text x="25" y="266" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">16 × 22 leaves remainder 79 modulo 91. The four positions pass the sign test.</text>
+<text x="25" y="293" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">The test is unchanged as the power of two in the index grows.</text>
+</g></svg>

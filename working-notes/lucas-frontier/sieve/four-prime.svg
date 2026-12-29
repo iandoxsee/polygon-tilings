@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="298" viewBox="0 0 850 298" role="img" aria-labelledby="title desc"><title id="title">One unit detects a conflict at 4p</title><desc id="desc">For p = 7, the possible middle cutoff sits near 7. Position 7 is excluded.</desc>
+<rect width="850" height="298" rx="16" fill="#f6f7f2"/>
+<g font-family="DejaVu Sans,sans-serif" fill="#17354b">
+<text x="28" y="42" text-anchor="start" fill="#17354b" font-size="24" font-weight="bold">One unit detects a conflict at 4p</text>
+<text x="28" y="76" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">For p = 7, the possible middle cutoff sits near 7. Position 7 is excluded.</text>
+<text x="267" y="113" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">1</text>
+<rect x="227" y="124" width="80" height="40" rx="8" fill="#d1ebe1"/>
+<text x="267.0" y="151.0" text-anchor="middle" fill="#135750" font-size="20" font-weight="bold">−</text>
+<rect x="227" y="175" width="80" height="40" rx="8" fill="#e5ebef"/>
+<text x="267.0" y="202.0" text-anchor="middle" fill="#17354b" font-size="20" font-weight="bold">+</text>
+<text x="365" y="113" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">3</text>
+<rect x="325" y="124" width="80" height="40" rx="8" fill="#d1ebe1"/>
+<text x="365.0" y="151.0" text-anchor="middle" fill="#135750" font-size="20" font-weight="bold">−</text>
+<rect x="325" y="175" width="80" height="40" rx="8" fill="#e5ebef"/>
+<text x="365.0" y="202.0" text-anchor="middle" fill="#17354b" font-size="20" font-weight="bold">+</text>
+<text x="463" y="113" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">5</text>
+<rect x="423" y="124" width="80" height="40" rx="8" fill="#d1ebe1"/>
+<text x="463.0" y="151.0" text-anchor="middle" fill="#135750" font-size="20" font-weight="bold">−</text>
+<rect x="423" y="175" width="80" height="40" rx="8" fill="#e5ebef"/>
+<text x="463.0" y="202.0" text-anchor="middle" fill="#17354b" font-size="20" font-weight="bold">+</text>
+<text x="561" y="113" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">9</text>
+<rect x="521" y="124" width="80" height="40" rx="8" fill="#e5ebef"/>
+<text x="561.0" y="151.0" text-anchor="middle" fill="#17354b" font-size="20" font-weight="bold">+</text>
+<rect x="521" y="175" width="80" height="40" rx="8" fill="#e5ebef"/>
+<text x="561.0" y="202.0" text-anchor="middle" fill="#17354b" font-size="20" font-weight="bold">+</text>
+<text x="659" y="113" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">11</text>
+<rect x="619" y="124" width="80" height="40" rx="8" fill="#e5ebef"/>
+<text x="659.0" y="151.0" text-anchor="middle" fill="#17354b" font-size="20" font-weight="bold">+</text>
+<rect x="619" y="175" width="80" height="40" rx="8" fill="#f8e0d2"/>
+<text x="659.0" y="202.0" text-anchor="middle" fill="#963c1c" font-size="20" font-weight="bold">−</text>
+<text x="757" y="113" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">13</text>
+<rect x="717" y="124" width="80" height="40" rx="8" fill="#e5ebef"/>
+<text x="757.0" y="151.0" text-anchor="middle" fill="#17354b" font-size="20" font-weight="bold">+</text>
+<rect x="717" y="175" width="80" height="40" rx="8" fill="#f8e0d2"/>
+<text x="757.0" y="202.0" text-anchor="middle" fill="#963c1c" font-size="20" font-weight="bold">−</text>
+<text x="24" y="150" text-anchor="start" fill="#17354b" font-size="17" font-weight="bold">Lucas factor</text>
+<text x="24" y="201" text-anchor="start" fill="#17354b" font-size="17" font-weight="bold">Test unit</text>
+<text x="24" y="249" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">No simultaneous negative signs occur. Reciprocity would require an odd count.</text>
+<text x="24" y="276" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">This rules out the middle cutoff even if 7 itself is an old prime.</text>
+</g></svg>
