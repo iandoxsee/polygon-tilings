@@ -2,6 +2,8 @@
 
 **Proof draft for review.** Let $P,Q$ be coprime integers with $4\mid P$, $Q$ an odd square and $P^2>4Q$. Write $U_0=0,U_1=1,U_{j+2}=PU_{j+1}-QU_j$. Then **at every odd prime power $p^a>3$** some prime $\ell\nmid P^2-4Q$ first divides $U$ there and does so to odd order. In particular this covers every odd prime square. The result does not address products of distinct odd primes.
 
+[Granville, Corollary 6.4](https://arxiv.org/abs/1212.6306) already rules out an ordinary square in the Lucas cyclotomic factor here, since his $c=-Q$ is $3\bmod4$. For a prime power one must also rule out $p$ times a square when $p$ divides the discriminant. The proof below handles both alternatives and works directly with the auxiliary Lehmer sequence.
+
 The idea is to test at auxiliary indices $r$. As in the [even-product argument](lehmer-even.md), inserting intermediate terms restores information lost at ordinary Lucas terms. This time the Jacobi symbol counts points under a line on the first quarter of an interval. If the desired prime were missing, reciprocity would force a signed version of $p$ to look like $1$, $8$ or $-8$ modulo 105. The tests at $5^k$ and its multiples force agreement to every power of five. No prime can do this.
 
 ![A candidate passes modulo five but cannot keep any nonzero next digit.](quarter-lift.svg)

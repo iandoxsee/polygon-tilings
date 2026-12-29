@@ -68,6 +68,20 @@ For [sets of a fixed number of primes](sieve/few-supports.md), a separate count 
 
 ![Two small sign matrices illustrate the additional test.](sieve/odd-return.svg)
 
+**Squarefree indices.** For real roots and $Q=8a^2$ or $Q=\pm16a^2$ with $a$ odd, [two coprime factors](sieve/squarefree-signs.md) give a witness at **every odd squarefree composite** index. This includes all products $pq$ of distinct odd primes. The draft also covers $v_2(Q)=2$, certain prime indices and some even indices.
+
+![How reducing the two factors modulo eight rules out a square.](sieve/squarefree-signs.svg)
+
+**Repeated factors.** The [mixed-index proof](sieve/mixed-signs.md) covers every odd squareful index with at least two distinct primes when $Q=-2^b$, $b\ge2$. It extends to negative squares with specified prime divisors and has a separate even-index test.
+
+![The local and real estimates at index 75 give incompatible bounds.](sieve/mixed-signs.svg)
+
+**Matching the signs of square roots.** A [test at the coefficient primes](sieve/branch-signs.md) works even for some nearly equal integer roots. An [extension to irrational roots](sieve/negative-signs.md) covers every odd prime power with exponent at least two when $Q=-2^b$, $b\ge2$ and $P>0$ with $P-Q\not\equiv-1\bmod8$. The notes give additional families and explain how the signs can split.
+
+![When the roots are 21 and 20 the primes 3 and 7 must agree.](sieve/branch-signs.svg)
+
+![Matching one sign at the real place and at two.](sieve/negative-signs.svg)
+
 **Lehmer sequences.** The [extension beyond Lucas sequences](sieve/lehmer-support.md) gives the same density-one conclusion for prime sets. A stronger bound on multiples still needs extra hypotheses. The example below shows where one proof loses the information it needs.
 
 ![Splitting both places in a larger field can reduce a positive height gap to zero.](sieve/lehmer-support.svg)

@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="374" viewBox="0 0 850 374" role="img" aria-labelledby="title desc"><title id="title">The primes 3 and 7 always stay together</title><desc id="desc">Roots 21 and 20, odd prime p ≡ 1 modulo 4, index p². Each row passes the tests.</desc>
+<rect width="850" height="374" rx="16" fill="#f6f7f2"/>
+<g font-family="DejaVu Sans,sans-serif" fill="#17354b">
+<text x="28" y="42" text-anchor="start" fill="#17354b" font-size="24" font-weight="bold">The primes 3 and 7 always stay together</text>
+<text x="28" y="76" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">Roots 21 and 20, odd prime p ≡ 1 modulo 4, index p². Each row passes the tests.</text>
+<text x="95" y="116" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">Product</text>
+<text x="218" y="116" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">2²</text>
+<text x="305" y="116" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">3</text>
+<text x="392" y="116" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">5</text>
+<text x="479" y="116" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">7</text>
+<text x="678" y="116" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">Sign at 3 and 7</text>
+<rect x="48" y="130" width="95" height="36" rx="8" fill="#e5ebef"/>
+<text x="95.5" y="153.95" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">1</text>
+<rect x="183" y="130" width="70" height="36" rx="8" fill="#e5ebef"/>
+<text x="218.0" y="153.95" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">0</text>
+<rect x="270" y="130" width="70" height="36" rx="8" fill="#d1ebe1"/>
+<text x="305.0" y="153.95" text-anchor="middle" fill="#135750" font-size="17" font-weight="bold">0</text>
+<rect x="357" y="130" width="70" height="36" rx="8" fill="#e5ebef"/>
+<text x="392.0" y="153.95" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">0</text>
+<rect x="444" y="130" width="70" height="36" rx="8" fill="#d1ebe1"/>
+<text x="479.0" y="153.95" text-anchor="middle" fill="#135750" font-size="17" font-weight="bold">0</text>
+<text x="680" y="155" text-anchor="middle" fill="#135750" font-size="24" font-weight="bold">+</text>
+<rect x="48" y="176" width="95" height="36" rx="8" fill="#e5ebef"/>
+<text x="95.5" y="199.95" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">4</text>
+<rect x="183" y="176" width="70" height="36" rx="8" fill="#e5ebef"/>
+<text x="218.0" y="199.95" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">1</text>
+<rect x="270" y="176" width="70" height="36" rx="8" fill="#d1ebe1"/>
+<text x="305.0" y="199.95" text-anchor="middle" fill="#135750" font-size="17" font-weight="bold">0</text>
+<rect x="357" y="176" width="70" height="36" rx="8" fill="#e5ebef"/>
+<text x="392.0" y="199.95" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">0</text>
+<rect x="444" y="176" width="70" height="36" rx="8" fill="#d1ebe1"/>
+<text x="479.0" y="199.95" text-anchor="middle" fill="#135750" font-size="17" font-weight="bold">0</text>
+<text x="680" y="201" text-anchor="middle" fill="#135750" font-size="24" font-weight="bold">+</text>
+<rect x="48" y="222" width="95" height="36" rx="8" fill="#e5ebef"/>
+<text x="95.5" y="245.95" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">105</text>
+<rect x="183" y="222" width="70" height="36" rx="8" fill="#e5ebef"/>
+<text x="218.0" y="245.95" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">0</text>
+<rect x="270" y="222" width="70" height="36" rx="8" fill="#f8e0d2"/>
+<text x="305.0" y="245.95" text-anchor="middle" fill="#963c1c" font-size="17" font-weight="bold">1</text>
+<rect x="357" y="222" width="70" height="36" rx="8" fill="#e5ebef"/>
+<text x="392.0" y="245.95" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">1</text>
+<rect x="444" y="222" width="70" height="36" rx="8" fill="#f8e0d2"/>
+<text x="479.0" y="245.95" text-anchor="middle" fill="#963c1c" font-size="17" font-weight="bold">1</text>
+<text x="680" y="247" text-anchor="middle" fill="#963c1c" font-size="24" font-weight="bold">−</text>
+<rect x="48" y="268" width="95" height="36" rx="8" fill="#e5ebef"/>
+<text x="95.5" y="291.95" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">420</text>
+<rect x="183" y="268" width="70" height="36" rx="8" fill="#e5ebef"/>
+<text x="218.0" y="291.95" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">1</text>
+<rect x="270" y="268" width="70" height="36" rx="8" fill="#f8e0d2"/>
+<text x="305.0" y="291.95" text-anchor="middle" fill="#963c1c" font-size="17" font-weight="bold">1</text>
+<rect x="357" y="268" width="70" height="36" rx="8" fill="#e5ebef"/>
+<text x="392.0" y="291.95" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">1</text>
+<rect x="444" y="268" width="70" height="36" rx="8" fill="#f8e0d2"/>
+<text x="479.0" y="291.95" text-anchor="middle" fill="#963c1c" font-size="17" font-weight="bold">1</text>
+<text x="680" y="293" text-anchor="middle" fill="#963c1c" font-size="24" font-weight="bold">−</text>
+<text x="28" y="346" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">A 1 puts that prime into the first factor. The two highlighted columns agree in every row.</text>
+</g></svg>

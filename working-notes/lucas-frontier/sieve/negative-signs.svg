@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="358" viewBox="0 0 850 358" role="img" aria-labelledby="title desc"><title id="title">A forced sign at two</title><desc id="desc">Example with P = 9 and Q = −8. The odd trace Z is 1 modulo 8 for every odd stride s ≥ 3.</desc>
+<rect width="850" height="358" rx="16" fill="#f6f7f2"/>
+<g font-family="DejaVu Sans,sans-serif" fill="#17354b">
+<text x="28" y="42" text-anchor="start" fill="#17354b" font-size="24" font-weight="bold">A forced sign at two</text>
+<text x="28" y="76" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">Example with P = 9 and Q = −8. The odd trace Z is 1 modulo 8 for every odd stride s ≥ 3.</text>
+<text x="32" y="121" text-anchor="start" fill="#17354b" font-size="17" font-weight="bold">Assignment</text>
+<text x="300" y="121" text-anchor="start" fill="#17354b" font-size="17" font-weight="bold">Test modulo 8</text>
+<text x="565" y="121" text-anchor="start" fill="#17354b" font-size="17" font-weight="bold">Consequence</text>
+<rect x="28" y="139" width="230" height="47" rx="8" fill="#d1ebe1"/>
+<text x="143.0" y="168.45" text-anchor="middle" fill="#135750" font-size="17" font-weight="bold">2 goes to u − y</text>
+<rect x="285" y="139" width="212" height="47" rx="8" fill="#d1ebe1"/>
+<text x="391.0" y="168.45" text-anchor="middle" fill="#135750" font-size="17" font-weight="bold">1 × 1 = 1</text>
+<rect x="524" y="139" width="295" height="47" rx="8" fill="#d1ebe1"/>
+<text x="671.5" y="168.45" text-anchor="middle" fill="#135750" font-size="17" font-weight="bold">Matches y ≡ u mod 4</text>
+<rect x="28" y="203" width="230" height="47" rx="8" fill="#f8e0d2"/>
+<text x="143.0" y="232.45" text-anchor="middle" fill="#963c1c" font-size="17" font-weight="bold">2 goes to u + y</text>
+<rect x="285" y="203" width="212" height="47" rx="8" fill="#f8e0d2"/>
+<text x="391.0" y="232.45" text-anchor="middle" fill="#963c1c" font-size="17" font-weight="bold">−1 × 1 ≠ 1</text>
+<rect x="524" y="203" width="295" height="47" rx="8" fill="#f8e0d2"/>
+<text x="671.5" y="232.45" text-anchor="middle" fill="#963c1c" font-size="17" font-weight="bold">Impossible</text>
+<text x="30" y="292" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">The first row selects the same square root as the positive real branch.</text>
+<text x="30" y="323" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">Matching both places makes the norm too small to be a nonzero integer multiple.</text>
+</g></svg>

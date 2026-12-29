@@ -18,6 +18,8 @@ $$
 $$
 All logarithms are natural. The constant is conservative. For (1) the threshold is absolute, so the coefficients may vary with $n$. Neither sign of $\Delta$ is excluded. The indices $j$ may have short additive relations, and even two of their reductions modulo $p$ may coincide.
 
+Small conductors can give genuine square roots. At $P=2,Q=-1,n=7$, write $u=\zeta+\zeta^{-1}$. Then $u^3+u^2-2u-1=0$ yields $B(\zeta)=6+u=(3+u-u^2)^2$. Even $R=2+u$ is a square here, namely $(\zeta^4+\zeta^{-4})^2$. The range in (1) permits no positive $s$ in this example.
+
 **Consequence for Lucas sequences.** For fixed coefficients at any sufficiently large failure with $Q\not\equiv2\bmod4$, the class group of $K$ has 2-rank
 $$
  \gg_{P,Q}\frac{\log n\,\log p}{\log\log n}. \tag{2}

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="368" viewBox="0 0 850 368" role="img" aria-labelledby="title desc"><title id="title">The two factors would have to sum to 1 modulo 8</title><desc id="desc">Take an odd squarefree index with at least two primes. Let a be odd.</desc>
+<rect width="850" height="368" rx="16" fill="#f6f7f2"/>
+<g font-family="DejaVu Sans,sans-serif" fill="#17354b">
+<text x="28" y="42" text-anchor="start" fill="#17354b" font-size="24" font-weight="bold">The two factors would have to sum to 1 modulo 8</text>
+<text x="28" y="76" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">Take an odd squarefree index with at least two primes. Let a be odd.</text>
+<text x="96" y="117" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">Q</text>
+<text x="282" y="117" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">Odd factor</text>
+<text x="496" y="117" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">Even factor</text>
+<text x="716" y="117" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">Sum mod 8</text>
+<rect x="28" y="134" width="133" height="41" rx="8" fill="#e5ebef"/>
+<text x="94.5" y="160.8" text-anchor="middle" fill="#17354b" font-size="18" font-weight="bold">8a²</text>
+<rect x="208" y="134" width="145" height="41" rx="8" fill="#e5ebef"/>
+<text x="280.5" y="160.8" text-anchor="middle" fill="#17354b" font-size="18" font-weight="bold">1</text>
+<text x="389" y="161" text-anchor="middle" fill="#17354b" font-size="21" font-weight="bold">+</text>
+<rect x="424" y="134" width="145" height="41" rx="8" fill="#e5ebef"/>
+<text x="496.5" y="160.8" text-anchor="middle" fill="#17354b" font-size="18" font-weight="bold">2</text>
+<text x="603" y="161" text-anchor="middle" fill="#17354b" font-size="21" font-weight="bold">≡</text>
+<rect x="641" y="134" width="150" height="41" rx="8" fill="#f8e0d2"/>
+<text x="716.0" y="160.8" text-anchor="middle" fill="#963c1c" font-size="18" font-weight="bold">3</text>
+<rect x="28" y="189" width="133" height="41" rx="8" fill="#e5ebef"/>
+<text x="94.5" y="215.8" text-anchor="middle" fill="#17354b" font-size="18" font-weight="bold">16a²</text>
+<rect x="208" y="189" width="145" height="41" rx="8" fill="#e5ebef"/>
+<text x="280.5" y="215.8" text-anchor="middle" fill="#17354b" font-size="18" font-weight="bold">1</text>
+<text x="389" y="216" text-anchor="middle" fill="#17354b" font-size="21" font-weight="bold">+</text>
+<rect x="424" y="189" width="145" height="41" rx="8" fill="#e5ebef"/>
+<text x="496.5" y="215.8" text-anchor="middle" fill="#17354b" font-size="18" font-weight="bold">4</text>
+<text x="603" y="216" text-anchor="middle" fill="#17354b" font-size="21" font-weight="bold">≡</text>
+<rect x="641" y="189" width="150" height="41" rx="8" fill="#f8e0d2"/>
+<text x="716.0" y="215.8" text-anchor="middle" fill="#963c1c" font-size="18" font-weight="bold">5</text>
+<rect x="28" y="244" width="133" height="41" rx="8" fill="#e5ebef"/>
+<text x="94.5" y="270.8" text-anchor="middle" fill="#17354b" font-size="18" font-weight="bold">−16a²</text>
+<rect x="208" y="244" width="145" height="41" rx="8" fill="#e5ebef"/>
+<text x="280.5" y="270.8" text-anchor="middle" fill="#17354b" font-size="18" font-weight="bold">1 or −1</text>
+<text x="389" y="271" text-anchor="middle" fill="#17354b" font-size="21" font-weight="bold">+</text>
+<rect x="424" y="244" width="145" height="41" rx="8" fill="#e5ebef"/>
+<text x="496.5" y="270.8" text-anchor="middle" fill="#17354b" font-size="18" font-weight="bold">−4 or 4</text>
+<text x="603" y="271" text-anchor="middle" fill="#17354b" font-size="21" font-weight="bold">≡</text>
+<rect x="641" y="244" width="150" height="41" rx="8" fill="#f8e0d2"/>
+<text x="716.0" y="270.8" text-anchor="middle" fill="#963c1c" font-size="18" font-weight="bold">5 or 3</text>
+<text x="29" y="323" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">Every odd square is 1 modulo 8. The last row allows either order of the signs.</text>
+</g></svg>
