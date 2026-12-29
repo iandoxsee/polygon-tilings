@@ -16,6 +16,12 @@ A [further draft](sieve/growing-cube.md) allows up to $\kappa\log\log X$ bases, 
 
 ![Counting short gaps among the reduced residues protects both signs as the multiplier grows.](sieve/growing-cube.svg)
 
+**Lucas sequences · A returning prime forces two signs**
+
+When the largest prime $q$ is repeated in the index and has odd valuation in its cyclotomic factor, the [returning-prime draft](sieve/return-quarters.md) predicts a quadrant at successive powers of $q$. The test applies to complex roots under the stated support and coefficient hypotheses. [Lean](sieve/HalfProjection.lean) checks the parity argument. The arithmetic comparison is a paper proof.
+
+![A missing witness would force both signs positive, whereas both are negative.](sieve/return-quarters.svg)
+
 **Lucas sequences · How to reuse one Jacobi test**
 
 [Lean-checked results](sieve/mixed-tower.md) give a transfer rule for any number of repeated primes and three explicit families covering every $p^a q^b$ with $a,b\ge1$ under residue and divisibility conditions. They also cover every power of an odd inert prime for real roots.

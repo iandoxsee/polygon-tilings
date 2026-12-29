@@ -34,6 +34,12 @@ A [further draft](working-notes/lucas-frontier/sieve/growing-cube.md) allows up 
 
 ![Counting short gaps among the reduced residues protects both signs as the multiplier grows.](working-notes/lucas-frontier/sieve/growing-cube.svg)
 
+**Lucas sequences · A returning prime forces two signs**
+
+When the largest prime $q$ is repeated in the index and has odd valuation in its cyclotomic factor, the [returning-prime draft](working-notes/lucas-frontier/sieve/return-quarters.md) predicts a quadrant at successive powers of $q$. The test applies to complex roots under the stated support and coefficient hypotheses. [Lean](working-notes/lucas-frontier/sieve/HalfProjection.lean) checks the parity argument. The arithmetic comparison is a paper proof.
+
+![A missing witness would force both signs positive, whereas both are negative.](working-notes/lucas-frontier/sieve/return-quarters.svg)
+
 **Lucas sequences · How to reuse one Jacobi test**
 
 [Lean-checked results](working-notes/lucas-frontier/sieve/mixed-tower.md) give a transfer rule for any number of repeated primes and three explicit families covering every $p^a q^b$ with $a,b\ge1$ under residue and divisibility conditions. They also cover every power of an odd inert prime for real roots.
