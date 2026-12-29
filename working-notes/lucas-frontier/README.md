@@ -30,7 +30,7 @@ The first result uses the [third](sieve/thirds.md) and [sixth](sieve/sixths.md) 
 
 ![The prime-power threshold is strict.](sieve/linear.svg)
 
-At a doubled index the angle can land in either of two halves. A second comparison rules out the wrong half.
+At a doubled index the angle can land in either of two halves. A second comparison rules out the wrong half. [Lean checks the interval identities and period transfer](sieve/PrefixTranspose.lean) used in that comparison, assuming the smaller interval has no doubling period.
 
 ![Doubling and comparing the two halves at 28.](sieve/mixed-binary.svg)
 

@@ -18,7 +18,7 @@ A negative embedding contributes one. Products add signatures modulo two. A word
 
 The samples overlap. The six prime products requiring four positions are 145, 203, 3063, 3279, 4043 and 4699. The second includes all 28 cases left undecided by the earlier [two-shift search](moving.md), which uses a different sufficient condition applicable to both discriminant signs. These are exact counts for signature spaces, not a verification of the Lucas assertion at these indices.
 
-To reproduce them run the [Python script](audit_sparse_signs.py) with SymPy. With positive representatives $j<n/2$ the signature bit is $\lfloor sj/n\rfloor\bmod2$. One odd lift per opposite pair and the all-ones vector suffice by the sine formula. Row reduce these bit strings and map the single positions to the quotient space. A zero or collision gives weight one or two. For larger weights translate a putative relation to include 1, possible since the span is invariant under translations by $E_{us}(z)=E_u(z)E_s(z^u)$. Compare sums containing that position with individual positions and with two-position sums.
+See [recorded results](sparse-signs.txt). To reproduce them run the [Python script](audit_sparse_signs.py) with SymPy. With positive representatives $j<n/2$ the signature bit is $\lfloor sj/n\rfloor\bmod2$. One odd lift per opposite pair and the all-ones vector suffice by the sine formula. Row reduce these bit strings and map the single positions to the quotient space. A zero or collision gives weight one or two. For larger weights translate a putative relation to include 1, possible since the span is invariant under translations by $E_{us}(z)=E_u(z)E_s(z^u)$. Compare sums containing that position with individual positions and with two-position sums.
 
 ## An obstruction
 

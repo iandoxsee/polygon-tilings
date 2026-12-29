@@ -29,6 +29,8 @@ $$
 $$
 Indeed write $B_c(y)=[\min(y\bmod p,-y\bmod p)\le c]$ on nonzero residues. We have $B_s=1+J$ and $B_t(y)=1+J(y)+J(2y)$ modulo two by splitting the circle at the sixths. Count pairs $1\le j\le s$, $1\le k\le t$ with $xj=\pm k\bmod p$. Counting by $j$ gives $s+P_s(x)+P_s(2x)$ modulo two, while counting by $k$ gives $t+P_t(x^{-1})$. If $P_s$ were invariant by four the left side of the identity would be invariant by two, contradicting [dyadic separation](dyadic.md) for the nonempty proper prefix through $t$.
 
+**Lean scope.** [PrefixTranspose.lean](PrefixTranspose.lean) checks the double count, interval identities, period transfer and its contrapositive for residues doubled up to sign. Use the group of units modulo sign in this application. The formal statement takes a finite commutative group with such a representative map and the nonperiod of the shorter prefix as inputs. Constructing the quotient instance, proving that input by the dyadic argument and the Lucas arithmetic remain outside this file. Run `bash verify_transpose.sh | diff - transpose-lean.txt` with the project Lean environment. [Recorded output](transpose-lean.txt) lists five declarations.
+
 ## 2. What doubling leaves undecided
 
 First suppose $Q\not\equiv2\pmod4$ and $p\ge7$. Put $f=p^a$, $x=\arccos(|P|/(2\sqrt Q))/\pi$. At a missing witness we claim the following **exact** statement for $N=2^b f$, $b\ge2$. Among unit positions $1\le j<N/2$ the prefix $j<Nx$ is

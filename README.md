@@ -48,7 +48,7 @@ The first result uses the [third](working-notes/lucas-frontier/sieve/thirds.md) 
 
 ![The prime-power threshold is strict.](working-notes/lucas-frontier/sieve/linear.svg)
 
-At a doubled index the angle can land in either of two halves. A second comparison rules out the wrong half.
+At a doubled index the angle can land in either of two halves. A second comparison rules out the wrong half. [Lean checks the interval identities and period transfer](working-notes/lucas-frontier/sieve/PrefixTranspose.lean) used in that comparison, assuming the smaller interval has no doubling period.
 
 ![Doubling and comparing the two halves at 28.](working-notes/lucas-frontier/sieve/mixed-binary.svg)
 
