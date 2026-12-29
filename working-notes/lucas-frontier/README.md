@@ -14,7 +14,11 @@ For coprime nonzero integers $P,Q$ with $Q\equiv2\bmod4$ and $P^2<4Q$, the [pair
 
 **Lucas sequences · Testing two factors at a time**
 
-The [joint test](sieve/pair_span.md) covers an unbounded family. Take an odd squarefree index $N=hq$ with largest prime $q$. If two distinct prime factors of $h$ have product between 21 and 300, the draft gives a prime appearing for the first time with odd exponent at $N$, and another at $2N$. It assumes coprime nonzero $P,Q$ with $Q\equiv2\bmod4$ and $P^2<4Q$. The [Lean check](sieve/Pair21.lean) verifies the finite contradiction for $h=21L$ with $L>1$. Proving the test for every pair remains open.
+The [joint test](sieve/pair_span.md) covers an unbounded family. Take an odd squarefree index $N=hq$ with largest prime $q$. If two distinct prime factors of $h$ have product between 21 and 300, the draft gives a prime appearing for the first time with odd exponent at $N$, and another at $2N$. It assumes coprime nonzero $P,Q$ with $Q\equiv2\bmod4$ and $P^2<4Q$. The [Lean proof](sieve/pair-lean.md) rules out the paired floor and inverse equations through product 300. The arithmetic implication from a missing prime to these equations remains a draft.
+
+The [unrestricted investigation](sieve/pair_fold.md) checks all 115 eligible pairs through product 600 in Python. Lean also rules out every cutoff whenever $19\mid h$ and $h/19\equiv\pm3\pmod{19}$, without a product bound. The assertion for every pair remains open.
+
+![Two identical rows require opposite targets at level 19](sieve/pair19.svg)
 
 ![The same twelve position counts must meet three sets of equations](sieve/pair_span.svg)
 

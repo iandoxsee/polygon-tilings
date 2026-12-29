@@ -89,13 +89,16 @@ The [second implementation](audit_pair_span.py) instead reduces the target vecto
 
 Both implementations give the same four unresolved systems among 1,302,250, all with $m=15$, $L>1$, $L\equiv7,8\bmod15$ and $a\equiv5,9\bmod15$. These are solutions of the relaxed linear system. They need not come from intervals. None occurs for the 52 products in the theorem. [Row output](pair_span.txt) and [column output](audit_pair_span.txt).
 
-**Lean scope.** For $m=21,L>1$, [Pair21.lean](Pair21.lean) checks explicit lists of rows whose sum has all twelve coefficients zero and target one, then proves inconsistency for an arbitrary assignment of bits. Inverses on the three levels use exponent 11, since every unit group order divides 12. The [axiom report](pair21-lean.txt) covers this finite theorem. The arithmetic reduction, including the identification of the target, and the other pairs have not been Lean-verified.
+**Lean scope.** The [proof map and axiom report](pair-lean.md) cover the entire range above, starting from the paired floor and inverse equations in §2. Lean proves the common counts and both inverse formulas. The finite range uses compiled evaluation. The implication from a missing Lucas witness to the arithmetic equations still needs formalization. The original [kernel check for 21](Pair21.lean) remains available.
+
+**Beyond 300.** The [reflection argument](pair_fold.md) gives an exact reformulation, a Python check through 600 and a separate Lean proof at level 19 when $h/19\equiv\pm3\pmod{19}$. The last proof has no product bound.
 
 For example, if $a\equiv1\bmod3$, the row $d=3,u=2$ vanishes in both unit classes. Its target is one because multiplication by 2 interchanges the two nonzero residues modulo 3. In that case one row suffices, independent of $L$.
 
 ~~~sh
 python3 -B pair_span.py | diff - pair_span.txt
 python3 -B audit_pair_span.py | diff - audit_pair_span.txt
+bash verify_pair.sh | diff - pair-lean.txt
 cd ../../lean
 lake env lean ../lucas-frontier/sieve/Pair21.lean
 ~~~
