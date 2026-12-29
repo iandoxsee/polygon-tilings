@@ -217,6 +217,14 @@ A separate [analysis of sign orbits](working-notes/lucas-frontier/sieve/orbit-ra
 
 ![The calculation at index 2200 distinguishes both signs of a square.](working-notes/lucas-frontier/sieve/states.svg)
 
+**Four directions at squareful indices.** For $Q\equiv2\bmod4$ the [new argument](working-notes/lucas-frontier/sieve/squareful.md) excludes both signs of a square at $N$ and $2N$ when $N$ is odd, has at least two prime factors and each occurs at least twice. This gives a witness except for a possible returning prime. Lean checks the final contradiction.
+
+![The first sign row forces incompatible entries in the second.](working-notes/lucas-frontier/sieve/squareful.svg)
+
+**The threshold 30 on six prime bases.** The [finite certificate](working-notes/lucas-frontier/sieve/deep-digits.md) for $Q\equiv2\bmod4$ covers every $n>30$ with all prime factors at most 13, with no exponent bound. A separate comparison covers every $31\le n\le20000$.
+
+![Long blocks allow a finite check of unbounded exponents.](working-notes/lucas-frontier/sieve/deep-digits.svg)
+
 **Lehmer sequences.** The [extension beyond Lucas sequences](working-notes/lucas-frontier/sieve/lehmer-support.md) gives the same density-one conclusion for prime sets. A stronger bound on multiples still needs extra hypotheses. The example below shows where one proof loses the information it needs.
 
 ![Splitting both places in a larger field can reduce a positive height gap to zero.](working-notes/lucas-frontier/sieve/lehmer-support.svg)

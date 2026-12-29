@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="398" viewBox="0 0 850 398" role="img" aria-labelledby="title desc"><title id="title">An entire family in one table</title><desc id="desc">Take N = 3ᵃ × 7ᵇ × 13ᶜ with a ≥ 8 and b, c ≥ 1. Use the row for p = 3.</desc>
+<rect width="850" height="398" rx="16" fill="#f6f7f2"/>
+<g font-family="DejaVu Sans,sans-serif" fill="#17354b">
+<text x="28" y="42" text-anchor="start" fill="#17354b" font-size="24" font-weight="bold">An entire family in one table</text>
+<text x="28" y="76" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">Take N = 3ᵃ × 7ᵇ × 13ᶜ with a ≥ 8 and b, c ≥ 1. Use the row for p = 3.</text>
+<text x="156" y="118" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">Step denominator</text>
+<rect x="28" y="130" width="256" height="44" rx="8" fill="#e5ebef"/>
+<text x="156.0" y="158.3" text-anchor="middle" fill="#17354b" font-size="18" font-weight="bold">t = 81</text>
+<text x="424" y="118" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">Other primes</text>
+<rect x="296" y="130" width="256" height="44" rx="8" fill="#e5ebef"/>
+<text x="424.0" y="158.3" text-anchor="middle" fill="#17354b" font-size="18" font-weight="bold">S = 7 × 13</text>
+<text x="692" y="118" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">Block length</text>
+<rect x="564" y="130" width="256" height="44" rx="8" fill="#e5ebef"/>
+<text x="692.0" y="158.3" text-anchor="middle" fill="#17354b" font-size="18" font-weight="bold">B = 7371</text>
+<rect x="28" y="218" width="139" height="48" rx="8" fill="#e5ebef"/>
+<text x="97.5" y="247.95" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">Full block</text>
+<rect x="175" y="218" width="139" height="48" rx="8" fill="#e5ebef"/>
+<text x="244.5" y="247.95" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">Full block</text>
+<rect x="322" y="218" width="139" height="48" rx="8" fill="#e5ebef"/>
+<text x="391.5" y="247.95" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">…</text>
+<rect x="469" y="218" width="139" height="48" rx="8" fill="#e5ebef"/>
+<text x="538.5" y="247.95" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">Full block</text>
+<rect x="616" y="218" width="157" height="48" rx="8" fill="#d1ebe1"/>
+<text x="694.5" y="247.95" text-anchor="middle" fill="#135750" font-size="17" font-weight="bold">Last part</text>
+<text x="771" y="208" text-anchor="middle" fill="#17354b" font-size="16" font-weight="bold">Cutoff k</text>
+<path d="M774 214 V271" stroke="#135750" stroke-width="3" />
+<text x="28" y="305" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">Each full block contributes the same parity for every slope in the test.</text>
+<text x="28" y="342" text-anchor="start" fill="#17354b" font-size="18" font-weight="bold">Only two numbers from k remain</text>
+<text x="28" y="373" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">The remainder modulo 7371 and the integer part of 81k/N, from 0 to 40.</text>
+</g></svg>
