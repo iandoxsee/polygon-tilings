@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="305" viewBox="0 0 850 305" role="img" aria-labelledby="title desc"><title id="title">A rotation cannot preserve the proposed set</title><desc id="desc">Example with q = 313, a = 39 and rotation x ↦ 25x + 78 modulo 313.</desc>
+<rect width="850" height="305" rx="16" fill="#f6f7f2"/>
+<g font-family="DejaVu Sans,sans-serif" fill="#17354b">
+<text x="28" y="42" text-anchor="start" fill="#17354b" font-size="24" font-weight="bold">A rotation cannot preserve the proposed set</text>
+<text x="28" y="76" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">Example with q = 313, a = 39 and rotation x ↦ 25x + 78 modulo 313.</text>
+<rect x="35" y="104" width="150" height="46" rx="8" fill="#d1ebe1"/>
+<text x="110.0" y="134.0" text-anchor="middle" fill="#135750" font-size="20" font-weight="bold">35</text>
+<text x="218" y="134" text-anchor="middle" fill="#17354b" font-size="21" font-weight="bold">→</text>
+<rect x="253" y="104" width="156" height="46" rx="8" fill="#f8e0d2"/>
+<text x="331.0" y="134.0" text-anchor="middle" fill="#963c1c" font-size="20" font-weight="bold">14</text>
+<text x="441" y="134" text-anchor="start" fill="#17354b" font-size="17" font-weight="bold">Even</text>
+<rect x="35" y="164" width="150" height="46" rx="8" fill="#d1ebe1"/>
+<text x="110.0" y="194.0" text-anchor="middle" fill="#135750" font-size="20" font-weight="bold">43</text>
+<text x="218" y="194" text-anchor="middle" fill="#17354b" font-size="21" font-weight="bold">→</text>
+<rect x="253" y="164" width="156" height="46" rx="8" fill="#f8e0d2"/>
+<text x="331.0" y="194.0" text-anchor="middle" fill="#963c1c" font-size="20" font-weight="bold">214</text>
+<text x="441" y="194" text-anchor="start" fill="#17354b" font-size="17" font-weight="bold">Even and above the allowed range</text>
+<text x="31" y="260" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">The permitted set contains 35 and 43 and has only odd entries below 150.</text>
+</g></svg>

@@ -6,6 +6,32 @@ In the Lucas sequence $U_0=0$, $U_1=1$, $U_{n+2}=PU_{n+1}-QU_n$, ask whether a p
 
 An old prime can occur again. A new prime with an odd exponent cannot be cancelled by multiplying by earlier terms. This explains the link to square products. The original [Lean theorem](../lean/proof.md) gives a witness at **every** $n\ge13$ when both coefficients are odd and $P^2>4Q$. Here we investigate what survives when we leave that setting.
 
+**Lucas sequences · Arbitrary exponents on a fixed set of primes**
+
+For any fixed coprime nondegenerate sequence with real or complex roots, our [proof draft](sieve/fixed-primes.md) gives a primitive prime outside the discriminant of odd valuation at all sufficiently large indices formed from any **fixed finite set of primes**. The threshold depends on the set. Granville asks for one threshold across all sets. The new proof awaits independent review.
+
+![Bounding the odd exponents first leaves a single tower at two.](sieve/fixed-primes.svg)
+
+The [square-class argument](sieve/class-growth.md) explains why a failure forces many independent unramified extensions.
+
+![Four conjugate factors would form a square.](sieve/class-growth.svg)
+
+For complex roots [inverse powers of two](sieve/dyadic.md) test the signs directly at prime conductors. The [angle ranges](sieve/sectors.md) show when both the prime and twice the prime work for all large primes.
+
+![Two parity changes modulo 29.](sieve/dyadic.svg)
+
+![Sufficient angle ranges for both indices.](sieve/sectors.svg)
+
+The [orbit argument](sieve/orbit-mask.md) trades a sign rank condition for a size condition. The [rotation argument](sieve/central.md) removes the central exception in the two-level test.
+
+![Orbit parity can miss two classes.](sieve/orbit-mask.svg)
+
+![Two allowed positions rotate outside the set.](sieve/central.svg)
+
+[Lean checks nine declarations](sieve/periodic-words.md) about the periodic filter and cutoff recovery. The new arithmetic proofs remain on paper. Ian Doxsee used Astra 6.3 extensively.
+
+![Two shifts isolate one permitted position.](sieve/periodic-words.svg)
+
 **Lucas sequences · Where the real and complex cases meet**
 
 [Progress table and proof status](sieve/checkpoint-returns.md). A [returning prime](sieve/return-rank.md) of first index $H$ forces a new prime at every $Hq^e\ge13$ in the real-root family under the stated hypotheses. At $3\cdot2689^e$ the new drafts cover both $(392,391)$ and all coprime complex-root pairs with $Q\equiv2\pmod4$, for every $e\ge1$.

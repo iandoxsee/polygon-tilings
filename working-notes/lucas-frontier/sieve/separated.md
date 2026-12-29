@@ -13,7 +13,7 @@ $$
  a g(g+1)/2\ \ge q,\qquad
  a t(t+1)\ \ge q. \tag{1}
 $$
-Also put $u=|\lfloor2qy\rfloor-b|$. Then $2a u^2\ge q$ unless $u=0$, and that exception requires $q\equiv1\pmod8$ and $q\le8a^2$. No dimension assumption on the signs is needed.
+Also put $u=|\lfloor2qy\rfloor-b|$. Then $2a u^2\ge q$ unless $u=0$, and that exception requires $q\equiv1\pmod8$ and $q\le8a^2$. The [subsequent rotation proof](central.md) excludes this last exception as well. No dimension assumption on the signs is needed.
 
 ![Three necessary gaps for a folded angle at q equal to 193.](separated.svg)
 

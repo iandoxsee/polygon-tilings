@@ -24,6 +24,32 @@ At every Fibonacci index from 13 onward, some prime appears for the first time w
 
 ![Two example indices lead to one parity contradiction](working-notes/fibonacci/unrestricted.svg)
 
+**Lucas sequences · Arbitrary exponents on a fixed set of primes**
+
+For any fixed coprime nondegenerate sequence with real or complex roots, our [proof draft](working-notes/lucas-frontier/sieve/fixed-primes.md) gives a primitive prime outside the discriminant of odd valuation at all sufficiently large indices formed from any **fixed finite set of primes**. The threshold depends on the set. Granville asks for one threshold across all sets. The new proof awaits independent review.
+
+![Bounding the odd exponents first leaves a single tower at two.](working-notes/lucas-frontier/sieve/fixed-primes.svg)
+
+The [square-class argument](working-notes/lucas-frontier/sieve/class-growth.md) explains why a failure forces many independent unramified extensions.
+
+![Four conjugate factors would form a square.](working-notes/lucas-frontier/sieve/class-growth.svg)
+
+For complex roots [inverse powers of two](working-notes/lucas-frontier/sieve/dyadic.md) test the signs directly at prime conductors. The [angle ranges](working-notes/lucas-frontier/sieve/sectors.md) show when both the prime and twice the prime work for all large primes.
+
+![Two parity changes modulo 29.](working-notes/lucas-frontier/sieve/dyadic.svg)
+
+![Sufficient angle ranges for both indices.](working-notes/lucas-frontier/sieve/sectors.svg)
+
+The [orbit argument](working-notes/lucas-frontier/sieve/orbit-mask.md) trades a sign rank condition for a size condition. The [rotation argument](working-notes/lucas-frontier/sieve/central.md) removes the central exception in the two-level test.
+
+![Orbit parity can miss two classes.](working-notes/lucas-frontier/sieve/orbit-mask.svg)
+
+![Two allowed positions rotate outside the set.](working-notes/lucas-frontier/sieve/central.svg)
+
+[Lean checks nine declarations](working-notes/lucas-frontier/sieve/periodic-words.md) about the periodic filter and cutoff recovery. The new arithmetic proofs remain on paper. Ian Doxsee used Astra 6.3 extensively.
+
+![Two shifts isolate one permitted position.](working-notes/lucas-frontier/sieve/periodic-words.svg)
+
 **Lucas sequences · Where the real and complex cases meet**
 
 [Progress table and proof status](working-notes/lucas-frontier/sieve/checkpoint-returns.md). A [returning prime](working-notes/lucas-frontier/sieve/return-rank.md) of first index $H$ forces a new prime at every $Hq^e\ge13$ in the real-root family under the stated hypotheses. At $3\cdot2689^e$ the new drafts cover both $(392,391)$ and all coprime complex-root pairs with $Q\equiv2\pmod4$, for every $e\ge1$.

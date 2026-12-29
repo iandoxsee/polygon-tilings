@@ -1,0 +1,10 @@
+Lean (version 4.24.0, x86_64-unknown-linux-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+'FirstPrimes.PeriodicFilter.mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.PeriodicFilter.diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.PeriodicFilter.reflects' depends on axioms: [propext, Quot.sound]
+'FirstPrimes.PeriodicFilter.ordered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.PeriodicFilter.all_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.PeriodicFilter.block_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.PeriodicFilter.Column.recover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.PeriodicFilter.Column.endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.PeriodicFilter.Column.positions' depends on axioms: [propext, Classical.choice, Quot.sound]

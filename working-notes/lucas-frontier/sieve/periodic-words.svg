@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="390" viewBox="0 0 850 390" role="img" aria-labelledby="title desc"><title id="title">Two shifts isolate one admissible position</title><desc id="desc">Modulo 15, a position is allowed when it avoids both 3 and 5.</desc>
+<rect width="850" height="390" rx="16" fill="#f6f7f2"/>
+<g font-family="DejaVu Sans,sans-serif" fill="#17354b">
+<text x="28" y="42" text-anchor="start" fill="#17354b" font-size="24" font-weight="bold">Two shifts isolate one admissible position</text>
+<text x="28" y="76" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">Modulo 15, a position is allowed when it avoids both 3 and 5.</text>
+<rect x="55" y="112" width="275" height="74" rx="8" fill="#f8e0d2"/>
+<text x="192.5" y="154.95" text-anchor="middle" fill="#963c1c" font-size="17" font-weight="bold">15   ·   divisible by 3 and 5</text>
+<rect x="520" y="112" width="275" height="74" rx="8" fill="#f8e0d2"/>
+<text x="657.5" y="154.95" text-anchor="middle" fill="#963c1c" font-size="17" font-weight="bold">20   ·   divisible by 5</text>
+<rect x="55" y="260" width="275" height="74" rx="8" fill="#f8e0d2"/>
+<text x="192.5" y="302.95" text-anchor="middle" fill="#963c1c" font-size="17" font-weight="bold">18   ·   divisible by 3</text>
+<rect x="520" y="260" width="275" height="74" rx="8" fill="#d1ebe1"/>
+<text x="657.5" y="303.3" text-anchor="middle" fill="#135750" font-size="18" font-weight="bold">23   ·   coprime to 15</text>
+<text x="425" y="155" text-anchor="middle" fill="#17354b" font-size="22" font-weight="bold">+5   →</text>
+<text x="425" y="303" text-anchor="middle" fill="#17354b" font-size="22" font-weight="bold">+5   →</text>
+<text x="193" y="231" text-anchor="middle" fill="#17354b" font-size="22" font-weight="bold">+3   ↓</text>
+<text x="658" y="231" text-anchor="middle" fill="#17354b" font-size="22" font-weight="bold">+3   ↓</text>
+<text x="425" y="367" text-anchor="middle" fill="#17354b" font-size="16" font-weight="normal">Only the last position contributes, so the four entries add to one modulo two.</text>
+</g></svg>
