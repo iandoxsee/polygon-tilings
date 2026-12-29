@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="348" viewBox="0 0 850 348" role="img" aria-labelledby="title desc"><title id="title">Recovering the missing tests between Lucas terms</title><desc id="desc">For P = 19 and Q = 36, the Lehmer sequence with A = 31 and t = 6 fills the gaps.</desc>
+<rect width="850" height="348" rx="16" fill="#f6f7f2"/>
+<g font-family="DejaVu Sans,sans-serif" fill="#17354b">
+<text x="28" y="42" text-anchor="start" fill="#17354b" font-size="24" font-weight="bold">Recovering the missing tests between Lucas terms</text>
+<text x="28" y="76" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">For P = 19 and Q = 36, the Lehmer sequence with A = 31 and t = 6 fills the gaps.</text>
+<text x="120" y="110" text-anchor="middle" fill="#17354b" font-size="16" font-weight="normal">1</text>
+<rect x="86" y="120" width="68" height="42" rx="8" fill="#d1ebe1"/>
+<text x="120.0" y="145.9" text-anchor="middle" fill="#135750" font-size="14" font-weight="bold">1</text>
+<text x="193" y="110" text-anchor="middle" fill="#17354b" font-size="16" font-weight="normal">2</text>
+<rect x="159" y="120" width="68" height="42" rx="8" fill="#e5ebef"/>
+<text x="193.0" y="145.9" text-anchor="middle" fill="#17354b" font-size="14" font-weight="bold">1</text>
+<text x="193" y="187" text-anchor="middle" fill="#17354b" font-size="21" font-weight="bold">↓</text>
+<rect x="135" y="196" width="116" height="42" rx="8" fill="#e5ebef"/>
+<text x="193.0" y="222.25" text-anchor="middle" fill="#17354b" font-size="15" font-weight="bold">U1 = 1</text>
+<text x="266" y="110" text-anchor="middle" fill="#17354b" font-size="16" font-weight="normal">3</text>
+<rect x="232" y="120" width="68" height="42" rx="8" fill="#d1ebe1"/>
+<text x="266.0" y="145.9" text-anchor="middle" fill="#135750" font-size="14" font-weight="bold">25</text>
+<text x="339" y="110" text-anchor="middle" fill="#17354b" font-size="16" font-weight="normal">4</text>
+<rect x="305" y="120" width="68" height="42" rx="8" fill="#e5ebef"/>
+<text x="339.0" y="145.9" text-anchor="middle" fill="#17354b" font-size="14" font-weight="bold">19</text>
+<text x="339" y="187" text-anchor="middle" fill="#17354b" font-size="21" font-weight="bold">↓</text>
+<rect x="281" y="196" width="116" height="42" rx="8" fill="#e5ebef"/>
+<text x="339.0" y="222.25" text-anchor="middle" fill="#17354b" font-size="15" font-weight="bold">U2 = 19</text>
+<text x="412" y="110" text-anchor="middle" fill="#17354b" font-size="16" font-weight="normal">5</text>
+<rect x="378" y="120" width="68" height="42" rx="8" fill="#d1ebe1"/>
+<text x="412.0" y="145.9" text-anchor="middle" fill="#135750" font-size="14" font-weight="bold">439</text>
+<text x="485" y="110" text-anchor="middle" fill="#17354b" font-size="16" font-weight="normal">6</text>
+<rect x="451" y="120" width="68" height="42" rx="8" fill="#e5ebef"/>
+<text x="485.0" y="145.9" text-anchor="middle" fill="#17354b" font-size="14" font-weight="bold">325</text>
+<text x="485" y="187" text-anchor="middle" fill="#17354b" font-size="21" font-weight="bold">↓</text>
+<rect x="427" y="196" width="116" height="42" rx="8" fill="#e5ebef"/>
+<text x="485.0" y="222.25" text-anchor="middle" fill="#17354b" font-size="15" font-weight="bold">U3 = 325</text>
+<text x="558" y="110" text-anchor="middle" fill="#17354b" font-size="16" font-weight="normal">7</text>
+<rect x="524" y="120" width="68" height="42" rx="8" fill="#d1ebe1"/>
+<text x="558.0" y="145.9" text-anchor="middle" fill="#135750" font-size="14" font-weight="bold">7441</text>
+<text x="631" y="110" text-anchor="middle" fill="#17354b" font-size="16" font-weight="normal">8</text>
+<rect x="597" y="120" width="68" height="42" rx="8" fill="#e5ebef"/>
+<text x="631.0" y="145.9" text-anchor="middle" fill="#17354b" font-size="14" font-weight="bold">5491</text>
+<text x="631" y="187" text-anchor="middle" fill="#17354b" font-size="21" font-weight="bold">↓</text>
+<rect x="573" y="196" width="116" height="42" rx="8" fill="#e5ebef"/>
+<text x="631.0" y="222.25" text-anchor="middle" fill="#17354b" font-size="15" font-weight="bold">U4 = 5491</text>
+<text x="704" y="110" text-anchor="middle" fill="#17354b" font-size="16" font-weight="normal">9</text>
+<rect x="670" y="120" width="68" height="42" rx="8" fill="#d1ebe1"/>
+<text x="704.0" y="145.9" text-anchor="middle" fill="#135750" font-size="14" font-weight="bold">125575</text>
+<text x="777" y="110" text-anchor="middle" fill="#17354b" font-size="16" font-weight="normal">10</text>
+<rect x="743" y="120" width="68" height="42" rx="8" fill="#e5ebef"/>
+<text x="777.0" y="145.9" text-anchor="middle" fill="#17354b" font-size="14" font-weight="bold">92629</text>
+<text x="777" y="187" text-anchor="middle" fill="#17354b" font-size="21" font-weight="bold">↓</text>
+<rect x="719" y="196" width="116" height="42" rx="8" fill="#e5ebef"/>
+<text x="777.0" y="222.25" text-anchor="middle" fill="#17354b" font-size="15" font-weight="bold">U5 = 92629</text>
+<text x="22" y="146" text-anchor="start" fill="#17354b" font-size="18" font-weight="bold">W</text>
+<rect x="26" y="262" width="389" height="52" rx="8" fill="#f8e0d2"/>
+<text x="220.5" y="295.35" text-anchor="middle" fill="#963c1c" font-size="21" font-weight="bold">U4 = 19 × 17²</text>
+<rect x="431" y="262" width="393" height="52" rx="8" fill="#d1ebe1"/>
+<text x="627.5" y="295.35" text-anchor="middle" fill="#135750" font-size="21" font-weight="bold">U5 = 211 × 439</text>
+<text x="219" y="336" text-anchor="middle" fill="#17354b" font-size="16" font-weight="normal">19 already divides U2</text>
+<text x="629" y="336" text-anchor="middle" fill="#17354b" font-size="16" font-weight="normal">Both primes are new</text>
+</g></svg>

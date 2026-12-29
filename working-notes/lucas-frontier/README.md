@@ -44,6 +44,10 @@ For [sets of a fixed number of primes](sieve/few-supports.md), a separate count 
 
 ![The three different tests for the exponent of the moving prime.](sieve/moving-prime.svg)
 
+**Every index from five onward.** For coprime $P,Q$ with $P^2>4Q$ and $Q$ the square of twice an odd integer, [a proof draft using intermediate Lehmer terms](sieve/lehmer-even.md) gives a new prime of odd valuation outside the discriminant at every $n\ge5$. The example shows why four can fail.
+
+![The intermediate terms between the Lucas terms for P equal to 19 and Q equal to 36.](sieve/lehmer-even.svg)
+
 **Lehmer sequences.** The [extension beyond Lucas sequences](sieve/lehmer-support.md) gives the same density-one conclusion for prime sets. A stronger bound on multiples still needs extra hypotheses. The example below shows where one proof loses the information it needs.
 
 ![Splitting both places in a larger field can reduce a positive height gap to zero.](sieve/lehmer-support.svg)
