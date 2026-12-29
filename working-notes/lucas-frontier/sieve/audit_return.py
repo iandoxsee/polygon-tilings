@@ -57,6 +57,11 @@ def check(q,h,e,k,v):
         j1.append(ref(r))
         j2.append(ref(s))
     assert const(f1) and const(z1),(q,h,e,k,v)
+    # Explicit reference, retaining all terms up to constants
+    if N%2 and v==1:
+        DI=lambda x:sum(H(w*pow(x,-1,q)) for w in R)%2
+        assert const([0]+[j1[x]^DI(x) for x in group])
+        assert const([0]+[j2[x]^DI(2*x) for x in group])
     for B in [j1,j2]:
         assert const([0]+[proj(B,x) for x in group])
     lower=[0]+[proj(A,x)^lam(x) for x in group]

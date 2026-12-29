@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="446" viewBox="0 0 850 446" role="img" aria-labelledby="title desc"><title id="title">What a block of five residues remembers</title><desc id="desc">A dark cell means an odd count. Each new row adds one translate of the filter.</desc>
+<rect width="850" height="446" rx="16" fill="#f6f7f2"/>
+<g font-family="DejaVu Sans,sans-serif" fill="#17354b">
+<text x="28" y="42" text-anchor="start" fill="#17354b" font-size="24" font-weight="bold">What a block of five residues remembers</text>
+<text x="28" y="76" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">A dark cell means an odd count. Each new row adds one translate of the filter.</text>
+<text x="36" y="118" text-anchor="start" fill="#17354b" font-size="16" font-weight="bold">Length</text>
+<text x="175" y="118" text-anchor="start" fill="#17354b" font-size="16" font-weight="bold">Added shift</text>
+<text x="395" y="118" text-anchor="start" fill="#17354b" font-size="16" font-weight="bold">Parity by residue</text>
+<text x="663" y="118" text-anchor="start" fill="#17354b" font-size="16" font-weight="bold">Interpretation</text>
+<text x="63" y="152" text-anchor="middle" fill="#17354b" font-size="18" font-weight="bold">0</text>
+<text x="224" y="152" text-anchor="middle" fill="#17354b" font-size="18" font-weight="normal">—</text>
+<rect x="352" y="127" width="45" height="35" rx="5" fill="#e5ebef"/>
+<text x="374" y="151" text-anchor="middle" fill="#17354b" font-size="16" font-weight="bold">0</text>
+<rect x="403" y="127" width="45" height="35" rx="5" fill="#e5ebef"/>
+<text x="425" y="151" text-anchor="middle" fill="#17354b" font-size="16" font-weight="bold">0</text>
+<rect x="454" y="127" width="45" height="35" rx="5" fill="#e5ebef"/>
+<text x="476" y="151" text-anchor="middle" fill="#17354b" font-size="16" font-weight="bold">0</text>
+<rect x="505" y="127" width="45" height="35" rx="5" fill="#e5ebef"/>
+<text x="527" y="151" text-anchor="middle" fill="#17354b" font-size="16" font-weight="bold">0</text>
+<rect x="556" y="127" width="45" height="35" rx="5" fill="#e5ebef"/>
+<text x="578" y="151" text-anchor="middle" fill="#17354b" font-size="16" font-weight="bold">0</text>
+<text x="666" y="151" text-anchor="start" fill="#963c1c" font-size="16" font-weight="normal">Endpoint</text>
+<text x="63" y="196" text-anchor="middle" fill="#17354b" font-size="18" font-weight="bold">1</text>
+<text x="224" y="196" text-anchor="middle" fill="#17354b" font-size="18" font-weight="normal">0</text>
+<rect x="352" y="171" width="45" height="35" rx="5" fill="#e5ebef"/>
+<text x="374" y="195" text-anchor="middle" fill="#17354b" font-size="16" font-weight="bold">0</text>
+<rect x="403" y="171" width="45" height="35" rx="5" fill="#135750"/>
+<text x="425" y="195" text-anchor="middle" fill="white" font-size="16" font-weight="bold">1</text>
+<rect x="454" y="171" width="45" height="35" rx="5" fill="#135750"/>
+<text x="476" y="195" text-anchor="middle" fill="white" font-size="16" font-weight="bold">1</text>
+<rect x="505" y="171" width="45" height="35" rx="5" fill="#135750"/>
+<text x="527" y="195" text-anchor="middle" fill="white" font-size="16" font-weight="bold">1</text>
+<rect x="556" y="171" width="45" height="35" rx="5" fill="#135750"/>
+<text x="578" y="195" text-anchor="middle" fill="white" font-size="16" font-weight="bold">1</text>
+<text x="666" y="195" text-anchor="start" fill="#135750" font-size="16" font-weight="normal">Distinct</text>
+<text x="63" y="240" text-anchor="middle" fill="#17354b" font-size="18" font-weight="bold">2</text>
+<text x="224" y="240" text-anchor="middle" fill="#17354b" font-size="18" font-weight="normal">−1</text>
+<rect x="352" y="215" width="45" height="35" rx="5" fill="#135750"/>
+<text x="374" y="239" text-anchor="middle" fill="white" font-size="16" font-weight="bold">1</text>
+<rect x="403" y="215" width="45" height="35" rx="5" fill="#135750"/>
+<text x="425" y="239" text-anchor="middle" fill="white" font-size="16" font-weight="bold">1</text>
+<rect x="454" y="215" width="45" height="35" rx="5" fill="#e5ebef"/>
+<text x="476" y="239" text-anchor="middle" fill="#17354b" font-size="16" font-weight="bold">0</text>
+<rect x="505" y="215" width="45" height="35" rx="5" fill="#e5ebef"/>
+<text x="527" y="239" text-anchor="middle" fill="#17354b" font-size="16" font-weight="bold">0</text>
+<rect x="556" y="215" width="45" height="35" rx="5" fill="#e5ebef"/>
+<text x="578" y="239" text-anchor="middle" fill="#17354b" font-size="16" font-weight="bold">0</text>
+<text x="666" y="239" text-anchor="start" fill="#135750" font-size="16" font-weight="normal">Distinct</text>
+<text x="63" y="284" text-anchor="middle" fill="#17354b" font-size="18" font-weight="bold">3</text>
+<text x="224" y="284" text-anchor="middle" fill="#17354b" font-size="18" font-weight="normal">1</text>
+<rect x="352" y="259" width="45" height="35" rx="5" fill="#e5ebef"/>
+<text x="374" y="283" text-anchor="middle" fill="#17354b" font-size="16" font-weight="bold">0</text>
+<rect x="403" y="259" width="45" height="35" rx="5" fill="#e5ebef"/>
+<text x="425" y="283" text-anchor="middle" fill="#17354b" font-size="16" font-weight="bold">0</text>
+<rect x="454" y="259" width="45" height="35" rx="5" fill="#135750"/>
+<text x="476" y="283" text-anchor="middle" fill="white" font-size="16" font-weight="bold">1</text>
+<rect x="505" y="259" width="45" height="35" rx="5" fill="#135750"/>
+<text x="527" y="283" text-anchor="middle" fill="white" font-size="16" font-weight="bold">1</text>
+<rect x="556" y="259" width="45" height="35" rx="5" fill="#e5ebef"/>
+<text x="578" y="283" text-anchor="middle" fill="#17354b" font-size="16" font-weight="bold">0</text>
+<text x="666" y="283" text-anchor="start" fill="#135750" font-size="16" font-weight="normal">Distinct</text>
+<text x="63" y="328" text-anchor="middle" fill="#17354b" font-size="18" font-weight="bold">4</text>
+<text x="224" y="328" text-anchor="middle" fill="#17354b" font-size="18" font-weight="normal">−2</text>
+<rect x="352" y="303" width="45" height="35" rx="5" fill="#135750"/>
+<text x="374" y="327" text-anchor="middle" fill="white" font-size="16" font-weight="bold">1</text>
+<rect x="403" y="303" width="45" height="35" rx="5" fill="#135750"/>
+<text x="425" y="327" text-anchor="middle" fill="white" font-size="16" font-weight="bold">1</text>
+<rect x="454" y="303" width="45" height="35" rx="5" fill="#135750"/>
+<text x="476" y="327" text-anchor="middle" fill="white" font-size="16" font-weight="bold">1</text>
+<rect x="505" y="303" width="45" height="35" rx="5" fill="#e5ebef"/>
+<text x="527" y="327" text-anchor="middle" fill="#17354b" font-size="16" font-weight="bold">0</text>
+<rect x="556" y="303" width="45" height="35" rx="5" fill="#135750"/>
+<text x="578" y="327" text-anchor="middle" fill="white" font-size="16" font-weight="bold">1</text>
+<text x="666" y="327" text-anchor="start" fill="#135750" font-size="16" font-weight="normal">Distinct</text>
+<text x="63" y="372" text-anchor="middle" fill="#17354b" font-size="18" font-weight="bold">5</text>
+<text x="224" y="372" text-anchor="middle" fill="#17354b" font-size="18" font-weight="normal">2</text>
+<rect x="352" y="347" width="45" height="35" rx="5" fill="#e5ebef"/>
+<text x="374" y="371" text-anchor="middle" fill="#17354b" font-size="16" font-weight="bold">0</text>
+<rect x="403" y="347" width="45" height="35" rx="5" fill="#e5ebef"/>
+<text x="425" y="371" text-anchor="middle" fill="#17354b" font-size="16" font-weight="bold">0</text>
+<rect x="454" y="347" width="45" height="35" rx="5" fill="#e5ebef"/>
+<text x="476" y="371" text-anchor="middle" fill="#17354b" font-size="16" font-weight="bold">0</text>
+<rect x="505" y="347" width="45" height="35" rx="5" fill="#e5ebef"/>
+<text x="527" y="371" text-anchor="middle" fill="#17354b" font-size="16" font-weight="bold">0</text>
+<rect x="556" y="347" width="45" height="35" rx="5" fill="#e5ebef"/>
+<text x="578" y="371" text-anchor="middle" fill="#17354b" font-size="16" font-weight="bold">0</text>
+<text x="666" y="371" text-anchor="start" fill="#963c1c" font-size="16" font-weight="normal">Endpoint</text>
+<text x="30" y="421" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">The two endpoints agree. Every intermediate length has a different pattern.</text>
+</g></svg>

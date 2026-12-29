@@ -1,0 +1,12 @@
+Lean (version 4.24.0, x86_64-unknown-linux-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+'FirstPrimes.HalfProjection.even_project' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.HalfProjection.contrast_sum' depends on axioms: [propext, Quot.sound]
+'FirstPrimes.HalfProjection.parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.HalfProjection.diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.HalfProjection.project_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.HalfProjection.project_nonsquare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.HalfProjection.commute' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.HalfProjection.shifted_character' depends on axioms: [propext, Quot.sound]
+'FirstPrimes.HalfProjection.two_levels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.ReturnQuotient.residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.ReturnQuotient.exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -6,6 +6,20 @@ In the Lucas sequence $U_0=0$, $U_1=1$, $U_{n+2}=PU_{n+1}-QU_n$, ask whether a p
 
 An old prime can occur again. A new prime with an odd exponent cannot be cancelled by multiplying by earlier terms. This explains the link to square products. The original [Lean theorem](../lean/proof.md) gives a witness at **every** $n\ge13$ when both coefficients are odd and $P^2>4Q$. Here we investigate what survives when we leave that setting.
 
+**Lucas sequences · Where the real and complex cases meet**
+
+[Progress table and proof status](sieve/checkpoint-returns.md). A [returning prime](sieve/return-rank.md) of first index $H$ forces a new prime at every $Hq^e\ge13$ in the real-root family under the stated hypotheses. At $3\cdot2689^e$ the new drafts cover both $(392,391)$ and all coprime complex-root pairs with $Q\equiv2\pmod4$, for every $e\ge1$.
+
+![Pell indices with first occurrence and returns of 5.](sieve/return-rank.svg)
+
+The [angle test](sieve/angle-lock.md) covers arbitrary cofactors under an explicit size and sign rank condition. The same residue pattern recurs throughout the argument.
+
+![Only the two endpoints agree in this example of a periodic residue filter.](sieve/angle-lock.svg)
+
+A [separate argument at two levels](sieve/separated.md) gives three excluded ranges of angles in a repeated-prime case without a sign rank assumption.
+
+![Three gaps at a proper lower level.](sieve/separated.svg)
+
 **Lucas and Lehmer sequences · All exponents at once, for almost every prime tuple**
 
 Fix a coprime nondegenerate sequence with complex roots, a multiplier $M\ge1$ and any number $r\ge1$ of prime bases. Our [proof draft](sieve/rotation-cube.md) gives a new prime of odd valuation outside the discriminant at **every** $M p_1^{a_1}\cdots p_r^{a_r}$ with $a_i\ge1$ for almost every tuple of distinct primes through $X$. [Lean](sieve/RotationCube.lean) checks the sign identity. The number theory and density estimate await independent review. Exceptional tuples remain possible.

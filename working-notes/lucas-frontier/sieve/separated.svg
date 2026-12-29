@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="315" viewBox="0 0 850 315" role="img" aria-labelledby="title desc"><title id="title">Three excluded ranges for a folded angle</title><desc id="desc">At q = 193 and a = 3, the degree bounds alone require g ≥ 11, u ≥ 6 and t ≥ 8.</desc>
+<rect width="850" height="315" rx="16" fill="#f6f7f2"/>
+<g font-family="DejaVu Sans,sans-serif" fill="#17354b">
+<text x="28" y="42" text-anchor="start" fill="#17354b" font-size="24" font-weight="bold">Three excluded ranges for a folded angle</text>
+<text x="28" y="76" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">At q = 193 and a = 3, the degree bounds alone require g ≥ 11, u ≥ 6 and t ≥ 8.</text>
+<text x="32" y="127" text-anchor="start" fill="#963c1c" font-size="17" font-weight="bold">g ≥ 11</text>
+<text x="423" y="127" text-anchor="middle" fill="#963c1c" font-size="17" font-weight="bold">u ≥ 6</text>
+<text x="773" y="127" text-anchor="start" fill="#963c1c" font-size="17" font-weight="bold">t ≥ 8</text>
+<rect x="39" y="148" width="88" height="45" fill="#d57c4d"/>
+<rect x="127" y="148" width="276" height="45" fill="#a6d4c5"/>
+<rect x="403" y="148" width="44" height="45" fill="#d57c4d"/>
+<rect x="447" y="148" width="300" height="45" fill="#a6d4c5"/>
+<rect x="747" y="148" width="64" height="45" fill="#d57c4d"/>
+<text x="39" y="217" text-anchor="middle" fill="#17354b" font-size="15" font-weight="bold">0</text>
+<text x="127" y="217" text-anchor="middle" fill="#17354b" font-size="15" font-weight="bold">22</text>
+<text x="403" y="217" text-anchor="middle" fill="#17354b" font-size="15" font-weight="bold">91</text>
+<text x="447" y="217" text-anchor="middle" fill="#17354b" font-size="15" font-weight="bold">102</text>
+<text x="747" y="217" text-anchor="middle" fill="#17354b" font-size="15" font-weight="bold">177</text>
+<text x="811" y="217" text-anchor="middle" fill="#17354b" font-size="15" font-weight="bold">193</text>
+<text x="425" y="245" text-anchor="middle" fill="#17354b" font-size="16" font-weight="normal">Scaled angle 386 y</text>
+<rect x="65" y="262" width="281" height="38" rx="8" fill="#f8e0d2"/>
+<text x="205.5" y="286.25" text-anchor="middle" fill="#963c1c" font-size="15" font-weight="bold">Excluded by these bounds</text>
+<rect x="374" y="262" width="406" height="38" rx="8" fill="#d1ebe1"/>
+<text x="577.0" y="286.25" text-anchor="middle" fill="#135750" font-size="15" font-weight="bold">Still needs the other tests</text>
+</g></svg>
