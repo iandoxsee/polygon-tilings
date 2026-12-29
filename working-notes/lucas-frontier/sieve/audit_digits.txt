@@ -1,0 +1,9 @@
+direct exclusion 16 last odd test 5
+direct exclusion 32 last odd test 9
+direct exclusion 64 last odd test 11
+direct exclusion 128 last odd test 9
+direct exclusion 27 last odd test 13
+direct exclusion 25 last odd test 13
+direct exclusion 125 last odd test 33
+raw symbol and floor differences 215682
+fraction checks by stage [143340, 804, 16] including exact endpoints [1404, 8, 0]

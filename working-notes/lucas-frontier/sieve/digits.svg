@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="349" viewBox="0 0 850 349" role="img" aria-labelledby="title desc">
+<title id="title">Why the middle digit disappears</title><desc id="desc">At N = 11³, moving the cutoff by 11 adds one complete block.</desc>
+<rect width="850" height="349" rx="15" fill="#f6f7f2"/><g font-family="DejaVu Sans,sans-serif">
+<text x="29" y="41" text-anchor="start" fill="#17354b" font-size="24" font-weight="700">Why the middle digit disappears</text>
+<text x="30" y="72" text-anchor="start" fill="#17354b" font-size="16" font-weight="400">At N = 11³, moving the cutoff by 11 adds one complete block.</text>
+<text x="28" y="146" text-anchor="start" fill="#17354b" font-size="18" font-weight="700">k = 247</text>
+<text x="177" y="109" text-anchor="middle" fill="#506675" font-size="14" font-weight="400">121s</text>
+<rect x="150" y="116" width="54" height="46" rx="5" fill="#2a5067"/>
+<text x="177" y="146" text-anchor="middle" fill="#fff" font-size="22" font-weight="700">2</text>
+<text x="241" y="109" text-anchor="middle" fill="#506675" font-size="14" font-weight="400">11s</text>
+<rect x="214" y="116" width="54" height="46" rx="5" fill="#d7dfe0"/>
+<text x="241" y="146" text-anchor="middle" fill="#2a5067" font-size="22" font-weight="700">0</text>
+<text x="305" y="109" text-anchor="middle" fill="#506675" font-size="14" font-weight="400">1s</text>
+<rect x="278" y="116" width="54" height="46" rx="5" fill="#00766a"/>
+<text x="305" y="146" text-anchor="middle" fill="#fff" font-size="22" font-weight="700">5</text>
+<text x="366" y="144" text-anchor="start" fill="#17354b" font-size="20" font-weight="400">=</text>
+<rect x="410" y="116" width="142" height="46" rx="5" fill="#2a5067"/>
+<text x="481.0" y="145" text-anchor="middle" fill="#fff" font-size="19" font-weight="700">2 × 121</text>
+<text x="568" y="143" text-anchor="middle" fill="#17354b" font-size="18" font-weight="400">+</text>
+<rect x="584" y="116" width="121" height="46" rx="5" fill="#d7dfe0"/>
+<text x="644.5" y="145" text-anchor="middle" fill="#2a5067" font-size="19" font-weight="700">0 × 11</text>
+<text x="721" y="143" text-anchor="middle" fill="#17354b" font-size="18" font-weight="400">+</text>
+<rect x="737" y="116" width="68" height="46" rx="5" fill="#00766a"/>
+<text x="771.0" y="145" text-anchor="middle" fill="#fff" font-size="19" font-weight="700">5</text>
+<text x="28" y="233" text-anchor="start" fill="#17354b" font-size="18" font-weight="700">k = 258</text>
+<rect x="150" y="203" width="54" height="46" rx="5" fill="#2a5067"/>
+<text x="177" y="233" text-anchor="middle" fill="#fff" font-size="22" font-weight="700">2</text>
+<rect x="214" y="203" width="54" height="46" rx="5" fill="#d7dfe0"/>
+<text x="241" y="233" text-anchor="middle" fill="#2a5067" font-size="22" font-weight="700">1</text>
+<rect x="278" y="203" width="54" height="46" rx="5" fill="#00766a"/>
+<text x="305" y="233" text-anchor="middle" fill="#fff" font-size="22" font-weight="700">5</text>
+<text x="366" y="231" text-anchor="start" fill="#17354b" font-size="20" font-weight="400">=</text>
+<rect x="410" y="203" width="142" height="46" rx="5" fill="#2a5067"/>
+<text x="481.0" y="232" text-anchor="middle" fill="#fff" font-size="19" font-weight="700">2 × 121</text>
+<text x="568" y="230" text-anchor="middle" fill="#17354b" font-size="18" font-weight="400">+</text>
+<rect x="584" y="203" width="121" height="46" rx="5" fill="#d7dfe0"/>
+<text x="644.5" y="232" text-anchor="middle" fill="#2a5067" font-size="19" font-weight="700">1 × 11</text>
+<text x="721" y="230" text-anchor="middle" fill="#17354b" font-size="18" font-weight="400">+</text>
+<rect x="737" y="203" width="68" height="46" rx="5" fill="#00766a"/>
+<text x="771.0" y="232" text-anchor="middle" fill="#fff" font-size="19" font-weight="700">5</text>
+<text x="29" y="294" text-anchor="start" fill="#17354b" font-size="18" font-weight="700">The extra block contributes the same parity to every test.</text>
+<text x="29" y="324" text-anchor="start" fill="#17354b" font-size="16" font-weight="400">Both cutoffs leave the same five terms to compare, with leading digit 2.</text>
+</g></svg>

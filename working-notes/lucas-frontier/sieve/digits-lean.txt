@@ -1,0 +1,7 @@
+'TwoDigits.fullBlock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoDigits.digitFloor' depends on axioms: [propext, Quot.sound]
+'TwoDigits.firstTable' does not depend on any axioms
+'TwoDigits.secondTable' does not depend on any axioms
+'TwoDigits.thirdTable' does not depend on any axioms
+'TwoDigits.smallTable' does not depend on any axioms
+'TwoDigits.directTable' does not depend on any axioms

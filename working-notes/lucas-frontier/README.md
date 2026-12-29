@@ -6,6 +6,19 @@ In the Lucas sequence $U_0=0$, $U_1=1$, $U_{n+2}=PU_{n+1}-QU_n$, ask whether a p
 
 An old prime can occur again. A new prime with an odd exponent cannot be cancelled by multiplying by earlier terms. This explains the link to square products. The original [Lean theorem](../lean/proof.md) gives a witness at **every** $n\ge13$ when both coefficients are odd and $P^2>4Q$. Here we investigate what survives when we leave that setting.
 
+## When the exponents grow
+
+For $Q\equiv2\bmod4$ and $P^2<4Q$ under the opening hypotheses, two proof drafts give a witness at both $N$ and $2N$ in the following families.
+
+* [Every prime power $N\ge25$, also $N=16$](sieve/digits.md). A complete block contributes the same parity to every test. Lean verifies [the cancellation](sieve/Block.lean) and [the finite tables](sieve/Digits.lean).
+* [Two growing exponents](sieve/mixed-digits.md), with $N=3^c p^a$, $c\ge1$, $a\ge2$, $p\ge11$ prime. The proof includes an exact rational computation. The [general test](sieve/mixed-digits.md#1-a-test-for-an-arbitrary-set-of-prime-divisors) depends on the distinct primes, provided the largest occurs at least twice.
+
+![A complete block removes the middle digit](sieve/digits.svg)
+
+![Blocks with the same length for three different exponents](sieve/mixed-digits.svg)
+
+Both drafts await independent review. The arithmetic reduction remains on paper. A [surviving cutoff for every odd prime from 5 onward](sieve/mixed-digits.md#4-why-the-same-test-cannot-settle-powers-of-two-times-odd-prime-powers) explains why the same tests cannot cover $2^c p^a$ with $a,c\ge2$. The all-index conjecture is open.
+
 ## Every large prime and several fixed multiples
 
 For $Q\equiv2\bmod4$ and $P^2<4Q$ under the opening hypotheses, [seven tests](sieve/seven.md) give a proposed proof for $p,2p$ for every prime $p\ge29$. The [common arithmetic lemma](sieve/comparison.md) explains why one cutoff must pass every test. Five tests determine it modulo 24. The last two contradict each other. A [computer-assisted extension](sieve/multiples.md) covers all multipliers from 1 through 14 and also 18, 22, 26 with the same bound on $p$. Lean checks the [finite contradiction](sieve/Seven.lean) in the first argument. The general complex-root assertion at all sufficiently large indices is open.

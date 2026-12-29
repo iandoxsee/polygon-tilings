@@ -24,6 +24,14 @@ At every Fibonacci index from 13 onward, some prime appears for the first time w
 
 ![Two example indices lead to one parity contradiction](working-notes/fibonacci/unrestricted.svg)
 
+**[Prime powers for complex roots](working-notes/lucas-frontier/sieve/digits.md)** · [Two growing exponents](working-notes/lucas-frontier/sieve/mixed-digits.md) · [Lean checks](working-notes/lucas-frontier/sieve/Digits.lean)
+
+For coprime $P,Q$ with $P^2<4Q$ and $Q\equiv2\bmod4$, new drafts cover both $N$ and $2N$ for every prime power $N\ge25$, as well as $N=16$. A computer-assisted argument also covers $N=3^c p^a$ for every $c\ge1$, $a\ge2$ and prime $p\ge11$. Lean checks the complete-block cancellation and the finite prime-power tables. Neither draft has been formalized end to end.
+
+![Why only two digits of a cutoff matter](working-notes/lucas-frontier/sieve/digits.svg)
+
+![A common block length across growing exponents](working-notes/lucas-frontier/sieve/mixed-digits.svg)
+
 **[Complex roots and seven fractions](working-notes/lucas-frontier/sieve/seven.md)** · [Fixed multiples and verification programs](working-notes/lucas-frontier/sieve/multiples.md)
 
 For $Q\equiv2\bmod4$ and complex roots under the stated hypotheses, a new proof draft covers $n=Mp$ for every prime $p\ge29$ and $M=1,\ldots,14,18,22,26$. Lean checks the seven-test table for $p,2p$. The arithmetic reduction and the fixed-multiple extension await review.

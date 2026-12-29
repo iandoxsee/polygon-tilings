@@ -17,6 +17,8 @@ The final check is whether a reader can reconstruct the argument, explain why it
 
 | Review | Main check |
 |---|---|
+| [Prime powers](../sieve/digits.md) | [Lean block proof](../sieve/Block.lean), [kernel-checked tables](../sieve/Digits.lean), and [checks of the transition from original symbols to digit tests](../sieve/audit_digits.py) |
+| [Two growing exponents](../sieve/mixed-digits.md) | [Exact area and residue checks](../sieve/mixed_digits.py), [sample symbol and boundary comparisons](../sieve/audit_mixed.py) and examples where the test cannot decide the question |
 | [Seven tests and fixed multiples](../sieve/comparison.md) | [Checks on actual sequences](../sieve/check_comparison.py), [the prime 23 and the hand proof](../sieve/seven.md#where-the-proof-stops), and [exhaustiveness of the fixed-multiple search](../sieve/multiples.md#4-why-the-finite-search-is-exhaustive) |
 | [Composite and joint arguments](../interval/cross.md) | Field intersections, class number, valuation transfer and direct tests |
 | [Odd prime towers](../interval/vertical-review.md) | Bounded deficiency, sign patterns and telescoping of square classes |
