@@ -1,0 +1,4 @@
+13475 determinant congruences including 2738 singular blocks
+6909 exact prime valuations
+9900 signed-minor pairs and coefficient denominators
+2975 adjacent nonzero monomial determinants

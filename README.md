@@ -66,6 +66,10 @@ For individual sequences, a [determinant identity](working-notes/lucas-frontier/
 
 ![Only one choice of rows has the lowest valuation.](working-notes/lucas-frontier/sieve/normal.svg)
 
+A [second proof in Lean](working-notes/lucas-frontier/sieve/normal-lean.md) reduces the determinant to Pascal’s triangle. It extends the formula to rational powers under an explicit prime condition. The formalization covers the approximations and their coefficient bounds. The height arguments applying them to Lucas sequences remain on paper.
+
+![Row subtraction in the scaled matrix recovers the determinant modulo two.](working-notes/lucas-frontier/sieve/normal-lean.svg)
+
 The [two-ended argument](working-notes/lucas-frontier/sieve/reciprocal.md) applies to all sufficiently large squareful indices for $(P,Q)=(46,429)$ and $(18,5)$ among other real examples. It bounds the possible failures among squareful indices up to $X$ by $O_{P,Q}(X^{3/10})$ for complex roots with $Q$ a prime power.
 
 ![Matching the signs at both ends for roots 33 and 13.](working-notes/lucas-frontier/sieve/reciprocal.svg)

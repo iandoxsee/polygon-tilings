@@ -1,5 +1,7 @@
 # Exact Padé orders for square roots with odd linear coefficient
 
+See the [Lean proof by Pascal matrices](normal-lean.md) for a second argument for §§1–2, including rational powers and a smaller sufficient denominator.
+
 **Proof draft for review.** For instance
 $$
  \sqrt{1+X+\cdots+X^{p-1}}=(1-X)^{-1/2}+O(X^p).
