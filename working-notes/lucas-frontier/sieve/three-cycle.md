@@ -15,6 +15,8 @@ $$
 $$
 There is no bound on the number of primes in $N$, their relative sizes or their exponents. The family can include both signs of $\Delta$. For any prescribed integer $B\ge1$, we can also require $p\equiv1\bmod B$ throughout $\mathcal A$.
 
+The [extension with free residue classes](free-residues.md) also allows a different choice in which every reduced residue class of any prescribed modulus is represented at once.
+
 For example, take **all** admissible pairs $|P|,|Q|\le100$ and every multiplier from 1 through 100. The same set of index primes works throughout the box, even for a product of two comparable primes. Its density may be very small. The construction is an existence proof, with a small explicit example in §6.
 
 ![Two different three-position character patterns survive every prime difference and every rotation.](three-cycle.svg)

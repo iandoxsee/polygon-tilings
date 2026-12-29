@@ -185,6 +185,10 @@ A separate [analysis of sign orbits](working-notes/lucas-frontier/sieve/orbit-ra
 
 ![Two prime tests cover every position in a three-step cycle.](working-notes/lucas-frontier/sieve/three-cycle.svg)
 
+**Keeping prescribed residue classes available.** [A strengthening of the three-cycle theorem](working-notes/lucas-frontier/sieve/free-residues.md) gives a single set of index primes meeting every reduced class modulo any preselected integer, with arbitrary products across the classes. The proof draft also preserves the usual proportions of splitting types in any preselected finite Galois extension.
+
+![Eight admissible primes represent all coprime classes modulo 30.](working-notes/lucas-frontier/sieve/free-residues.svg)
+
 **One set of primes, every product.** [The odd-orbit argument](working-notes/lucas-frontier/sieve/odd-orbit.md) gives a proof draft for both real and complex roots. Fix one coefficient, a finite set of required primes and a target prime density below one. For almost every coprime choice of the other coefficient, a prime set exceeding that density and containing the required primes works for **every** product above two with arbitrary exponents. The set can depend on the sequence. [Lean](working-notes/lucas-frontier/sieve/OddOrbit.lean) verifies the abstract difference argument.
 
 ![Adding a new prime preserves variation on a three-position cycle.](working-notes/lucas-frontier/sieve/odd-orbit.svg)

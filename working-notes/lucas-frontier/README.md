@@ -167,6 +167,10 @@ A separate [analysis of sign orbits](sieve/orbit-rank.md) shows how few square r
 
 ![Two prime tests cover every position in a three-step cycle.](sieve/three-cycle.svg)
 
+**Keeping prescribed residue classes available.** [A strengthening of the three-cycle theorem](sieve/free-residues.md) gives a single set of index primes meeting every reduced class modulo any preselected integer, with arbitrary products across the classes. The proof draft also preserves the usual proportions of splitting types in any preselected finite Galois extension.
+
+![Eight admissible primes represent all coprime classes modulo 30.](sieve/free-residues.svg)
+
 **One set of primes, every product.** [The odd-orbit argument](sieve/odd-orbit.md) gives a proof draft for both real and complex roots. Fix one coefficient, a finite set of required primes and a target prime density below one. For almost every coprime choice of the other coefficient, a prime set exceeding that density and containing the required primes works for **every** product above two with arbitrary exponents. The set can depend on the sequence. [Lean](sieve/OddOrbit.lean) verifies the abstract difference argument.
 
 ![Adding a new prime preserves variation on a three-position cycle.](sieve/odd-orbit.svg)
