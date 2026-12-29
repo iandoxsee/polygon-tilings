@@ -1,0 +1,2 @@
+one level 223 cases, 26913 comparisons
+extra level 110 cases, 7622 comparisons

@@ -24,6 +24,12 @@ At every Fibonacci index from 13 onward, some prime appears for the first time w
 
 ![Two example indices lead to one parity contradiction](working-notes/fibonacci/unrestricted.svg)
 
+**Lucas sequences · When every prime repeats**
+
+For coprime nonzero $P,Q$ with $Q\equiv2\bmod4$ and $P^2<4Q$, a [new draft](working-notes/lucas-frontier/sieve/spectrum.md) handles mixed indices where every prime occurs at least twice. Write $S$ for the product of the distinct odd primes. The bounds are $5\le S\le20000$ for odd indices and $5\le S\le5000$ for even ones. The exponents can grow independently without bound. The same argument handles some primes occurring once. [Lean](working-notes/lucas-frontier/sieve/Spectrum.lean) verifies the final algebraic identities. The general conjecture remains open.
+
+![Doubling the slope leaves counts over whole blocks of positions](working-notes/lucas-frontier/sieve/spectrum.svg)
+
 **Lucas sequences · A route through two sign equations**
 
 For $Q\equiv2\bmod4$ and $P^2<4Q$ with coprime nonzero coefficients, [removing one prime](working-notes/lucas-frontier/sieve/descent.md) reduces the eventual existence of a primitive prime of odd multiplicity to two questions about prefixes of sign vectors. Both questions remain open for unbounded moduli. A [finite check](working-notes/lucas-frontier/sieve/descent.txt) through 3,000 already covers infinitely many extensions of the checked levels by a new prime. The draft gives the exact conditions and explains why a collision need not imply a Lucas exception.
