@@ -1,0 +1,22 @@
+exponent 1 prime bound 239
+discarded_grids 83
+grids 215
+pairs 8433852075
+prime_only_grids 184
+small_A_grids 49
+small_A_survivors 0
+surviving_pairs 11824
+exponent 2 prime bound 53
+discarded_grids 19
+grids 32
+pairs 13415410864
+prime_only_grids 0
+small_A_grids 5
+small_A_survivors 0
+surviving_pairs 0
+exponent 3 prime bound 17
+discarded_grids 6
+grids 8
+pairs 795108062
+prime_only_grids 0
+surviving_pairs 0

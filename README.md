@@ -46,7 +46,7 @@ For real roots the [Padé argument](working-notes/lucas-frontier/sieve/balanced-
 
 ![Two ways to group the real and 3-adic signs.](working-notes/lucas-frontier/sieve/balanced-pade.svg)
 
-The [explicit height estimate](working-notes/lucas-frontier/sieve/height-gap.md) gives a second test for square values, uniform over number fields. It can work below a three-quarter share when the input has large enough height.
+The [explicit height estimate](working-notes/lucas-frontier/sieve/height-gap.md) gives a second test for square values, uniform over number fields. For a cyclotomic polynomial of degree $d$, the proposed upper bound on height times squared gap has improved from $200d$ to $3d$.
 
 ![Halving the gap from an even split quadruples the required height per degree.](working-notes/lucas-frontier/sieve/height-gap.svg)
 
@@ -57,6 +57,10 @@ The [complex-root Padé argument](working-notes/lucas-frontier/sieve/complex-pad
 The [quarter-turn proof](working-notes/lucas-frontier/sieve/old-turn.md) rules out some of those returns by a condition on the largest prime alone.
 
 ![A square lattice relates additive and multiplicative symmetries of the signs.](working-notes/lucas-frontier/sieve/old-turn.svg)
+
+For cube-full indices, the [lower-level argument](working-notes/lucas-frontier/sieve/small-orbits.md) only requires that some power of two be $-1$ modulo the odd part of $q-1$, where $q$ is the largest prime. It also allows some further exceptions to this order test by grouping several positions.
+
+![Two short shifts isolate one of three positions.](working-notes/lucas-frontier/sieve/small-orbits.svg)
 
 For complex roots with $Q\not\equiv2\pmod4$, a large failure requires [at least a constant times $\varphi(n)/\sqrt n$ independent missing unit sign patterns](working-notes/lucas-frontier/sieve/first-jumps.md). A separate [test with a growing number of negative signs](working-notes/lucas-frontier/sieve/growing-signs.md) allows up to $c\log n/\log\log n$ negatives for sufficiently small sequence-dependent $c$. For $Q\equiv2\pmod4$ these tests concern simultaneous failures of two distinct normalized sequences.
 

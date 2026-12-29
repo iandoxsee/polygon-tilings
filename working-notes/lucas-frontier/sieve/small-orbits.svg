@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="320" role="img" aria-labelledby="t d">
+<title id="t">Two shifts isolate the first word</title>
+<desc id="d">At modulus 751, shifts 21 and 31 change the first coordinate by one modulo five, while moving the coordinates with multipliers 72 and 73 respectively by ten.</desc>
+<rect width="840" height="320" rx="10" fill="#f8faf9"/>
+<g fill="#14304a" font-family="DejaVu Sans,Arial,sans-serif" text-anchor="middle">
+<text x="420" y="39" font-size="23" font-weight="bold">Two shifts isolate the first word</text>
+<g font-size="19">
+<text x="130" y="86">Input shift</text><text x="320" y="86">At y</text><text x="510" y="86">At 72y</text><text x="700" y="86">At 73y</text>
+<path fill="#e0edee" d="M50 102h740v58H50zM50 166h740v58H50z"/>
+<path fill="#076675" d="M424 102h172v58H424zM614 166h172v58H614z"/>
+<text x="130" y="138">21</text><text x="320" y="138">21</text><text x="510" y="138" fill="white">10</text><text x="700" y="138">31</text>
+<text x="130" y="202">31</text><text x="320" y="202">31</text><text x="510" y="202">−21</text><text x="700" y="202" fill="white">10</text>
+</g>
+<text x="420" y="260" font-size="17">Displacements are reduced modulo 751. Both input shifts are 1 modulo 5.</text>
+<text x="420" y="289" font-size="17">In the highlighted cells the displacement preserves a word of period 5.</text>
+</g></svg>

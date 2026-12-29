@@ -28,7 +28,7 @@ For real roots the [Padé argument](sieve/balanced-pade.md) compares a putative 
 
 ![Two ways to group the real and 3-adic signs.](sieve/balanced-pade.svg)
 
-The [explicit height estimate](sieve/height-gap.md) gives a second test for square values, uniform over number fields. It can work below a three-quarter share when the input has large enough height.
+The [explicit height estimate](sieve/height-gap.md) gives a second test for square values, uniform over number fields. For a cyclotomic polynomial of degree $d$, the proposed upper bound on height times squared gap has improved from $200d$ to $3d$.
 
 ![Halving the gap from an even split quadruples the required height per degree.](sieve/height-gap.svg)
 
@@ -39,6 +39,10 @@ The [complex-root Padé argument](sieve/complex-pade.md) covers the same range e
 The [quarter-turn proof](sieve/old-turn.md) rules out some of those returns by a condition on the largest prime alone.
 
 ![A square lattice relates additive and multiplicative symmetries of the signs.](sieve/old-turn.svg)
+
+For cube-full indices, the [lower-level argument](sieve/small-orbits.md) only requires that some power of two be $-1$ modulo the odd part of $q-1$, where $q$ is the largest prime. It also allows some further exceptions to this order test by grouping several positions.
+
+![Two short shifts isolate one of three positions.](sieve/small-orbits.svg)
 
 For complex roots with $Q\not\equiv2\pmod4$, a large failure requires [at least a constant times $\varphi(n)/\sqrt n$ independent missing unit sign patterns](sieve/first-jumps.md). A separate [test with a growing number of negative signs](sieve/growing-signs.md) allows up to $c\log n/\log\log n$ negatives for sufficiently small sequence-dependent $c$. For $Q\equiv2\pmod4$ these tests concern simultaneous failures of two distinct normalized sequences.
 
