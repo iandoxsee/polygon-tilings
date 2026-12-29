@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="372" viewBox="0 0 850 372" role="img" aria-labelledby="title desc"><title id="title">Keep both signs until the last projection</title><desc id="desc">For q = 13 the upper row has 12 entries. Each lower entry adds a pair modulo two.</desc>
+<rect width="850" height="372" rx="16" fill="#f6f7f2"/>
+<g font-family="DejaVu Sans,sans-serif" fill="#17354b">
+<text x="28" y="42" text-anchor="start" fill="#17354b" font-size="24" font-weight="bold">Keep both signs until the last projection</text>
+<text x="28" y="76" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">For q = 13 the upper row has 12 entries. Each lower entry adds a pair modulo two.</text>
+<text x="30" y="127" text-anchor="start" fill="#17354b" font-size="17" font-weight="bold">Full group</text>
+<text x="30" y="177" text-anchor="start" fill="#17354b" font-size="17" font-weight="bold">Opposites</text>
+<rect x="173" y="98" width="99" height="41" rx="8" fill="#d1ebe1"/>
+<text x="222.5" y="125.15" text-anchor="middle" fill="#135750" font-size="19" font-weight="bold">1</text>
+<rect x="173" y="147" width="99" height="41" rx="8" fill="#d1ebe1"/>
+<text x="222.5" y="174.15" text-anchor="middle" fill="#135750" font-size="19" font-weight="bold">12</text>
+<rect x="173" y="214" width="99" height="41" rx="8" fill="#e5ebef"/>
+<text x="222.5" y="241.15" text-anchor="middle" fill="#17354b" font-size="19" font-weight="bold">±1</text>
+<rect x="281" y="98" width="99" height="41" rx="8" fill="#d1ebe1"/>
+<text x="330.5" y="125.15" text-anchor="middle" fill="#135750" font-size="19" font-weight="bold">2</text>
+<rect x="281" y="147" width="99" height="41" rx="8" fill="#d1ebe1"/>
+<text x="330.5" y="174.15" text-anchor="middle" fill="#135750" font-size="19" font-weight="bold">11</text>
+<rect x="281" y="214" width="99" height="41" rx="8" fill="#e5ebef"/>
+<text x="330.5" y="241.15" text-anchor="middle" fill="#17354b" font-size="19" font-weight="bold">±2</text>
+<rect x="389" y="98" width="99" height="41" rx="8" fill="#d1ebe1"/>
+<text x="438.5" y="125.15" text-anchor="middle" fill="#135750" font-size="19" font-weight="bold">3</text>
+<rect x="389" y="147" width="99" height="41" rx="8" fill="#d1ebe1"/>
+<text x="438.5" y="174.15" text-anchor="middle" fill="#135750" font-size="19" font-weight="bold">10</text>
+<rect x="389" y="214" width="99" height="41" rx="8" fill="#e5ebef"/>
+<text x="438.5" y="241.15" text-anchor="middle" fill="#17354b" font-size="19" font-weight="bold">±3</text>
+<rect x="497" y="98" width="99" height="41" rx="8" fill="#d1ebe1"/>
+<text x="546.5" y="125.15" text-anchor="middle" fill="#135750" font-size="19" font-weight="bold">4</text>
+<rect x="497" y="147" width="99" height="41" rx="8" fill="#d1ebe1"/>
+<text x="546.5" y="174.15" text-anchor="middle" fill="#135750" font-size="19" font-weight="bold">9</text>
+<rect x="497" y="214" width="99" height="41" rx="8" fill="#e5ebef"/>
+<text x="546.5" y="241.15" text-anchor="middle" fill="#17354b" font-size="19" font-weight="bold">±4</text>
+<rect x="605" y="98" width="99" height="41" rx="8" fill="#d1ebe1"/>
+<text x="654.5" y="125.15" text-anchor="middle" fill="#135750" font-size="19" font-weight="bold">5</text>
+<rect x="605" y="147" width="99" height="41" rx="8" fill="#d1ebe1"/>
+<text x="654.5" y="174.15" text-anchor="middle" fill="#135750" font-size="19" font-weight="bold">8</text>
+<rect x="605" y="214" width="99" height="41" rx="8" fill="#e5ebef"/>
+<text x="654.5" y="241.15" text-anchor="middle" fill="#17354b" font-size="19" font-weight="bold">±5</text>
+<rect x="713" y="98" width="99" height="41" rx="8" fill="#d1ebe1"/>
+<text x="762.5" y="125.15" text-anchor="middle" fill="#135750" font-size="19" font-weight="bold">6</text>
+<rect x="713" y="147" width="99" height="41" rx="8" fill="#d1ebe1"/>
+<text x="762.5" y="174.15" text-anchor="middle" fill="#135750" font-size="19" font-weight="bold">7</text>
+<rect x="713" y="214" width="99" height="41" rx="8" fill="#e5ebef"/>
+<text x="762.5" y="241.15" text-anchor="middle" fill="#17354b" font-size="19" font-weight="bold">±6</text>
+<text x="30" y="243" text-anchor="start" fill="#17354b" font-size="17" font-weight="bold">Sign pairs</text>
+<text x="26" y="305" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">The pairing forces equal bits at opposite entries in the upper rows.</text>
+<text x="26" y="336" text-anchor="start" fill="#17354b" font-size="17" font-weight="bold">Their sum is zero for each of the six classes below.</text>
+</g></svg>

@@ -247,6 +247,14 @@ A separate [analysis of sign orbits](sieve/orbit-rank.md) shows how few square r
 
 ![Comparing residue classes in a single interval.](sieve/singleton-note.svg)
 
+**Arbitrary exponents with one large prime.** For nonzero coprime $P,Q$ with $Q\equiv2\bmod4$, write $N$ odd, $q$ its largest prime and $M$ the product of the other distinct primes. The [combined proof draft](sieve/sign-extension.md) treats $N,2N$ above 30 when $q>M$ and a power of two is $-1$ modulo the odd part of $q-1$. When all odd primes repeat the size inequality is unnecessary. See the [prefix argument](sieve/sign-fibers.md) and the alternative [returning-prime descent](sieve/return-turn.md). The [algebra](sieve/audit_sign_extension.py), [endpoints](sieve/audit_sign_fibers.py) and [descent](sieve/audit_return_turn.py) have illustrative checks. These drafts await independent mathematical review.
+
+![The extra sign retained by a quadratic extension.](sieve/sign-extension.svg)
+
+![Two endpoints change the projected sign.](sieve/sign-fibers.svg)
+
+![Descent to a smaller pair of integers.](sieve/return-turn.svg)
+
 **Lehmer sequences.** The [extension beyond Lucas sequences](sieve/lehmer-support.md) gives the same density-one conclusion for prime sets. A stronger bound on multiples still needs extra hypotheses. The example below shows where one proof loses the information it needs.
 
 ![Splitting both places in a larger field can reduce a positive height gap to zero.](sieve/lehmer-support.svg)

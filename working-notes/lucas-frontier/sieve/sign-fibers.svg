@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="355" viewBox="0 0 850 355" role="img" aria-labelledby="title desc"><title id="title">Two lists of changes on a circle of 13 positions</title><desc id="desc">Take M = 7, q = 13 and K = 17. Each column marks a step from x to x + 1.</desc>
+<rect width="850" height="355" rx="16" fill="#f6f7f2"/>
+<g font-family="DejaVu Sans,sans-serif" fill="#17354b">
+<text x="28" y="42" text-anchor="start" fill="#17354b" font-size="24" font-weight="bold">Two lists of changes on a circle of 13 positions</text>
+<text x="28" y="76" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">Take M = 7, q = 13 and K = 17. Each column marks a step from x to x + 1.</text>
+<text x="191" y="116" text-anchor="middle" fill="#17354b" font-size="15" font-weight="bold">0</text>
+<text x="241" y="116" text-anchor="middle" fill="#17354b" font-size="15" font-weight="bold">1</text>
+<text x="291" y="116" text-anchor="middle" fill="#17354b" font-size="15" font-weight="bold">2</text>
+<text x="341" y="116" text-anchor="middle" fill="#17354b" font-size="15" font-weight="bold">3</text>
+<text x="391" y="116" text-anchor="middle" fill="#17354b" font-size="15" font-weight="bold">4</text>
+<text x="441" y="116" text-anchor="middle" fill="#17354b" font-size="15" font-weight="bold">5</text>
+<text x="491" y="116" text-anchor="middle" fill="#17354b" font-size="15" font-weight="bold">6</text>
+<text x="541" y="116" text-anchor="middle" fill="#17354b" font-size="15" font-weight="bold">7</text>
+<text x="591" y="116" text-anchor="middle" fill="#17354b" font-size="15" font-weight="bold">8</text>
+<text x="641" y="116" text-anchor="middle" fill="#17354b" font-size="15" font-weight="bold">9</text>
+<text x="691" y="116" text-anchor="middle" fill="#17354b" font-size="15" font-weight="bold">10</text>
+<text x="741" y="116" text-anchor="middle" fill="#17354b" font-size="15" font-weight="bold">11</text>
+<text x="791" y="116" text-anchor="middle" fill="#17354b" font-size="15" font-weight="bold">12</text>
+<text x="24" y="116" text-anchor="start" fill="#17354b" font-size="16" font-weight="bold">Position x</text>
+<text x="24" y="153" text-anchor="start" fill="#17354b" font-size="16" font-weight="bold">Right ends</text>
+<rect x="169" y="127" width="44" height="42" rx="8" fill="#d1ebe1"/>
+<text x="191.0" y="153.6" text-anchor="middle" fill="#135750" font-size="16" font-weight="bold">1</text>
+<rect x="219" y="127" width="44" height="42" rx="8" fill="#e5ebef"/>
+<text x="241.0" y="153.6" text-anchor="middle" fill="#17354b" font-size="16" font-weight="bold">0</text>
+<rect x="269" y="127" width="44" height="42" rx="8" fill="#e5ebef"/>
+<text x="291.0" y="153.6" text-anchor="middle" fill="#17354b" font-size="16" font-weight="bold">0</text>
+<rect x="319" y="127" width="44" height="42" rx="8" fill="#e5ebef"/>
+<text x="341.0" y="153.6" text-anchor="middle" fill="#17354b" font-size="16" font-weight="bold">0</text>
+<rect x="369" y="127" width="44" height="42" rx="8" fill="#d1ebe1"/>
+<text x="391.0" y="153.6" text-anchor="middle" fill="#135750" font-size="16" font-weight="bold">1</text>
+<rect x="419" y="127" width="44" height="42" rx="8" fill="#e5ebef"/>
+<text x="441.0" y="153.6" text-anchor="middle" fill="#17354b" font-size="16" font-weight="bold">0</text>
+<rect x="469" y="127" width="44" height="42" rx="8" fill="#d1ebe1"/>
+<text x="491.0" y="153.6" text-anchor="middle" fill="#135750" font-size="16" font-weight="bold">1</text>
+<rect x="519" y="127" width="44" height="42" rx="8" fill="#e5ebef"/>
+<text x="541.0" y="153.6" text-anchor="middle" fill="#17354b" font-size="16" font-weight="bold">0</text>
+<rect x="569" y="127" width="44" height="42" rx="8" fill="#d1ebe1"/>
+<text x="591.0" y="153.6" text-anchor="middle" fill="#135750" font-size="16" font-weight="bold">1</text>
+<rect x="619" y="127" width="44" height="42" rx="8" fill="#d1ebe1"/>
+<text x="641.0" y="153.6" text-anchor="middle" fill="#135750" font-size="16" font-weight="bold">1</text>
+<rect x="669" y="127" width="44" height="42" rx="8" fill="#e5ebef"/>
+<text x="691.0" y="153.6" text-anchor="middle" fill="#17354b" font-size="16" font-weight="bold">0</text>
+<rect x="719" y="127" width="44" height="42" rx="8" fill="#d1ebe1"/>
+<text x="741.0" y="153.6" text-anchor="middle" fill="#135750" font-size="16" font-weight="bold">1</text>
+<rect x="769" y="127" width="44" height="42" rx="8" fill="#e5ebef"/>
+<text x="791.0" y="153.6" text-anchor="middle" fill="#17354b" font-size="16" font-weight="bold">0</text>
+<text x="24" y="204" text-anchor="start" fill="#17354b" font-size="16" font-weight="bold">Left ends</text>
+<rect x="169" y="178" width="44" height="42" rx="8" fill="#e5ebef"/>
+<text x="191.0" y="204.6" text-anchor="middle" fill="#17354b" font-size="16" font-weight="bold">0</text>
+<rect x="219" y="178" width="44" height="42" rx="8" fill="#d1ebe1"/>
+<text x="241.0" y="204.6" text-anchor="middle" fill="#135750" font-size="16" font-weight="bold">1</text>
+<rect x="269" y="178" width="44" height="42" rx="8" fill="#e5ebef"/>
+<text x="291.0" y="204.6" text-anchor="middle" fill="#17354b" font-size="16" font-weight="bold">0</text>
+<rect x="319" y="178" width="44" height="42" rx="8" fill="#d1ebe1"/>
+<text x="341.0" y="204.6" text-anchor="middle" fill="#135750" font-size="16" font-weight="bold">1</text>
+<rect x="369" y="178" width="44" height="42" rx="8" fill="#d1ebe1"/>
+<text x="391.0" y="204.6" text-anchor="middle" fill="#135750" font-size="16" font-weight="bold">1</text>
+<rect x="419" y="178" width="44" height="42" rx="8" fill="#e5ebef"/>
+<text x="441.0" y="204.6" text-anchor="middle" fill="#17354b" font-size="16" font-weight="bold">0</text>
+<rect x="469" y="178" width="44" height="42" rx="8" fill="#d1ebe1"/>
+<text x="491.0" y="204.6" text-anchor="middle" fill="#135750" font-size="16" font-weight="bold">1</text>
+<rect x="519" y="178" width="44" height="42" rx="8" fill="#e5ebef"/>
+<text x="541.0" y="204.6" text-anchor="middle" fill="#17354b" font-size="16" font-weight="bold">0</text>
+<rect x="569" y="178" width="44" height="42" rx="8" fill="#d1ebe1"/>
+<text x="591.0" y="204.6" text-anchor="middle" fill="#135750" font-size="16" font-weight="bold">1</text>
+<rect x="619" y="178" width="44" height="42" rx="8" fill="#e5ebef"/>
+<text x="641.0" y="204.6" text-anchor="middle" fill="#17354b" font-size="16" font-weight="bold">0</text>
+<rect x="669" y="178" width="44" height="42" rx="8" fill="#e5ebef"/>
+<text x="691.0" y="204.6" text-anchor="middle" fill="#17354b" font-size="16" font-weight="bold">0</text>
+<rect x="719" y="178" width="44" height="42" rx="8" fill="#e5ebef"/>
+<text x="741.0" y="204.6" text-anchor="middle" fill="#17354b" font-size="16" font-weight="bold">0</text>
+<rect x="769" y="178" width="44" height="42" rx="8" fill="#d1ebe1"/>
+<text x="791.0" y="204.6" text-anchor="middle" fill="#135750" font-size="16" font-weight="bold">1</text>
+<text x="24" y="255" text-anchor="start" fill="#17354b" font-size="16" font-weight="bold">Parity change</text>
+<rect x="169" y="229" width="44" height="42" rx="8" fill="#f8e0d2"/>
+<text x="191.0" y="255.6" text-anchor="middle" fill="#963c1c" font-size="16" font-weight="bold">1</text>
+<rect x="219" y="229" width="44" height="42" rx="8" fill="#f8e0d2"/>
+<text x="241.0" y="255.6" text-anchor="middle" fill="#963c1c" font-size="16" font-weight="bold">1</text>
+<rect x="269" y="229" width="44" height="42" rx="8" fill="#e5ebef"/>
+<text x="291.0" y="255.6" text-anchor="middle" fill="#17354b" font-size="16" font-weight="bold">0</text>
+<rect x="319" y="229" width="44" height="42" rx="8" fill="#f8e0d2"/>
+<text x="341.0" y="255.6" text-anchor="middle" fill="#963c1c" font-size="16" font-weight="bold">1</text>
+<rect x="369" y="229" width="44" height="42" rx="8" fill="#e5ebef"/>
+<text x="391.0" y="255.6" text-anchor="middle" fill="#17354b" font-size="16" font-weight="bold">0</text>
+<rect x="419" y="229" width="44" height="42" rx="8" fill="#e5ebef"/>
+<text x="441.0" y="255.6" text-anchor="middle" fill="#17354b" font-size="16" font-weight="bold">0</text>
+<rect x="469" y="229" width="44" height="42" rx="8" fill="#e5ebef"/>
+<text x="491.0" y="255.6" text-anchor="middle" fill="#17354b" font-size="16" font-weight="bold">0</text>
+<rect x="519" y="229" width="44" height="42" rx="8" fill="#e5ebef"/>
+<text x="541.0" y="255.6" text-anchor="middle" fill="#17354b" font-size="16" font-weight="bold">0</text>
+<rect x="569" y="229" width="44" height="42" rx="8" fill="#e5ebef"/>
+<text x="591.0" y="255.6" text-anchor="middle" fill="#17354b" font-size="16" font-weight="bold">0</text>
+<rect x="619" y="229" width="44" height="42" rx="8" fill="#f8e0d2"/>
+<text x="641.0" y="255.6" text-anchor="middle" fill="#963c1c" font-size="16" font-weight="bold">1</text>
+<rect x="669" y="229" width="44" height="42" rx="8" fill="#e5ebef"/>
+<text x="691.0" y="255.6" text-anchor="middle" fill="#17354b" font-size="16" font-weight="bold">0</text>
+<rect x="719" y="229" width="44" height="42" rx="8" fill="#f8e0d2"/>
+<text x="741.0" y="255.6" text-anchor="middle" fill="#963c1c" font-size="16" font-weight="bold">1</text>
+<rect x="769" y="229" width="44" height="42" rx="8" fill="#f8e0d2"/>
+<text x="791.0" y="255.6" text-anchor="middle" fill="#963c1c" font-size="16" font-weight="bold">1</text>
+<text x="26" y="314" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">At 4, 6 and 8 both lists change together. The six orange entries remain.</text>
+</g></svg>

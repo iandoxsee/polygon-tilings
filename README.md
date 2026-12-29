@@ -265,6 +265,14 @@ A separate [analysis of sign orbits](working-notes/lucas-frontier/sieve/orbit-ra
 
 ![Comparing residue classes in a single interval.](working-notes/lucas-frontier/sieve/singleton-note.svg)
 
+**Arbitrary exponents with one large prime.** For nonzero coprime $P,Q$ with $Q\equiv2\bmod4$, write $N$ odd, $q$ its largest prime and $M$ the product of the other distinct primes. The [combined proof draft](working-notes/lucas-frontier/sieve/sign-extension.md) treats $N,2N$ above 30 when $q>M$ and a power of two is $-1$ modulo the odd part of $q-1$. When all odd primes repeat the size inequality is unnecessary. See the [prefix argument](working-notes/lucas-frontier/sieve/sign-fibers.md) and the alternative [returning-prime descent](working-notes/lucas-frontier/sieve/return-turn.md). The [algebra](working-notes/lucas-frontier/sieve/audit_sign_extension.py), [endpoints](working-notes/lucas-frontier/sieve/audit_sign_fibers.py) and [descent](working-notes/lucas-frontier/sieve/audit_return_turn.py) have illustrative checks. These drafts await independent mathematical review.
+
+![The extra sign retained by a quadratic extension.](working-notes/lucas-frontier/sieve/sign-extension.svg)
+
+![Two endpoints change the projected sign.](working-notes/lucas-frontier/sieve/sign-fibers.svg)
+
+![Descent to a smaller pair of integers.](working-notes/lucas-frontier/sieve/return-turn.svg)
+
 **Lehmer sequences.** The [extension beyond Lucas sequences](working-notes/lucas-frontier/sieve/lehmer-support.md) gives the same density-one conclusion for prime sets. A stronger bound on multiples still needs extra hypotheses. The example below shows where one proof loses the information it needs.
 
 ![Splitting both places in a larger field can reduce a positive height gap to zero.](working-notes/lucas-frontier/sieve/lehmer-support.svg)
