@@ -263,6 +263,10 @@ A separate [analysis of sign orbits](sieve/orbit-rank.md) shows how few square r
 
 ![Counting partners on different lines.](sieve/sparse-steps.svg)
 
+**Three comparable primes.** [Descent through the divisors](sieve/endpoint-descent.md) gives a second way to handle overlapping endpoints. For $Q\equiv2\bmod4$ one example is $65003^a65011^b65537^c$ and twice that index for all positive exponents. The general criterion retains restrictions on the largest prime and on coincidences among residue classes.
+
+![Incompatible intervals at two prime divisors.](sieve/endpoint-descent.svg)
+
 **More Lucas sign tests, proof drafts.** For $Q\equiv2\bmod4$, [short rotations](sieve/small-rotation.md) weaken the condition on powers of two. For example every smaller odd prime works with $q=26874031$ at $p^a q^b$ and twice that index, for arbitrary positive exponents.
 
 ![Three rotations.](sieve/small-rotation.svg)
