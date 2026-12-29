@@ -1,5 +1,7 @@
 # Exact density of the projected test at 105
 
+**Update.** The [paired test](bridge.md) now eliminates every surviving case at 105 in a separate proof draft. The exact count here concerns the smaller field alone.
+
 **Draft for independent review.** Use the unit characters and notation of [the projection argument](projections.md). For $h=105$ the relative density among primes $q\equiv209\bmod420$ for which **every unit in the projected test passes at a common cutoff and prime ideal** is exactly
 $$
  \frac{3456}{2^{22}}=\frac{27}{32768}\simeq 0.0824\%.

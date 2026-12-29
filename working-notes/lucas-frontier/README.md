@@ -6,6 +6,12 @@ In the Lucas sequence $U_0=0$, $U_1=1$, $U_{n+2}=PU_{n+1}-QU_n$, ask whether a p
 
 An old prime can occur again. A new prime with an odd exponent cannot be cancelled by multiplying by earlier terms. This explains the link to square products. The original [Lean theorem](../lean/proof.md) gives a witness at **every** $n\ge13$ when both coefficients are odd and $P^2>4Q$. Here we investigate what survives when we leave that setting.
 
+**Lucas sequences · Closing the gap at 105**
+
+For coprime nonzero integers $P,Q$ with $Q\equiv2\bmod4$ and $P^2<4Q$, the [paired test](sieve/bridge.md) gives a proposed proof for **every prime $q>105$** at both $105q$ and $210q$. It removes the last possible exceptions left by the smaller-field density bound below. More generally, the calculation treats every odd cofactor from 11 through 2,999 when $q$ is congruent to $1$ or $-1$ modulo that cofactor. There is no upper bound on the prime.
+
+![Twelve tests eliminate all candidate pairs at cofactor 105](sieve/bridge.svg)
+
 ## How far can the sign tests go?
 
 These five results concern the Lucas sequence $U_0=0$, $U_1=1$, $U_{n+2}=PU_{n+1}-QU_n$ with coprime nonzero $P,Q$, $Q\equiv2\bmod4$ and $P^2<4Q$. We want a prime outside the discriminant that first appears at a given index and has odd exponent there. The [general conjecture](https://arxiv.org/abs/1212.6306) remains open. These are working drafts for review.

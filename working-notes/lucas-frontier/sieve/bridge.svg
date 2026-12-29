@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="304" viewBox="0 0 850 304" role="img" aria-labelledby="title desc">
+<title id="title">Twelve tests rule out every cutoff at 105</title><desc id="desc">Each cell counts surviving pairs of integers. Both rows start with 11,130 possibilities.</desc>
+<rect width="850" height="304" rx="15" fill="#f6f7f2"/><g font-family="DejaVu Sans,sans-serif">
+<text x="29" y="41" text-anchor="start" fill="#17354b" font-size="24" font-weight="700">Twelve tests rule out every cutoff at 105</text>
+<text x="30" y="72" text-anchor="start" fill="#17354b" font-size="16" font-weight="400">Each cell counts surviving pairs of integers. Both rows start with 11,130 possibilities.</text>
+<text x="187" y="117" text-anchor="middle" fill="#17354b" font-size="16" font-weight="700">Start</text>
+<text x="270" y="117" text-anchor="middle" fill="#17354b" font-size="16" font-weight="700">11</text>
+<text x="353" y="117" text-anchor="middle" fill="#17354b" font-size="16" font-weight="700">17</text>
+<text x="436" y="117" text-anchor="middle" fill="#17354b" font-size="16" font-weight="700">23</text>
+<text x="519" y="117" text-anchor="middle" fill="#17354b" font-size="16" font-weight="700">31</text>
+<text x="602" y="117" text-anchor="middle" fill="#17354b" font-size="16" font-weight="700">41</text>
+<text x="685" y="117" text-anchor="middle" fill="#17354b" font-size="16" font-weight="700">47</text>
+<text x="768" y="117" text-anchor="middle" fill="#17354b" font-size="16" font-weight="700">53</text>
+<text x="28" y="117" text-anchor="start" fill="#17354b" font-size="16" font-weight="700">Test u</text>
+<text x="28" y="161" text-anchor="start" fill="#17354b" font-size="18" font-weight="700">q ≡ −1</text>
+<rect x="150" y="134" width="75" height="43" rx="5" fill="#e2ebf2"/>
+<text x="187" y="162" text-anchor="middle" fill="#17354b" font-size="17" font-weight="700">11,130</text>
+<rect x="233" y="134" width="75" height="43" rx="5" fill="#e2ebf2"/>
+<text x="270" y="162" text-anchor="middle" fill="#17354b" font-size="17" font-weight="700">6,628</text>
+<rect x="316" y="134" width="75" height="43" rx="5" fill="#e2ebf2"/>
+<text x="353" y="162" text-anchor="middle" fill="#17354b" font-size="17" font-weight="700">2,674</text>
+<rect x="399" y="134" width="75" height="43" rx="5" fill="#e2ebf2"/>
+<text x="436" y="162" text-anchor="middle" fill="#17354b" font-size="17" font-weight="700">398</text>
+<rect x="482" y="134" width="75" height="43" rx="5" fill="#e2ebf2"/>
+<text x="519" y="162" text-anchor="middle" fill="#17354b" font-size="17" font-weight="700">50</text>
+<rect x="565" y="134" width="75" height="43" rx="5" fill="#e2ebf2"/>
+<text x="602" y="162" text-anchor="middle" fill="#17354b" font-size="17" font-weight="700">24</text>
+<rect x="648" y="134" width="75" height="43" rx="5" fill="#e2ebf2"/>
+<text x="685" y="162" text-anchor="middle" fill="#17354b" font-size="17" font-weight="700">3</text>
+<rect x="731" y="134" width="75" height="43" rx="5" fill="#146b61"/>
+<text x="768" y="162" text-anchor="middle" fill="white" font-size="17" font-weight="700">0</text>
+<text x="28" y="215" text-anchor="start" fill="#17354b" font-size="18" font-weight="700">q ≡ +1</text>
+<rect x="150" y="188" width="75" height="43" rx="5" fill="#dcf0e7"/>
+<text x="187" y="216" text-anchor="middle" fill="#17354b" font-size="17" font-weight="700">11,130</text>
+<rect x="233" y="188" width="75" height="43" rx="5" fill="#dcf0e7"/>
+<text x="270" y="216" text-anchor="middle" fill="#17354b" font-size="17" font-weight="700">6,628</text>
+<rect x="316" y="188" width="75" height="43" rx="5" fill="#dcf0e7"/>
+<text x="353" y="216" text-anchor="middle" fill="#17354b" font-size="17" font-weight="700">1,768</text>
+<rect x="399" y="188" width="75" height="43" rx="5" fill="#dcf0e7"/>
+<text x="436" y="216" text-anchor="middle" fill="#17354b" font-size="17" font-weight="700">314</text>
+<rect x="482" y="188" width="75" height="43" rx="5" fill="#dcf0e7"/>
+<text x="519" y="216" text-anchor="middle" fill="#17354b" font-size="17" font-weight="700">38</text>
+<rect x="565" y="188" width="75" height="43" rx="5" fill="#dcf0e7"/>
+<text x="602" y="216" text-anchor="middle" fill="#17354b" font-size="17" font-weight="700">18</text>
+<rect x="648" y="188" width="75" height="43" rx="5" fill="#dcf0e7"/>
+<text x="685" y="216" text-anchor="middle" fill="#17354b" font-size="17" font-weight="700">3</text>
+<rect x="731" y="188" width="75" height="43" rx="5" fill="#146b61"/>
+<text x="768" y="216" text-anchor="middle" fill="white" font-size="17" font-weight="700">0</text>
+<text x="28" y="264" text-anchor="start" fill="#17354b" font-size="16" font-weight="400">Residues are modulo 105. The columns show selected steps in the cumulative count.</text>
+<text x="28" y="287" text-anchor="start" fill="#17354b" font-size="16" font-weight="700">The calculation covers every prime q in either class, with no upper bound.</text>
+</g></svg>
