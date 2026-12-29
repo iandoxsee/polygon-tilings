@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="355" viewBox="0 0 900 355" role="img" aria-labelledby="title desc">
+<title id="title">A single jump at z = 1/6</title><desc id="desc">For a threshold of one third, only the first interval changes at one sixth. Its parity survives.</desc><rect width="900" height="355" rx="10" fill="#fafbfa"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="30" y="40" text-anchor="start" font-size="23" fill="#173047" font-weight="700">A single jump at z = 1/6</text>
+<rect x="207" y="93" width="102" height="38" fill="#d9ecef" rx="5"/>
+<text x="258" y="119" text-anchor="middle" font-size="19" fill="#173047" font-weight="700">0</text>
+<rect x="207" y="143" width="102" height="38" fill="#076675" rx="5"/>
+<text x="258" y="169" text-anchor="middle" font-size="19" fill="white" font-weight="700">1</text>
+<rect x="207" y="193" width="102" height="38" fill="#076675" rx="5"/>
+<text x="258" y="219" text-anchor="middle" font-size="19" fill="white" font-weight="700">1</text>
+<rect x="207" y="243" width="102" height="38" fill="#ffe7da" rx="5"/>
+<text x="258" y="269" text-anchor="middle" font-size="19" fill="#173047" font-weight="700">0</text>
+<rect x="313" y="93" width="102" height="38" fill="#076675" rx="5"/>
+<text x="364" y="119" text-anchor="middle" font-size="19" fill="white" font-weight="700">1</text>
+<rect x="313" y="143" width="102" height="38" fill="#076675" rx="5"/>
+<text x="364" y="169" text-anchor="middle" font-size="19" fill="white" font-weight="700">1</text>
+<rect x="313" y="193" width="102" height="38" fill="#076675" rx="5"/>
+<text x="364" y="219" text-anchor="middle" font-size="19" fill="white" font-weight="700">1</text>
+<rect x="313" y="243" width="102" height="38" fill="#a63723" rx="5"/>
+<text x="364" y="269" text-anchor="middle" font-size="19" fill="white" font-weight="700">1</text>
+<rect x="419" y="93" width="102" height="38" fill="#076675" rx="5"/>
+<text x="470" y="119" text-anchor="middle" font-size="19" fill="white" font-weight="700">1</text>
+<rect x="419" y="143" width="102" height="38" fill="#076675" rx="5"/>
+<text x="470" y="169" text-anchor="middle" font-size="19" fill="white" font-weight="700">1</text>
+<rect x="419" y="193" width="102" height="38" fill="#d9ecef" rx="5"/>
+<text x="470" y="219" text-anchor="middle" font-size="19" fill="#173047" font-weight="700">0</text>
+<rect x="419" y="243" width="102" height="38" fill="#ffe7da" rx="5"/>
+<text x="470" y="269" text-anchor="middle" font-size="19" fill="#173047" font-weight="700">0</text>
+<rect x="525" y="93" width="102" height="38" fill="#d9ecef" rx="5"/>
+<text x="576" y="119" text-anchor="middle" font-size="19" fill="#173047" font-weight="700">0</text>
+<rect x="525" y="143" width="102" height="38" fill="#076675" rx="5"/>
+<text x="576" y="169" text-anchor="middle" font-size="19" fill="white" font-weight="700">1</text>
+<rect x="525" y="193" width="102" height="38" fill="#076675" rx="5"/>
+<text x="576" y="219" text-anchor="middle" font-size="19" fill="white" font-weight="700">1</text>
+<rect x="525" y="243" width="102" height="38" fill="#ffe7da" rx="5"/>
+<text x="576" y="269" text-anchor="middle" font-size="19" fill="#173047" font-weight="700">0</text>
+<rect x="631" y="93" width="102" height="38" fill="#076675" rx="5"/>
+<text x="682" y="119" text-anchor="middle" font-size="19" fill="white" font-weight="700">1</text>
+<rect x="631" y="143" width="102" height="38" fill="#d9ecef" rx="5"/>
+<text x="682" y="169" text-anchor="middle" font-size="19" fill="#173047" font-weight="700">0</text>
+<rect x="631" y="193" width="102" height="38" fill="#076675" rx="5"/>
+<text x="682" y="219" text-anchor="middle" font-size="19" fill="white" font-weight="700">1</text>
+<rect x="631" y="243" width="102" height="38" fill="#ffe7da" rx="5"/>
+<text x="682" y="269" text-anchor="middle" font-size="19" fill="#173047" font-weight="700">0</text>
+<rect x="737" y="93" width="102" height="38" fill="#076675" rx="5"/>
+<text x="788" y="119" text-anchor="middle" font-size="19" fill="white" font-weight="700">1</text>
+<rect x="737" y="143" width="102" height="38" fill="#d9ecef" rx="5"/>
+<text x="788" y="169" text-anchor="middle" font-size="19" fill="#173047" font-weight="700">0</text>
+<rect x="737" y="193" width="102" height="38" fill="#d9ecef" rx="5"/>
+<text x="788" y="219" text-anchor="middle" font-size="19" fill="#173047" font-weight="700">0</text>
+<rect x="737" y="243" width="102" height="38" fill="#a63723" rx="5"/>
+<text x="788" y="269" text-anchor="middle" font-size="19" fill="white" font-weight="700">1</text>
+<text x="205" y="78" text-anchor="middle" font-size="17" fill="#173047" font-weight="400">0</text>
+<text x="311" y="78" text-anchor="middle" font-size="17" fill="#a63723" font-weight="400">1/6</text>
+<text x="417" y="78" text-anchor="middle" font-size="17" fill="#173047" font-weight="400">1/3</text>
+<text x="523" y="78" text-anchor="middle" font-size="17" fill="#173047" font-weight="400">1/2</text>
+<text x="629" y="78" text-anchor="middle" font-size="17" fill="#173047" font-weight="400">2/3</text>
+<text x="735" y="78" text-anchor="middle" font-size="17" fill="#173047" font-weight="400">5/6</text>
+<text x="841" y="78" text-anchor="middle" font-size="17" fill="#173047" font-weight="400">1</text>
+<text x="175" y="119" text-anchor="end" font-size="19" fill="#173047" font-weight="400">2z + 1/3</text>
+<text x="175" y="169" text-anchor="end" font-size="19" fill="#173047" font-weight="400">z + 2/3</text>
+<text x="175" y="219" text-anchor="end" font-size="19" fill="#173047" font-weight="400">2z + 2/3</text>
+<text x="175" y="269" text-anchor="end" font-size="19" fill="#a63723" font-weight="700">Parity</text>
+<path d="M311,84 V290" stroke="#a63723" stroke-width="3" stroke-dasharray="7 4"/>
+<text x="450" y="325" text-anchor="middle" font-size="16" fill="#173047" font-weight="400">A bit is 1 when the row value is less than 1/3 from an integer. Only open intervals are shown.</text>
+</g></svg>

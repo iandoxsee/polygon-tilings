@@ -1,0 +1,6 @@
+bounded_endpoint_sets 632
+columns 51922
+inputs 216
+nonunit_reflections 20702
+nonzero_differences 9432
+reflections 51922

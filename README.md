@@ -51,6 +51,22 @@ At [prime squares and twice prime squares](working-notes/lucas-frontier/sieve/sq
 
 ![The prime-square test compares the least guaranteed weight with three quarters.](working-notes/lucas-frontier/sieve/square-index.svg)
 
+The [self-pairing argument](working-notes/lucas-frontier/sieve/self-pairing.md) gives an alternative test for **all complex-root coefficient classes**. For example, take indices with a bounded number of prime factors. If some power of two is $-1$ modulo the odd part of the exponent of the unit group modulo sign, all sufficiently large such indices have witnesses. The power may vary with the index.
+
+![Equal entries in opposite positions give a short parity relation.](working-notes/lucas-frontier/sieve/self-pairing.svg)
+
+[Lean checks the one-variable polynomial step](working-notes/lucas-frontier/sieve/star-lean.md). The proof for several cyclic factors and the application to Lucas sequences are on paper.
+
+![The first nonzero term in a truncated polynomial controls its product.](working-notes/lucas-frontier/sieve/star-lean.svg)
+
+For $Q\equiv2\pmod4$ and complex roots, let $p$ be the least repeated prime of $n$. A unit with a bounded positive number of negative signs at $n/p$ suffices for eventual witnesses. The [moving interval proof](working-notes/lucas-frontier/sieve/moving-cutoffs.md) treats a cutoff that changes with $p$. It uses a different argument at fixed repeated primes.
+
+![One jump survives cancellation in a sum of translated intervals.](working-notes/lucas-frontier/sieve/moving-cutoffs.svg)
+
+The [reflected-grid proof](working-notes/lucas-frontier/sieve/reflected-grids.md) excludes the remaining cutoffs. It bounds how often a long string of bits can have two different continuations.
+
+![A short binary word illustrating the entropy bound.](working-notes/lucas-frontier/sieve/reflected-grids.svg)
+
 The [interval argument](working-notes/lucas-frontier/sieve/sparse-signatures.md) gives another sufficient condition for complex roots. If $Q\not\equiv2\pmod4$ and a unit in the real cyclotomic field has between 1 and a fixed number of negative conjugates, all sufficiently large such indices have witnesses. When $Q\equiv2\pmod4$, two different normalized sequences cannot keep failing together on these indices.
 
 ![A jump in interval parity survives at an irrational boundary.](working-notes/lucas-frontier/sieve/sparse-signatures.svg)
@@ -68,6 +84,10 @@ At a doubled index the angle can land in either of two halves. A second comparis
 ![Two tests for distinguishing an interval under doubling.](working-notes/lucas-frontier/sieve/dyadic-lean.svg)
 
 ![Doubling and comparing the two halves at 28.](working-notes/lucas-frontier/sieve/mixed-binary.svg)
+
+[Lean also checks a filtered doubling test](working-notes/lucas-frontier/sieve/dyadic-sieve.md) with extra primes satisfying explicit orbit conditions. Its arithmetic application requires a separate comparison.
+
+![Filtering out further primes can preserve or erase the test.](working-notes/lucas-frontier/sieve/dyadic-sieve.svg)
 
 At $4p$ for $Q\equiv2\pmod4$ a single unit suffices.
 

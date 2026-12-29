@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="355" viewBox="0 0 900 355" role="img" aria-labelledby="title desc">
+<title id="title">Two possible next bits after every two-bit history</title><desc id="desc">The word 00010111 contains each three-bit string once when read cyclically.</desc><rect width="900" height="355" rx="10" fill="#fafbfa"/><g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="30" y="40" text-anchor="start" font-size="23" fill="#173047" font-weight="700">Two possible next bits after every two-bit history</text>
+<rect x="204" y="61" width="54" height="40" fill="#d9ecef" rx="5"/>
+<text x="231" y="89" text-anchor="middle" font-size="21" fill="#173047" font-weight="700">0</text>
+<rect x="266" y="61" width="54" height="40" fill="#d9ecef" rx="5"/>
+<text x="293" y="89" text-anchor="middle" font-size="21" fill="#173047" font-weight="700">0</text>
+<rect x="328" y="61" width="54" height="40" fill="#d9ecef" rx="5"/>
+<text x="355" y="89" text-anchor="middle" font-size="21" fill="#173047" font-weight="700">0</text>
+<rect x="390" y="61" width="54" height="40" fill="#076675" rx="5"/>
+<text x="417" y="89" text-anchor="middle" font-size="21" fill="white" font-weight="700">1</text>
+<rect x="452" y="61" width="54" height="40" fill="#d9ecef" rx="5"/>
+<text x="479" y="89" text-anchor="middle" font-size="21" fill="#173047" font-weight="700">0</text>
+<rect x="514" y="61" width="54" height="40" fill="#076675" rx="5"/>
+<text x="541" y="89" text-anchor="middle" font-size="21" fill="white" font-weight="700">1</text>
+<rect x="576" y="61" width="54" height="40" fill="#076675" rx="5"/>
+<text x="603" y="89" text-anchor="middle" font-size="21" fill="white" font-weight="700">1</text>
+<rect x="638" y="61" width="54" height="40" fill="#076675" rx="5"/>
+<text x="665" y="89" text-anchor="middle" font-size="21" fill="white" font-weight="700">1</text>
+<rect x="49" y="153" width="38" height="42" fill="#d9ecef" rx="5"/>
+<text x="68" y="181" text-anchor="middle" font-size="21" fill="#173047" font-weight="700">0</text>
+<rect x="90" y="153" width="38" height="42" fill="#d9ecef" rx="5"/>
+<text x="109" y="181" text-anchor="middle" font-size="21" fill="#173047" font-weight="700">0</text>
+<rect x="131" y="153" width="38" height="42" fill="#ffe7da" rx="5"/>
+<text x="150" y="181" text-anchor="middle" font-size="21" fill="#a63723" font-weight="700">0</text>
+<text x="194" y="180" text-anchor="middle" font-size="16" fill="#173047" font-weight="400">#1</text>
+<rect x="49" y="204" width="38" height="42" fill="#d9ecef" rx="5"/>
+<text x="68" y="232" text-anchor="middle" font-size="21" fill="#173047" font-weight="700">0</text>
+<rect x="90" y="204" width="38" height="42" fill="#d9ecef" rx="5"/>
+<text x="109" y="232" text-anchor="middle" font-size="21" fill="#173047" font-weight="700">0</text>
+<rect x="131" y="204" width="38" height="42" fill="#ffe7da" rx="5"/>
+<text x="150" y="232" text-anchor="middle" font-size="21" fill="#a63723" font-weight="700">1</text>
+<text x="194" y="231" text-anchor="middle" font-size="16" fill="#173047" font-weight="400">#2</text>
+<text x="108" y="138" text-anchor="middle" font-size="17" fill="#173047" font-weight="700">After 00</text>
+<rect x="256" y="153" width="38" height="42" fill="#d9ecef" rx="5"/>
+<text x="275" y="181" text-anchor="middle" font-size="21" fill="#173047" font-weight="700">0</text>
+<rect x="297" y="153" width="38" height="42" fill="#d9ecef" rx="5"/>
+<text x="316" y="181" text-anchor="middle" font-size="21" fill="#173047" font-weight="700">1</text>
+<rect x="338" y="153" width="38" height="42" fill="#ffe7da" rx="5"/>
+<text x="357" y="181" text-anchor="middle" font-size="21" fill="#a63723" font-weight="700">0</text>
+<text x="401" y="180" text-anchor="middle" font-size="16" fill="#173047" font-weight="400">#3</text>
+<rect x="256" y="204" width="38" height="42" fill="#d9ecef" rx="5"/>
+<text x="275" y="232" text-anchor="middle" font-size="21" fill="#173047" font-weight="700">0</text>
+<rect x="297" y="204" width="38" height="42" fill="#d9ecef" rx="5"/>
+<text x="316" y="232" text-anchor="middle" font-size="21" fill="#173047" font-weight="700">1</text>
+<rect x="338" y="204" width="38" height="42" fill="#ffe7da" rx="5"/>
+<text x="357" y="232" text-anchor="middle" font-size="21" fill="#a63723" font-weight="700">1</text>
+<text x="401" y="231" text-anchor="middle" font-size="16" fill="#173047" font-weight="400">#5</text>
+<text x="315" y="138" text-anchor="middle" font-size="17" fill="#173047" font-weight="700">After 01</text>
+<rect x="463" y="153" width="38" height="42" fill="#d9ecef" rx="5"/>
+<text x="482" y="181" text-anchor="middle" font-size="21" fill="#173047" font-weight="700">1</text>
+<rect x="504" y="153" width="38" height="42" fill="#d9ecef" rx="5"/>
+<text x="523" y="181" text-anchor="middle" font-size="21" fill="#173047" font-weight="700">0</text>
+<rect x="545" y="153" width="38" height="42" fill="#ffe7da" rx="5"/>
+<text x="564" y="181" text-anchor="middle" font-size="21" fill="#a63723" font-weight="700">0</text>
+<text x="608" y="180" text-anchor="middle" font-size="16" fill="#173047" font-weight="400">#8</text>
+<rect x="463" y="204" width="38" height="42" fill="#d9ecef" rx="5"/>
+<text x="482" y="232" text-anchor="middle" font-size="21" fill="#173047" font-weight="700">1</text>
+<rect x="504" y="204" width="38" height="42" fill="#d9ecef" rx="5"/>
+<text x="523" y="232" text-anchor="middle" font-size="21" fill="#173047" font-weight="700">0</text>
+<rect x="545" y="204" width="38" height="42" fill="#ffe7da" rx="5"/>
+<text x="564" y="232" text-anchor="middle" font-size="21" fill="#a63723" font-weight="700">1</text>
+<text x="608" y="231" text-anchor="middle" font-size="16" fill="#173047" font-weight="400">#4</text>
+<text x="522" y="138" text-anchor="middle" font-size="17" fill="#173047" font-weight="700">After 10</text>
+<rect x="670" y="153" width="38" height="42" fill="#d9ecef" rx="5"/>
+<text x="689" y="181" text-anchor="middle" font-size="21" fill="#173047" font-weight="700">1</text>
+<rect x="711" y="153" width="38" height="42" fill="#d9ecef" rx="5"/>
+<text x="730" y="181" text-anchor="middle" font-size="21" fill="#173047" font-weight="700">1</text>
+<rect x="752" y="153" width="38" height="42" fill="#ffe7da" rx="5"/>
+<text x="771" y="181" text-anchor="middle" font-size="21" fill="#a63723" font-weight="700">0</text>
+<text x="815" y="180" text-anchor="middle" font-size="16" fill="#173047" font-weight="400">#7</text>
+<rect x="670" y="204" width="38" height="42" fill="#d9ecef" rx="5"/>
+<text x="689" y="232" text-anchor="middle" font-size="21" fill="#173047" font-weight="700">1</text>
+<rect x="711" y="204" width="38" height="42" fill="#d9ecef" rx="5"/>
+<text x="730" y="232" text-anchor="middle" font-size="21" fill="#173047" font-weight="700">1</text>
+<rect x="752" y="204" width="38" height="42" fill="#ffe7da" rx="5"/>
+<text x="771" y="232" text-anchor="middle" font-size="21" fill="#a63723" font-weight="700">1</text>
+<text x="815" y="231" text-anchor="middle" font-size="16" fill="#173047" font-weight="400">#6</text>
+<text x="729" y="138" text-anchor="middle" font-size="17" fill="#173047" font-weight="700">After 11</text>
+<text x="450" y="291" text-anchor="middle" font-size="17" fill="#173047" font-weight="400">Each row gives two history bits and one next bit. The number marks its starting position.</text>
+<text x="450" y="325" text-anchor="middle" font-size="18" fill="#a63723" font-weight="700">Here the block entropy is 3 bits, exactly log₂ 8.</text>
+</g></svg>

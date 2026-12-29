@@ -1,0 +1,8 @@
+Lean (version 4.24.0, x86_64-unknown-linux-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+'FirstPrimes.Dyadic.shift_detects' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.Dyadic.screen_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.Dyadic.odd_orbit_of_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.Dyadic.exact_filter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.Dyadic.unit_detects' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.Dyadic.unit_nonperiod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.Dyadic.covers_inv' depends on axioms: [propext, Classical.choice, Quot.sound]

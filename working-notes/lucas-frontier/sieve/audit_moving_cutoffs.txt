@@ -1,0 +1,5 @@
+maximal-slope jumps checked 43194
+odd squarefree cutoffs with at most three translates 2603
+cutoffs admitting constant parity 12
+largest exceptional modulus in this scan 57
+multiple-of-nine examples with a three-term relation 28
