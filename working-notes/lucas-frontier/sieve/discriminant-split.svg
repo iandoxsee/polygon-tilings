@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="320" viewBox="0 0 850 320" role="img" aria-labelledby="title desc"><title id="title">Two tests rule out every candidate</title><desc id="desc">P = 17,  Q = 56.  The discriminant is 65, so the second test can use five.</desc>
+<rect width="850" height="320" rx="16" fill="#f6f7f2"/>
+<g font-family="DejaVu Sans,sans-serif" fill="#17354b">
+<text x="28" y="42" text-anchor="start" fill="#17354b" font-size="24" font-weight="bold">Two tests rule out every candidate</text>
+<text x="28" y="76" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">P = 17,  Q = 56.  The discriminant is 65, so the second test can use five.</text>
+<text x="109" y="123" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">Candidate</text>
+<text x="378" y="123" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">Modulo eight</text>
+<text x="676" y="123" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">Modulo five</text>
+<rect x="28" y="140" width="162" height="46" rx="8" fill="#e5ebef"/>
+<text x="109.0" y="170.0" text-anchor="middle" fill="#17354b" font-size="20" font-weight="bold">1</text>
+<rect x="211" y="140" width="334" height="46" rx="8" fill="#f8e0d2"/>
+<text x="378.0" y="169.3" text-anchor="middle" fill="#963c1c" font-size="18" font-weight="bold">7 × 1 ≡ 7  ✗</text>
+<rect x="562" y="140" width="262" height="46" rx="8" fill="#d1ebe1"/>
+<text x="693.0" y="169.3" text-anchor="middle" fill="#135750" font-size="18" font-weight="bold">1 is a square</text>
+<rect x="28" y="196" width="162" height="46" rx="8" fill="#e5ebef"/>
+<text x="109.0" y="226.0" text-anchor="middle" fill="#17354b" font-size="20" font-weight="bold">7</text>
+<rect x="211" y="196" width="334" height="46" rx="8" fill="#d1ebe1"/>
+<text x="378.0" y="225.3" text-anchor="middle" fill="#135750" font-size="18" font-weight="bold">7 × 7 ≡ 1  ✓</text>
+<rect x="562" y="196" width="262" height="46" rx="8" fill="#f8e0d2"/>
+<text x="693.0" y="225.3" text-anchor="middle" fill="#963c1c" font-size="18" font-weight="bold">2 is a nonsquare</text>
+<text x="28" y="287" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">Every odd squarefree index greater than one therefore has a witness.</text>
+</g></svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="790" height="330" viewBox="0 0 790 330" font-family="DejaVu Sans,sans-serif" fill="#152c43" font-size="17" role="img" aria-labelledby="title desc">
+<title id="title">The first three divisors of 20 at the returning prime 1319</title>
+<desc id="desc">When P=4 and Q=5, the angle at H=33 is about 0.13 pi from a multiple of pi. Multiplying by four exceeds the quarter-circle limit.</desc>
+<rect width="790" height="330" rx="15" fill="#f6f8fc"/>
+<text x="28" y="38" font-size="23" font-weight="bold">A sign changes at the third test</text>
+<text x="28" y="72">P = 4,  Q = 5,  q = 1319,  H = 33.  Test the divisors 1, 2, 4, 5, 10, 20 of R.</text>
+<rect x="146" y="102" width="460" height="154" fill="#d4f1e9"/>
+<rect x="606" y="102" width="138" height="154" fill="#fce2d9"/>
+<path d="M606 88V268" stroke="#9d2819" stroke-dasharray="5,4" stroke-width="2"/>
+<g font-size="18">
+<text x="37" y="138">|δ|</text>
+<text x="37" y="184">2|δ|</text>
+<text x="37" y="230">4|δ|</text>
+</g>
+<path d="M146 132h119.36 M146 178h238.72" stroke="#00675b" stroke-width="9"/>
+<path d="M146 224h477.44" stroke="#ac3a22" stroke-width="9"/>
+<g fill="#00675b"><circle cx="265.36" cy="132" r="8"/><circle cx="384.72" cy="178" r="8"/></g>
+<circle cx="623.44" cy="224" r="8" fill="#ac3a22"/>
+<text x="282" y="138">0.130 π</text><text x="402" y="184">0.259 π</text>
+<text x="641" y="230" fill="#9d2819">0.519 π</text>
+<text x="146" y="293" fill="#00675b">First quadrant required at every test</text>
+<text x="606" y="293" fill="#9d2819" text-anchor="middle">π / 2</text>
+</svg>

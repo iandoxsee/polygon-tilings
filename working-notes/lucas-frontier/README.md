@@ -133,6 +133,14 @@ A separate [analysis of sign orbits](sieve/orbit-rank.md) shows how few square r
 
 ![Orders 15 and 30 supply distinct primes 89 and 59 at index 15.](sieve/many-witnesses.svg)
 
+**A test for real roots.** Fix $Q$ with $v_2(Q)=3$, or $v_2(Q)=4$ and $Q/16\not\equiv5\bmod8$. The [discriminant test](sieve/discriminant-split.md) gives witnesses simultaneously at every odd squarefree index greater than one for a density-one set of eligible $P$. The draft also covers powers of primes congruent to three modulo four for a wider range of $Q$.
+
+![A discriminant prime rules out the last candidate for P equal to 17 and Q equal to 56.](sieve/discriminant-split.svg)
+
+**A test for complex roots.** For a prime $q$ first appearing at $H$, the [angle argument](sieve/divisor-angle.md) bounds the possible failing exponents in $Hq^b$ under explicit congruence and divisor conditions. For instance it gives witnesses at every $25\cdot199^b$ with $b\ge2$ when $(P,Q)=(1,8)$.
+
+![An angle leaves the required quadrant at the third divisor.](sieve/divisor-angle.svg)
+
 **Lehmer sequences.** The [extension beyond Lucas sequences](sieve/lehmer-support.md) gives the same density-one conclusion for prime sets. A stronger bound on multiples still needs extra hypotheses. The example below shows where one proof loses the information it needs.
 
 ![Splitting both places in a larger field can reduce a positive height gap to zero.](sieve/lehmer-support.svg)
