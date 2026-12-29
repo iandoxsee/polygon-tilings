@@ -163,6 +163,12 @@ A separate [analysis of sign orbits](working-notes/lucas-frontier/sieve/orbit-ra
 
 ![The allowed size of the sine drops sevenfold at each step.](working-notes/lucas-frontier/sieve/angle-chain.svg)
 
+**Real roots and a prime power $Q\ge64$.** [Opposite signs](working-notes/lucas-frontier/sieve/opposite.md) and [three positive roots](working-notes/lucas-frontier/sieve/three-roots.md) cover sufficiently large odd indices where every prime occurs at least twice, apart from possible powers of a single prime congruent to three modulo four. The first draft uses cancellation at the two real embeddings. The second forces a local sign match and includes explicit bounds for some squarefree indices. Both are proof drafts for review.
+
+![Opposite signs at two real embeddings cancel. ](working-notes/lucas-frontier/sieve/opposite.svg)
+
+![At least one of three signs must match. ](working-notes/lucas-frontier/sieve/three-roots.svg)
+
 **Lehmer sequences.** The [extension beyond Lucas sequences](working-notes/lucas-frontier/sieve/lehmer-support.md) gives the same density-one conclusion for prime sets. A stronger bound on multiples still needs extra hypotheses. The example below shows where one proof loses the information it needs.
 
 ![Splitting both places in a larger field can reduce a positive height gap to zero.](working-notes/lucas-frontier/sieve/lehmer-support.svg)

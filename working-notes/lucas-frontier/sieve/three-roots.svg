@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="392" viewBox="0 0 850 392" role="img" aria-labelledby="title desc"><title id="title">At least one positive root has the right sign</title><desc id="desc">Compare each root with its leading term at the one prime dividing t.</desc>
+<rect width="850" height="392" rx="16" fill="#f6f7f2"/>
+<g font-family="DejaVu Sans,sans-serif" fill="#17354b">
+<text x="28" y="42" text-anchor="start" fill="#17354b" font-size="24" font-weight="bold">At least one positive root has the right sign</text>
+<text x="28" y="76" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">Compare each root with its leading term at the one prime dividing t.</text>
+<text x="143" y="115" text-anchor="middle" fill="#17354b" font-size="18" font-weight="bold">First factor</text>
+<text x="413" y="115" text-anchor="middle" fill="#17354b" font-size="18" font-weight="bold">Second factor</text>
+<text x="692" y="115" text-anchor="middle" fill="#17354b" font-size="18" font-weight="bold">Product</text>
+<rect x="34" y="130" width="218" height="42" rx="8" fill="#d1ebe1"/>
+<text x="143.0" y="156.95" text-anchor="middle" fill="#135750" font-size="17" font-weight="bold">+   matches</text>
+<rect x="304" y="130" width="218" height="42" rx="8" fill="#d1ebe1"/>
+<text x="413.0" y="156.95" text-anchor="middle" fill="#135750" font-size="17" font-weight="bold">+   matches</text>
+<rect x="583" y="130" width="218" height="42" rx="8" fill="#d1ebe1"/>
+<text x="692.0" y="156.95" text-anchor="middle" fill="#135750" font-size="17" font-weight="bold">+   matches</text>
+<text x="278" y="158" text-anchor="middle" fill="#17354b" font-size="21" font-weight="bold">×</text>
+<text x="552" y="158" text-anchor="middle" fill="#17354b" font-size="21" font-weight="bold">=</text>
+<rect x="34" y="183" width="218" height="42" rx="8" fill="#d1ebe1"/>
+<text x="143.0" y="209.95" text-anchor="middle" fill="#135750" font-size="17" font-weight="bold">+   matches</text>
+<rect x="304" y="183" width="218" height="42" rx="8" fill="#e5ebef"/>
+<text x="413.0" y="209.95" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">−   opposite</text>
+<rect x="583" y="183" width="218" height="42" rx="8" fill="#e5ebef"/>
+<text x="692.0" y="209.95" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">−   opposite</text>
+<text x="278" y="211" text-anchor="middle" fill="#17354b" font-size="21" font-weight="bold">×</text>
+<text x="552" y="211" text-anchor="middle" fill="#17354b" font-size="21" font-weight="bold">=</text>
+<rect x="34" y="236" width="218" height="42" rx="8" fill="#e5ebef"/>
+<text x="143.0" y="262.95" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">−   opposite</text>
+<rect x="304" y="236" width="218" height="42" rx="8" fill="#d1ebe1"/>
+<text x="413.0" y="262.95" text-anchor="middle" fill="#135750" font-size="17" font-weight="bold">+   matches</text>
+<rect x="583" y="236" width="218" height="42" rx="8" fill="#e5ebef"/>
+<text x="692.0" y="262.95" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">−   opposite</text>
+<text x="278" y="264" text-anchor="middle" fill="#17354b" font-size="21" font-weight="bold">×</text>
+<text x="552" y="264" text-anchor="middle" fill="#17354b" font-size="21" font-weight="bold">=</text>
+<rect x="34" y="289" width="218" height="42" rx="8" fill="#e5ebef"/>
+<text x="143.0" y="315.95" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">−   opposite</text>
+<rect x="304" y="289" width="218" height="42" rx="8" fill="#e5ebef"/>
+<text x="413.0" y="315.95" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">−   opposite</text>
+<rect x="583" y="289" width="218" height="42" rx="8" fill="#d1ebe1"/>
+<text x="692.0" y="315.95" text-anchor="middle" fill="#135750" font-size="17" font-weight="bold">+   matches</text>
+<text x="278" y="317" text-anchor="middle" fill="#17354b" font-size="21" font-weight="bold">×</text>
+<text x="552" y="317" text-anchor="middle" fill="#17354b" font-size="21" font-weight="bold">=</text>
+<text x="34" y="368" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">A single matching root lets us compare the local expansion with the real one.</text>
+</g></svg>

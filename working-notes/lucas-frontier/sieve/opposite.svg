@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="399" viewBox="0 0 850 399" role="img" aria-labelledby="title desc"><title id="title">When two signs disagree</title><desc id="desc">P = 126 and Q = 127. The bars show shares of the weight at one end.</desc>
+<rect width="850" height="399" rx="16" fill="#f6f7f2"/>
+<g font-family="DejaVu Sans,sans-serif" fill="#17354b">
+<text x="28" y="42" text-anchor="start" fill="#17354b" font-size="24" font-weight="bold">When two signs disagree</text>
+<text x="28" y="76" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">P = 126 and Q = 127. The bars show shares of the weight at one end.</text>
+<text x="28" y="121" text-anchor="start" fill="#17354b" font-size="18" font-weight="bold">Original equation</text>
+<rect x="28" y="139" width="391.68419378845147" height="50" rx="8" fill="#d1ebe1"/>
+<text x="223.84209689422573" y="169.95" text-anchor="middle" fill="#135750" font-size="17" font-weight="bold">Real place  +  49.8%</text>
+<rect x="423.68419378845147" y="139" width="394.31580621154853" height="50" rx="8" fill="#f8e0d2"/>
+<text x="620.8420968942257" y="169.95" text-anchor="middle" fill="#963c1c" font-size="17" font-weight="bold">127-adic place  −  50.2%</text>
+<text x="28" y="224" text-anchor="start" fill="#17354b" font-size="18" font-weight="bold">After factoring with square roots</text>
+<rect x="28" y="242" width="193.84209689422573" height="50" rx="8" fill="#d1ebe1"/>
+<text x="124.92104844711287" y="272.95" text-anchor="middle" fill="#135750" font-size="17" font-weight="bold">Real  +  24.9%</text>
+<rect x="225.84209689422573" y="242" width="193.84209689422573" height="50" rx="8" fill="#f8e0d2"/>
+<text x="322.7631453413386" y="272.95" text-anchor="middle" fill="#963c1c" font-size="17" font-weight="bold">Real  −  24.9%</text>
+<rect x="423.68419378845147" y="242" width="394.31580621154853" height="50" rx="8" fill="#e5ebef"/>
+<text x="620.8420968942257" y="272.95" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">Single 127-adic place  50.2%</text>
+<text x="28" y="333" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">The two real contributions cancel. The finite contribution survives with either sign.</text>
+<text x="28" y="365" text-anchor="start" fill="#17354b" font-size="16" font-weight="normal">These are the signs a hypothetical square would need in the difficult case.</text>
+</g></svg>
