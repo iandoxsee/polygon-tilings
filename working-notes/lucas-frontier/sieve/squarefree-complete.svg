@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="352" viewBox="0 0 850 352" role="img" aria-labelledby="title desc">
+<title id="title">Two ways to miss a whole number of periods</title>
+<desc id="desc">When q is one below or above 2Dh, the leftover position changes neither parity. The sign count gives zero and the character tests require one.</desc>
+<rect width="850" height="352" rx="16" fill="#f6f7f2"/>
+<g font-family="DejaVu Sans,sans-serif" fill="#17354b">
+<text x="30" y="41" font-size="24" font-weight="bold">How a returning prime forces a contradiction</text>
+<text x="30" y="72" font-size="16">A full period has h positions. Each row shows a block of q positions, with D = 1.</text>
+<g font-size="19" font-weight="bold">
+<text x="30" y="126">q = 2Dh − 1</text>
+<text x="30" y="198">q = 2Dh + 1</text>
+</g>
+<g fill="#22776e">
+<rect x="185" y="99" width="181" height="39" rx="5"/>
+<rect x="370" y="99" width="157" height="39" rx="5"/>
+<rect x="185" y="171" width="181" height="39" rx="5"/>
+<rect x="370" y="171" width="181" height="39" rx="5"/>
+</g>
+<g font-size="16" fill="white" text-anchor="middle">
+<text x="275" y="124">h</text><text x="449" y="124">h − 1</text>
+<text x="275" y="196">h</text><text x="461" y="196">h</text>
+</g>
+<rect x="531" y="100" width="19" height="37" rx="3" fill="none" stroke="#a45121" stroke-width="2" stroke-dasharray="4 3"/>
+<rect x="555" y="171" width="20" height="39" rx="3" fill="#b65d28"/>
+<g font-size="16">
+<text x="599" y="124">One missing position</text>
+<text x="599" y="196">One extra position</text>
+<text x="30" y="246">In both cases the adjustment contributes zero. The last partial block also cancels.</text>
+</g>
+<rect x="30" y="269" width="790" height="59" rx="8" fill="#e1e9ec"/>
+<g font-size="19" font-weight="bold" text-anchor="middle">
+<text x="228" y="305">Sign count gives 0</text><text x="425" y="305" fill="#93401b">≠</text><text x="625" y="305">Arithmetic requires 1</text>
+</g></g></svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="310" viewBox="0 0 850 310" role="img" aria-labelledby="title desc">
+<title id="title">Two conjugates control a common exponent</title>
+<desc id="desc">On the real line, two fixed nearby roots give distances to a large trace that differ by a constant. The same quotient argument works in a finite absolute value.</desc>
+<rect width="850" height="310" rx="15" fill="#f6f7f2"/>
+<g font-family="DejaVu Sans,sans-serif" fill="#17354b">
+<text x="30" y="42" font-size="24" font-weight="700">Two roots control the common exponent</text>
+<text x="30" y="75" font-size="17">The real case illustrates why the quotient gets close to one.</text>
+<path d="M53 149 H801" stroke="#637487" stroke-width="2"/>
+<path d="M87 132 V119 H181 V132 M87 166 V181 H742 V166 M181 197 V211 H742 V197" fill="none" stroke="#146b61" stroke-width="3"/>
+<path d="M181 157 V193 M742 157 V193" stroke="#637487" stroke-dasharray="3 4"/>
+<circle cx="87" cy="149" r="6" fill="#146b61"/>
+<circle cx="181" cy="149" r="6" fill="#146b61"/>
+<circle cx="742" cy="149" r="6" fill="#17354b"/>
+<text x="134" y="109" font-size="16" text-anchor="middle">fixed gap</text>
+<text x="56" y="144" font-size="19">ξ₁</text>
+<text x="193" y="144" font-size="19">ξ₂</text>
+<text x="743" y="132" text-anchor="middle" font-size="19">x</text>
+<text x="414" y="174" font-size="17" text-anchor="middle">x − ξ₁</text>
+<text x="462" y="204" font-size="17" text-anchor="middle">x − ξ₂</text>
+<rect x="30" y="238" width="790" height="50" rx="6" fill="#dcefe7"/>
+<text x="425" y="270" font-size="19" font-weight="700" text-anchor="middle">(x − ξ₁) / (x − ξ₂) = 1 + (ξ₂ − ξ₁) / (x − ξ₂)</text>
+</g></svg>

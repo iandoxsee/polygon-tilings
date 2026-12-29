@@ -6,6 +6,38 @@ In the Lucas sequence $U_0=0$, $U_1=1$, $U_{n+2}=PU_{n+1}-QU_n$, ask whether a p
 
 An old prime can occur again. A new prime with an odd exponent cannot be cancelled by multiplying by earlier terms. This explains the link to square products. The original [Lean theorem](../lean/proof.md) gives a witness at **every** $n\ge13$ when both coefficients are odd and $P^2>4Q$. Here we investigate what survives when we leave that setting.
 
+**Lucas sequences · Every squarefree index above 30 in one complex-root family**
+
+A [proof draft](sieve/squarefree-complete.md) gives a new prime outside the discriminant with odd exponent whenever $P,Q$ are coprime nonzero integers, $Q\equiv2\pmod4$, $P^2<4Q$, and the index is squarefree and greater than 30. The example $P=1,Q=2$ fails at 30. The number of prime factors is unrestricted. [Lean](sieve/ReturnBlocks.lean) verifies the final counting contradiction for one sign, conditional on the arithmetic inputs.
+
+![A missing or extra position leaves the sign count even when the arithmetic requires odd parity.](sieve/squarefree-complete.svg)
+
+**A second check using the angle between the roots**
+
+For the same coefficients and at least three distinct odd prime factors at a squarefree index, the [angle comparison](sieve/quarter-return.md) treats a largest prime congruent to 1 modulo 4. Two tests of the same angle put it in opposite halves.
+
+![The paired sign tests and the Jacobi test impose incompatible halves.](sieve/quarter-return.svg)
+
+**Lucas and Lehmer sequences · Prime powers with arbitrary exponents**
+
+For a fixed coprime nondegenerate sequence and any chosen exponent $a\ge1$, a [sieve argument](sieve/power-box.md) bounds the number of exceptional primes $p\le X$ at $p^a$ by $O(X^{7/10}\log X)$. The bound is uniform in $a$. It also treats a fixed number of varying primes. A different exponent could fail at each prime, so this still leaves a gap to Granville’s conjecture.
+
+![Small fractional multipliers control the character sum even for large exponents.](sieve/power-box.svg)
+
+**What if the sequence itself varies?**
+
+Fix the allowed prime divisors of $Q$ and of the index $n$. A [height argument](sieve/uniform-gcd.md) proposes that only finitely many triples of parameters and index can have new prime exponents with gcd different from one, including the empty list. It requires $\varphi(n)\ge4$ for Lucas sequences and $\varphi(n)\ge6$ for Lehmer sequences. Both thresholds have counterexamples below them.
+
+![The ratio of two trace factors approaches one when their common input becomes large.](sieve/uniform-gcd.svg)
+
+**Lean · Removing the old primes**
+
+The [formal reductions](sieve/valuations.md) apply to coprime Lucas sequences of either discriminant sign with no vanishing positive term. If $p$ avoids the discriminant, absence of an odd-exponent witness at $p^a$ is equivalent to the absolute quotient by the preceding term at $p^{a-1}$ being a square.
+
+![At Pell index nine, dividing by the third term leaves the new prime 197.](sieve/valuations.svg)
+
+[Research checkpoint and reproducible checks](sieve/checkpoint-blocks.md). Ian Doxsee used Astra 6.3 extensively in these drafts. The older entries below record intermediate results and their scope at the time of writing.
+
 **Lucas and Lehmer sequences · One large prime, either sign of the discriminant**
 
 Fix any coprime nondegenerate sequence and any positive integer $M$. Our [height argument](sieve/free-prime.md) gives a proposed effective threshold beyond which **every prime $p$ works at index $Mp$**. Here “works” means a new prime outside the discriminant appears with odd exponent. It also treats sufficiently large indices $n$ with $\operatorname{rad}(n)\le c\log n/\log\log n$ for a sequence-dependent $c>0$. The radical counts each prime factor once. [Lean](sieve/OrderDrop.lean) checks the local order calculation. The height estimates remain on paper.

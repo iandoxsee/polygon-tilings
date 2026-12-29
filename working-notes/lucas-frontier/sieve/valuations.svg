@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="288" viewBox="0 0 850 288" role="img" aria-labelledby="title desc">
+<title id="title">A Pell example at a prime square</title>
+<desc id="desc">The third term is 5 and the ninth term is 985. The quotient is the new prime 197.</desc>
+<rect width="850" height="288" rx="15" fill="#f6f7f2"/>
+<g font-family="DejaVu Sans,sans-serif" fill="#17354b">
+<text x="30" y="42" font-size="24" font-weight="700">Which factors are new at index 9?</text>
+<text x="30" y="74" font-size="17">The Pell recurrence starts with 0, 1 and adds twice the last term to the one before it.</text>
+<g text-anchor="middle">
+<rect x="32" y="102" width="219" height="101" rx="7" fill="#e2ebf2"/>
+<text x="141" y="135" font-size="18">Index 9</text>
+<text x="141" y="179" font-size="30" font-weight="700">985</text>
+<text x="286" y="165" font-size="35">÷</text>
+<rect x="321" y="102" width="168" height="101" rx="7" fill="#e2ebf2"/>
+<text x="405" y="135" font-size="18">Index 3</text>
+<text x="405" y="179" font-size="30" font-weight="700">5</text>
+<text x="525" y="165" font-size="35">=</text>
+<rect x="561" y="102" width="259" height="101" rx="7" fill="#dcf0e7"/>
+<text x="691" y="135" font-size="18">New prime</text>
+<text x="691" y="179" font-size="30" font-weight="700" fill="#146b61">197</text>
+<text x="425" y="251" font-size="17" font-weight="700">The old factor 5 cancels. The prime 197 occurs to exponent one.</text>
+</g></g></svg>

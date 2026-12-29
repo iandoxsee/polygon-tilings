@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="292" viewBox="0 0 850 292" role="img" aria-labelledby="title desc">
+<title id="title">The folded angle would have to lie in both halves</title>
+<desc id="desc">For q equal to 1 modulo 8, the paired test places the folded angle below one half, while the adjacent angles put it above one half.</desc>
+<rect width="850" height="292" rx="15" fill="#f6f7f2"/>
+<g fill="#17354b" font-family="DejaVu Sans,sans-serif">
+<text x="30" y="40" font-weight="700" font-size="23">A contradiction when q = 1 modulo 8</text>
+<text x="30" y="73" font-size="17">The folded angle is the distance from qξ/π to the nearest even integer.</text>
+<rect x="250" y="102" width="560" height="46" rx="5" fill="#e5e9ed"/>
+<rect x="250" y="163" width="560" height="46" rx="5" fill="#e5e9ed"/>
+<rect x="250" y="102" width="280" height="46" rx="5" fill="#146b61"/>
+<rect x="530" y="163" width="280" height="46" rx="5" fill="#27577b"/>
+<path d="M530 91V222" stroke="#17354b" stroke-width="2" stroke-dasharray="4 5"/>
+<g font-size="18" font-weight="700">
+<text x="30" y="132">Paired sign test</text>
+<text x="30" y="193">Adjacent angles</text>
+<g text-anchor="middle" fill="#fff">
+<text x="390" y="132">Below one half</text>
+<text x="670" y="193">Above one half</text>
+</g></g>
+<g text-anchor="middle" font-size="17">
+<text x="250" y="235">0</text><text x="530" y="235">1/2</text><text x="810" y="235">1</text>
+<text x="425" y="272">The midpoint is excluded because the angle ratio is irrational.</text>
+</g></g></svg>
