@@ -129,6 +129,10 @@ A separate [analysis of sign orbits](sieve/orbit-rank.md) shows how few square r
 
 ![The divisors of 30 in the Pell sequence.](sieve/radical-budget.svg)
 
+**Multiple first divisors.** The [Lehmer argument](sieve/many-witnesses.md) gives at least two new odd-valuation primes at every odd squarefree composite index when $Q=16a^2$ with $a$ odd. Both root types work. Further samples can give arbitrarily many witnesses as the sequence varies. The [Lean checks](sieve/four-neighbors.md) cover the neighboring-index contradiction and sampling step of the earlier Lucas argument, assuming the arithmetic tests.
+
+![Orders 15 and 30 supply distinct primes 89 and 59 at index 15.](sieve/many-witnesses.svg)
+
 **Lehmer sequences.** The [extension beyond Lucas sequences](sieve/lehmer-support.md) gives the same density-one conclusion for prime sets. A stronger bound on multiples still needs extra hypotheses. The example below shows where one proof loses the information it needs.
 
 ![Splitting both places in a larger field can reduce a positive height gap to zero.](sieve/lehmer-support.svg)

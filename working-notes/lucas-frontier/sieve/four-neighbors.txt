@@ -1,0 +1,36 @@
+Lean (version 4.24.0, x86_64-unknown-linux-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+'FirstPrimes.FourNeighbors.odd_negate_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.FourNeighbors.stride_two_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.FourNeighbors.symbols_of_factors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.FourNeighbors.forward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.FourNeighbors.backward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.FourNeighbors.Tested.clean_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.FourNeighbors.Tested.clean_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.FourNeighbors.tests_forward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.FourNeighbors.tests_backward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.FourNeighbors.signed_mod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.FourNeighbors.incompatible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.FourNeighbors.stride_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+@incompatible : ∀ {q : ℕ} [Fact (Nat.Prime q)] {P Q A y D : ℤ},
+  A % 8 = 5 →
+    0 < P →
+      Tested A P →
+        ((A = ↑q * y ^ 2 ∧
+              ∃ j,
+                ↑q ∣ FirstPrimes.Lucas.U P (-Q) j ∧
+                  Tested A (FirstPrimes.Lucas.V P (-Q) j) ∧ Tested A (FirstPrimes.Lucas.V P (-Q) (j + 1))) ∨
+            A = -↑q * y ^ 2 ∧
+              P ^ 2 - 4 * Q < 0 ∧
+                Q = 4 * D ∧
+                  Tested A D ∧
+                    ∃ k,
+                      ↑q ∣ FirstPrimes.Lucas.U P (-Q) (k + 1) ∧
+                        Tested A (FirstPrimes.Lucas.V P (-Q) (k + 1)) ∧
+                          Tested A (FirstPrimes.Lucas.V P (-Q) k) ∧ Tested A (FirstPrimes.Lucas.U P (-Q) k)) →
+          False
+@stride_two : ∀ {P Q : ℤ} {m : ℕ},
+  0 < m →
+    IsCoprime P (-Q) →
+      Q % 4 = 2 →
+        (∀ (p t : ℤ), IsCoprime p (-t) → t % 8 = 4 → ∃ l, FirstPrimes.Lucas.OddAt p (-t) l (2 * m)) →
+          ∃ l, FirstPrimes.Lucas.OddAt P (-Q) l (4 * m)

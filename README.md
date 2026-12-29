@@ -147,6 +147,10 @@ A separate [analysis of sign orbits](working-notes/lucas-frontier/sieve/orbit-ra
 
 ![The divisors of 30 in the Pell sequence.](working-notes/lucas-frontier/sieve/radical-budget.svg)
 
+**Multiple first divisors.** The [Lehmer argument](working-notes/lucas-frontier/sieve/many-witnesses.md) gives at least two new odd-valuation primes at every odd squarefree composite index when $Q=16a^2$ with $a$ odd. Both root types work. Further samples can give arbitrarily many witnesses as the sequence varies. The [Lean checks](working-notes/lucas-frontier/sieve/four-neighbors.md) cover the neighboring-index contradiction and sampling step of the earlier Lucas argument, assuming the arithmetic tests.
+
+![Orders 15 and 30 supply distinct primes 89 and 59 at index 15.](working-notes/lucas-frontier/sieve/many-witnesses.svg)
+
 **Lehmer sequences.** The [extension beyond Lucas sequences](working-notes/lucas-frontier/sieve/lehmer-support.md) gives the same density-one conclusion for prime sets. A stronger bound on multiples still needs extra hypotheses. The example below shows where one proof loses the information it needs.
 
 ![Splitting both places in a larger field can reduce a positive height gap to zero.](working-notes/lucas-frontier/sieve/lehmer-support.svg)

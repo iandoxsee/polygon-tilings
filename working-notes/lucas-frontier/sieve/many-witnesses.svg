@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="334" viewBox="0 0 850 334" role="img" aria-labelledby="title desc"><title id="title">Two different orders lead to the same first index</title><desc id="desc">For P = 1 and Q = 16, take u + v = 3 and uv = 4. The Lucas roots are u² and v².</desc>
+<rect width="850" height="334" rx="16" fill="#f6f7f2"/>
+<g font-family="DejaVu Sans,sans-serif" fill="#17354b">
+<text x="28" y="42" text-anchor="start" fill="#17354b" font-size="24" font-weight="bold">Two different orders lead to the same first index</text>
+<text x="28" y="76" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">For P = 1 and Q = 16, take u + v = 3 and uv = 4. The Lucas roots are u² and v².</text>
+<text x="135" y="123" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">Original order</text>
+<text x="410" y="123" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">Cyclotomic value</text>
+<text x="697" y="123" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">Order after squaring</text>
+<rect x="28" y="140" width="214" height="46" rx="8" fill="#e5ebef"/>
+<text x="135.0" y="170.0" text-anchor="middle" fill="#17354b" font-size="20" font-weight="bold">15</text>
+<rect x="293" y="140" width="234" height="46" rx="8" fill="#e5ebef"/>
+<text x="410.0" y="169.3" text-anchor="middle" fill="#17354b" font-size="18" font-weight="bold">445 = 5 × 89</text>
+<rect x="578" y="140" width="246" height="46" rx="8" fill="#d1ebe1"/>
+<text x="701.0" y="169.3" text-anchor="middle" fill="#135750" font-size="18" font-weight="bold">15 at prime 89</text>
+<text x="266" y="170" text-anchor="middle" fill="#17354b" font-size="21" font-weight="bold">→</text>
+<text x="552" y="170" text-anchor="middle" fill="#17354b" font-size="21" font-weight="bold">→</text>
+<rect x="28" y="196" width="214" height="46" rx="8" fill="#e5ebef"/>
+<text x="135.0" y="226.0" text-anchor="middle" fill="#17354b" font-size="20" font-weight="bold">30</text>
+<rect x="293" y="196" width="234" height="46" rx="8" fill="#e5ebef"/>
+<text x="410.0" y="225.3" text-anchor="middle" fill="#17354b" font-size="18" font-weight="bold">−59</text>
+<rect x="578" y="196" width="246" height="46" rx="8" fill="#d1ebe1"/>
+<text x="701.0" y="225.3" text-anchor="middle" fill="#135750" font-size="18" font-weight="bold">15 at prime 59</text>
+<text x="266" y="226" text-anchor="middle" fill="#17354b" font-size="21" font-weight="bold">→</text>
+<text x="552" y="226" text-anchor="middle" fill="#17354b" font-size="21" font-weight="bold">→</text>
+<text x="28" y="292" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">Both 89 and 59 occur exactly once in U₁₅. Neither divides any earlier positive term.</text>
+</g></svg>
