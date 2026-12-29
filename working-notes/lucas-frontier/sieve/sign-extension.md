@@ -74,6 +74,8 @@ $$
 $$
 The rational factor cancels. Since $a$ ranges freely modulo $q$, the signs of $\operatorname{Norm}_{K_N/K_q} A$ are constant. As in [§1 of the sign-fiber argument](sign-fibers.md#1-projecting-a-self-pairing), this constant is exactly the parity $E$ of the potential odd valuation over $q$. Equation (3) there follows unchanged. The exclusions of a return and of separated nontrivial endpoints in §2 there now apply.
 
+The [cyclic implication](CyclicSigns.lean) has been checked in Lean. See [the oriented signs](oriented.md) for what fails if we drop the Frobenius condition and a test retaining the signs of the original embeddings.
+
 ## 4. Completing the witness argument
 
 For real roots use [Granville, Theorem 3](https://arxiv.org/abs/1212.6306). For squarefree indices use the [squarefree result](squarefree-complete.md). For one odd prime or $q<7$ use [the prime-power synthesis](binary-prime.md) or [small supports](deep-digits.md).

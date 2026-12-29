@@ -255,6 +255,10 @@ A separate [analysis of sign orbits](sieve/orbit-rank.md) shows how few square r
 
 ![Descent to a smaller pair of integers.](sieve/return-turn.svg)
 
+**A test using both signs.** The [oriented sign calculation](sieve/oriented.md) gives a necessary overlap condition independent of the order of two. At 29 an artificial vector passes the projected tests while the actual list of signs reveals an obstruction. The [finite check](sieve/audit_oriented.py) covers 1,660 pairs. [Lean](sieve/CyclicSigns.lean) verifies the earlier cyclic projection implication under its stated power-of-two hypothesis. [Verification log](sieve/cyclic-signs-lean.txt).
+
+![Two lifts at 29 that become identical after projection.](sieve/oriented.svg)
+
 **Lehmer sequences.** The [extension beyond Lucas sequences](sieve/lehmer-support.md) gives the same density-one conclusion for prime sets. A stronger bound on multiples still needs extra hypotheses. The example below shows where one proof loses the information it needs.
 
 ![Splitting both places in a larger field can reduce a positive height gap to zero.](sieve/lehmer-support.svg)
