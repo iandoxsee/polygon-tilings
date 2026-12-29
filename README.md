@@ -50,6 +50,14 @@ The [explicit height estimate](working-notes/lucas-frontier/sieve/height-gap.md)
 
 ![Halving the gap from an even split quadruples the required height per degree.](working-notes/lucas-frontier/sieve/height-gap.svg)
 
+**All exponents on most supports.** Fix any coprime nondegenerate Lucas sequence, real or complex. [A new proof draft](working-notes/lucas-frontier/sieve/supports.md) gives a witness for every index built from a given set of primes with all exponents at least two, apart from a density-zero set of prime sets ordered by their product. A single unsuccessful exponent choice counts against the entire set.
+
+![One qualifying support covers an entire grid of exponents.](working-notes/lucas-frontier/sieve/supports.svg)
+
+The [cyclic-field proof](working-notes/lucas-frontier/sieve/aligned.md) gives a positive proportion of moving primes for **every** real-root sequence at prime squares. It splits the cyclotomic factor and matches signs between two pieces at a time. Both proofs await independent external review.
+
+![Aligning one column forces some pair of rows to agree on more than half the weight.](working-notes/lucas-frontier/sieve/aligned.svg)
+
 **Squareful indices.** A [coefficient density argument](working-notes/lucas-frontier/sieve/coefficient-density.md) gives witnesses at every sufficiently large squareful index for almost every real-root sequence in the boxes $|P|\le B$, $|Q|\le B^2$. The threshold may depend on the sequence. For complex roots an old prime can still intervene.
 
 ![A divisor near the square root forces two large primes into restricted ranges.](working-notes/lucas-frontier/sieve/coefficient-density.svg)

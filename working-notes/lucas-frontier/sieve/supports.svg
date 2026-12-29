@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="380" viewBox="0 0 850 380" role="img" aria-labelledby="title desc"><title id="title">One support, every choice of exponents</title><desc id="desc">For a squarefree support R = p × q, each cell represents a different index.</desc>
+<rect width="850" height="380" rx="16" fill="#f6f7f2"/>
+<g font-family="DejaVu Sans,sans-serif" fill="#17354b">
+<text x="28" y="42" text-anchor="start" fill="#17354b" font-size="24" font-weight="bold">One support, every choice of exponents</text>
+<text x="28" y="76" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">For a squarefree support R = p × q, each cell represents a different index.</text>
+<text x="152" y="117" text-anchor="start" fill="#17354b" font-size="16" font-weight="bold">Exponent of q</text>
+<text x="126" y="148" text-anchor="middle" fill="#17354b" font-size="16" font-weight="bold">2</text>
+<text x="196" y="148" text-anchor="middle" fill="#17354b" font-size="16" font-weight="bold">3</text>
+<text x="266" y="148" text-anchor="middle" fill="#17354b" font-size="16" font-weight="bold">4</text>
+<text x="336" y="148" text-anchor="middle" fill="#17354b" font-size="16" font-weight="bold">…</text>
+<text x="70" y="180" text-anchor="middle" fill="#17354b" font-size="16" font-weight="bold">2</text>
+<rect x="96" y="158" width="60" height="35" rx="8" fill="#d1ebe1"/>
+<text x="126.0" y="181.45" text-anchor="middle" fill="#135750" font-size="17" font-weight="bold">p²q²</text>
+<rect x="166" y="158" width="60" height="35" rx="8" fill="#d1ebe1"/>
+<text x="196.0" y="181.45" text-anchor="middle" fill="#135750" font-size="17" font-weight="bold">p²q³</text>
+<rect x="236" y="158" width="60" height="35" rx="8" fill="#d1ebe1"/>
+<text x="266.0" y="181.45" text-anchor="middle" fill="#135750" font-size="17" font-weight="bold">p²q⁴</text>
+<rect x="306" y="158" width="60" height="35" rx="8" fill="#e5ebef"/>
+<text x="336.0" y="181.45" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">…</text>
+<text x="70" y="223" text-anchor="middle" fill="#17354b" font-size="16" font-weight="bold">3</text>
+<rect x="96" y="201" width="60" height="35" rx="8" fill="#d1ebe1"/>
+<text x="126.0" y="224.45" text-anchor="middle" fill="#135750" font-size="17" font-weight="bold">p³q²</text>
+<rect x="166" y="201" width="60" height="35" rx="8" fill="#d1ebe1"/>
+<text x="196.0" y="224.45" text-anchor="middle" fill="#135750" font-size="17" font-weight="bold">p³q³</text>
+<rect x="236" y="201" width="60" height="35" rx="8" fill="#d1ebe1"/>
+<text x="266.0" y="224.45" text-anchor="middle" fill="#135750" font-size="17" font-weight="bold">p³q⁴</text>
+<rect x="306" y="201" width="60" height="35" rx="8" fill="#e5ebef"/>
+<text x="336.0" y="224.45" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">…</text>
+<text x="70" y="266" text-anchor="middle" fill="#17354b" font-size="16" font-weight="bold">4</text>
+<rect x="96" y="244" width="60" height="35" rx="8" fill="#d1ebe1"/>
+<text x="126.0" y="267.45" text-anchor="middle" fill="#135750" font-size="17" font-weight="bold">p⁴q²</text>
+<rect x="166" y="244" width="60" height="35" rx="8" fill="#d1ebe1"/>
+<text x="196.0" y="267.45" text-anchor="middle" fill="#135750" font-size="17" font-weight="bold">p⁴q³</text>
+<rect x="236" y="244" width="60" height="35" rx="8" fill="#d1ebe1"/>
+<text x="266.0" y="267.45" text-anchor="middle" fill="#135750" font-size="17" font-weight="bold">p⁴q⁴</text>
+<rect x="306" y="244" width="60" height="35" rx="8" fill="#e5ebef"/>
+<text x="336.0" y="267.45" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">…</text>
+<text x="70" y="309" text-anchor="middle" fill="#17354b" font-size="16" font-weight="bold">…</text>
+<rect x="96" y="287" width="60" height="35" rx="8" fill="#e5ebef"/>
+<text x="126.0" y="310.45" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">…</text>
+<rect x="166" y="287" width="60" height="35" rx="8" fill="#e5ebef"/>
+<text x="196.0" y="310.45" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">…</text>
+<rect x="236" y="287" width="60" height="35" rx="8" fill="#e5ebef"/>
+<text x="266.0" y="310.45" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">…</text>
+<rect x="306" y="287" width="60" height="35" rx="8" fill="#e5ebef"/>
+<text x="336.0" y="310.45" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">…</text>
+<text x="427" y="159" text-anchor="start" fill="#17354b" font-size="18" font-weight="bold">Count R as successful only if</text>
+<text x="427" y="188" text-anchor="start" fill="#17354b" font-size="18" font-weight="bold">every cell has a witness.</text>
+<text x="427" y="247" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">The density is over all squarefree R,</text>
+<text x="427" y="274" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">including supports with many primes.</text>
+<text x="26" y="357" text-anchor="start" fill="#17354b" font-size="16" font-weight="normal">Rows give the exponent of p. This is the test, not a claim for every pair.</text>
+</g></svg>
