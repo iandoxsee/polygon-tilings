@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="347" viewBox="0 0 850 347" role="img" aria-labelledby="title desc">
+<title id="title">Choose 3 and 7 from the cofactor</title><desc id="desc">Example with h = 21L. The remaining factor L can contain arbitrarily many other primes.</desc>
+<rect width="850" height="347" rx="15" fill="#f6f7f2"/><g font-family="DejaVu Sans,sans-serif">
+<text x="29" y="41" text-anchor="start" fill="#17354b" font-size="24" font-weight="700">Choose 3 and 7 from the cofactor</text>
+<text x="30" y="72" text-anchor="start" fill="#17354b" font-size="16" font-weight="400">Example with h = 21L. The remaining factor L can contain arbitrarily many other primes.</text>
+<text x="32" y="119" text-anchor="start" fill="#17354b" font-size="16" font-weight="700">Position mod 21</text>
+<rect x="195" y="92" width="46" height="40" rx="5" fill="#e2ebf2"/>
+<text x="218" y="119" text-anchor="middle" fill="#17354b" font-size="18" font-weight="700">1</text>
+<rect x="247" y="92" width="46" height="40" rx="5" fill="#e2ebf2"/>
+<text x="270" y="119" text-anchor="middle" fill="#17354b" font-size="18" font-weight="700">2</text>
+<rect x="299" y="92" width="46" height="40" rx="5" fill="#e2ebf2"/>
+<text x="322" y="119" text-anchor="middle" fill="#17354b" font-size="18" font-weight="700">4</text>
+<rect x="351" y="92" width="46" height="40" rx="5" fill="#e2ebf2"/>
+<text x="374" y="119" text-anchor="middle" fill="#17354b" font-size="18" font-weight="700">5</text>
+<rect x="403" y="92" width="46" height="40" rx="5" fill="#e2ebf2"/>
+<text x="426" y="119" text-anchor="middle" fill="#17354b" font-size="18" font-weight="700">8</text>
+<rect x="455" y="92" width="46" height="40" rx="5" fill="#e2ebf2"/>
+<text x="478" y="119" text-anchor="middle" fill="#17354b" font-size="18" font-weight="700">10</text>
+<rect x="507" y="92" width="46" height="40" rx="5" fill="#e2ebf2"/>
+<text x="530" y="119" text-anchor="middle" fill="#17354b" font-size="18" font-weight="700">11</text>
+<rect x="559" y="92" width="46" height="40" rx="5" fill="#e2ebf2"/>
+<text x="582" y="119" text-anchor="middle" fill="#17354b" font-size="18" font-weight="700">13</text>
+<rect x="611" y="92" width="46" height="40" rx="5" fill="#e2ebf2"/>
+<text x="634" y="119" text-anchor="middle" fill="#17354b" font-size="18" font-weight="700">16</text>
+<rect x="663" y="92" width="46" height="40" rx="5" fill="#e2ebf2"/>
+<text x="686" y="119" text-anchor="middle" fill="#17354b" font-size="18" font-weight="700">17</text>
+<rect x="715" y="92" width="46" height="40" rx="5" fill="#e2ebf2"/>
+<text x="738" y="119" text-anchor="middle" fill="#17354b" font-size="18" font-weight="700">19</text>
+<rect x="767" y="92" width="46" height="40" rx="5" fill="#e2ebf2"/>
+<text x="790" y="119" text-anchor="middle" fill="#17354b" font-size="18" font-weight="700">20</text>
+<text x="429" y="161" text-anchor="middle" fill="#17354b" font-size="16" font-weight="700">One unknown bit at each position, shared by all three levels</text>
+<rect x="31" y="179" width="255" height="74" rx="5" fill="#dcf0e7"/>
+<text x="158" y="209" text-anchor="middle" fill="#146b61" font-size="18" font-weight="700">Divisor 3</text>
+<text x="158" y="236" text-anchor="middle" fill="#146b61" font-size="17" font-weight="400">1 equation</text>
+<rect x="296" y="179" width="255" height="74" rx="5" fill="#dcf0e7"/>
+<text x="423" y="209" text-anchor="middle" fill="#146b61" font-size="18" font-weight="700">Divisor 7</text>
+<text x="423" y="236" text-anchor="middle" fill="#146b61" font-size="17" font-weight="400">5 equations</text>
+<rect x="561" y="179" width="255" height="74" rx="5" fill="#dcf0e7"/>
+<text x="688" y="209" text-anchor="middle" fill="#146b61" font-size="18" font-weight="700">Divisor 21</text>
+<text x="688" y="236" text-anchor="middle" fill="#146b61" font-size="17" font-weight="400">11 equations</text>
+<rect x="31" y="273" width="785" height="51" rx="5" fill="#146b61"/>
+<text x="424" y="305" text-anchor="middle" fill="white" font-size="20" font-weight="700">No assignment of the 12 bits satisfies all 17 equations.</text>
+</g></svg>

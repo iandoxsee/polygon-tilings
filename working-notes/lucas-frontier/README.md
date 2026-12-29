@@ -12,6 +12,12 @@ For coprime nonzero integers $P,Q$ with $Q\equiv2\bmod4$ and $P^2<4Q$, the [pair
 
 ![Twelve tests eliminate all candidate pairs at cofactor 105](sieve/bridge.svg)
 
+**Lucas sequences · Testing two factors at a time**
+
+The [joint test](sieve/pair_span.md) covers an unbounded family. Take an odd squarefree index $N=hq$ with largest prime $q$. If two distinct prime factors of $h$ have product between 21 and 300, the draft gives a prime appearing for the first time with odd exponent at $N$, and another at $2N$. It assumes coprime nonzero $P,Q$ with $Q\equiv2\bmod4$ and $P^2<4Q$. The [Lean check](sieve/Pair21.lean) verifies the finite contradiction for $h=21L$ with $L>1$. Proving the test for every pair remains open.
+
+![The same twelve position counts must meet three sets of equations](sieve/pair_span.svg)
+
 ## How far can the sign tests go?
 
 These five results concern the Lucas sequence $U_0=0$, $U_1=1$, $U_{n+2}=PU_{n+1}-QU_n$ with coprime nonzero $P,Q$, $Q\equiv2\bmod4$ and $P^2<4Q$. We want a prime outside the discriminant that first appears at a given index and has odd exponent there. The [general conjecture](https://arxiv.org/abs/1212.6306) remains open. These are working drafts for review.

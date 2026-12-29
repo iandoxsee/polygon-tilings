@@ -1,0 +1,3 @@
+Pairs tested 53
+unresolved 3 5 [(5, (7, 1)), (5, (8, 1)), (9, (7, 1)), (9, (8, 1))]
+systems tested 1302250

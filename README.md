@@ -24,6 +24,12 @@ At every Fibonacci index from 13 onward, some prime appears for the first time w
 
 ![Two example indices lead to one parity contradiction](working-notes/fibonacci/unrestricted.svg)
 
+**Lucas sequences · Testing two factors at a time**
+
+The [joint test](working-notes/lucas-frontier/sieve/pair_span.md) covers an unbounded family. Take an odd squarefree index $N=hq$ with largest prime $q$. If two distinct prime factors of $h$ have product between 21 and 300, the draft gives a prime appearing for the first time with odd exponent at $N$, and another at $2N$. It assumes coprime nonzero $P,Q$ with $Q\equiv2\bmod4$ and $P^2<4Q$. The [Lean check](working-notes/lucas-frontier/sieve/Pair21.lean) verifies the finite contradiction for $h=21L$ with $L>1$. Proving the test for every pair remains open.
+
+![The same twelve position counts must meet three sets of equations](working-notes/lucas-frontier/sieve/pair_span.svg)
+
 **Lucas sequences · Closing the gap at 105**
 
 For coprime nonzero integers $P,Q$ with $Q\equiv2\bmod4$ and $P^2<4Q$, the [paired test](working-notes/lucas-frontier/sieve/bridge.md) gives a proposed proof for **every prime $q>105$** at both $105q$ and $210q$. It removes the last possible exceptions left by the smaller-field density bound below. More generally, the calculation treats every odd cofactor from 11 through 2,999 when $q$ is congruent to $1$ or $-1$ modulo that cofactor. There is no upper bound on the prime.
