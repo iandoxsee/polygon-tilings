@@ -6,6 +6,12 @@ In the Lucas sequence $U_0=0$, $U_1=1$, $U_{n+2}=PU_{n+1}-QU_n$, ask whether a p
 
 An old prime can occur again. A new prime with an odd exponent cannot be cancelled by multiplying by earlier terms. This explains the link to square products. The original [Lean theorem](../lean/proof.md) gives a witness at **every** $n\ge13$ when both coefficients are odd and $P^2>4Q$. Here we investigate what survives when we leave that setting.
 
+## Testing an old prime at its own powers
+
+For coprime nonzero $P,Q$ with $Q\equiv2\bmod4$ and $P^2<4Q$, [a proof draft](sieve/windows.md) gives a primitive prime of odd multiplicity outside the discriminant at $N$ and, for odd $N$, also at $2N$. Here $N$ has at least two distinct odd prime factors, every prime repeats, and its largest prime $q$ is at most 100,000. All exponents can grow independently. For larger $q$ the draft gives two criteria and quantifies how many sign patterns would have to be missing for a counterexample.
+
+![Two short intervals give a contradiction from the parity of row and column sums](sieve/windows.svg)
+
 ## Four slopes remove the size bound
 
 For coprime nonzero $P,Q$ with $Q\equiv2\bmod4$ and $P^2<4Q$, the [four-slope proof draft](sieve/crossings.md) treats $N$ with at least two odd prime factors and every prime repeated. Remove all copies of the largest prime $q$ and call the remainder $h$. If $h$ divides neither $q-1$ nor $q+1$, the draft gives a primitive prime of odd multiplicity outside the discriminant at $N$, and also at $2N$ for odd $N$. There is no size bound. [Lean](sieve/Crossings.lean) checks the two final parity contradictions.

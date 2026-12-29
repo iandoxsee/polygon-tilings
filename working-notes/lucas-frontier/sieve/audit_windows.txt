@@ -1,0 +1,9 @@
+example 37 real 0 local 1
+example 241 real 1 local 0
+q 17 deficiency at q and increment (0, 0)
+q 19 deficiency at q and increment (0, 0)
+q 37 deficiency at q and increment (0, 0)
+q 41 deficiency at q and increment (0, 0)
+q 53 deficiency at q and increment (0, 0)
+q 197, all translates of the three-position indicator in span
+nonzero updated fibers 52210

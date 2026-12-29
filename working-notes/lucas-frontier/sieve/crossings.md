@@ -16,6 +16,8 @@ The previous [argument with roots of unity](spectrum.md) needed the homogeneous 
 
 ![An odd-level example in which the first crossing forces the rest of the interval into the doubled test](crossings.svg)
 
+The [old-prime argument](windows.md) now treats the remaining congruences through $q=100000$ and gives additional criteria at arbitrary powers of the largest prime.
+
 ## 1. The two sign equations we need
 
 Write $s$ for the product of the distinct odd primes of $N$, $D=N/s$ and $a=s$ for odd $N$, $a=4s$ for even $N$. Then $s^2\mid N$, $a\mid D$ and $s\ge15$. Set

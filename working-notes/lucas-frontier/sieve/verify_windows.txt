@@ -1,0 +1,1 @@
+through 100000, primes 4438, pairs 8273, prefixes 4155823252, extended 72, unresolved 0
