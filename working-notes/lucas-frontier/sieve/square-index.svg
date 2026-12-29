@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="310" viewBox="0 0 880 310" role="img" aria-labelledby="title desc">
+<title id="title">The stronger sign and the threshold</title>
+<desc id="desc">The two examples plot the smaller admissible sign share against the 75 percent threshold.</desc>
+<rect width="880" height="310" rx="17" fill="#f5f8fb"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#17344d">
+<text x="31" y="42" font-size="24" font-weight="bold">When does the prime-square test apply?</text>
+<text x="32" y="77" font-size="17">Smallest possible share for the heavier sign, across all choices of local signs</text>
+<g font-size="17">
+<text x="31" y="144" font-weight="bold">P = 2, Q = −11</text>
+<text x="31" y="214" font-weight="bold">P = 2, Q = −15</text>
+<rect x="240" y="110" width="480" height="48" rx="5" fill="#dce6ec"/>
+<rect x="240" y="180" width="480" height="48" rx="5" fill="#dce6ec"/>
+<rect x="240" y="110" width="385" height="48" rx="5" fill="#046567"/>
+<rect x="240" y="180" width="328" height="48" rx="5" fill="#9b4821"/>
+<g fill="#fff" font-weight="bold">
+<text x="265" y="141">80.1%</text><text x="265" y="211">68.3%</text>
+</g>
+<text x="735" y="141">Passes</text><text x="735" y="211">Unresolved</text>
+<path d="M600 99 V247" stroke="#14293b" stroke-width="4"/>
+<path d="M600 99 V247" stroke="white" stroke-width="2" stroke-dasharray="5 5"/>
+<text x="600" y="275" text-anchor="middle">75% threshold</text>
+</g></g></svg>

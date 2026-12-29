@@ -29,6 +29,10 @@ For complex roots with $Q\not\equiv2\pmod4$, a large failure requires [at least 
 
 ![One step changes exactly one sign.](sieve/growing-signs.svg)
 
+At [prime squares and twice prime squares](sieve/square-index.md), a second Padé argument gives eventual witnesses for real sequences meeting a divisor condition. This includes all sufficiently large $|P|$ at each fixed $Q$.
+
+![The prime-square test compares the least guaranteed weight with three quarters.](sieve/square-index.svg)
+
 The [interval argument](sieve/sparse-signatures.md) gives another sufficient condition for complex roots. If $Q\not\equiv2\pmod4$ and a unit in the real cyclotomic field has between 1 and a fixed number of negative conjugates, all sufficiently large such indices have witnesses. When $Q\equiv2\pmod4$, two different normalized sequences cannot keep failing together on these indices.
 
 ![A jump in interval parity survives at an irrational boundary.](sieve/sparse-signatures.svg)
@@ -41,7 +45,9 @@ The first result uses the [third](sieve/thirds.md) and [sixth](sieve/sixths.md) 
 
 ![The prime-power threshold is strict.](sieve/linear.svg)
 
-At a doubled index the angle can land in either of two halves. A second comparison rules out the wrong half. [Lean checks the interval identities and period transfer](sieve/PrefixTranspose.lean) used in that comparison, assuming the smaller interval has no doubling period.
+At a doubled index the angle can land in either of two halves. A second comparison rules out the wrong half. The [Lean check of the doubling obstruction](sieve/dyadic-lean.md) handles both cutoffs for all primes at least seven using [transposition](sieve/PrefixTranspose.lean). The arithmetic descent remains a paper argument.
+
+![Two tests for distinguishing an interval under doubling.](sieve/dyadic-lean.svg)
 
 ![Doubling and comparing the two halves at 28.](sieve/mixed-binary.svg)
 
