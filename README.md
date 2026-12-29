@@ -40,7 +40,7 @@ Fix any coprime nondegenerate sequence and any positive integer $M$. Our [height
 
 **Lucas sequences · Three odd primes and their doubles**
 
-For coprime nonzero coefficients with $Q\equiv2\pmod4$ and $P^2<4Q$, the [new Jacobi comparison](working-notes/lucas-frontier/sieve/shifted-jacobi.md) gives a proposed proof for every product of three distinct odd primes and its double. It compares the signs of two cyclotomic factors at the same angle. [Lean](working-notes/lucas-frontier/sieve/TripleSquare.lean) now derives the earlier factor-of-three restriction from the signed square and local inputs. The new comparison uses the earlier squarefree and level-3 arguments and remains on paper.
+For coprime nonzero coefficients with $Q\equiv2\pmod4$ and $P^2<4Q$, the [new Jacobi comparison](working-notes/lucas-frontier/sieve/shifted-jacobi.md) gives a proposed proof for every product of three distinct odd primes and its double. The [earlier filtered proof](working-notes/lucas-frontier/sieve/trifast.md) already covers the case containing 3. The new argument replaces its finite search with sign comparisons and gives further restrictions with more prime factors. [Lean](working-notes/lucas-frontier/sieve/TripleSquare.lean) now derives the earlier factor-of-three restriction from the signed square and local inputs. The new comparison uses the earlier squarefree and level-3 arguments and remains on paper.
 
 ![The two remaining congruence classes lead to incompatible signs or incompatible angle bounds.](working-notes/lucas-frontier/sieve/shifted-jacobi.svg)
 

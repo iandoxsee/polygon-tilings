@@ -2,6 +2,8 @@
 
 **Proposed proof for review.** In particular this completes the case of **three distinct odd primes**, assuming the earlier reductions. For $n=p_1p_2q$ or $2p_1p_2q$ with $p_1<p_2<q$ odd primes, a witness exists for all coprime nonzero $P,Q$ with $Q\equiv2\bmod4$ and $P^2<4Q$. Here a witness is a prime outside the discriminant dividing $U_n$ to odd order for the first time. The [factor-of-three argument](triple.md) already excludes $p_1>3$.
 
+**Relation to earlier work here.** The [filtered proof](trifast.md) already treats $3pq$ and $6pq$ by computer-assisted elimination. Together with [the factor-of-three argument](triple.md) it already gives the three-prime conclusion. Here we avoid that finite elimination. The extra restrictions on $q,h,D$ apply to composite $h$ with arbitrarily many primes.
+
 ![The two possible signs of the returning prime lead to incompatible tests at a cofactor 3s.](shifted-jacobi.svg)
 
 Assume the hypotheses of [the squarefree draft](sqfree.md) and absence of a witness. By [the triple argument](triple.md), suppose $h=3m$ is composite, so $m>1$. The conclusions below are
