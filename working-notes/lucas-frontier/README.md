@@ -12,6 +12,12 @@ For coprime nonzero integers $P,Q$ with $Q\equiv2\bmod4$ and $P^2<4Q$, the [pair
 
 ![Twelve tests eliminate all candidate pairs at cofactor 105](sieve/bridge.svg)
 
+**Lucas sequences · Two columns reveal the missing residue**
+
+Arrange the required answers in a table for two distinct odd primes. [The table has full row rank](sieve/pair_transport.md) for every pair and both exceptional signs. For ordinary targets, two columns tell us which residue to use once we know the other. At product 77 a sum of three targets passes all the linear checks, showing why selecting exactly one matters. The general exclusion remains open.
+
+![Two columns expose three selected positions at product 77](sieve/pair_transport.svg)
+
 **Lucas sequences · When do two lower equations agree?**
 
 The [interval operator theorem](sieve/pair_glue.md) applies to every pair of distinct odd primes. Once each lower level can be solved separately with the prescribed upper output, at most one extra bit decides whether they can be solved together. Lean verifies the criterion even in singular cases. The unrestricted claim about the specific Lucas targets remains open.

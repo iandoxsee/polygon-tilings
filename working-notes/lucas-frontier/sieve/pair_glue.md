@@ -4,6 +4,8 @@
 
 **What remains open.** For the inverse targets in the [Lucas problem](pair_span.md), we want to rule out *every* choice of $Y$ for $ps\ge21$. The theorem below decides how to combine the lower equations for a given $Y$. It does not prove that all candidates fail.
 
+The [inverse target analysis](pair_transport.md) gives a separate full-rank theorem and a way to read off the smaller-prime target.
+
 The proof uses a symmetry. Rotate the output at one prime by a generator while keeping the output at the other prime fixed. Subtract the two solutions. Every difference obtained this way is available at the first prime alone. Only the constant vectors are fixed by the rotation, so these differences can miss at most one dimension.
 
 ## Why the last bit can matter

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="328" viewBox="0 0 850 328" role="img" aria-labelledby="title desc">
+<title id="title">How two columns expose a false positive</title><desc id="desc">At 7 × 11, fix cutoff 20 and inverse residue 5 modulo 11. Each position is one target.</desc>
+<rect width="850" height="328" rx="15" fill="#f6f7f2"/><g font-family="DejaVu Sans,sans-serif">
+<text x="29" y="41" text-anchor="start" fill="#17354b" font-size="24" font-weight="700">How two columns expose a false positive</text>
+<text x="30" y="72" text-anchor="start" fill="#17354b" font-size="16" font-weight="400">At 7 × 11, fix cutoff 20 and inverse residue 5 modulo 11. Each position is one target.</text>
+<rect x="294" y="98" width="78" height="43" rx="5" fill="#17354b"/>
+<text x="333" y="127" text-anchor="middle" fill="#ffffff" font-size="21" font-weight="700">1</text>
+<rect x="294" y="152" width="78" height="43" rx="5" fill="#e2ebf2"/>
+<text x="333" y="181" text-anchor="middle" fill="#17354b" font-size="21" font-weight="700">0</text>
+<rect x="294" y="206" width="78" height="43" rx="5" fill="#146b61"/>
+<text x="333" y="235" text-anchor="middle" fill="#ffffff" font-size="21" font-weight="700">1</text>
+<rect x="382" y="98" width="78" height="43" rx="5" fill="#17354b"/>
+<text x="421" y="127" text-anchor="middle" fill="#ffffff" font-size="21" font-weight="700">2</text>
+<rect x="382" y="152" width="78" height="43" rx="5" fill="#e2ebf2"/>
+<text x="421" y="181" text-anchor="middle" fill="#17354b" font-size="21" font-weight="700">1</text>
+<rect x="382" y="206" width="78" height="43" rx="5" fill="#e2ebf2"/>
+<text x="421" y="235" text-anchor="middle" fill="#17354b" font-size="21" font-weight="700">0</text>
+<rect x="470" y="98" width="78" height="43" rx="5" fill="#17354b"/>
+<text x="509" y="127" text-anchor="middle" fill="#ffffff" font-size="21" font-weight="700">3</text>
+<rect x="470" y="152" width="78" height="43" rx="5" fill="#e2ebf2"/>
+<text x="509" y="181" text-anchor="middle" fill="#17354b" font-size="21" font-weight="700">0</text>
+<rect x="470" y="206" width="78" height="43" rx="5" fill="#146b61"/>
+<text x="509" y="235" text-anchor="middle" fill="#ffffff" font-size="21" font-weight="700">1</text>
+<rect x="558" y="98" width="78" height="43" rx="5" fill="#17354b"/>
+<text x="597" y="127" text-anchor="middle" fill="#ffffff" font-size="21" font-weight="700">4</text>
+<rect x="558" y="152" width="78" height="43" rx="5" fill="#e2ebf2"/>
+<text x="597" y="181" text-anchor="middle" fill="#17354b" font-size="21" font-weight="700">0</text>
+<rect x="558" y="206" width="78" height="43" rx="5" fill="#146b61"/>
+<text x="597" y="235" text-anchor="middle" fill="#ffffff" font-size="21" font-weight="700">1</text>
+<rect x="646" y="98" width="78" height="43" rx="5" fill="#17354b"/>
+<text x="685" y="127" text-anchor="middle" fill="#ffffff" font-size="21" font-weight="700">5</text>
+<rect x="646" y="152" width="78" height="43" rx="5" fill="#e2ebf2"/>
+<text x="685" y="181" text-anchor="middle" fill="#17354b" font-size="21" font-weight="700">1</text>
+<rect x="646" y="206" width="78" height="43" rx="5" fill="#e2ebf2"/>
+<text x="685" y="235" text-anchor="middle" fill="#17354b" font-size="21" font-weight="700">0</text>
+<rect x="734" y="98" width="78" height="43" rx="5" fill="#17354b"/>
+<text x="773" y="127" text-anchor="middle" fill="#ffffff" font-size="21" font-weight="700">6</text>
+<rect x="734" y="152" width="78" height="43" rx="5" fill="#e2ebf2"/>
+<text x="773" y="181" text-anchor="middle" fill="#17354b" font-size="21" font-weight="700">1</text>
+<rect x="734" y="206" width="78" height="43" rx="5" fill="#e2ebf2"/>
+<text x="773" y="235" text-anchor="middle" fill="#17354b" font-size="21" font-weight="700">0</text>
+<text x="30" y="126" text-anchor="start" fill="#17354b" font-size="17" font-weight="700">Row i modulo 7</text>
+<text x="30" y="180" text-anchor="start" fill="#17354b" font-size="17" font-weight="700">Columns 3 and 7 added</text>
+<text x="30" y="234" text-anchor="start" fill="#17354b" font-size="17" font-weight="700">After the correction</text>
+<text x="30" y="294" text-anchor="start" fill="#146b61" font-size="18" font-weight="700">Three positions light up. A single ordinary target would light up exactly one.</text>
+</g></svg>
