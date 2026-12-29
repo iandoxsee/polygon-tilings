@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="325" viewBox="0 0 850 325" role="img" aria-labelledby="title desc"><title id="title">One step changes just one sign</title><desc id="desc">For P = 1, Q = 3, mark residues within 85 steps of 0 modulo 211.</desc>
+<rect width="850" height="325" rx="16" fill="#f6f7f2"/>
+<g font-family="DejaVu Sans,sans-serif" fill="#17354b">
+<text x="28" y="42" text-anchor="start" fill="#17354b" font-size="24" font-weight="bold">One step changes just one sign</text>
+<text x="28" y="76" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">For P = 1, Q = 3, mark residues within 85 steps of 0 modulo 211.</text>
+<text x="32" y="165" text-anchor="start" fill="#17354b" font-size="20" font-weight="bold">j = 85</text>
+<text x="218" y="115" text-anchor="middle" fill="#17354b" font-size="18" font-weight="bold">× 1</text>
+<rect x="141" y="132" width="155" height="50" rx="8" fill="#d1ebe1"/>
+<text x="218.5" y="163.3" text-anchor="middle" fill="#135750" font-size="18" font-weight="bold">85   in</text>
+<text x="386" y="115" text-anchor="middle" fill="#17354b" font-size="18" font-weight="bold">× 2</text>
+<rect x="309" y="132" width="155" height="50" rx="8" fill="#d1ebe1"/>
+<text x="386.5" y="163.3" text-anchor="middle" fill="#135750" font-size="18" font-weight="bold">170   in</text>
+<text x="554" y="115" text-anchor="middle" fill="#17354b" font-size="18" font-weight="bold">× 5</text>
+<rect x="477" y="132" width="155" height="50" rx="8" fill="#d1ebe1"/>
+<text x="554.5" y="163.3" text-anchor="middle" fill="#135750" font-size="18" font-weight="bold">3   in</text>
+<text x="722" y="115" text-anchor="middle" fill="#17354b" font-size="18" font-weight="bold">× 9</text>
+<rect x="645" y="132" width="155" height="50" rx="8" fill="#d1ebe1"/>
+<text x="722.5" y="163.3" text-anchor="middle" fill="#135750" font-size="18" font-weight="bold">132   in</text>
+<text x="32" y="225" text-anchor="start" fill="#17354b" font-size="20" font-weight="bold">j = 86</text>
+<rect x="141" y="192" width="155" height="50" rx="8" fill="#f8e0d2"/>
+<text x="218.5" y="223.3" text-anchor="middle" fill="#963c1c" font-size="18" font-weight="bold">86   out</text>
+<rect x="309" y="192" width="155" height="50" rx="8" fill="#d1ebe1"/>
+<text x="386.5" y="223.3" text-anchor="middle" fill="#135750" font-size="18" font-weight="bold">172   in</text>
+<rect x="477" y="192" width="155" height="50" rx="8" fill="#d1ebe1"/>
+<text x="554.5" y="223.3" text-anchor="middle" fill="#135750" font-size="18" font-weight="bold">8   in</text>
+<rect x="645" y="192" width="155" height="50" rx="8" fill="#d1ebe1"/>
+<text x="722.5" y="223.3" text-anchor="middle" fill="#135750" font-size="18" font-weight="bold">141   in</text>
+<text x="31" y="290" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">The first residue crosses 85. The other three stay inside, so the parity flips.</text>
+</g></svg>

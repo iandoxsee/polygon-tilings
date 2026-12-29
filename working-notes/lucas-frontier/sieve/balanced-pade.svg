@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="315" viewBox="0 0 860 315" role="img" aria-labelledby="title desc">
+<title id="title">One sign gets more than half of the total weight</title>
+<desc id="desc">For P equal to 6 and Q equal to 3 the real place carries about 68 percent of the weight. If both signs agree one choice gets all the weight. Otherwise one choice still gets 68 percent.</desc>
+<rect width="860" height="315" rx="17" fill="#f5f8fb"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#17344d">
+<text x="31" y="41" font-size="24" font-weight="bold">One sign gets more than half the weight</text>
+<text x="32" y="73" font-size="17">P = 6, Q = 3 · Roots 3 ± √6  ·  Weights divided by log H</text>
+<g font-size="17">
+<text x="31" y="143" font-weight="bold">Signs agree</text>
+<text x="31" y="221" font-weight="bold">Signs differ</text>
+<rect x="180" y="108" width="430" height="55" rx="5" fill="#046567"/>
+<rect x="612" y="108" width="208" height="55" rx="5" fill="#046567"/>
+<rect x="180" y="186" width="430" height="55" rx="5" fill="#046567"/>
+<rect x="612" y="186" width="208" height="55" rx="5" fill="#9b4821"/>
+<g fill="#fff" text-anchor="middle" font-weight="bold">
+<text x="340" y="142">Real  ·  68%</text><text x="716" y="142">3-adic  ·  32%</text>
+<text x="340" y="220">Real  ·  68%</text><text x="716" y="220">3-adic  ·  32%</text>
+</g>
+<path d="M500 95 V253" stroke="#14293b" stroke-width="4"/>
+<path d="M500 95 V253" stroke="white" stroke-width="2" stroke-dasharray="5 5"/>
+<text x="500" y="280" text-anchor="middle">50%</text>
+<rect x="32" y="269" width="15" height="15" fill="#046567"/><text x="57" y="282">Heavier sign</text>
+<rect x="218" y="269" width="15" height="15" fill="#9b4821"/><text x="243" y="282">Other sign</text>
+</g></g></svg>

@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="400" viewBox="0 0 850 400" role="img" aria-labelledby="title desc"><title id="title">First jumps give five independent sign patterns</title><desc id="desc">Mark a cell when a × j exceeds n/5. All products here are below n/2.</desc>
+<rect width="850" height="400" rx="16" fill="#f6f7f2"/>
+<g font-family="DejaVu Sans,sans-serif" fill="#17354b">
+<text x="28" y="42" text-anchor="start" fill="#17354b" font-size="24" font-weight="bold">First jumps give five independent sign patterns</text>
+<text x="28" y="76" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">Mark a cell when a × j exceeds n/5. All products here are below n/2.</text>
+<text x="30" y="120" text-anchor="start" fill="#17354b" font-size="16" font-weight="bold">Multiplier a</text>
+<text x="221" y="120" text-anchor="middle" fill="#17354b" font-size="16" font-weight="bold">j = 29,204</text>
+<text x="79" y="159" text-anchor="middle" fill="#17354b" font-size="18" font-weight="bold">7</text>
+<rect x="163" y="131" width="116" height="37" rx="8" fill="#f8e0d2"/>
+<text x="221.0" y="155.45" text-anchor="middle" fill="#963c1c" font-size="17" font-weight="bold">1</text>
+<text x="79" y="202" text-anchor="middle" fill="#17354b" font-size="18" font-weight="bold">8</text>
+<rect x="163" y="174" width="116" height="37" rx="8" fill="#d1ebe1"/>
+<text x="221.0" y="198.45" text-anchor="middle" fill="#135750" font-size="17" font-weight="bold">1</text>
+<text x="79" y="245" text-anchor="middle" fill="#17354b" font-size="18" font-weight="bold">9</text>
+<rect x="163" y="217" width="116" height="37" rx="8" fill="#d1ebe1"/>
+<text x="221.0" y="241.45" text-anchor="middle" fill="#135750" font-size="17" font-weight="bold">1</text>
+<text x="79" y="288" text-anchor="middle" fill="#17354b" font-size="18" font-weight="bold">10</text>
+<rect x="163" y="260" width="116" height="37" rx="8" fill="#d1ebe1"/>
+<text x="221.0" y="284.45" text-anchor="middle" fill="#135750" font-size="17" font-weight="bold">1</text>
+<text x="79" y="331" text-anchor="middle" fill="#17354b" font-size="18" font-weight="bold">11</text>
+<rect x="163" y="303" width="116" height="37" rx="8" fill="#d1ebe1"/>
+<text x="221.0" y="327.45" text-anchor="middle" fill="#135750" font-size="17" font-weight="bold">1</text>
+<text x="353" y="120" text-anchor="middle" fill="#17354b" font-size="16" font-weight="bold">j = 25,553</text>
+<rect x="295" y="131" width="116" height="37" rx="8" fill="#e5ebef"/>
+<text x="353.0" y="155.45" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">0</text>
+<rect x="295" y="174" width="116" height="37" rx="8" fill="#f8e0d2"/>
+<text x="353.0" y="198.45" text-anchor="middle" fill="#963c1c" font-size="17" font-weight="bold">1</text>
+<rect x="295" y="217" width="116" height="37" rx="8" fill="#d1ebe1"/>
+<text x="353.0" y="241.45" text-anchor="middle" fill="#135750" font-size="17" font-weight="bold">1</text>
+<rect x="295" y="260" width="116" height="37" rx="8" fill="#d1ebe1"/>
+<text x="353.0" y="284.45" text-anchor="middle" fill="#135750" font-size="17" font-weight="bold">1</text>
+<rect x="295" y="303" width="116" height="37" rx="8" fill="#d1ebe1"/>
+<text x="353.0" y="327.45" text-anchor="middle" fill="#135750" font-size="17" font-weight="bold">1</text>
+<text x="485" y="120" text-anchor="middle" fill="#17354b" font-size="16" font-weight="bold">j = 22,714</text>
+<rect x="427" y="131" width="116" height="37" rx="8" fill="#e5ebef"/>
+<text x="485.0" y="155.45" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">0</text>
+<rect x="427" y="174" width="116" height="37" rx="8" fill="#e5ebef"/>
+<text x="485.0" y="198.45" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">0</text>
+<rect x="427" y="217" width="116" height="37" rx="8" fill="#f8e0d2"/>
+<text x="485.0" y="241.45" text-anchor="middle" fill="#963c1c" font-size="17" font-weight="bold">1</text>
+<rect x="427" y="260" width="116" height="37" rx="8" fill="#d1ebe1"/>
+<text x="485.0" y="284.45" text-anchor="middle" fill="#135750" font-size="17" font-weight="bold">1</text>
+<rect x="427" y="303" width="116" height="37" rx="8" fill="#d1ebe1"/>
+<text x="485.0" y="327.45" text-anchor="middle" fill="#135750" font-size="17" font-weight="bold">1</text>
+<text x="617" y="120" text-anchor="middle" fill="#17354b" font-size="16" font-weight="bold">j = 20,443</text>
+<rect x="559" y="131" width="116" height="37" rx="8" fill="#e5ebef"/>
+<text x="617.0" y="155.45" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">0</text>
+<rect x="559" y="174" width="116" height="37" rx="8" fill="#e5ebef"/>
+<text x="617.0" y="198.45" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">0</text>
+<rect x="559" y="217" width="116" height="37" rx="8" fill="#e5ebef"/>
+<text x="617.0" y="241.45" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">0</text>
+<rect x="559" y="260" width="116" height="37" rx="8" fill="#f8e0d2"/>
+<text x="617.0" y="284.45" text-anchor="middle" fill="#963c1c" font-size="17" font-weight="bold">1</text>
+<rect x="559" y="303" width="116" height="37" rx="8" fill="#d1ebe1"/>
+<text x="617.0" y="327.45" text-anchor="middle" fill="#135750" font-size="17" font-weight="bold">1</text>
+<text x="749" y="120" text-anchor="middle" fill="#17354b" font-size="16" font-weight="bold">j = 18,584</text>
+<rect x="691" y="131" width="116" height="37" rx="8" fill="#e5ebef"/>
+<text x="749.0" y="155.45" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">0</text>
+<rect x="691" y="174" width="116" height="37" rx="8" fill="#e5ebef"/>
+<text x="749.0" y="198.45" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">0</text>
+<rect x="691" y="217" width="116" height="37" rx="8" fill="#e5ebef"/>
+<text x="749.0" y="241.45" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">0</text>
+<rect x="691" y="260" width="116" height="37" rx="8" fill="#e5ebef"/>
+<text x="749.0" y="284.45" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">0</text>
+<rect x="691" y="303" width="116" height="37" rx="8" fill="#f8e0d2"/>
+<text x="749.0" y="327.45" text-anchor="middle" fill="#963c1c" font-size="17" font-weight="bold">1</text>
+<text x="30" y="378" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">n = 1,022,117. The diagonal stays at 1 while every entry above it is 0.</text>
+</g></svg>

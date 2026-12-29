@@ -12,11 +12,22 @@ A witness is a prime outside the discriminant that first appears at index $n$ an
 
 | Roots | Indices guaranteed a witness in the drafts | What still depends on the sequence |
 |---|---|---|
+| Real | [Every sufficiently large index with each prime exponent at least three](sieve/balanced-pade.md), and more generally $n/\operatorname{rad}(n)\ge C\varphi(\operatorname{rad}(n))$ | $C$ and the threshold depend on the sequence |
 | Complex | [Every prime power $N$ and its double](sieve/linear.md) when $N>13Q/2$ | Sharp uniform coefficient in this paired statement |
 | Complex | [Every $n=2^b p^a$](sieve/mixed-binary.md) above $13Q$, for any odd prime $p$, $a\ge1$, $b\ge0$ | Explicit bound in $Q$ |
 | Either | [Every $4p$](sieve/four-prime.md) with prime $p\ge5$ if $Q\equiv2\pmod4$ | No further threshold |
 | Either | [All sufficiently large $2^b p^a t$ with a dominant exponent](sieve/large-layer.md), for example $p=3$ and odd $t<3^{(a-3)/3}$ prime to 3 | One threshold per sequence for the stated range |
 | Either | [Odd parts passing a bounded sign test](sieve/moving.md), with its coefficient and sampling conditions | Threshold depends on sequence and test weight |
+
+For real roots the [Padé argument](sieve/balanced-pade.md) compares a putative square root in the real numbers and at primes dividing a fixed integer. At least one sign gets enough weight to force a contradiction. This leaves general prime squares open.
+
+![Two ways to group the real and 3-adic signs.](sieve/balanced-pade.svg)
+
+For complex roots with $Q\not\equiv2\pmod4$, a large failure requires [at least a constant times $\varphi(n)/\sqrt n$ independent missing unit sign patterns](sieve/first-jumps.md). A separate [test with a growing number of negative signs](sieve/growing-signs.md) allows up to $c\log n/\log\log n$ negatives for sufficiently small sequence-dependent $c$. For $Q\equiv2\pmod4$ these tests concern simultaneous failures of two distinct normalized sequences.
+
+![First jumps give independent sign patterns.](sieve/first-jumps.svg)
+
+![One step changes exactly one sign.](sieve/growing-signs.svg)
 
 The [interval argument](sieve/sparse-signatures.md) gives another sufficient condition for complex roots. If $Q\not\equiv2\pmod4$ and a unit in the real cyclotomic field has between 1 and a fixed number of negative conjugates, all sufficiently large such indices have witnesses. When $Q\equiv2\pmod4$, two different normalized sequences cannot keep failing together on these indices.
 
