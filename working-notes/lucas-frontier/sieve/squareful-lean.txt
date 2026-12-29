@@ -1,1 +1,2 @@
 'SquarefulFour.impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquarefulFour.even_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]

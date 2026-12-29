@@ -59,4 +59,43 @@ theorem impossible {m c h d l : ℕ}
     simp [a,window,e]
 
 #print axioms impossible
+
+/-- The even case, written in the odd position parameter u.
+The sign of m+2 tests the upper half, that of m-2 tests the lower half. -/
+theorem even_impossible {m c d : ℕ} (hm : m%2=1) (hc : c < m)
+    (parity : odds m (fun u => if 2*u < m ∧ m-2*u ≤ c then 1 else 0) = 0)
+    (plus : odds m (fun u => if u ≤ d ∧ (m+2*u) % (2*m) ≤ c then 1 else 0) ≠ 0)
+    (minus : odds m (fun u => if u ≤ d ∧ (3*m-2*u) % (2*m) ≤ c then 1 else 0) ≠ 0) :
+    False := by
+  have big : m ≤ 2*d := by
+    by_contra small
+    apply plus
+    unfold odds
+    apply sum_eq_zero
+    intro u hu
+    by_cases a : u ≤ d
+    · have e := Nat.mod_eq_of_lt (show m+2*u < 2*m by omega)
+      have f : ¬ m+2*u ≤ c := by omega
+      simp [e,f]
+    · simp [a]
+  apply minus
+  refine Eq.trans ?_ parity
+  unfold odds
+  apply sum_congr rfl
+  intro u hu
+  have um := mem_range.mp hu
+  by_cases a : 2*u ≤ m
+  · have e : (3*m-2*u) % (2*m) = m-2*u := by
+      rw [show 3*m-2*u = m-2*u+2*m by omega, Nat.add_mod_right,
+        Nat.mod_eq_of_lt (by omega)]
+    have b : u ≤ d := by omega
+    by_cases f : 2*u < m
+    · simp only [b,e,f]
+    · omega
+  · have e := Nat.mod_eq_of_lt (show 3*m-2*u < 2*m by omega)
+    have f : ¬ 3*m-2*u ≤ c := by omega
+    have b : ¬ 2*u < m := by omega
+    simp [b,e,f]
+
+#print axioms even_impossible
 end SquarefulFour

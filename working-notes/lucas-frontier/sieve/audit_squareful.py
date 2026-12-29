@@ -64,3 +64,47 @@ if __name__ == '__main__':
     cases += [(15,45),(15,75),(21,147),(35,175),(105,315)]
     result = [check(m,s) for m,s in cases]
     print("cases, all cutoffs, lower-compatible",len(cases),*map(sum,zip(*result)))
+
+
+def even(m,N):
+    D = N//(2*m)
+    assert N%(4*m*m)==0 and m%2==1
+    assert all(D%p or (2*m)%p==0 for p in range(2,isqrt(N)+1)
+               if all(p%j for j in range(2,isqrt(p)+1)))
+    ds = [j for j in range(1,m+1) if not m%j]
+    assert len(ds)>=4 and all(m%(i*i) for i in range(2,isqrt(m)+1))
+    X = [1,2*m-1,m+2,m-2]
+    aa = [(-pow(x,-1,2*m))%(2*m) for x in X]
+    R = [1+a*D for a in aa]
+    targets = [sum(N<4*(w*pow(r,-1,N)%N)<3*N for w in ds)%2 for r in R]
+    assert targets == [1,1,0,0]
+    table = [[0] for x in X]
+    for i,x in enumerate(X):
+        for j in range(1,m):
+            table[i].append(table[i][-1]^((1<<(x*j%(2*m))) if gcd(j,2*m)==1 else 0))
+    F = [0]*4
+    lower = [0]*4
+    neg = character = 0
+    for k in range(N//2):
+        if gcd(k,2*m)==1:
+            neg ^= 1
+            character ^= ((2*m+1)*k//(4*m)+k//(4*m))%2
+            for i in range(4):
+                F[i] ^= (R[i]*k//N)%2
+                lower[i] ^= ((aa[i]*k//(2*m)) + k//(2*m))%2
+        b = k%(2*m)
+        c = min(b,2*m-1-b)
+        d = k//D
+        mask = (1<<(b+1))-1
+        assert len({F[i]^lower[i]^((table[i][d]&mask).bit_count()%2) for i in range(4)})==1
+        assert neg or character or any(lower) or F!=targets
+        if k<2*m:
+            U = [j for j in range(1,c+1) if gcd(j,2*m)==1]
+            assert len(U)%2==neg and sum(j%4==3 for j in U)%2 == character
+    return N//2
+
+
+if __name__ == "__main__":
+    cases = [(m,4*m*m) for m in (15,21,33,35,39,51,55,77,105,165,231)]
+    cases += [(15,8*15*15),(15,4*15*45),(21,32*21*21),(105,8*105**2)]
+    print("even cases, cutoffs",len(cases),sum(even(m,N) for m,N in cases))

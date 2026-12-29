@@ -199,7 +199,7 @@ A separate [analysis of sign orbits](sieve/orbit-rank.md) shows how few square r
 
 ![The calculation at index 2200 distinguishes both signs of a square.](sieve/states.svg)
 
-**Four directions at squareful indices.** For $Q\equiv2\bmod4$ the [new argument](sieve/squareful.md) excludes both signs of a square at $N$ and $2N$ when $N$ is odd, has at least two prime factors and each occurs at least twice. This gives a witness except for a possible returning prime. Lean checks the final contradiction.
+**Four directions at squareful indices.** For $Q\equiv2\bmod4$ the [new argument](sieve/squareful.md) excludes both signs of a square at every $2^b N$ when $N$ is odd, has at least two distinct prime factors and each occurs at least twice. This gives a witness except for a possible returning prime. Lean checks the two final contradictions.
 
 ![The first sign row forces incompatible entries in the second.](sieve/squareful.svg)
 
