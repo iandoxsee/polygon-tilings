@@ -24,9 +24,15 @@ At every Fibonacci index from 13 onward, some prime appears for the first time w
 
 ![Two example indices lead to one parity contradiction](working-notes/fibonacci/unrestricted.svg)
 
+**Lucas sequences · Four slopes remove the size bound**
+
+For coprime nonzero $P,Q$ with $Q\equiv2\bmod4$ and $P^2<4Q$, the [four-slope proof draft](working-notes/lucas-frontier/sieve/crossings.md) treats $N$ with at least two odd prime factors and every prime repeated. Remove all copies of the largest prime $q$ and call the remainder $h$. If $h$ divides neither $q-1$ nor $q+1$, the draft gives a primitive prime of odd multiplicity outside the discriminant at $N$, and also at $2N$ for odd $N$. There is no size bound. [Lean](working-notes/lucas-frontier/sieve/Crossings.lean) checks the two final parity contradictions.
+
+![Why the cutoff forces the doubled test to count both remaining units](working-notes/lucas-frontier/sieve/crossings.svg)
+
 **Lucas sequences · When every prime repeats**
 
-For coprime nonzero $P,Q$ with $Q\equiv2\bmod4$ and $P^2<4Q$, a [new draft](working-notes/lucas-frontier/sieve/spectrum.md) handles mixed indices where every prime occurs at least twice. Write $S$ for the product of the distinct odd primes. The bounds are $5\le S\le20000$ for odd indices and $5\le S\le5000$ for even ones. The exponents can grow independently without bound. The same argument handles some primes occurring once. [Lean](working-notes/lucas-frontier/sieve/Spectrum.lean) verifies the final algebraic identities. The general conjecture remains open.
+For coprime nonzero $P,Q$ with $Q\equiv2\bmod4$ and $P^2<4Q$, an [earlier draft](working-notes/lucas-frontier/sieve/spectrum.md) handles mixed indices where every prime occurs at least twice. Write $S$ for the product of the distinct odd primes. This also allows a possible old prime. The bounds are $5\le S\le20000$ for odd indices and $5\le S\le5000$ for even ones. The exponents can grow independently without bound. The same argument handles some primes occurring once. [Lean](working-notes/lucas-frontier/sieve/Spectrum.lean) verifies the final algebraic identities. The general conjecture remains open.
 
 ![Doubling the slope leaves counts over whole blocks of positions](working-notes/lucas-frontier/sieve/spectrum.svg)
 

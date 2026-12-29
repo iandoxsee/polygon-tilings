@@ -1,0 +1,2 @@
+'LucasCrossings.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LucasCrossings.quarter_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]

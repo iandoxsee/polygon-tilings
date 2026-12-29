@@ -1,0 +1,5 @@
+odd 67 levels, including 4 with possible old prime, formal zero-error tests only
+cutoffs 1140128 passing lower tests 103787
+also passing first slopes up to a constant 6105
+even 56 levels, including 1 with possible old prime, formal zero-error tests only
+cutoffs 1092864 passing lower tests 198792

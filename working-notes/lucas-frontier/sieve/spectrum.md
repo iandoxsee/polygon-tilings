@@ -13,6 +13,8 @@ The bounds come solely from checking the [homogeneous question H](descent.md#1-t
 
 ![Even heights cancel and each remaining interval has a whole number of blocks](spectrum.svg)
 
+The [four-slope argument](crossings.md) removes the endpoint assumption and both size bounds when the old-prime contribution is absent and at least two odd primes occur. The argument below also works in some cases with an old prime.
+
 ## 1. General statement
 
 Assume $N$ has mixed support (at least two distinct prime divisors). Choose **any odd** $s\ge5$ with $s^2\mid N$. Put

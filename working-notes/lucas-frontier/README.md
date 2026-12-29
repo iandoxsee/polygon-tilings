@@ -6,9 +6,15 @@ In the Lucas sequence $U_0=0$, $U_1=1$, $U_{n+2}=PU_{n+1}-QU_n$, ask whether a p
 
 An old prime can occur again. A new prime with an odd exponent cannot be cancelled by multiplying by earlier terms. This explains the link to square products. The original [Lean theorem](../lean/proof.md) gives a witness at **every** $n\ge13$ when both coefficients are odd and $P^2>4Q$. Here we investigate what survives when we leave that setting.
 
+## Four slopes remove the size bound
+
+For coprime nonzero $P,Q$ with $Q\equiv2\bmod4$ and $P^2<4Q$, the [four-slope proof draft](sieve/crossings.md) treats $N$ with at least two odd prime factors and every prime repeated. Remove all copies of the largest prime $q$ and call the remainder $h$. If $h$ divides neither $q-1$ nor $q+1$, the draft gives a primitive prime of odd multiplicity outside the discriminant at $N$, and also at $2N$ for odd $N$. There is no size bound. [Lean](sieve/Crossings.lean) checks the two final parity contradictions.
+
+![Why the cutoff forces the doubled test to count both remaining units](sieve/crossings.svg)
+
 ## When every prime repeats
 
-For coprime nonzero $P,Q$ with $Q\equiv2\bmod4$ and $P^2<4Q$, a [new draft](sieve/spectrum.md) handles mixed indices where every prime occurs at least twice. Write $S$ for the product of the distinct odd primes. The bounds are $5\le S\le20000$ for odd indices and $5\le S\le5000$ for even ones. The exponents can grow independently without bound. The same argument handles some primes occurring once. [Lean](sieve/Spectrum.lean) verifies the final algebraic identities. The general conjecture remains open.
+For coprime nonzero $P,Q$ with $Q\equiv2\bmod4$ and $P^2<4Q$, an [earlier draft](sieve/spectrum.md) handles mixed indices where every prime occurs at least twice. Write $S$ for the product of the distinct odd primes. This also allows a possible old prime. The bounds are $5\le S\le20000$ for odd indices and $5\le S\le5000$ for even ones. The exponents can grow independently without bound. The same argument handles some primes occurring once. [Lean](sieve/Spectrum.lean) verifies the final algebraic identities. The general conjecture remains open.
 
 ![Doubling the slope leaves counts over whole blocks of positions](sieve/spectrum.svg)
 
