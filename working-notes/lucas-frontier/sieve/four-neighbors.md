@@ -31,7 +31,7 @@ Thus $V_{k+1}$ and $U_k$ have the same sign, opposite to $V_k$. This is impossib
 
 The separate theorem `stride_two` verifies the transfer from $2m$ in a sampled sequence to $4m$ in the original for $Q\equiv2\bmod4$, assuming the $2m$ witness statement for coprime pairs with second coefficient congruent to four modulo eight. [FourNormalize.lean](FourNormalize.lean) also proves that changing the sign of the first recurrence coefficient preserves every strict witness. The theorem `stride_two_positive` therefore needs the sampled claim only for positive first coefficients. The transfer uses the [strict odd-valuation transfer](../../lean/FirstPrimes/Transfer.lean).
 
-The inputs **still to derive** from failure of the original witness statement are the signed-square class of the cyclotomic integer $A$ and its residue modulo eight, the restriction to $\Delta<0$ in the negative case, the divisibility of the chosen $U$ term by $q$, and the required nonzero square residues at all test primes. Thus this Lean package verifies a contradiction and a transfer, leaving part of the proof in the paper.
+The [Lean residue calculation](cyclotomic-chain.md) now verifies the mod-eight test and neighboring residues away from $H$. It gives the remaining odd-prime tests under coprimality and a signed square class, and proves the divisibility at $q$ given the order and index relation. The signed square class, coprimality, order, sign restrictions and index relation still need to be derived from failure. The arithmetic statements also need to be connected to the contradiction here.
 
 Run the [rebuild script](verify_four_neighbors.sh) from the sieve directory with the adjacent Lean project available.
 

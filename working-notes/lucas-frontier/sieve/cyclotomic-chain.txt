@@ -1,0 +1,61 @@
+Lean (version 4.24.0, x86_64-unknown-linux-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+'FirstPrimes.CyclotomicChain.eval_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.CyclotomicChain.rev_cyclo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.CyclotomicChain.specialize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.CyclotomicChain.mod_eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.CyclotomicChain.value_quotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.CyclotomicChain.at_Q' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.CyclotomicChain.neighbor_residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.CyclotomicChain.local_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+@specialize : ∀ {R : Type} [inst : CommRing R] {x y : R} {P Q : ℤ} {n : ℕ},
+  2 < n → ↑P = x + y → ↑Q = x * y → ↑(value n P Q) = hom n x y
+@mod_eight : ∀ {P Q : ℤ} {n : ℕ}, 2 < n → Squarefree n → Odd P → Q % 8 = 4 → value n P Q % 8 = 5
+@value_quotient : ∀ {P Q : ℤ} {F : Type} [inst : Field F] {H q : ℕ},
+  2 < H →
+    Nat.Prime q →
+      ¬q ∣ H →
+        ∀ {g b : F},
+          g ≠ 0 →
+            ↑P = g * b + b →
+              ↑Q = g * b * b →
+                Polynomial.eval g (Polynomial.cyclotomic H F) ≠ 0 →
+                  g ^ (q - 1) = 1 ∨ g ^ (q + 1) = 1 → ↑(value (H * q) P Q) = ↑Q ^ ((H * q).totient / 2)
+@at_Q : ∀ {P Q : ℤ} {l : ℕ} [inst : Fact (Nat.Prime l)] {n : ℕ},
+  2 < n → IsCoprime P (-Q) → ↑l ∣ Q → ↑(value n P Q) ≠ 0 ∧ IsSquare ↑(value n P Q)
+@local_test : ∀ {P Q : ℤ} {H q j k l : ℕ} [inst : Fact (Nat.Prime l)],
+  IsCoprime P (-Q) →
+    l ≠ 2 →
+      ¬l ∣ H →
+        2 < H →
+          Nat.Prime q →
+            q ≠ 2 →
+              ¬q ∣ H →
+                H ∣ j →
+                  q - 1 = 2 * j ∧ q + 1 = 2 * k ∨ q + 1 = 2 * j ∧ q - 1 = 2 * k →
+                    ↑l ∣ Q ∨
+                        ↑l ∣ P ∨
+                          ↑l ∣ FirstPrimes.Lucas.V P (-Q) j ∨
+                            ↑l ∣ FirstPrimes.Lucas.V P (-Q) k ∨ ↑l ∣ FirstPrimes.Lucas.U P (-Q) k →
+                      ↑(value (H * q) P Q) ≠ 0 ∧ IsSquare ↑(value (H * q) P Q)
+'FirstPrimes.CyclotomicChain.rank_divides_U' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.CyclotomicChain.all_odd_tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+@rank_divides_U : ∀ {P Q : ℤ} {H q j : ℕ} [Fact (Nat.Prime q)] {F : Type} [inst : Field F] [CharP F q] {g b : F},
+  b ≠ 0 → ↑P = g * b + b → ↑Q = g * b * b → IsPrimitiveRoot g H → 2 < H → H ∣ j → ↑q ∣ FirstPrimes.Lucas.U P (-Q) j
+@all_odd_tests : ∀ {P Q : ℤ} {H q j k l : ℕ} [inst : Fact (Nat.Prime l)],
+  IsCoprime P (-Q) →
+    l ≠ 2 →
+      2 < H →
+        Nat.Prime q →
+          q ≠ 2 →
+            ¬q ∣ H →
+              H ∣ j →
+                q - 1 = 2 * j ∧ q + 1 = 2 * k ∨ q + 1 = 2 * j ∧ q - 1 = 2 * k →
+                  ↑l ∣ Q ∨
+                      ↑l ∣ P ∨
+                        ↑l ∣ FirstPrimes.Lucas.V P (-Q) j ∨
+                          ↑l ∣ FirstPrimes.Lucas.V P (-Q) k ∨ ↑l ∣ FirstPrimes.Lucas.U P (-Q) k →
+                    IsCoprime (value (H * q) P Q) ↑H →
+                      ∀ {y : ℤ},
+                        value (H * q) P Q = ↑q * y ^ 2 ∧ q - 1 = 2 * j ∨
+                            value (H * q) P Q = -↑q * y ^ 2 ∧ q + 1 = 2 * j →
+                          ↑(value (H * q) P Q) ≠ 0 ∧ IsSquare ↑(value (H * q) P Q)

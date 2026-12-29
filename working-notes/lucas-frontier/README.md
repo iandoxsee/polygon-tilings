@@ -151,6 +151,14 @@ A separate [analysis of sign orbits](sieve/orbit-rank.md) shows how few square r
 
 ![At least one of three signs must match. ](sieve/three-roots.svg)
 
+**Returning primes with complex roots.** [The integer part of a returning angle](sieve/return-digits.md) uses signs from both Lucas sequences at several strides to bound the exponent in $Hq^b$. Its sufficient tests depend on the earlier index $H$ and the prime $q$. The counts in the figure compare finite tests on candidate pairs.
+
+![Coverage of the returning-angle tests on a finite list.](sieve/return-digits.svg)
+
+**Lean verification of local tests.** [One cyclotomic integer, two residue tests](sieve/cyclotomic-chain.md) proves the mod-eight calculation and neighboring-index residues under explicit hypotheses. Deriving all the hypotheses from a missing witness remains open in Lean.
+
+![The factor at index 21 tested modulo 8 and 17.](sieve/cyclotomic-chain.svg)
+
 **Lehmer sequences.** The [extension beyond Lucas sequences](sieve/lehmer-support.md) gives the same density-one conclusion for prime sets. A stronger bound on multiples still needs extra hypotheses. The example below shows where one proof loses the information it needs.
 
 ![Splitting both places in a larger field can reduce a positive height gap to zero.](sieve/lehmer-support.svg)

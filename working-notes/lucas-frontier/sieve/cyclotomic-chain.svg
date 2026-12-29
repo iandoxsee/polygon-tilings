@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="343" viewBox="0 0 850 343" role="img" aria-labelledby="title desc"><title id="title">One integer, two residue tests</title><desc id="desc">P = 3, Q = 20 and n = 21 = 3 × 7. Here j = 3, k = 4 and V₃ = −153.</desc>
+<rect width="850" height="343" rx="16" fill="#f6f7f2"/>
+<g font-family="DejaVu Sans,sans-serif" fill="#17354b">
+<text x="28" y="42" text-anchor="start" fill="#17354b" font-size="24" font-weight="bold">One integer, two residue tests</text>
+<text x="28" y="76" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">P = 3, Q = 20 and n = 21 = 3 × 7. Here j = 3, k = 4 and V₃ = −153.</text>
+<rect x="27" y="104" width="796" height="51" rx="8" fill="#e5ebef"/>
+<text x="425.0" y="137.2" text-anchor="middle" fill="#17354b" font-size="22" font-weight="bold">C = U₂₁ / (U₃ U₇) = −98,651,699</text>
+<text x="29" y="195" text-anchor="start" fill="#17354b" font-size="19" font-weight="bold">Modulo 8</text>
+<text x="29" y="226" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">The two roots reduce to 4 and 7.</text>
+<rect x="27" y="247" width="243" height="57" rx="8" fill="#e5ebef"/>
+<text x="148.5" y="282.15" text-anchor="middle" fill="#17354b" font-size="19" font-weight="bold">Φ₂₁(4) ≡ 5</text>
+<rect x="279" y="247" width="131" height="57" rx="8" fill="#d1ebe1"/>
+<text x="344.5" y="282.15" text-anchor="middle" fill="#135750" font-size="19" font-weight="bold">C ≡ 5</text>
+<text x="439" y="195" text-anchor="start" fill="#17354b" font-size="19" font-weight="bold">Modulo 17</text>
+<text x="439" y="226" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">17 divides V₃ and does not divide 3.</text>
+<rect x="437" y="247" width="243" height="57" rx="8" fill="#e5ebef"/>
+<text x="558.5" y="282.15" text-anchor="middle" fill="#17354b" font-size="19" font-weight="bold">20⁶ ≡ 10² ≡ 15</text>
+<rect x="689" y="247" width="131" height="57" rx="8" fill="#d1ebe1"/>
+<text x="754.5" y="282.15" text-anchor="middle" fill="#135750" font-size="19" font-weight="bold">C ≡ 15</text>
+</g></svg>
