@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="254" viewBox="0 0 850 254" role="img" aria-labelledby="title desc">
+<title id="title">Which positions contribute to a filtered sum?</title><desc id="desc">Example with filter modulus 3. A gap marks a multiple of 3. The other positions stay in order.</desc>
+<rect width="850" height="254" rx="15" fill="#f6f7f2"/><g font-family="DejaVu Sans,sans-serif">
+<text x="29" y="41" text-anchor="start" fill="#17354b" font-size="24" font-weight="700">Which positions contribute to a filtered sum?</text>
+<text x="30" y="72" text-anchor="start" fill="#17354b" font-size="16" font-weight="400">Example with filter modulus 3. A gap marks a multiple of 3. The other positions stay in order.</text>
+<rect x="22" y="107" width="46" height="47" rx="5" fill="#126759"/>
+<text x="45" y="138" text-anchor="middle" fill="white" font-size="18" font-weight="700">1</text>
+<rect x="76" y="107" width="46" height="47" rx="5" fill="#126759"/>
+<text x="99" y="138" text-anchor="middle" fill="white" font-size="18" font-weight="700">2</text>
+<rect x="130" y="107" width="46" height="47" rx="5" fill="#e0e8e9"/>
+<text x="153" y="138" text-anchor="middle" fill="#55697a" font-size="18" font-weight="700">3</text>
+<rect x="184" y="107" width="46" height="47" rx="5" fill="#126759"/>
+<text x="207" y="138" text-anchor="middle" fill="white" font-size="18" font-weight="700">4</text>
+<rect x="238" y="107" width="46" height="47" rx="5" fill="#126759"/>
+<text x="261" y="138" text-anchor="middle" fill="white" font-size="18" font-weight="700">5</text>
+<rect x="292" y="107" width="46" height="47" rx="5" fill="#e0e8e9"/>
+<text x="315" y="138" text-anchor="middle" fill="#55697a" font-size="18" font-weight="700">6</text>
+<rect x="346" y="107" width="46" height="47" rx="5" fill="#126759"/>
+<text x="369" y="138" text-anchor="middle" fill="white" font-size="18" font-weight="700">7</text>
+<rect x="400" y="107" width="46" height="47" rx="5" fill="#126759"/>
+<text x="423" y="138" text-anchor="middle" fill="white" font-size="18" font-weight="700">8</text>
+<rect x="454" y="107" width="46" height="47" rx="5" fill="#e0e8e9"/>
+<text x="477" y="138" text-anchor="middle" fill="#55697a" font-size="18" font-weight="700">9</text>
+<rect x="508" y="107" width="46" height="47" rx="5" fill="#126759"/>
+<text x="531" y="138" text-anchor="middle" fill="white" font-size="18" font-weight="700">10</text>
+<rect x="562" y="107" width="46" height="47" rx="5" fill="#126759"/>
+<text x="585" y="138" text-anchor="middle" fill="white" font-size="18" font-weight="700">11</text>
+<rect x="616" y="107" width="46" height="47" rx="5" fill="#e0e8e9"/>
+<text x="639" y="138" text-anchor="middle" fill="#55697a" font-size="18" font-weight="700">12</text>
+<rect x="670" y="107" width="46" height="47" rx="5" fill="#126759"/>
+<text x="693" y="138" text-anchor="middle" fill="white" font-size="18" font-weight="700">13</text>
+<rect x="724" y="107" width="46" height="47" rx="5" fill="#126759"/>
+<text x="747" y="138" text-anchor="middle" fill="white" font-size="18" font-weight="700">14</text>
+<rect x="778" y="107" width="46" height="47" rx="5" fill="#e0e8e9"/>
+<text x="801" y="138" text-anchor="middle" fill="#55697a" font-size="18" font-weight="700">15</text>
+<text x="425" y="193" text-anchor="middle" fill="#17354b" font-size="18" font-weight="700">Lean verifies transport for any periodic choice of positions.</text>
+<text x="425" y="222" text-anchor="middle" fill="#17354b" font-size="17" font-weight="400">At q = 29 it also rules out all 44 × 44 endpoint pairs in two encodings.</text>
+</g></svg>

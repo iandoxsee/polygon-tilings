@@ -1,0 +1,3 @@
+'FirstPrimes.Bands.Filtered.first_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.Bands.Filtered.second_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.Bands.Filtered.exclude' depends on axioms: [propext, Classical.choice, Quot.sound]

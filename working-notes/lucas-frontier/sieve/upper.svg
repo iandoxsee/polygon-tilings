@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="338" viewBox="0 0 850 338" role="img" aria-labelledby="title desc">
+<title id="title">How much can the signature rank drop?</title><desc id="desc">In 296 small cases the cofactor criterion gave the following bounds. A zero means full rank.</desc>
+<rect width="850" height="338" rx="15" fill="#f6f7f2"/><g font-family="DejaVu Sans,sans-serif">
+<text x="29" y="41" text-anchor="start" fill="#17354b" font-size="24" font-weight="700">How much can the signature rank drop?</text>
+<text x="30" y="72" text-anchor="start" fill="#17354b" font-size="16" font-weight="400">In 296 small cases the cofactor criterion gave the following bounds. A zero means full rank.</text>
+<text x="120" y="122" text-anchor="middle" fill="#17354b" font-size="17" font-weight="700">Cofactor h</text>
+<text x="303" y="122" text-anchor="middle" fill="#17354b" font-size="17" font-weight="700">Cases</text>
+<text x="485" y="122" text-anchor="middle" fill="#17354b" font-size="17" font-weight="700">Bound on loss</text>
+<text x="701" y="122" text-anchor="middle" fill="#17354b" font-size="17" font-weight="700">Largest loss seen</text>
+<rect x="32" y="140" width="786" height="39" rx="5" fill="#e0e8e9"/>
+<text x="120" y="166" text-anchor="middle" fill="#20577d" font-size="18" font-weight="700">1</text>
+<text x="303" y="166" text-anchor="middle" fill="#20577d" font-size="18" font-weight="700">175</text>
+<text x="485" y="166" text-anchor="middle" fill="#20577d" font-size="18" font-weight="700">0</text>
+<text x="701" y="166" text-anchor="middle" fill="#20577d" font-size="18" font-weight="700">0</text>
+<rect x="32" y="184" width="786" height="39" rx="5" fill="#e0e8e9"/>
+<text x="120" y="210" text-anchor="middle" fill="#20577d" font-size="18" font-weight="700">2</text>
+<text x="303" y="210" text-anchor="middle" fill="#20577d" font-size="18" font-weight="700">64</text>
+<text x="485" y="210" text-anchor="middle" fill="#20577d" font-size="18" font-weight="700">0</text>
+<text x="701" y="210" text-anchor="middle" fill="#20577d" font-size="18" font-weight="700">0</text>
+<rect x="32" y="228" width="786" height="39" rx="5" fill="#e0e8e9"/>
+<text x="120" y="254" text-anchor="middle" fill="#20577d" font-size="18" font-weight="700">4</text>
+<text x="303" y="254" text-anchor="middle" fill="#20577d" font-size="18" font-weight="700">47</text>
+<text x="485" y="254" text-anchor="middle" fill="#20577d" font-size="18" font-weight="700">0</text>
+<text x="701" y="254" text-anchor="middle" fill="#20577d" font-size="18" font-weight="700">0</text>
+<rect x="32" y="272" width="786" height="39" rx="5" fill="#d6eee7"/>
+<text x="120" y="298" text-anchor="middle" fill="#126759" font-size="18" font-weight="700">7</text>
+<text x="303" y="298" text-anchor="middle" fill="#126759" font-size="18" font-weight="700">10</text>
+<text x="485" y="298" text-anchor="middle" fill="#126759" font-size="18" font-weight="700">6</text>
+<text x="701" y="298" text-anchor="middle" fill="#126759" font-size="18" font-weight="700">3</text>
+</g></svg>

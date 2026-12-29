@@ -8,6 +8,8 @@
 
 ![The two surviving residue classes disappear after refining the tests](trifast.svg)
 
+[Lean now verifies both filtered transfers](filtered.md) and a finite exclusion at $q=29$ in two encodings. The [limit of fixed test lists](variable-obstruction.md) explains why varying the number of factors changes the problem.
+
 ## 1. Two filtered prefixes
 
 Take $N=mpq$ odd and squarefree with $p<q$ primes, with $q$ its largest prime. Assume no witness at $N$ or at $2N$, fixing one such index. By [the discriminant argument](sqfree.md), $q$ contributes odd valuation to the cyclotomic factor,

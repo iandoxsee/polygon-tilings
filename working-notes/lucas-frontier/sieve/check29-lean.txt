@@ -1,0 +1,2 @@
+'FirstPrimes.Bands.Filtered.Small.excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.Bands.Filtered.Small.direct' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,11 @@
+direct slope comparisons 20368
+direct periods through 43, exceptional digits 5
+prime and exceptional digit, bit, shift 13 [(1, 1, 8)]
+none passes the two-prefix check
+prime and exceptional digit, bit, shift 17 [(1, 1, 13), (3, 0, 13)]
+none passes the two-prefix check
+prime and exceptional digit, bit, shift 29 [(10, 0, 12)]
+none passes the two-prefix check
+prime and exceptional digit, bit, shift 37 [(2, 1, 31)]
+none passes the two-prefix check
+primes through 5000 666

@@ -1,0 +1,12 @@
+L 4 tests 5 rank 5
+primes [769, 25601, 649678849] q 5653329084826908601 k 32382005954290149265831858209641081
+real 0b11001 target 0b11001
+L 8 tests 7 rank 7
+L 12 tests 15 rank 15
+L 24 tests 21 rank 21
+L 36 tests 25 rank 25
+L 60 tests 45 rank 45
+L 120 tests 63 rank 63
+L 180 tests 75 rank 75
+L 240 tests 81 rank 81
+L 420 tests 135 rank 135

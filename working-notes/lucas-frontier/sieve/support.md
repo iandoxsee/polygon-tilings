@@ -1,0 +1,89 @@
+# One repeated prime and arbitrarily many other primes
+
+**Computer-assisted proof draft for review.** Let $P,Q$ be coprime nonzero integers with $Q\equiv2\bmod4$ and $P^2<4Q$. Set $U_0=0$, $U_1=1$, $U_{j+2}=PU_{j+1}-QU_j$. A witness at $n$ is a prime away from the discriminant dividing $U_n$ to odd order and dividing no earlier positive-index term.
+
+**Proposed theorem.** Let $N$ be odd and divisible by at least two distinct primes. Suppose some $p^2\mid N$ satisfies
+
+* $p$ is prime, $7\le p\le5000$, $p\ne31$,
+* for **every** prime $s\ne p$ dividing $N$, the multiplicative order of $s$ modulo $p$ has an odd prime factor.
+
+Then there is a witness at each of $N$ and $2N$. The general criterion in §2 has no numerical bound on $p$. We have verified the stated range. No other prime or exponent is bounded.
+
+For example, at $p=7$ the other primes may be any odd primes in the classes $2,3,4,5\bmod7$, in any combination. So $7^2\cdot3^{18}\cdot5\cdot11^4$ qualifies. At $p=13$ the classes $5,8$ have order four and are excluded along with $\pm1$. This illustrates the cost of the order hypothesis.
+
+![Which other prime residues qualify for a repeated 7 or 13](support.svg)
+
+**Idea.** Each other prime contributes a difference of two translates. Many such differences could cancel. We find a single operator depending only on $p$ that is divisible by the product of the differences, even if arbitrarily many primes supply the same difference. This makes it possible to check all the permitted products in one calculation at $p$.
+
+## 1. The two equations for arbitrary support
+
+Use the notation and derivation of [the two-prime period test](dualproj.md). Set
+$$
+ M=N/p,\quad R=\prod_{\substack{s\mid N,\ s\text{ prime}\\s\ne p}}s,
+ \qquad D=\prod_{s\mid R,\ s\text{ prime}}(1+T_{1/s})=\sum_{w\mid R}T_{1/w},
+$$
+where $T_u f(x)=f(ux)$ on $\mathbb F_p^\times$ and coefficients are binary. Put $h=(p-1)/2$, $H(x)=[x\bmod p>h]$, $I(x)=H(1/x)$, $U=(1+T_2)I$ and let $\lambda$ denote the nonsquare bit. The letter $U$ without a subscript denotes a function here.
+
+If a witness is missing at either index, the [order and sign comparison](compression.md#arithmetic-inputs) gives a common cutoff $0\le k<N/2$. If the largest prime is different from $p$, it cannot contribute an odd old valuation, since it would be $\pm1\bmod p$. Thus the only possible odd old contribution is at $p$ itself. Let $E$ be its parity. The top slopes $1+tM$ and $2(1+tM)+N$ for even $t$ prime to $p$ each have fixed residue modulo twice the part of $N$ prime to $p$. Hence their respective local bits are constant in $t$. The trace down to $p$ vanishes on removing a repeated copy of $p$, and the relative degree is even. Consequently [equation (3)](dualproj.md#2-two-projections-of-the-sign-comparison) holds with
+$$
+ A(z)=\#\{1\le j\le k:(j,pR)=1,\ j\equiv z\bmod p\}\pmod2.
+$$
+
+Write $g=\lfloor k/M\rfloor$, $e=\lfloor2k/M\rfloor-2g$ and
+$$
+ S=\sum_{i=1}^gT_i,\qquad O=\sum_{j=-h}^{-h+g+e-1}T_j .
+$$
+The crossing calculation gives, up to constant functions,
+$$
+ S A=D I+E\lambda,\qquad O(A+D H)=D U. \tag{1}
+$$
+Here are the changes from the [single other prime calculation](dualproj.md#3-counting-from-the-two-starts-of-a-block).
+
+* Each block of $pR$ positions has $\varphi(R)$ allowed positions in each nonzero class modulo $p$, an even number. Since $pR\mid M$ the first set of crossings starts on block boundaries. Since $M/(pR)$ is odd the extra odd crossings start just past midpoints.
+* For a midpoint, remove the multiples of the other primes by inclusion–exclusion. For $w\mid R$ the upper limit after dividing the positions by $w$ is $(pR/w-1)/2$. This is a whole number of $p$-blocks followed by $h$ positions, since $R/w$ is odd. Thus the midpoint correction is $\sum_{w\mid R} H(z/w)$ up to a constant.
+* In the reference sum, divisors containing $p$ give fixed terms. Each remaining $w\mid R$ gives $I(x/w)$ for the single slope and $U(x/w)$ for the paired slopes up to constants, with $x=-1/t$. The inverse calculation uses $N\mid M^2$ and $M/w\ge p$, both still true.
+
+At $g=0$ or $h$, the first equation and the lower sign law force $D U$ constant, as in the two-prime argument. For $1\le g<h$ apply $O$ and $S$ to the respective equations and add. Commutativity eliminates $A$. Since translating $\lambda$ changes it by a constant, we obtain
+$$
+ D V_{g,e}\in\langle\mathbf1,\lambda\rangle,\qquad
+ V_{g,e}=O I+S U+O S H. \tag{2}
+$$
+
+## 2. A single test for every permitted product
+
+Choose a generator $v$ modulo $p$. For each odd prime $\ell\mid p-1$, put $y_\ell=v^{(p-1)/\ell}$ of order exactly $\ell$. Form
+$$
+ B=\prod_{\substack{\ell\mid p-1\\\ell\text{ odd prime}}}(1+T_{y_\ell}).
+$$
+The sufficient test is
+$$
+ BU\notin\langle\mathbf1\rangle,\qquad
+ BV_{g,e}\notin\langle\mathbf1,\lambda\rangle
+ \quad(1\le g<h,\ e=0,1). \tag{3}
+$$
+Both target spaces are translation invariant. To deduce the contradiction, it suffices to prove $D\mid B$ in the commutative algebra generated by translations.
+
+For each other prime $s$, choose an odd prime $\ell$ dividing its order. Cyclicity implies $y_\ell$ is a power of $1/s$. Hence $1+T_{1/s}$ divides $1+T_{y_\ell}$ by the geometric sum identity in characteristic two. This only gives $D\mid B^k$ initially, with $k$ the number of other primes. To remove the power, choose $n$ such that $2^n\ge k$ and $2^n\equiv1\bmod\ell$ for every odd prime $\ell\mid p-1$. Such $n$ exist by taking multiples of the relevant orders. Then
+$$
+ B^{2^n}=\prod_\ell(1+T_{y_\ell}^{2^n})=B.
+$$
+Thus $D\mid B$. This handles repeated residue classes and arbitrarily many other prime factors. It also explains the odd-order requirement. No positive power of two is $1$ modulo two.
+
+[Lean](ShiftProducts.lean) proves the abstract product divisibility and the cancellation in (1)–(2) in commutative rings of characteristic two. For the cancellation, represent vectors as elements of the cyclic group algebra in logarithm order, with translations acting by multiplication. Pass to the quotient by the invariant subspace generated by the constant and Legendre functions, an ideal because translations generate the algebra. The step from arithmetic to (1), the instantiation of the abstract algebra and the computations below remain outside Lean. [Axiom report](shifts-lean.txt).
+
+## 3. Two computations
+
+The [first program](support_test.py) computes (3) by shifts of packed binary vectors, using the recurrence in [the two-prime test](dualproj.md#4-checking-periods). The [second program](support_audit.py) removes invariant components by orbit sums in ordinary residue coordinates before computing the two single sums and the double sum in $V$.
+
+For the second method, the average over a subgroup of odd prime order is the sum in characteristic two. It projects onto the invariant functions. Its complement has the same kernel as $1+T_y$ for a generator $y$ and the latter is invertible on the complementary space. These commuting decompositions work on either quotient. The fibers of $x\mapsto x^\ell$ are the subgroup orbits. Inversion permutes the orbits, so the projection commutes with inversion as well as all translations. Both constants and $\lambda$ are fixed by odd-order translations, hence are killed by the complementary projection. Its image meets their span only at zero. This justifies the zero tests in the second program.
+
+[First output](support_test.txt) and [second output](support_audit.txt) agree on 663 passes among 666 primes. At 17 and 257 the hypothesis on the other primes is impossible. At 31 the digit $(g,e)=(10,1)$ is inconclusive. The second program also compares the formulas with original floor and inverse sums at 3,244 choices of parameters, including products with three other primes. The sample checks illustrate (1) before using the lower law. They do not establish the arithmetic inputs.
+
+~~~sh
+python3 -B support_test.py | diff - support_test.txt
+python3 -B support_audit.py | diff - support_audit.txt
+cd ../../lean
+lake env lean ../lucas-frontier/sieve/ShiftProducts.lean | diff - ../lucas-frontier/sieve/shifts-lean.txt
+~~~
+
+The Python checks require SymPy. Draft for independent review. Ian Doxsee used Astra 6.3 extensively. ChatGPT and Codex assisted with the mathematics, proofs, software and writing. No priority claim is made.

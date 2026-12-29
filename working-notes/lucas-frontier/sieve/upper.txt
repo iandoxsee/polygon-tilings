@@ -1,0 +1,11 @@
+h  count  max_q  max_defect  positive_defects  example_if_positive
+1 175 49943 0 0 []
+2 64 49109 0 0 []
+4 47 48809 0 0 []
+7 10 49547 3 3 [(39719, 3)]
+total 296
+large examples (q,P,h) passing the arithmetic test
+50153 6269 4
+51479 3677 7
+1049297 65581 8
+281474976715169 8796093022349 16

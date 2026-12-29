@@ -6,6 +6,36 @@ In the Lucas sequence $U_0=0$, $U_1=1$, $U_{n+2}=PU_{n+1}-QU_n$, ask whether a p
 
 An old prime can occur again. A new prime with an odd exponent cannot be cancelled by multiplying by earlier terms. This explains the link to square products. The original [Lean theorem](../lean/proof.md) gives a witness at **every** $n\ge13$ when both coefficients are odd and $P^2>4Q$. Here we investigate what survives when we leave that setting.
 
+## One repeated prime and arbitrarily many other primes
+
+For coprime nonzero $P,Q$ with $Q\equiv2\bmod4$ and $P^2<4Q$, the [new criterion](sieve/support.md) gives a prime appearing for the first time to odd order at both $N$ and $2N$ for a family of odd indices $N$ with **no bound on the number of prime factors**. For example, take any power of 7 from the second onward and multiply it by any nonempty product of odd primes congruent to 2, 3, 4 or 5 modulo 7. The general test passed for 663 choices of the repeated prime. [Lean](sieve/ShiftProducts.lean) checks the algebra that makes the number of other primes irrelevant.
+
+![Allowed residues for other prime factors when 7 or 13 repeats](sieve/support.svg)
+
+## A limit of fixed tests
+
+A [new limitation argument](sieve/variable-obstruction.md) shows why one fixed finite list of rational tests at the largest prime cannot settle every squarefree index. The [shared-height formula](sieve/variable.md) lets us construct one cutoff passing the entire list, even with the old prime and angle conditions. This limits the method. Granville’s conjecture remains open here.
+
+![One cutoff can satisfy all tests in a fixed finite list](sieve/variable-obstruction.svg)
+
+## Eliminating the unknown cutoff at a repeated prime
+
+For odd primes $p,r$, $7\le p\le5000$, $r\not\equiv\pm1\bmod p$, the [period test and finite checks](sieve/dualproj.md) give witnesses at $p^a r^b$ and $2p^a r^b$ for every $a\ge2,b\ge1$. The other prime $r$ has no size bound. Two equations use the same unknown counts, which cancel when we sum their translates.
+
+![Two commuting sums of shifts cancel an unknown vector](sieve/dualproj.svg)
+
+## Bounding the number of missing signs
+
+A [criterion using the factors of $q-1$](sieve/upper.md) bounds the loss of rank of a binary sign matrix without building it. It gives full rank at $q=281474976715169$. Its hypotheses are restrictive, and the corresponding question at $q^2$ remains open.
+
+![Bound on the rank loss and the largest observed loss by cofactor](sieve/upper.svg)
+
+## Filtered sums in Lean
+
+[Lean checks the two filtered floor sums](sieve/filtered.md) for every periodic choice of positions. At $q=29$ the kernel checks two formulations of the finite exclusion. The larger computations and the arithmetic comparison still need formal verification.
+
+![Filter out multiples of 3 and retain the other terms](sieve/filtered.svg)
+
 ## A witness at products of two distinct odd primes
 
 For coprime nonzero $P,Q$ with $Q\equiv2\bmod4$ and $P^2<4Q$, the [computer-assisted proof draft](sieve/transport.md) gives a prime appearing for the first time to odd order at each of $pq$ and $2pq$, for **all distinct odd primes** $p,q$ with $pq>15$. The primes have no upper bound. A hypothetical failure makes one prime a neighbor of a multiple of the other. This permits a finite check of 2,352 residue classes. [Lean](sieve/ThresholdBands.lean) verifies that one new endpoint preserves every eligible floor sum at once. The [second verifier](sieve/staged.md) counts from the other end and reproduces the exclusion.

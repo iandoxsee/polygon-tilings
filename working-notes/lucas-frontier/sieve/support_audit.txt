@@ -1,0 +1,2 @@
+orbit method 663 passed {17: ['no odd factor'], 31: [(10, 1)], 257: ['no odd factor']}
+multiple-prime comparisons 3244

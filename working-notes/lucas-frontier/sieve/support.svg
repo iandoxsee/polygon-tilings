@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="308" viewBox="0 0 850 308" role="img" aria-labelledby="title desc">
+<title id="title">One repeated prime, any number of other primes</title><desc id="desc">Each other prime must have a green residue modulo p. It may occur to any positive power.</desc>
+<rect width="850" height="308" rx="15" fill="#f6f7f2"/><g font-family="DejaVu Sans,sans-serif">
+<text x="29" y="41" text-anchor="start" fill="#17354b" font-size="24" font-weight="700">One repeated prime, any number of other primes</text>
+<text x="30" y="72" text-anchor="start" fill="#17354b" font-size="16" font-weight="400">Each other prime must have a green residue modulo p. It may occur to any positive power.</text>
+<text x="118" y="135" text-anchor="end" fill="#17354b" font-size="18" font-weight="700">p = 7</text>
+<rect x="143" y="108" width="49" height="42" rx="5" fill="#f2e4d9"/>
+<text x="167" y="136" text-anchor="middle" fill="#8a3312" font-size="18" font-weight="700">1</text>
+<rect x="199" y="108" width="49" height="42" rx="5" fill="#0c6a61"/>
+<text x="223" y="136" text-anchor="middle" fill="white" font-size="18" font-weight="700">2</text>
+<rect x="255" y="108" width="49" height="42" rx="5" fill="#0c6a61"/>
+<text x="279" y="136" text-anchor="middle" fill="white" font-size="18" font-weight="700">3</text>
+<rect x="311" y="108" width="49" height="42" rx="5" fill="#0c6a61"/>
+<text x="335" y="136" text-anchor="middle" fill="white" font-size="18" font-weight="700">4</text>
+<rect x="367" y="108" width="49" height="42" rx="5" fill="#0c6a61"/>
+<text x="391" y="136" text-anchor="middle" fill="white" font-size="18" font-weight="700">5</text>
+<rect x="423" y="108" width="49" height="42" rx="5" fill="#f2e4d9"/>
+<text x="447" y="136" text-anchor="middle" fill="#8a3312" font-size="18" font-weight="700">6</text>
+<text x="118" y="199" text-anchor="end" fill="#17354b" font-size="18" font-weight="700">p = 13</text>
+<rect x="143" y="172" width="49" height="42" rx="5" fill="#f2e4d9"/>
+<text x="167" y="200" text-anchor="middle" fill="#8a3312" font-size="18" font-weight="700">1</text>
+<rect x="199" y="172" width="49" height="42" rx="5" fill="#0c6a61"/>
+<text x="223" y="200" text-anchor="middle" fill="white" font-size="18" font-weight="700">2</text>
+<rect x="255" y="172" width="49" height="42" rx="5" fill="#0c6a61"/>
+<text x="279" y="200" text-anchor="middle" fill="white" font-size="18" font-weight="700">3</text>
+<rect x="311" y="172" width="49" height="42" rx="5" fill="#0c6a61"/>
+<text x="335" y="200" text-anchor="middle" fill="white" font-size="18" font-weight="700">4</text>
+<rect x="367" y="172" width="49" height="42" rx="5" fill="#f2e4d9"/>
+<text x="391" y="200" text-anchor="middle" fill="#8a3312" font-size="18" font-weight="700">5</text>
+<rect x="423" y="172" width="49" height="42" rx="5" fill="#0c6a61"/>
+<text x="447" y="200" text-anchor="middle" fill="white" font-size="18" font-weight="700">6</text>
+<rect x="479" y="172" width="49" height="42" rx="5" fill="#0c6a61"/>
+<text x="503" y="200" text-anchor="middle" fill="white" font-size="18" font-weight="700">7</text>
+<rect x="535" y="172" width="49" height="42" rx="5" fill="#f2e4d9"/>
+<text x="559" y="200" text-anchor="middle" fill="#8a3312" font-size="18" font-weight="700">8</text>
+<rect x="591" y="172" width="49" height="42" rx="5" fill="#0c6a61"/>
+<text x="615" y="200" text-anchor="middle" fill="white" font-size="18" font-weight="700">9</text>
+<rect x="647" y="172" width="49" height="42" rx="5" fill="#0c6a61"/>
+<text x="671" y="200" text-anchor="middle" fill="white" font-size="18" font-weight="700">10</text>
+<rect x="703" y="172" width="49" height="42" rx="5" fill="#0c6a61"/>
+<text x="727" y="200" text-anchor="middle" fill="white" font-size="18" font-weight="700">11</text>
+<rect x="759" y="172" width="49" height="42" rx="5" fill="#f2e4d9"/>
+<text x="783" y="200" text-anchor="middle" fill="#8a3312" font-size="18" font-weight="700">12</text>
+<text x="42" y="254" text-anchor="start" fill="#17354b" font-size="17" font-weight="700">For p = 7, the primes 3, 5 and 11 give residues 3, 5 and 4.</text>
+<text x="42" y="281" text-anchor="start" fill="#17354b" font-size="16" font-weight="400">For p = 13, the residue 5 is excluded because its multiplicative order is 4.</text>
+</g></svg>

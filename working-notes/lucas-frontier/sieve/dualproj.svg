@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="294" viewBox="0 0 850 294" role="img" aria-labelledby="title desc">
+<title id="title">Two sets of crossings cancel the same unknown</title><desc id="desc">Apply the other sum of shifts to each equation. The order of the shifts makes no difference.</desc>
+<rect width="850" height="294" rx="15" fill="#f6f7f2"/><g font-family="DejaVu Sans,sans-serif">
+<text x="29" y="41" text-anchor="start" fill="#17354b" font-size="24" font-weight="700">Two sets of crossings cancel the same unknown</text>
+<text x="30" y="72" text-anchor="start" fill="#17354b" font-size="16" font-weight="400">Apply the other sum of shifts to each equation. The order of the shifts makes no difference.</text>
+<rect x="31" y="109" width="230" height="111" rx="5" fill="#e0e8e9"/>
+<text x="146" y="142" text-anchor="middle" fill="#17354b" font-size="17" font-weight="700">First equation</text>
+<text x="146" y="191" text-anchor="middle" fill="#20577d" font-size="26" font-weight="700">S A = B</text>
+<rect x="310" y="109" width="230" height="111" rx="5" fill="#e0e8e9"/>
+<text x="425" y="142" text-anchor="middle" fill="#17354b" font-size="17" font-weight="700">Second equation</text>
+<text x="425" y="191" text-anchor="middle" fill="#20577d" font-size="26" font-weight="700">O A = C</text>
+<rect x="588" y="109" width="230" height="111" rx="5" fill="#d6eee7"/>
+<text x="703" y="142" text-anchor="middle" fill="#17354b" font-size="17" font-weight="700">After cancellation</text>
+<text x="703" y="191" text-anchor="middle" fill="#126759" font-size="26" font-weight="700">O B = S C</text>
+<text x="285" y="173" text-anchor="middle" fill="#17354b" font-size="27" font-weight="700">+</text>
+<text x="564" y="173" text-anchor="middle" fill="#17354b" font-size="27" font-weight="700">→</text>
+<text x="425" y="261" text-anchor="middle" fill="#17354b" font-size="16" font-weight="400">A records the unknown cutoff. B and C include the known corrections, up to constants.</text>
+</g></svg>

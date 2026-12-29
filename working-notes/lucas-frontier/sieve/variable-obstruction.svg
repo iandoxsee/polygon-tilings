@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="338" viewBox="0 0 850 338" role="img" aria-labelledby="title desc">
+<title id="title">One cutoff can pass a whole battery of tests</title><desc id="desc">With widely spaced factors, each new divisor can set a new part of the answer.</desc>
+<rect width="850" height="338" rx="15" fill="#f6f7f2"/><g font-family="DejaVu Sans,sans-serif">
+<text x="29" y="41" text-anchor="start" fill="#17354b" font-size="24" font-weight="700">One cutoff can pass a whole battery of tests</text>
+<text x="30" y="72" text-anchor="start" fill="#17354b" font-size="16" font-weight="400">With widely spaced factors, each new divisor can set a new part of the answer.</text>
+<rect x="42" y="105" width="725" height="29" rx="5" fill="#dfe7e9"/>
+<rect x="80" y="105" width="662" height="29" rx="5" fill="#20577d"/>
+<text x="413" y="125" text-anchor="middle" fill="white" font-size="15" font-weight="700">Choose one interval</text>
+<rect x="42" y="158" width="725" height="29" rx="5" fill="#dfe7e9"/>
+<rect x="224" y="158" width="237" height="29" rx="5" fill="#126759"/>
+<text x="342" y="178" text-anchor="middle" fill="white" font-size="15" font-weight="700">Keep a smaller interval</text>
+<rect x="42" y="211" width="725" height="29" rx="5" fill="#dfe7e9"/>
+<rect x="348" y="211" width="56" height="29" rx="5" fill="#973c16"/>
+<text x="422" y="231" text-anchor="start" fill="#973c16" font-size="15" font-weight="700">Fix one cutoff</text>
+<text x="43" y="279" text-anchor="start" fill="#17354b" font-size="17" font-weight="700">Example with five tests</text>
+<text x="43" y="309" text-anchor="start" fill="#17354b" font-size="15" font-weight="400">Real signs</text>
+<text x="413" y="309" text-anchor="start" fill="#17354b" font-size="15" font-weight="400">Required signs</text>
+<rect x="155" y="287" width="38" height="30" rx="5" fill="#20577d"/>
+<text x="174" y="309" text-anchor="middle" fill="white" font-size="17" font-weight="700">1</text>
+<rect x="198" y="287" width="38" height="30" rx="5" fill="#20577d"/>
+<text x="217" y="309" text-anchor="middle" fill="white" font-size="17" font-weight="700">1</text>
+<rect x="241" y="287" width="38" height="30" rx="5" fill="#e0e8e9"/>
+<text x="260" y="309" text-anchor="middle" fill="#20577d" font-size="17" font-weight="700">0</text>
+<rect x="284" y="287" width="38" height="30" rx="5" fill="#e0e8e9"/>
+<text x="303" y="309" text-anchor="middle" fill="#20577d" font-size="17" font-weight="700">0</text>
+<rect x="327" y="287" width="38" height="30" rx="5" fill="#20577d"/>
+<text x="346" y="309" text-anchor="middle" fill="white" font-size="17" font-weight="700">1</text>
+<rect x="562" y="287" width="38" height="30" rx="5" fill="#126759"/>
+<text x="581" y="309" text-anchor="middle" fill="white" font-size="17" font-weight="700">1</text>
+<rect x="605" y="287" width="38" height="30" rx="5" fill="#126759"/>
+<text x="624" y="309" text-anchor="middle" fill="white" font-size="17" font-weight="700">1</text>
+<rect x="648" y="287" width="38" height="30" rx="5" fill="#e0e8e9"/>
+<text x="667" y="309" text-anchor="middle" fill="#20577d" font-size="17" font-weight="700">0</text>
+<rect x="691" y="287" width="38" height="30" rx="5" fill="#e0e8e9"/>
+<text x="710" y="309" text-anchor="middle" fill="#20577d" font-size="17" font-weight="700">0</text>
+<rect x="734" y="287" width="38" height="30" rx="5" fill="#126759"/>
+<text x="753" y="309" text-anchor="middle" fill="white" font-size="17" font-weight="700">1</text>
+</g></svg>
