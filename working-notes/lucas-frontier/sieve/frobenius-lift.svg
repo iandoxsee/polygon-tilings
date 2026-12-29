@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="332" viewBox="0 0 850 332" role="img" aria-labelledby="title desc"><title id="title">A gap lets us divide one block at a time</title><desc id="desc">Read exponents modulo 17. Each term of T contributes three adjacent cells.</desc>
+<rect width="850" height="332" rx="16" fill="#f6f7f2"/>
+<g font-family="DejaVu Sans,sans-serif" fill="#17354b">
+<text x="28" y="42" text-anchor="start" fill="#17354b" font-size="24" font-weight="bold">A gap lets us divide one block at a time</text>
+<text x="28" y="76" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">Read exponents modulo 17. Each term of T contributes three adjacent cells.</text>
+<text x="173" y="111" text-anchor="middle" fill="#17354b" font-size="15" font-weight="normal">0</text>
+<rect x="156" y="122" width="34" height="36" rx="8" fill="#e5ebef"/>
+<text x="173.0" y="145.95" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">0</text>
+<rect x="156" y="174" width="34" height="36" rx="8" fill="#e5ebef"/>
+<text x="173.0" y="197.95" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">0</text>
+<text x="212" y="111" text-anchor="middle" fill="#17354b" font-size="15" font-weight="normal">1</text>
+<rect x="195" y="122" width="34" height="36" rx="8" fill="#e5ebef"/>
+<text x="212.0" y="145.95" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">0</text>
+<rect x="195" y="174" width="34" height="36" rx="8" fill="#e5ebef"/>
+<text x="212.0" y="197.95" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">0</text>
+<text x="251" y="111" text-anchor="middle" fill="#17354b" font-size="15" font-weight="normal">2</text>
+<rect x="234" y="122" width="34" height="36" rx="8" fill="#e5ebef"/>
+<text x="251.0" y="145.95" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">0</text>
+<rect x="234" y="174" width="34" height="36" rx="8" fill="#e5ebef"/>
+<text x="251.0" y="197.95" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">0</text>
+<text x="290" y="111" text-anchor="middle" fill="#17354b" font-size="15" font-weight="normal">3</text>
+<rect x="273" y="122" width="34" height="36" rx="8" fill="#d1ebe1"/>
+<text x="290.0" y="145.95" text-anchor="middle" fill="#135750" font-size="17" font-weight="bold">1</text>
+<rect x="273" y="174" width="34" height="36" rx="8" fill="#d1ebe1"/>
+<text x="290.0" y="197.95" text-anchor="middle" fill="#135750" font-size="17" font-weight="bold">1</text>
+<text x="329" y="111" text-anchor="middle" fill="#17354b" font-size="15" font-weight="normal">4</text>
+<rect x="312" y="122" width="34" height="36" rx="8" fill="#e5ebef"/>
+<text x="329.0" y="145.95" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">0</text>
+<rect x="312" y="174" width="34" height="36" rx="8" fill="#d1ebe1"/>
+<text x="329.0" y="197.95" text-anchor="middle" fill="#135750" font-size="17" font-weight="bold">2</text>
+<text x="368" y="111" text-anchor="middle" fill="#17354b" font-size="15" font-weight="normal">5</text>
+<rect x="351" y="122" width="34" height="36" rx="8" fill="#d1ebe1"/>
+<text x="368.0" y="145.95" text-anchor="middle" fill="#135750" font-size="17" font-weight="bold">1</text>
+<rect x="351" y="174" width="34" height="36" rx="8" fill="#d1ebe1"/>
+<text x="368.0" y="197.95" text-anchor="middle" fill="#135750" font-size="17" font-weight="bold">2</text>
+<text x="407" y="111" text-anchor="middle" fill="#17354b" font-size="15" font-weight="normal">6</text>
+<rect x="390" y="122" width="34" height="36" rx="8" fill="#e5ebef"/>
+<text x="407.0" y="145.95" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">0</text>
+<rect x="390" y="174" width="34" height="36" rx="8" fill="#d1ebe1"/>
+<text x="407.0" y="197.95" text-anchor="middle" fill="#135750" font-size="17" font-weight="bold">2</text>
+<text x="446" y="111" text-anchor="middle" fill="#17354b" font-size="15" font-weight="normal">7</text>
+<rect x="429" y="122" width="34" height="36" rx="8" fill="#e5ebef"/>
+<text x="446.0" y="145.95" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">0</text>
+<rect x="429" y="174" width="34" height="36" rx="8" fill="#d1ebe1"/>
+<text x="446.0" y="197.95" text-anchor="middle" fill="#135750" font-size="17" font-weight="bold">1</text>
+<text x="485" y="111" text-anchor="middle" fill="#17354b" font-size="15" font-weight="normal">8</text>
+<rect x="468" y="122" width="34" height="36" rx="8" fill="#e5ebef"/>
+<text x="485.0" y="145.95" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">0</text>
+<rect x="468" y="174" width="34" height="36" rx="8" fill="#e5ebef"/>
+<text x="485.0" y="197.95" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">0</text>
+<text x="524" y="111" text-anchor="middle" fill="#17354b" font-size="15" font-weight="normal">9</text>
+<rect x="507" y="122" width="34" height="36" rx="8" fill="#e5ebef"/>
+<text x="524.0" y="145.95" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">0</text>
+<rect x="507" y="174" width="34" height="36" rx="8" fill="#e5ebef"/>
+<text x="524.0" y="197.95" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">0</text>
+<text x="563" y="111" text-anchor="middle" fill="#17354b" font-size="15" font-weight="normal">10</text>
+<rect x="546" y="122" width="34" height="36" rx="8" fill="#e5ebef"/>
+<text x="563.0" y="145.95" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">0</text>
+<rect x="546" y="174" width="34" height="36" rx="8" fill="#e5ebef"/>
+<text x="563.0" y="197.95" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">0</text>
+<text x="602" y="111" text-anchor="middle" fill="#17354b" font-size="15" font-weight="normal">11</text>
+<rect x="585" y="122" width="34" height="36" rx="8" fill="#f8e0d2"/>
+<text x="602.0" y="145.95" text-anchor="middle" fill="#963c1c" font-size="17" font-weight="bold">1</text>
+<rect x="585" y="174" width="34" height="36" rx="8" fill="#f8e0d2"/>
+<text x="602.0" y="197.95" text-anchor="middle" fill="#963c1c" font-size="17" font-weight="bold">1</text>
+<text x="641" y="111" text-anchor="middle" fill="#17354b" font-size="15" font-weight="normal">12</text>
+<rect x="624" y="122" width="34" height="36" rx="8" fill="#e5ebef"/>
+<text x="641.0" y="145.95" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">0</text>
+<rect x="624" y="174" width="34" height="36" rx="8" fill="#f8e0d2"/>
+<text x="641.0" y="197.95" text-anchor="middle" fill="#963c1c" font-size="17" font-weight="bold">2</text>
+<text x="680" y="111" text-anchor="middle" fill="#17354b" font-size="15" font-weight="normal">13</text>
+<rect x="663" y="122" width="34" height="36" rx="8" fill="#e5ebef"/>
+<text x="680.0" y="145.95" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">0</text>
+<rect x="663" y="174" width="34" height="36" rx="8" fill="#f8e0d2"/>
+<text x="680.0" y="197.95" text-anchor="middle" fill="#963c1c" font-size="17" font-weight="bold">1</text>
+<text x="719" y="111" text-anchor="middle" fill="#17354b" font-size="15" font-weight="normal">14</text>
+<rect x="702" y="122" width="34" height="36" rx="8" fill="#e5ebef"/>
+<text x="719.0" y="145.95" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">0</text>
+<rect x="702" y="174" width="34" height="36" rx="8" fill="#e5ebef"/>
+<text x="719.0" y="197.95" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">0</text>
+<text x="758" y="111" text-anchor="middle" fill="#17354b" font-size="15" font-weight="normal">15</text>
+<rect x="741" y="122" width="34" height="36" rx="8" fill="#e5ebef"/>
+<text x="758.0" y="145.95" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">0</text>
+<rect x="741" y="174" width="34" height="36" rx="8" fill="#e5ebef"/>
+<text x="758.0" y="197.95" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">0</text>
+<text x="797" y="111" text-anchor="middle" fill="#17354b" font-size="15" font-weight="normal">16</text>
+<rect x="780" y="122" width="34" height="36" rx="8" fill="#e5ebef"/>
+<text x="797.0" y="145.95" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">0</text>
+<rect x="780" y="174" width="34" height="36" rx="8" fill="#e5ebef"/>
+<text x="797.0" y="197.95" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">0</text>
+<text x="28" y="111" text-anchor="start" fill="#17354b" font-size="16" font-weight="bold">Exponent</text>
+<text x="28" y="146" text-anchor="start" fill="#17354b" font-size="17" font-weight="bold">T</text>
+<text x="28" y="198" text-anchor="start" fill="#17354b" font-size="17" font-weight="bold">(1 + X)² T</text>
+<rect x="30" y="229" width="377" height="43" rx="8" fill="#d1ebe1"/>
+<text x="218.5" y="256.8" text-anchor="middle" fill="#135750" font-size="18" font-weight="bold">3 to 7      (1 + X)² (X³ + X⁵)</text>
+<rect x="432" y="229" width="377" height="43" rx="8" fill="#f8e0d2"/>
+<text x="620.5" y="256.8" text-anchor="middle" fill="#963c1c" font-size="18" font-weight="bold">11 to 13      (1 + X)² X¹¹</text>
+<text x="28" y="306" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">Each colored block gives an ordinary polynomial divisible by (1 + X)².</text>
+</g></svg>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="330" viewBox="0 0 850 330" role="img" aria-labelledby="title desc"><title id="title">Four signs with product −1 cannot balance</title><desc id="desc">At each prime dividing Q, a negative norm forces one or three minus signs.</desc>
+<rect width="850" height="330" rx="16" fill="#f6f7f2"/>
+<g font-family="DejaVu Sans,sans-serif" fill="#17354b">
+<text x="28" y="42" text-anchor="start" fill="#17354b" font-size="24" font-weight="bold">Four signs with product −1 cannot balance</text>
+<text x="28" y="76" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">At each prime dividing Q, a negative norm forces one or three minus signs.</text>
+<text x="26" y="134" text-anchor="start" fill="#17354b" font-size="18" font-weight="bold">Possible</text>
+<rect x="148" y="105" width="62" height="42" rx="8" fill="#d1ebe1"/>
+<text x="179.0" y="135.1" text-anchor="middle" fill="#135750" font-size="26" font-weight="bold">+</text>
+<rect x="224" y="105" width="62" height="42" rx="8" fill="#d1ebe1"/>
+<text x="255.0" y="135.1" text-anchor="middle" fill="#135750" font-size="26" font-weight="bold">+</text>
+<rect x="300" y="105" width="62" height="42" rx="8" fill="#d1ebe1"/>
+<text x="331.0" y="135.1" text-anchor="middle" fill="#135750" font-size="26" font-weight="bold">+</text>
+<rect x="376" y="105" width="62" height="42" rx="8" fill="#f8e0d2"/>
+<text x="407.0" y="135.1" text-anchor="middle" fill="#963c1c" font-size="26" font-weight="bold">−</text>
+<text x="488" y="134" text-anchor="start" fill="#17354b" font-size="19" font-weight="normal">Product −1</text>
+<text x="691" y="134" text-anchor="start" fill="#17354b" font-size="19" font-weight="bold">Sum +2</text>
+<text x="26" y="191" text-anchor="start" fill="#17354b" font-size="18" font-weight="bold">Possible</text>
+<rect x="148" y="162" width="62" height="42" rx="8" fill="#d1ebe1"/>
+<text x="179.0" y="192.1" text-anchor="middle" fill="#135750" font-size="26" font-weight="bold">+</text>
+<rect x="224" y="162" width="62" height="42" rx="8" fill="#f8e0d2"/>
+<text x="255.0" y="192.1" text-anchor="middle" fill="#963c1c" font-size="26" font-weight="bold">−</text>
+<rect x="300" y="162" width="62" height="42" rx="8" fill="#f8e0d2"/>
+<text x="331.0" y="192.1" text-anchor="middle" fill="#963c1c" font-size="26" font-weight="bold">−</text>
+<rect x="376" y="162" width="62" height="42" rx="8" fill="#f8e0d2"/>
+<text x="407.0" y="192.1" text-anchor="middle" fill="#963c1c" font-size="26" font-weight="bold">−</text>
+<text x="488" y="191" text-anchor="start" fill="#17354b" font-size="19" font-weight="normal">Product −1</text>
+<text x="691" y="191" text-anchor="start" fill="#17354b" font-size="19" font-weight="bold">Sum −2</text>
+<text x="26" y="248" text-anchor="start" fill="#17354b" font-size="18" font-weight="bold">Excluded</text>
+<rect x="148" y="219" width="62" height="42" rx="8" fill="#d1ebe1"/>
+<text x="179.0" y="249.1" text-anchor="middle" fill="#135750" font-size="26" font-weight="bold">+</text>
+<rect x="224" y="219" width="62" height="42" rx="8" fill="#d1ebe1"/>
+<text x="255.0" y="249.1" text-anchor="middle" fill="#135750" font-size="26" font-weight="bold">+</text>
+<rect x="300" y="219" width="62" height="42" rx="8" fill="#f8e0d2"/>
+<text x="331.0" y="249.1" text-anchor="middle" fill="#963c1c" font-size="26" font-weight="bold">−</text>
+<rect x="376" y="219" width="62" height="42" rx="8" fill="#f8e0d2"/>
+<text x="407.0" y="249.1" text-anchor="middle" fill="#963c1c" font-size="26" font-weight="bold">−</text>
+<text x="488" y="248" text-anchor="start" fill="#17354b" font-size="19" font-weight="normal">Product +1</text>
+<text x="691" y="248" text-anchor="start" fill="#17354b" font-size="19" font-weight="bold">Sum 0</text>
+<text x="26" y="302" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">Each prime contributes a nonzero sum. Unique factorization prevents a tie.</text>
+</g></svg>

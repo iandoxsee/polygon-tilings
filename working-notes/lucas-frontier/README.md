@@ -58,6 +58,16 @@ For [sets of a fixed number of primes](sieve/few-supports.md), a separate count 
 
 ![Two tests force the next base-five digit to vanish.](sieve/quarter-lift.svg)
 
+**A stronger obstruction at two primes.** The [Frobenius calculation](sieve/frobenius-lift.md) rules out longer square relations between conjugates. At $p^2$ or $pq$ a failure in the remaining real cases would force class-group 2-rank at least a constant times $(\log n)^2/\log\log n$ for large $n$. This is a necessary condition. The required upper bound is open.
+
+![Separating a sparse product into short intervals.](sieve/frobenius-lift.svg)
+
+**Complex roots with a large repeated part.** Write $m$ for the product of the distinct primes of $n$. With at least two odd prime factors, largest prime $q$ sufficiently large, and $n/m\ge C(P,Q)\varphi(m)$, [the quartic argument](sieve/quartic-return.md) forces $q\equiv-1\bmod24$ at any failure. An [odd-degree sign test](sieve/odd-return.md) excludes more cases under explicit hypotheses.
+
+![How four local signs force a strict majority.](sieve/quartic-return.svg)
+
+![Two small sign matrices illustrate the additional test.](sieve/odd-return.svg)
+
 **Lehmer sequences.** The [extension beyond Lucas sequences](sieve/lehmer-support.md) gives the same density-one conclusion for prime sets. A stronger bound on multiples still needs extra hypotheses. The example below shows where one proof loses the information it needs.
 
 ![Splitting both places in a larger field can reduce a positive height gap to zero.](sieve/lehmer-support.svg)
