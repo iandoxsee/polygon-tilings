@@ -207,6 +207,14 @@ A separate [analysis of sign orbits](sieve/orbit-rank.md) shows how few square r
 
 ![Long blocks allow a finite check of unbounded exponents.](sieve/deep-digits.svg)
 
+**A large power of two.** For $Q\equiv2\bmod4$ and $m$ odd with at least two distinct prime factors, the [block proof](sieve/binary-support.md) covers $2^b m$ whenever $2^b\ge16\operatorname{rad}(m)^2$. For squareful $m$, $2^b\ge8\operatorname{rad}(m)$ suffices.
+
+![A block boundary forces an even count while one divisor requires odd parity.](sieve/binary-support.svg)
+
+**Powers of three times a prime.** The [cubic trace argument](sieve/cube-trace.md) for complex roots and $Q\equiv2\bmod4$ covers $3^a q$ and $2\cdot3^a q$ whenever $a\ge3$ and the prime $q>3$ is neither $1$ nor $-1$ modulo $3^{a-1}$.
+
+![Four possible sign patterns at conductor 27.](sieve/cube-trace.svg)
+
 **Lehmer sequences.** The [extension beyond Lucas sequences](sieve/lehmer-support.md) gives the same density-one conclusion for prime sets. A stronger bound on multiples still needs extra hypotheses. The example below shows where one proof loses the information it needs.
 
 ![Splitting both places in a larger field can reduce a positive height gap to zero.](sieve/lehmer-support.svg)

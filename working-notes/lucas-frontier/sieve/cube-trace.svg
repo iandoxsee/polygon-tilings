@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="408" viewBox="0 0 850 408" role="img" aria-labelledby="title desc"><title id="title">Only two interior cutoffs survive</title><desc id="desc">An example at 27. Each column is a position coprime to 3 below 27/2.</desc>
+<rect width="850" height="408" rx="16" fill="#f6f7f2"/>
+<g font-family="DejaVu Sans,sans-serif" fill="#17354b">
+<text x="28" y="42" text-anchor="start" fill="#17354b" font-size="24" font-weight="bold">Only two interior cutoffs survive</text>
+<text x="28" y="76" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">An example at 27. Each column is a position coprime to 3 below 27/2.</text>
+<text x="260" y="121" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">1</text>
+<text x="311" y="121" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">2</text>
+<text x="362" y="121" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">4</text>
+<text x="413" y="121" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">5</text>
+<text x="464" y="121" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">7</text>
+<text x="515" y="121" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">8</text>
+<text x="566" y="121" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">10</text>
+<text x="617" y="121" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">11</text>
+<text x="668" y="121" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">13</text>
+<text x="733" y="121" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">At 9</text>
+<text x="28" y="160" text-anchor="start" fill="#17354b" font-size="17" font-weight="bold">Empty</text>
+<rect x="239" y="134" width="42" height="41" rx="8" fill="#e5ebef"/>
+<text x="260.0" y="160.8" text-anchor="middle" fill="#17354b" font-size="18" font-weight="bold">+</text>
+<rect x="290" y="134" width="42" height="41" rx="8" fill="#e5ebef"/>
+<text x="311.0" y="160.8" text-anchor="middle" fill="#17354b" font-size="18" font-weight="bold">+</text>
+<rect x="341" y="134" width="42" height="41" rx="8" fill="#e5ebef"/>
+<text x="362.0" y="160.8" text-anchor="middle" fill="#17354b" font-size="18" font-weight="bold">+</text>
+<rect x="392" y="134" width="42" height="41" rx="8" fill="#e5ebef"/>
+<text x="413.0" y="160.8" text-anchor="middle" fill="#17354b" font-size="18" font-weight="bold">+</text>
+<rect x="443" y="134" width="42" height="41" rx="8" fill="#e5ebef"/>
+<text x="464.0" y="160.8" text-anchor="middle" fill="#17354b" font-size="18" font-weight="bold">+</text>
+<rect x="494" y="134" width="42" height="41" rx="8" fill="#e5ebef"/>
+<text x="515.0" y="160.8" text-anchor="middle" fill="#17354b" font-size="18" font-weight="bold">+</text>
+<rect x="545" y="134" width="42" height="41" rx="8" fill="#e5ebef"/>
+<text x="566.0" y="160.8" text-anchor="middle" fill="#17354b" font-size="18" font-weight="bold">+</text>
+<rect x="596" y="134" width="42" height="41" rx="8" fill="#e5ebef"/>
+<text x="617.0" y="160.8" text-anchor="middle" fill="#17354b" font-size="18" font-weight="bold">+</text>
+<rect x="647" y="134" width="42" height="41" rx="8" fill="#e5ebef"/>
+<text x="668.0" y="160.8" text-anchor="middle" fill="#17354b" font-size="18" font-weight="bold">+</text>
+<rect x="654" y="134" width="155" height="41" rx="8" fill="#e5ebef"/>
+<text x="731.5" y="160.45" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">Empty</text>
+<text x="28" y="211" text-anchor="start" fill="#17354b" font-size="17" font-weight="bold">Below one third</text>
+<rect x="239" y="185" width="42" height="41" rx="8" fill="#f8e0d2"/>
+<text x="260.0" y="211.8" text-anchor="middle" fill="#963c1c" font-size="18" font-weight="bold">−</text>
+<rect x="290" y="185" width="42" height="41" rx="8" fill="#f8e0d2"/>
+<text x="311.0" y="211.8" text-anchor="middle" fill="#963c1c" font-size="18" font-weight="bold">−</text>
+<rect x="341" y="185" width="42" height="41" rx="8" fill="#f8e0d2"/>
+<text x="362.0" y="211.8" text-anchor="middle" fill="#963c1c" font-size="18" font-weight="bold">−</text>
+<rect x="392" y="185" width="42" height="41" rx="8" fill="#f8e0d2"/>
+<text x="413.0" y="211.8" text-anchor="middle" fill="#963c1c" font-size="18" font-weight="bold">−</text>
+<rect x="443" y="185" width="42" height="41" rx="8" fill="#f8e0d2"/>
+<text x="464.0" y="211.8" text-anchor="middle" fill="#963c1c" font-size="18" font-weight="bold">−</text>
+<rect x="494" y="185" width="42" height="41" rx="8" fill="#f8e0d2"/>
+<text x="515.0" y="211.8" text-anchor="middle" fill="#963c1c" font-size="18" font-weight="bold">−</text>
+<rect x="545" y="185" width="42" height="41" rx="8" fill="#e5ebef"/>
+<text x="566.0" y="211.8" text-anchor="middle" fill="#17354b" font-size="18" font-weight="bold">+</text>
+<rect x="596" y="185" width="42" height="41" rx="8" fill="#e5ebef"/>
+<text x="617.0" y="211.8" text-anchor="middle" fill="#17354b" font-size="18" font-weight="bold">+</text>
+<rect x="647" y="185" width="42" height="41" rx="8" fill="#e5ebef"/>
+<text x="668.0" y="211.8" text-anchor="middle" fill="#17354b" font-size="18" font-weight="bold">+</text>
+<rect x="654" y="185" width="155" height="41" rx="8" fill="#e5ebef"/>
+<text x="731.5" y="211.45" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">Empty</text>
+<text x="28" y="262" text-anchor="start" fill="#17354b" font-size="17" font-weight="bold">Below one sixth</text>
+<rect x="239" y="236" width="42" height="41" rx="8" fill="#f8e0d2"/>
+<text x="260.0" y="262.8" text-anchor="middle" fill="#963c1c" font-size="18" font-weight="bold">−</text>
+<rect x="290" y="236" width="42" height="41" rx="8" fill="#f8e0d2"/>
+<text x="311.0" y="262.8" text-anchor="middle" fill="#963c1c" font-size="18" font-weight="bold">−</text>
+<rect x="341" y="236" width="42" height="41" rx="8" fill="#f8e0d2"/>
+<text x="362.0" y="262.8" text-anchor="middle" fill="#963c1c" font-size="18" font-weight="bold">−</text>
+<rect x="392" y="236" width="42" height="41" rx="8" fill="#e5ebef"/>
+<text x="413.0" y="262.8" text-anchor="middle" fill="#17354b" font-size="18" font-weight="bold">+</text>
+<rect x="443" y="236" width="42" height="41" rx="8" fill="#e5ebef"/>
+<text x="464.0" y="262.8" text-anchor="middle" fill="#17354b" font-size="18" font-weight="bold">+</text>
+<rect x="494" y="236" width="42" height="41" rx="8" fill="#e5ebef"/>
+<text x="515.0" y="262.8" text-anchor="middle" fill="#17354b" font-size="18" font-weight="bold">+</text>
+<rect x="545" y="236" width="42" height="41" rx="8" fill="#e5ebef"/>
+<text x="566.0" y="262.8" text-anchor="middle" fill="#17354b" font-size="18" font-weight="bold">+</text>
+<rect x="596" y="236" width="42" height="41" rx="8" fill="#e5ebef"/>
+<text x="617.0" y="262.8" text-anchor="middle" fill="#17354b" font-size="18" font-weight="bold">+</text>
+<rect x="647" y="236" width="42" height="41" rx="8" fill="#e5ebef"/>
+<text x="668.0" y="262.8" text-anchor="middle" fill="#17354b" font-size="18" font-weight="bold">+</text>
+<rect x="654" y="236" width="155" height="41" rx="8" fill="#d1ebe1"/>
+<text x="731.5" y="262.45" text-anchor="middle" fill="#135750" font-size="17" font-weight="bold">Full</text>
+<text x="28" y="313" text-anchor="start" fill="#17354b" font-size="17" font-weight="bold">Full</text>
+<rect x="239" y="287" width="42" height="41" rx="8" fill="#f8e0d2"/>
+<text x="260.0" y="313.8" text-anchor="middle" fill="#963c1c" font-size="18" font-weight="bold">−</text>
+<rect x="290" y="287" width="42" height="41" rx="8" fill="#f8e0d2"/>
+<text x="311.0" y="313.8" text-anchor="middle" fill="#963c1c" font-size="18" font-weight="bold">−</text>
+<rect x="341" y="287" width="42" height="41" rx="8" fill="#f8e0d2"/>
+<text x="362.0" y="313.8" text-anchor="middle" fill="#963c1c" font-size="18" font-weight="bold">−</text>
+<rect x="392" y="287" width="42" height="41" rx="8" fill="#f8e0d2"/>
+<text x="413.0" y="313.8" text-anchor="middle" fill="#963c1c" font-size="18" font-weight="bold">−</text>
+<rect x="443" y="287" width="42" height="41" rx="8" fill="#f8e0d2"/>
+<text x="464.0" y="313.8" text-anchor="middle" fill="#963c1c" font-size="18" font-weight="bold">−</text>
+<rect x="494" y="287" width="42" height="41" rx="8" fill="#f8e0d2"/>
+<text x="515.0" y="313.8" text-anchor="middle" fill="#963c1c" font-size="18" font-weight="bold">−</text>
+<rect x="545" y="287" width="42" height="41" rx="8" fill="#f8e0d2"/>
+<text x="566.0" y="313.8" text-anchor="middle" fill="#963c1c" font-size="18" font-weight="bold">−</text>
+<rect x="596" y="287" width="42" height="41" rx="8" fill="#f8e0d2"/>
+<text x="617.0" y="313.8" text-anchor="middle" fill="#963c1c" font-size="18" font-weight="bold">−</text>
+<rect x="647" y="287" width="42" height="41" rx="8" fill="#f8e0d2"/>
+<text x="668.0" y="313.8" text-anchor="middle" fill="#963c1c" font-size="18" font-weight="bold">−</text>
+<rect x="654" y="287" width="155" height="41" rx="8" fill="#d1ebe1"/>
+<text x="731.5" y="313.45" text-anchor="middle" fill="#135750" font-size="17" font-weight="bold">Full</text>
+<text x="28" y="369" text-anchor="start" fill="#17354b" font-size="16" font-weight="normal">The two prefixes must fold to the same pattern at 9. Field arithmetic then</text>
+<text x="28" y="391" text-anchor="start" fill="#17354b" font-size="16" font-weight="normal">rules out each pairing from the same group of rows.</text>
+</g></svg>
