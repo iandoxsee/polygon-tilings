@@ -8,7 +8,7 @@ An old prime can occur again. A new prime with an odd exponent cannot be cancell
 
 **Lucas sequences · Every squarefree index above 30 in one complex-root family**
 
-A [proof draft](sieve/squarefree-complete.md) gives a new prime outside the discriminant with odd exponent whenever $P,Q$ are coprime nonzero integers, $Q\equiv2\pmod4$, $P^2<4Q$, and the index is squarefree and greater than 30. The example $P=1,Q=2$ fails at 30. The number of prime factors is unrestricted. [Lean](sieve/ReturnBlocks.lean) verifies the final counting contradiction for one sign, conditional on the arithmetic inputs.
+A [proof draft](sieve/squarefree-complete.md) gives a new prime outside the discriminant with odd exponent whenever $P,Q$ are coprime nonzero integers, $Q\equiv2\pmod4$, $P^2<4Q$, and the index is squarefree and greater than 30. The example $P=1,Q=2$ fails at 30. The number of prime factors is unrestricted. Lean verifies the final counting contradictions for [one missing position](sieve/MissingBlock.lean) and [one extra position](sieve/ReturnBlocks.lean), conditional on the arithmetic inputs.
 
 ![A missing or extra position leaves the sign count even when the arithmetic requires odd parity.](sieve/squarefree-complete.svg)
 

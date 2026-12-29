@@ -26,7 +26,7 @@ At every Fibonacci index from 13 onward, some prime appears for the first time w
 
 **Lucas sequences · Every squarefree index above 30 in one complex-root family**
 
-A [proof draft](working-notes/lucas-frontier/sieve/squarefree-complete.md) gives a new prime outside the discriminant with odd exponent whenever $P,Q$ are coprime nonzero integers, $Q\equiv2\pmod4$, $P^2<4Q$, and the index is squarefree and greater than 30. The example $P=1,Q=2$ fails at 30. The number of prime factors is unrestricted. [Lean](working-notes/lucas-frontier/sieve/ReturnBlocks.lean) verifies the final counting contradiction for one sign, conditional on the arithmetic inputs.
+A [proof draft](working-notes/lucas-frontier/sieve/squarefree-complete.md) gives a new prime outside the discriminant with odd exponent whenever $P,Q$ are coprime nonzero integers, $Q\equiv2\pmod4$, $P^2<4Q$, and the index is squarefree and greater than 30. The example $P=1,Q=2$ fails at 30. The number of prime factors is unrestricted. Lean verifies the final counting contradictions for [one missing position](working-notes/lucas-frontier/sieve/MissingBlock.lean) and [one extra position](working-notes/lucas-frontier/sieve/ReturnBlocks.lean), conditional on the arithmetic inputs.
 
 ![A missing or extra position leaves the sign count even when the arithmetic requires odd parity.](working-notes/lucas-frontier/sieve/squarefree-complete.svg)
 

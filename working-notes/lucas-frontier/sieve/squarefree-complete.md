@@ -30,18 +30,13 @@ $$
 $$
 Indeed the sign of $A_n$ is $e$. From the units to $h$ through $K$ we delete the multiples $qi$ with $i\le a$. For $b=1$ we complement the real signs, harmless since $\varphi(N)/2$ is even.
 
-Write $C_j(t)$ for the parity of those same positions counted by $C(t)$ in class $j\bmod3$. Put $X_j=C_{ej}(K)+C_j(a)$ for $j=1,2$. We will need just the following [level-3 conditions](pair_span.md#1-the-common-system), proved directly below.
-$$
- a\not\equiv1\pmod3,\qquad
- a\equiv0\Rightarrow X_2=1,\qquad
- a\equiv2\Rightarrow X_1=1. \tag{2}
-$$
+Number the positions $j=iq+v$ in each block by their **offset** $0\le v<q$. We need one [level-3 condition](pair_span.md#1-the-common-system). It demands odd parity for offsets in a single class modulo 3, as proved in §2.
 
 All sums of sign bits below are taken modulo two. The two new arguments in §§3–4 are independent of the [doubled-exponent](shifted-jacobi.md) and [folded-angle](quarter-return.md) comparisons. Those supply a separate check on the negative branch.
 
 ## 2. The character tests
 
-Write $S_v(j;r)=\lfloor rj/v\rfloor+\lfloor j/v\rfloor$ modulo two for odd $r$ prime to $v$. This is periodic in $j$ modulo $v$. Write $H_v(x)=[2(x\bmod v)>v]$. Use $\sum'$ for $1\le j\le K$ with $(j,h)=1$. We may include $j=0$ in the first block because $h>1$ excludes it. The two formulas we need are
+In the next formulas $v$ denotes a conductor. Write $S_v(j;r)=\lfloor rj/v\rfloor+\lfloor j/v\rfloor$ modulo two for odd $r$ prime to $v$. This is periodic in $j$ modulo $v$. Write $H_v(x)=[2(x\bmod v)>v]$. Use $\sum'$ for $1\le j\le K$ with $(j,h)=1$. We may include $j=0$ in the first block because $h>1$ excludes it. The two formulas we need are
 $$
  \sum' S_q(j;r)=H_q((hr)^{-1})+H_q(h^{-1})+[(r/q)=-1], \tag{3}
 $$
@@ -69,12 +64,18 @@ At $v=q$ the reduced root is 1, so the local contribution is the Legendre bit of
 
 Use (4) at $r=1+uq$, taking $u=4$ for $e=1$ and $u=2$ for $e=-1$. Thus $r\equiv1\bmod q$ and $r\equiv-1\bmod3$. At $q$ the two bits cancel. Modulo $3q$ the two inverses are $iq-6eD$ for $i=1,2$ in some order. Indeed they agree modulo $q$, and take opposite nonzero values modulo 3. They lie in opposite halves since $q>12D$, giving target one.
 
-On the block $iq\le j<(i+1)q$ the paired summand at a unit to $h$ equals
+Return to the offset notation $j=iq+v$. On the block $iq\le j<(i+1)q$ the paired summand at a unit to $h$ equals
 $$
  \left\lfloor (uj+i)/3\right\rfloor+\lfloor i/3\rfloor+1
  \equiv [j\equiv e(i+2)\pmod3]\pmod2.
 $$
-The final 1 comes from $r\equiv5\bmod6$. The table follows by reducing $i,j$ modulo 3. In a full block every nonzero class among units to $h$ occurs $2D\varphi(m)$ times before the one-position adjustment. For $e=1$ the extra position has class $i$, and for $e=-1$ the missing position has class $-i-1$. Neither belongs to the selected class. Thus only the block with $i=a$ contributes. Class zero gives nothing, so $a\not\equiv1\bmod3$. For $a\equiv0$ the remaining count is $X_2$, and for $a\equiv2$ it is $X_1$. Indeed the prefix before $aq$ can be replaced by the prefix through $a$ for $e=1$, since its endpoint $a$ is not selected. For $e=-1$ reflect the omitted segment from $-a$ to $-1$ in a full period. This gives (2).
+The final 1 comes from $r\equiv5\bmod6$. The formula follows by reducing $i,j$ modulo 3. Since $q\equiv e\pmod3$, this gives the same rule in every block,
+$$
+ \sum' [v\equiv 2e\bmod3]=1. \tag{2}
+$$
+In a run of $h=3m$ consecutive positions, among those prime to $h$ each of the two nonzero classes of $j$ modulo 3 occurs $\varphi(m)$ times by the Chinese remainder theorem. This number is even since $m\ge5$. The zero class never occurs. The same evenness holds for any fixed residue of $v$, since $j=iq+v$.
+
+When $e=1$, a full block adds one position with offset $2Dh\equiv0\pmod3$ to $2D$ such periods. This position is not selected. At $i=a$ we cannot have $a\equiv1\pmod3$ because the selected offsets would give $j\equiv0\pmod3$ throughout the last block. For $e=-1$ we use (2) together with another test.
 
 ## 3. One position missing, $q=2Dh-1$
 
@@ -87,17 +88,18 @@ $$
 $$
 Indeed subtract $6j$ inside the numerator and write $B-j$ by division with remainder.
 
-In the block $iq\le j<(i+1)q$, the first $Dh$ positions have $B=2i$ and the remaining $Dh-1$ have $B=2i+1$. The selected residue classes of $j$ are
+In the block $j=iq+v$ we have $q\equiv-1\pmod3$. For $0\le v<Dh$ we have $B=2i$, and for $Dh\le v<q$ we have $B=2i+1$. Thus the offsets selected by our tests are
 
-| $i\bmod3$ | First part | Second part |
-|---|---:|---:|
-| 0 | 2 | 0 |
-| 1 | 1 | 2 |
-| 2 | 0 | 1 |
+| Offsets | Combined test | Level-3 test (2) |
+|---|---|---|
+| $0\le v<Dh$ | $v\equiv2\bmod3$ | $v\equiv1\bmod3$ |
+| $Dh\le v<q$ | $v\equiv0\bmod3$ | $v\equiv1\bmod3$ |
 
-Class zero is never counted. Each nonzero class among units to $h=3m$ occurs $\varphi(m)$ times in every period of length $h$, an even number. The second part is missing just its last position $(i+1)q\equiv-i-1\pmod3$. This is never a selected nonzero class. Every full block therefore contributes zero.
+Both halves have even counts in every selected class when complete. Indeed the second half is missing just its final position $v=2Dh-1\equiv2\pmod3$, which neither test selects there.
 
-At $i=a$ only the first and last rows are possible by (2). For $a\equiv0$, a partial first part contributes $C_2(K)+C_1(a)=X_1$. Here reflection of the prefix before $aq\equiv-a\pmod h$ gives $C_2(aq-1)=C_1(a)$, since each full period has even counts. If the first part is complete the total is already zero. For $a\equiv2$, only a partial second part can contribute, with parity $C_1(K)+C_2(a)=X_2$. By (1) we have $X_1+X_2=1$, so in each case (2) makes the selected bit zero. This contradicts the required one.
+To count **all** positions prime to $h$, each complete block differs from $2D$ whole periods by the missing endpoint $(i+1)q$. This changes the parity precisely when $(i+1,h)=1$. The $a$ complete blocks therefore contribute $C(a)$. By (1) the last block has odd total count. If its first half is complete, we can discard that half since its total and both test counts are even.
+
+We are left with just one partial half-block in which the total, the combined count and the level-3 count would all be odd. The tests select different residue classes. The third class must then have odd count too. But the class $v\equiv a\pmod3$ gives $3\mid j$ and has no eligible positions. This contradiction finishes the negative branch.
 
 ## 4. One extra position, $q=2Dh+1$
 
@@ -118,7 +120,7 @@ For the second formula $S_3(j;r)=1$ since $r\equiv5\pmod6$. The other two floors
 
 On any interval of length $2h$, each affine function of $j$ has even sum over the units to $h$ since $\varphi(h)$ is even. Thus in a full block of $2Dh+1$ positions the affine parts sum to just their value at $iq\equiv i\pmod{2h}$ if that position is a unit. For $F$ this is zero. For $G$ it is zero too, as $3\mid i$ in the first row and $i+l$ is even in the last. The indicator in $F$ covers $Dh$ positions and sums to zero.
 
-In the last block $i=a$, the indicator still has even sum. If present, it counts from $aq+Dh+1$ through $K$, with parity $C(K)+C(aq+Dh)=C(K)+C(a)=0$. The affine parts likewise agree in total. The middle row is excluded by (2), so their difference is constant. The portion strictly after $aq$ contains an even number of units by (1), and at $aq$ both contributions vanish or the position is excluded. Hence $\sum' F=\sum' G$, contradicting (5). This settles every composite $h$.
+In the last block $i=a$, the indicator still has even sum. If present, it counts from $aq+Dh+1$ through $K$, with parity $C(K)+C(aq+Dh)=C(K)+C(a)=0$. The affine parts likewise agree in total. The last paragraph of §2 excludes the middle row, so their difference is constant. The portion strictly after $aq$ contains an even number of units by (1), and at $aq$ both contributions vanish or the position is excluded. Hence $\sum' F=\sum' G$, contradicting (5). This settles every composite $h$.
 
 ## 5. The small levels
 
@@ -149,14 +151,14 @@ Starting with all 180 pairs $(L,z)$ gives the following numbers remaining after 
 
 [The block audit](audit_blocks.py) reproduces §5, including 87,936 direct comparisons with the unreduced floors. It checks the positive branch at 12,698,666 admissible cutoffs on 91 parameter pairs. [The reference audit](audit_return_reference.py) evaluates the Jacobi symbols by substitution at the original conductor, independently of the inverse formula. [A second check](audit_signs.py) covers both signs. It recomputes the reference and tests every cutoff on 39 negative and 27 positive parameter pairs. Of those cutoffs, 66,550 and 52,082 respectively satisfy the mass and level conditions. Each gives zero for the combined real test.
 
-[ReturnBlocks.lean](ReturnBlocks.lean) proves the §4 contradiction for **all** cutoffs. The theorem `three_targets` assumes $h>2$, $3\mid h$, $q=2Dh+1\equiv3\pmod8$, the mass equality (1) and the four prescribed test values from (4) at $4q+1$ and from (5). It derives the exclusion of the middle row. It needs neither primality of $q$ nor squarefreeness of $h$. [Axiom report](return-blocks-lean.txt). The negative branch, the small levels and the derivation of the arithmetic inputs here remain paper arguments.
+[ReturnBlocks.lean](ReturnBlocks.lean) proves the §4 contradiction for **all** cutoffs. The theorem `three_targets` assumes $h>2$, $3\mid h$, $q=2Dh+1\equiv3\pmod8$, the mass equality (1) and the four prescribed test values from (4) at $4q+1$ and from (5). It derives the exclusion of the middle row. It needs neither primality of $q$ nor squarefreeness of $h$. [Axiom report](return-blocks-lean.txt). [MissingBlock.lean](MissingBlock.lean) proves the §3 contradiction for all cutoffs. Its theorem `three_targets` assumes $h=3m$, $m>2$, $3\nmid m$, $q+1=2Dh$, the mass equation (1), the paired target at $2q+1$ and the combined target at $q+2,(5q+2)/3$. [Axiom report](missing-block-lean.txt). The small levels and the derivation of the arithmetic inputs remain paper arguments.
 
 ~~~sh
 python3 -B audit_blocks.py
 python3 -B audit_return_reference.py
 python3 -B audit_signs.py
 set -o pipefail
-(cd ../../lean && lake env lean ../lucas-frontier/sieve/ReturnBlocks.lean) | diff - return-blocks-lean.txt
+bash verify_blocks.sh | diff - <(cat return-blocks-lean.txt missing-block-lean.txt)
 ~~~
 
 These checks do not certify the arithmetic comparisons. The proof depends on the linked drafts, particularly the sign conventions in the reference and level-3 calculations. Ian Doxsee used Astra 6.3 extensively. ChatGPT and Codex assisted with the mathematics, tests and exposition. Independent external review is pending. No priority claim is made.

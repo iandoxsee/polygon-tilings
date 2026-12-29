@@ -1,5 +1,7 @@
 # From two directions to one when 3 is forced
 
+**Update.** The [squarefree proof draft](squarefree-complete.md) bypasses the abstract system below by retaining the arithmetic sign. The unrestricted linear question remains separate.
+
 **The arithmetic has simplified the target.** In the [mixed squarefree problem](sqfree.md), a missing witness would force $3\mid h$ by the [two-quotient argument](triple.md). For composite $h$ other than 15 we can therefore retain a pair $3s$ with $s\ge7$ prime. This reduction has no size limit. It remains to exclude ordinary targets and both exceptional signs at these products.
 
 ![At 3s fixing one residue leaves two choices. An odd selection chooses exactly one.](dual.svg)

@@ -1,0 +1,8 @@
+'FirstPrimes.ReturnBlocks.Missing.one_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.ReturnBlocks.Missing.odd_part' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.ReturnBlocks.Missing.level_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.ReturnBlocks.Missing.both_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.ReturnBlocks.Missing.whole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.ReturnBlocks.Missing.last' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.ReturnBlocks.Missing.all_cuts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.ReturnBlocks.Missing.three_targets' depends on axioms: [propext, Classical.choice, Quot.sound]
