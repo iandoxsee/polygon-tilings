@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="393" viewBox="0 0 850 393" role="img" aria-labelledby="title desc"><title id="title">Two tests cover every position</title><desc id="desc">For P = 1, Q = 2 and k = 1, the index determines one of three columns.</desc>
+<rect width="850" height="393" rx="16" fill="#f6f7f2"/>
+<g font-family="DejaVu Sans,sans-serif" fill="#17354b">
+<text x="28" y="42" text-anchor="start" fill="#17354b" font-size="24" font-weight="bold">Two tests cover every position</text>
+<text x="28" y="76" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">For P = 1, Q = 2 and k = 1, the index determines one of three columns.</text>
+<text x="28" y="128" text-anchor="start" fill="#17354b" font-size="17" font-weight="bold">Position modulo seven</text>
+<text x="346" y="128" text-anchor="middle" fill="#17354b" font-size="19" font-weight="bold">1</text>
+<text x="530" y="128" text-anchor="middle" fill="#17354b" font-size="19" font-weight="bold">2</text>
+<text x="714" y="128" text-anchor="middle" fill="#17354b" font-size="19" font-weight="bold">4</text>
+<text x="28" y="178" text-anchor="start" fill="#17354b" font-size="18" font-weight="bold">Test modulo 29</text>
+<rect x="258" y="146" width="176" height="52" rx="8" fill="#e5ebef"/>
+<text x="346.0" y="177.95" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">Square</text>
+<rect x="442" y="146" width="176" height="52" rx="8" fill="#d1ebe1"/>
+<text x="530.0" y="177.95" text-anchor="middle" fill="#135750" font-size="17" font-weight="bold">Nonsquare</text>
+<rect x="626" y="146" width="176" height="52" rx="8" fill="#d1ebe1"/>
+<text x="714.0" y="177.95" text-anchor="middle" fill="#135750" font-size="17" font-weight="bold">Nonsquare</text>
+<text x="28" y="240" text-anchor="start" fill="#17354b" font-size="18" font-weight="bold">Test modulo 421</text>
+<rect x="258" y="208" width="176" height="52" rx="8" fill="#d1ebe1"/>
+<text x="346.0" y="239.95" text-anchor="middle" fill="#135750" font-size="17" font-weight="bold">Nonsquare</text>
+<rect x="442" y="208" width="176" height="52" rx="8" fill="#e5ebef"/>
+<text x="530.0" y="239.95" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">Square</text>
+<rect x="626" y="208" width="176" height="52" rx="8" fill="#d1ebe1"/>
+<text x="714.0" y="239.95" text-anchor="middle" fill="#135750" font-size="17" font-weight="bold">Nonsquare</text>
+<text x="28" y="307" text-anchor="start" fill="#17354b" font-size="17" font-weight="bold">At least one test detects a nonsquare, whichever column the index selects.</text>
+<text x="28" y="345" text-anchor="start" fill="#17354b" font-size="16" font-weight="normal">A new prime rotates the columns. Increasing an exponent also rotates them.</text>
+</g></svg>

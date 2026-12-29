@@ -163,6 +163,10 @@ A separate [analysis of sign orbits](sieve/orbit-rank.md) shows how few square r
 
 ![A repeating angle keeps the jump nonzero.](sieve/finite-tests.svg)
 
+**An infinite set of index primes for every sequence.** [The three-cycle argument](sieve/three-cycle.md) treats any fixed finite family of coprime nondegenerate Lucas sequences, including mixtures of real and complex roots. A common positive-density set of primes works for every nonempty product, with unrestricted exponents, even after multiplying by any member of a prescribed finite list. The density may be small. The proof draft includes an explicit example with $P=1,Q=2$.
+
+![Two prime tests cover every position in a three-step cycle.](sieve/three-cycle.svg)
+
 **One set of primes, every product.** [The odd-orbit argument](sieve/odd-orbit.md) gives a proof draft for both real and complex roots. Fix one coefficient, a finite set of required primes and a target prime density below one. For almost every coprime choice of the other coefficient, a prime set exceeding that density and containing the required primes works for **every** product above two with arbitrary exponents. The set can depend on the sequence. [Lean](sieve/OddOrbit.lean) verifies the abstract difference argument.
 
 ![Adding a new prime preserves variation on a three-position cycle.](sieve/odd-orbit.svg)
