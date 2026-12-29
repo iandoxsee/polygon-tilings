@@ -6,13 +6,29 @@ In the Lucas sequence $U_0=0$, $U_1=1$, $U_{n+2}=PU_{n+1}-QU_n$, ask whether a p
 
 An old prime can occur again. A new prime with an odd exponent cannot be cancelled by multiplying by earlier terms. This explains the link to square products. The original [Lean theorem](../lean/proof.md) gives a witness at **every** $n\ge13$ when both coefficients are odd and $P^2>4Q$. Here we investigate what survives when we leave that setting.
 
+## Results from the five follow-up questions
+
+| Question | What the new argument gives |
+|---|---|
+| Did the earlier proofs survive review? | [The independent audit](interval/cross.md) found no gap in composite projection or the joint comparison. [A new density calculation](interval/coverage.md) counts the primes passing the sufficient criterion. |
+| Are there other periods besides the exceptional pair at 15? | [For each fixed finite set of odd primes](interval/vertical.md), only the expected periods occur at all sufficiently large levels with that support. [A separate rank bound](interval/horizontal.md) applies at individual levels. A uniform classification is open. |
+| Can we descend in fields beyond degrees that are powers of two? | [Every fixed odd prime](interval/vertical.md) works at high enough powers with a residue test on the other primes. [Explicit proofs at 3](interval/odd.md) and [5](interval/five.md) start at exponent two. The [single-layer test](interval/layer.md) passed for all 131 odd prime powers with exponent at least two through 250,000. |
+| How much is checked by Lean? | [General interval tests](../lean/FirstPrimes/BinaryIntervals.lean) and [cyclic polynomial tests](../lean/FirstPrimes/BinaryCyclic.lean) add 47 theorems. The new arithmetic proofs remain on paper. |
+| Can complex-root failures be excluded at individual indices? | [For $Q\equiv2\bmod4$](sieve/individual.md) the calculation covers both $m$ and $2m$ for every odd $25\le m\le200001$, uniformly in the coefficients. A [sieve refinement](sieve/assessment.md) gives at most $X^{1/2+o(1)}$ prime indices up to $X$ where any allowed coefficients could fail at $p$ or $2p$. |
+
+The real-root descent results here assume $4\mid P$, positive odd $Q$ and $P^2>4Q$. The complex-root row assumes $P^2<4Q$. Throughout, the opening coprimality and nondegeneracy conditions apply. The proof reviews are internal AI-assisted checks. No external certification or priority is claimed.
+
+![For the sample coefficients the prime 17 is excluded by the test modulo 9 and allowed modulo 27.](interval/lifts.svg)
+
+For $P=72,Q=1189$ the [proof at 3](interval/odd.md) predicts that every index $27\cdot5^b7^c17^e$ has a witness for arbitrary nonnegative $b,c,e$. Raising the power of three removes a specific obstruction. The smaller index need not fail when its test is inconclusive.
+
 ## How two missing primes can cancel
 
 ![At level 35 two differences by 6 give zero everywhere. One difference by 6 and one by 16 give different bits at 1 and 4.](interval/actions.svg)
 
 For $P=72,Q=29\cdot41$, the two coefficient primes impose the same condition at level 35. Comparing twice loses the information. [Quadratic descent](descent.md) lets one unit meet both conditions at once. The two surviving bits above predict a witness at **every** $5^a7^b$ with $a,b\ge1$.
 
-The [general interval test](interval/general.md) explains which comparisons vanish. For [prime levels](interval/binary.md) the calculation becomes a polynomial gcd. This leads to an [infinite family](interval/tower.md) and a [composite extension](interval/composite.md). Under the latter's real-root coefficient hypotheses, fix any finite set of odd primes. A positive proportion of additional primes $p$ should work simultaneously for every index built from that set and $p$, provided $p$ occurs. This is a draft and the additional prime is essential to the statement.
+The [general interval test](interval/general.md) explains which comparisons vanish. For [prime levels](interval/binary.md) the calculation becomes a polynomial gcd. This leads to an [infinite family](interval/tower.md) and a [composite extension](interval/composite.md). Under the latter's real-root coefficient hypotheses, fix any finite set of odd primes. A positive proportion of additional primes $p$ should work simultaneously for every index built from that set and $p$, provided $p$ occurs. The [new audit](interval/cross.md) covers this draft. The additional prime is essential to the statement.
 
 ## Results and evidence
 

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="320" viewBox="0 0 900 320" role="img" aria-labelledby="title desc">
+<title id="title">A higher power of three lets the index include 17</title>
+<desc id="desc">For P equal to 72 and Q equal to 29 times 41, check 5, 7, 17, 29 and 41 modulo 9 and 27. Only 17 modulo 9 is plus or minus one.</desc>
+<rect width="900" height="320" rx="14" fill="#f2f6fb"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#152e4b">
+<text x="30" y="39" font-weight="bold" font-size="23">When does the test cover 17 as another factor?</text>
+<text x="30" y="75" font-size="18">P = 72, Q = 29 × 41. Each prime below must avoid the residues 1 and −1.</text>
+<rect x="179" y="137" width="688" height="43" rx="6" fill="#d5eee9"/>
+<rect x="453" y="137" width="133" height="43" rx="6" fill="#ffdfbf" stroke="#ae4b0f"/>
+<rect x="179" y="189" width="688" height="43" rx="6" fill="#d5eee9"/>
+<g font-size="19" font-weight="bold">
+<text x="30" y="121">Prime</text><text x="30" y="165">Modulo 9</text><text x="30" y="217">Modulo 27</text>
+<g text-anchor="middle">
+<text x="248" y="121">5</text><text x="384" y="121">7</text><text x="519" y="121">17</text><text x="655" y="121">29</text><text x="795" y="121">41</text>
+<g fill="#00564a">
+<text x="248" y="165">5</text><text x="384" y="165">7</text><text x="519" y="165" fill="#89340f">8 = −1</text><text x="655" y="165">2</text><text x="795" y="165">5</text>
+<text x="248" y="217">5</text><text x="384" y="217">7</text><text x="519" y="217">17</text><text x="655" y="217">2</text><text x="795" y="217">14</text>
+</g></g></g>
+<text x="30" y="269" font-size="18">At 9 the test is inconclusive if the index contains 17.</text>
+<text x="30" y="297" font-size="18">At 27 it covers every choice of exponents on 5, 7 and 17.</text>
+</g></svg>

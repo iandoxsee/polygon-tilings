@@ -1,0 +1,2 @@
+Surviving signatures through 1001 [(5, 1, 'P'), (7, 2, 'S'), (9, 1, 'S'), (13, 5, 'P'), (15, 1, 'P'), (23, 6, 'S')]
+Direct Lucas term checks 25944

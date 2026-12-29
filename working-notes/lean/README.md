@@ -1,8 +1,12 @@
 # Lean checks for first appearances of primes
 
-**Lucas theorem proved in Lean 4.24.0 with Mathlib v4.24.0.** This package includes 147 modules covering the main theorem and supporting work on other problems. Ian Doxsee used Astra 6.3 extensively in the underlying research. ChatGPT and Codex assisted with the mathematics, code, formal proofs, tests and exposition.
+**Lucas theorem proved in Lean 4.24.0 with Mathlib v4.24.0.** This package includes 149 modules covering the main theorem and supporting work on other problems. Ian Doxsee used Astra 6.3 extensively in the underlying research. ChatGPT and Codex assisted with the mathematics, code, formal proofs, tests and exposition.
 
 **[Extensions beyond the original hypotheses](../lucas-frontier/README.md)** · [Sampling and square products](FirstPrimes/Stride.lean) · [Mixed signs](FirstPrimes/MovingLaw.lean) · [Quarter intervals](FirstPrimes/QuarterLaw.lean)
+
+**[Arbitrary intervals](FirstPrimes/BinaryIntervals.lean)** · [Cyclic polynomial test](FirstPrimes/BinaryCyclic.lean) · [Mathematical explanation](../lucas-frontier/interval/general.md)
+
+The 47 theorems in these two modules include the divisor criterion for finite masks, the order test for repeated differences, joint survival under a common odd-order action and polynomial divisibility for cyclic correlations. The arithmetic identifications of particular number-field signs with the cyclic vectors remain written mathematics.
 
 **[Quarter-interval obstruction](FirstPrimes/QuarterObstruction.lean)** · [Floors and centered sums](FirstPrimes/QuarterFloor.lean) · [Periods](FirstPrimes/QuarterPeriod.lean) · [CRT](FirstPrimes/QuarterCRT.lean) · [Orbits](FirstPrimes/QuarterOrbit.lean)
 
@@ -214,6 +218,6 @@ lake env lean Audit.lean > local-axioms.txt
 diff -u axioms.txt local-axioms.txt
 ~~~
 
-[Audit.lean](Audit.lean) requests axiom dependencies for 1,004 declarations. [The saved output](axioms.txt) contains only `propext`, `Classical.choice` and `Quot.sound` or subsets thereof. The project uses no proof placeholders or native decision procedure. A successful build checks the precise statements in the files. It cannot certify that a manuscript supplies the hypotheses of those statements.
+[Audit.lean](Audit.lean) requests axiom dependencies for 1,051 declarations. [The saved output](axioms.txt) contains only `propext`, `Classical.choice` and `Quot.sound` or subsets thereof. The project uses no proof placeholders or native decision procedure. A successful build checks the precise statements in the files. It cannot certify that a manuscript supplies the hypotheses of those statements.
 
 **Remaining issue for the original route.** The principal ideal property for this ring is still assumed in Lean. The [new reciprocity argument](../reciprocity/README.md) avoids this hypothesis for odd coefficients on paper. It has not been formalized. The paper proposes an integral basis, a discriminant computation, a Minkowski bound, and generators for the small prime ideals. None of these is supplied by a clean axiom report. See [the statements](statements.txt) to distinguish premises from conclusions.

@@ -1,0 +1,2 @@
+layers 127 fibers, units, phase tests [13086, 53746, 18563]
+noninvariance after successive differences 161

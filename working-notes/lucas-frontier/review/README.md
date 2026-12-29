@@ -4,6 +4,9 @@ These are separate AI-assisted reviews of working drafts, preserved to show wher
 
 | Review | Main check |
 |---|---|
+| [Composite and joint arguments](../interval/cross.md) | Field intersections, class number, valuation transfer and direct tests |
+| [Odd prime towers](../interval/vertical-review.md) | Bounded deficiency, sign patterns and telescoping of square classes |
+| [Individual complex-root indices](../sieve/assessment.md) | Endpoint uniformity, finite test and a stronger sieve estimate |
 | [Descent and prime levels](descent.md) | Norm certificates, class number, sign projection and correction at 33. The later [composite extension](../interval/composite.md) and [joint comparison](../interval/joint.md) are outside this review. |
 | [Density-one argument](density-one.md) | Uniform cofactor estimates and a needed separate discard at the lower endpoint |
 | [Two square-coefficient proofs](squares.md) | Signed four-term identity, prime-level paths, Frobenius shift and extra prime |

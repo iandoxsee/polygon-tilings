@@ -145,3 +145,5 @@ import FirstPrimes.QuarterObstruction
 import FirstPrimes.QuarterTransport
 import FirstPrimes.QuarterTwo
 import FirstPrimes.QuarterTwoThree
+import FirstPrimes.BinaryIntervals
+import FirstPrimes.BinaryCyclic

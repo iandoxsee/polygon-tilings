@@ -1,0 +1,4 @@
+limit 250000 prime powers tested 131 largest 249001
+nonzero relative deficiency (p,f,deficit) []
+also meeting the sufficient test at 2 131
+direct Lucas checks 258

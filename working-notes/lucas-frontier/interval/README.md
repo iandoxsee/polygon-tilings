@@ -17,6 +17,16 @@ The lift is unique modulo $2m$, which suffices for parity. We test every nonzero
 | What about many prime divisors of the index? | Each additional prime costs a known amount in the sign calculation. | [Composite extension](composite.md) |
 | What if the endpoint is irrational? | An analogous binary calculation can be averaged over test primes. | [Density draft](../sieve/density-one.md) |
 
+## Beyond the finite search
+
+The [tower proof](vertical.md) proposes that for each **fixed finite set of odd primes**, all sufficiently large levels built from that set have only the expected periods. Its [internal review](vertical-review.md) includes a second derivation of the interval argument. The [small-deficiency test](horizontal.md) also applies to prime and squarefree levels, where the tower argument gives no general threshold.
+
+![The prime 17 fails at 9 but passes at 27.](lifts.svg)
+
+For the real-root arithmetic, read the [worked family at 3](odd.md), [variant at 5](five.md) and [general argument](vertical.md). The [single-layer certificate](layer.md) tests a particular prime power without needing a general cutoff. A separate [audit](cross.md) checks the earlier composite and joint-difference arguments. The [density note](coverage.md) counts the extra primes admitted by the earlier sufficient condition.
+
+**Lean coverage.** [BinaryIntervals](../../lean/FirstPrimes/BinaryIntervals.lean) formalizes the general gcd and divisor tests, the order criterion for repetition, joint survival and the doubling application. [BinaryCyclic](../../lean/FirstPrimes/BinaryCyclic.lean) checks convolution and the cyclic polynomial divisibility criterion. The number field arguments, sign ranks and density statements are research drafts.
+
 ## The exception is real
 
 At $m=15$ use $j=4,7$. The table shows half the residues. Reflection supplies the other half.
@@ -59,6 +69,10 @@ python3 -B general.py | diff - general.txt
 python3 -B binary.py | diff - binary.txt
 python3 -B independent.py | diff - independent.txt
 python3 -B composite.py | diff - composite.txt
+for check in cross coverage five odd layer vertical-check
+do
+  python3 -B "$check.py" | diff - "$check.txt"
+done
 ~~~
 
 The [binary checks](binary.txt) compare direct floors and polynomial correlations on every prefix at primes through 251, then test the projection and sample Lucas terms. The [independent checks](independent.txt) recompute the 73 ideal certificates with determinants and the 200 sign tests through prime level 10,000 with sine residues. The [composite checks](composite.txt) use the original level to compute projected signs directly and include all three possibilities for the location of the quadratic field. These checks do not certify infinite arithmetic arguments.

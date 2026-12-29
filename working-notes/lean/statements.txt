@@ -3461,3 +3461,172 @@ FirstPrimes.QuarterTwo.isolate {k : ℕ} {ps : List ℕ} (l : FirstPrimes.Transf
 FirstPrimes.QuarterTwo.no_period_all {k : ℕ} {t : ℤ} (hk : 0 < k) (o : Odd k) (sf : Squarefree k)
   (size : 2 ≤ k.primeFactors.card) (ot : Odd t) (ct : t.natAbs.Coprime k) (n : ℕ)
   (p : t ^ n ≡ 2 [ZMOD ↑k] ∨ t ^ n ≡ -2 [ZMOD ↑k]) : ¬FirstPrimes.QuarterTransport.Period k t
+FirstPrimes.BinaryIntervals.twice.{u_2} {V : Type u_2} [AddCommGroup V] [Module (ZMod 2) V] (x : V) : x + x = 0
+FirstPrimes.BinaryIntervals.zero_iff.{u_1, u_2} {G : Type u_1} {V : Type u_2} [CommMonoid G] [AddCommGroup V]
+  [Module (ZMod 2) V] {t : G} {f : G → V} :
+  FirstPrimes.BinaryIntervals.delta t f = 0 ↔ FirstPrimes.BinaryIntervals.Periodic t f
+FirstPrimes.BinaryIntervals.commute.{u_1, u_2} {G : Type u_1} {V : Type u_2} [CommMonoid G] [AddCommGroup V] (t v : G)
+  (f : G → V) :
+  FirstPrimes.BinaryIntervals.delta t (FirstPrimes.BinaryIntervals.delta v f) =
+    FirstPrimes.BinaryIntervals.delta v (FirstPrimes.BinaryIntervals.delta t f)
+FirstPrimes.BinaryIntervals.through.{u_1, u_2} {G : Type u_1} {V : Type u_2} [CommMonoid G] [AddCommGroup V] (v : G)
+  (ts : List G) (f : G → V) :
+  FirstPrimes.BinaryIntervals.delta v (FirstPrimes.BinaryIntervals.joint ts f) =
+    FirstPrimes.BinaryIntervals.joint ts (FirstPrimes.BinaryIntervals.delta v f)
+FirstPrimes.BinaryIntervals.square.{u_1, u_2} {G : Type u_1} {V : Type u_2} [CommMonoid G] [AddCommGroup V]
+  [Module (ZMod 2) V] (t : G) (f : G → V) :
+  FirstPrimes.BinaryIntervals.delta t (FirstPrimes.BinaryIntervals.delta t f) =
+    FirstPrimes.BinaryIntervals.delta (t ^ 2) f
+FirstPrimes.BinaryIntervals.frobenius.{u_1, u_2} {G : Type u_1} {V : Type u_2} [CommMonoid G] [AddCommGroup V]
+  [Module (ZMod 2) V] (t : G) (f : G → V) (j : ℕ) :
+  (FirstPrimes.BinaryIntervals.delta t)^[2 ^ j] f = FirstPrimes.BinaryIntervals.delta (t ^ 2 ^ j) f
+FirstPrimes.BinaryIntervals.scale.{u_1, u_2} {G : Type u_1} {V : Type u_2} [CommMonoid G] {t : G} {f : G → V}
+  (h : FirstPrimes.BinaryIntervals.Periodic t f) (n : ℕ) : FirstPrimes.BinaryIntervals.Periodic (t ^ n) f
+FirstPrimes.BinaryIntervals.kill_later.{u_1, u_2} {G : Type u_1} {V : Type u_2} [CommMonoid G] [AddCommGroup V] {t : G}
+  {f : G → V} {s n : ℕ} (h : (FirstPrimes.BinaryIntervals.delta t)^[s] f = 0) (le : s ≤ n) :
+  (FirstPrimes.BinaryIntervals.delta t)^[n] f = 0
+FirstPrimes.BinaryIntervals.nilpotent_iff.{u_1, u_2} {G : Type u_1} {V : Type u_2} [CommMonoid G] [AddCommGroup V]
+  [Module (ZMod 2) V] {t : G} {f : G → V} :
+  (∃ s, 0 < s ∧ (FirstPrimes.BinaryIntervals.delta t)^[s] f = 0) ↔
+    ∃ j, FirstPrimes.BinaryIntervals.Periodic (t ^ 2 ^ j) f
+FirstPrimes.BinaryIntervals.least_dvd.{u_1, u_2} {G : Type u_1} {V : Type u_2} [CommMonoid G] {t : G} {f : G → V}
+  {a n : ℕ} (ha : 0 < a) (h : FirstPrimes.BinaryIntervals.Periodic (t ^ a) f)
+  (least : ∀ (b : ℕ), 0 < b → FirstPrimes.BinaryIntervals.Periodic (t ^ b) f → a ≤ b)
+  (hn : FirstPrimes.BinaryIntervals.Periodic (t ^ n) f) : a ∣ n
+FirstPrimes.BinaryIntervals.order_test.{u_1, u_2} {G : Type u_1} {V : Type u_2} [CommMonoid G] [AddCommGroup V]
+  [Module (ZMod 2) V] {t : G} {f : G → V} {a : ℕ} (ha : 0 < a) (h : FirstPrimes.BinaryIntervals.Periodic (t ^ a) f)
+  (least : ∀ (b : ℕ), 0 < b → FirstPrimes.BinaryIntervals.Periodic (t ^ b) f → a ≤ b) :
+  (∃ s, 0 < s ∧ (FirstPrimes.BinaryIntervals.delta t)^[s] f = 0) ↔ ∃ j, a = 2 ^ j
+FirstPrimes.BinaryIntervals.odd_survives.{u_1, u_2} {G : Type u_1} {V : Type u_2} [CommMonoid G] [AddCommGroup V]
+  [Module (ZMod 2) V] {t : G} {f : G → V} {n : ℕ} (hn : Odd n) (hp : FirstPrimes.BinaryIntervals.Periodic (t ^ n) f)
+  (nt : ¬FirstPrimes.BinaryIntervals.Periodic t f) {s : ℕ} (hs : 0 < s) :
+  (FirstPrimes.BinaryIntervals.delta t)^[s] f ≠ 0
+FirstPrimes.BinaryIntervals.same_action.{u_1, u_2} {G : Type u_1} {V : Type u_2} [CommMonoid G] [AddCommGroup V]
+  {v w : G} {f : G → V} (eq : ∀ (x : G), f (v * x) = f (w * x)) (ts : List G) (x : G) :
+  FirstPrimes.BinaryIntervals.joint ts f (v * x) = FirstPrimes.BinaryIntervals.joint ts f (w * x)
+FirstPrimes.BinaryIntervals.joint_implies.{u_1, u_2} {G : Type u_1} {V : Type u_2} [CommMonoid G] [AddCommGroup V]
+  [Module (ZMod 2) V] {v : G} {f : G → V} (ts : List G) (common : ∀ t ∈ ts, ∃ n, ∀ (x : G), f (v * x) = f (t ^ n * x))
+  (h : FirstPrimes.BinaryIntervals.joint ts f = 0) : (FirstPrimes.BinaryIntervals.delta v)^[ts.length] f = 0
+FirstPrimes.BinaryIntervals.joint_survives.{u_1, u_2} {G : Type u_1} {V : Type u_2} [CommMonoid G] [AddCommGroup V]
+  [Module (ZMod 2) V] {v : G} {f : G → V} {n : ℕ} (hn : Odd n) (hp : FirstPrimes.BinaryIntervals.Periodic (v ^ n) f)
+  (nt : ¬FirstPrimes.BinaryIntervals.Periodic v f) (ts : List G)
+  (common : ∀ t ∈ ts, ∃ n, ∀ (x : G), f (v * x) = f (t ^ n * x)) : FirstPrimes.BinaryIntervals.joint ts f ≠ 0
+FirstPrimes.BinaryIntervals.cast_odd {u : ℤ} (o : Odd u) : ↑u = 1
+FirstPrimes.BinaryIntervals.parity {k : ℕ} (o : Odd k) (x : ℤ) : ↑(x / ↑k) = ↑x + ↑(x % ↑k)
+FirstPrimes.BinaryIntervals.residues_eq {x y : ℤ} (M : Finset ℕ) (k : ℕ) (xy : x ≡ y [ZMOD ↑k]) :
+  FirstPrimes.BinaryIntervals.residues M k x = FirstPrimes.BinaryIntervals.residues M k y
+FirstPrimes.BinaryIntervals.change_eq {k : ℕ} (M : Finset ℕ) (o : Odd k) (x : ℤ)
+  (u : FirstPrimes.BinaryIntervals.Multiplier k) :
+  FirstPrimes.BinaryIntervals.changes M k x u =
+    FirstPrimes.BinaryIntervals.residues M k (↑u * x) + FirstPrimes.BinaryIntervals.residues M k x
+FirstPrimes.BinaryIntervals.joint_eq {k : ℕ} (M : Finset ℕ) (o : Odd k) (ts : List ℤ) (x : ℤ)
+  (u : FirstPrimes.BinaryIntervals.Multiplier k) :
+  FirstPrimes.BinaryIntervals.joint ts (FirstPrimes.BinaryIntervals.changes M k) x u =
+    FirstPrimes.BinaryIntervals.joint ts (FirstPrimes.BinaryIntervals.residues M k) (↑u * x) +
+      FirstPrimes.BinaryIntervals.joint ts (FirstPrimes.BinaryIntervals.residues M k) x
+FirstPrimes.BinaryIntervals.respect {x y : ℤ} (M : Finset ℕ) (k : ℕ) (ts : List ℤ) (xy : x ≡ y [ZMOD ↑k]) :
+  FirstPrimes.BinaryIntervals.joint ts (FirstPrimes.BinaryIntervals.residues M k) x =
+    FirstPrimes.BinaryIntervals.joint ts (FirstPrimes.BinaryIntervals.residues M k) y
+FirstPrimes.BinaryIntervals.orbit {k : ℕ} {x y : ℤ} (hk : 0 < k) (o : Odd k) (eq : x.natAbs.gcd k = y.natAbs.gcd k) :
+  ∃ u, x ≡ ↑u * y [ZMOD ↑k]
+FirstPrimes.BinaryIntervals.exact_test {k : ℕ} (M : Finset ℕ) (hk : 0 < k) (o : Odd k) (ts : List ℤ) :
+  FirstPrimes.BinaryIntervals.joint ts (FirstPrimes.BinaryIntervals.changes M k) = 0 ↔
+    ∀ (a b : ℤ),
+      a.natAbs.gcd k = b.natAbs.gcd k →
+        FirstPrimes.BinaryIntervals.joint ts (FirstPrimes.BinaryIntervals.residues M k) a =
+          FirstPrimes.BinaryIntervals.joint ts (FirstPrimes.BinaryIntervals.residues M k) b
+FirstPrimes.BinaryIntervals.projection (M : Finset ℕ) {g d : ℕ} (og : Odd g) (ts : List ℤ) (x : ℤ) :
+  FirstPrimes.BinaryIntervals.joint ts (FirstPrimes.BinaryIntervals.residues M (g * d)) (↑g * x) =
+    FirstPrimes.BinaryIntervals.joint ts (FirstPrimes.BinaryIntervals.residues M d) x
+FirstPrimes.BinaryIntervals.gcd_reduce {k : ℕ} {x : ℤ} {g : ℕ} (hk : 0 < k) (e : x.natAbs.gcd k = g) :
+  (x / ↑g).natAbs.Coprime (k / g) ∧ ↑g * (x / ↑g) = x
+FirstPrimes.BinaryIntervals.divisor_test {k : ℕ} (M : Finset ℕ) (hk : 0 < k) (o : Odd k) (ts : List ℤ) :
+  FirstPrimes.BinaryIntervals.joint ts (FirstPrimes.BinaryIntervals.changes M k) = 0 ↔
+    ∀ (d : ℕ),
+      d ∣ k →
+        ∀ (a b : ℤ),
+          a.natAbs.Coprime d →
+            b.natAbs.Coprime d →
+              FirstPrimes.BinaryIntervals.joint ts (FirstPrimes.BinaryIntervals.residues M d) a =
+                FirstPrimes.BinaryIntervals.joint ts (FirstPrimes.BinaryIntervals.residues M d) b
+FirstPrimes.BinaryIntervals.quarter_eq (k : ℕ) (x : ℤ) :
+  FirstPrimes.BinaryIntervals.floors (FirstPrimes.BinaryIntervals.quarter k) k x = FirstPrimes.QuarterLaw.upper k x
+FirstPrimes.BinaryIntervals.periodic_quarter {k : ℕ} {v : ℤ}
+  (e :
+    FirstPrimes.BinaryIntervals.Periodic v
+      (FirstPrimes.BinaryIntervals.changes (FirstPrimes.BinaryIntervals.quarter k) k)) :
+  FirstPrimes.QuarterTransport.Period k v
+FirstPrimes.BinaryIntervals.shift_eq {k : ℕ} (M : Finset ℕ) (o : Odd k) {t v : ℤ} (e : t ≡ v [ZMOD ↑k]) (x : ℤ) :
+  FirstPrimes.BinaryIntervals.changes M k (t * x) = FirstPrimes.BinaryIntervals.changes M k (v * x)
+FirstPrimes.BinaryIntervals.square_sign {k : ℕ} {t v : ℤ} (e : t ≡ v [ZMOD ↑k] ∨ t ≡ -v [ZMOD ↑k]) :
+  t ^ 2 ≡ v ^ 2 [ZMOD ↑k]
+FirstPrimes.BinaryIntervals.signed_common {k : ℕ} (M : Finset ℕ) (o : Odd k) (v : ℤ) (ts : List ℤ)
+  (nt : ¬FirstPrimes.BinaryIntervals.Periodic (v ^ 2) (FirstPrimes.BinaryIntervals.changes M k)) {r : ℕ} (or' : Odd r)
+  (order : v ^ r ≡ 1 [ZMOD ↑k] ∨ v ^ r ≡ -1 [ZMOD ↑k])
+  (common : ∀ t ∈ ts, ∃ n, t ^ n ≡ v [ZMOD ↑k] ∨ t ^ n ≡ -v [ZMOD ↑k]) :
+  FirstPrimes.BinaryIntervals.joint ts (FirstPrimes.BinaryIntervals.changes M k) ≠ 0
+FirstPrimes.BinaryIntervals.doubling_survives {k : ℕ} (hk : 0 < k) (o : Odd k) (sf : Squarefree k)
+  (size : 2 ≤ k.primeFactors.card) (ts : List ℤ) {r : ℕ} (or' : Odd r)
+  (order : 2 ^ r ≡ 1 [ZMOD ↑k] ∨ 2 ^ r ≡ -1 [ZMOD ↑k])
+  (common : ∀ t ∈ ts, ∃ n, t ^ n ≡ 2 [ZMOD ↑k] ∨ t ^ n ≡ -2 [ZMOD ↑k]) :
+  FirstPrimes.BinaryIntervals.joint ts (FirstPrimes.BinaryIntervals.changes (FirstPrimes.BinaryIntervals.quarter k) k) ≠
+    0
+FirstPrimes.BinaryCyclic.read_back {n : ℕ} [NeZero n] (f : ZMod n → FirstPrimes.BinaryCyclic.F) (x : ZMod n) :
+  (FirstPrimes.BinaryCyclic.encode f).coeff x.val = f x
+FirstPrimes.BinaryCyclic.inject_zero {n : ℕ} [NeZero n] (f : ZMod n → FirstPrimes.BinaryCyclic.F) :
+  FirstPrimes.BinaryCyclic.imageOf f = 0 ↔ f = 0
+FirstPrimes.BinaryCyclic.root_add {n : ℕ} [NeZero n] (a b : ZMod n) :
+  AdjoinRoot.root (FirstPrimes.BinaryCyclic.modulus n) ^ (a + b).val =
+    AdjoinRoot.root (FirstPrimes.BinaryCyclic.modulus n) ^ a.val *
+      AdjoinRoot.root (FirstPrimes.BinaryCyclic.modulus n) ^ b.val
+FirstPrimes.BinaryCyclic.shift {n : ℕ} [NeZero n] (f : ZMod n → FirstPrimes.BinaryCyclic.F) (a : ZMod n) :
+  (FirstPrimes.BinaryCyclic.imageOf fun x => f (x - a)) =
+    AdjoinRoot.root (FirstPrimes.BinaryCyclic.modulus n) ^ a.val * FirstPrimes.BinaryCyclic.imageOf f
+FirstPrimes.BinaryCyclic.add {n : ℕ} [NeZero n] (f g : ZMod n → FirstPrimes.BinaryCyclic.F) :
+  (FirstPrimes.BinaryCyclic.imageOf fun x => f x + g x) =
+    FirstPrimes.BinaryCyclic.imageOf f + FirstPrimes.BinaryCyclic.imageOf g
+FirstPrimes.BinaryCyclic.product {n : ℕ} [NeZero n] (as : List (ZMod n)) (f : ZMod n → FirstPrimes.BinaryCyclic.F) :
+  FirstPrimes.BinaryCyclic.imageOf (FirstPrimes.BinaryCyclic.act as f) =
+    (AdjoinRoot.mk (FirstPrimes.BinaryCyclic.modulus n))
+      (FirstPrimes.BinaryCyclic.factors as * FirstPrimes.BinaryCyclic.encode f)
+FirstPrimes.BinaryCyclic.divide_out (d b a : Polynomial FirstPrimes.BinaryCyclic.F) (nd : d ≠ 0) :
+  d ∣ a * b ↔ d / EuclideanDomain.gcd d b ∣ a
+FirstPrimes.BinaryCyclic.exact_test {n : ℕ} [NeZero n] (as : List (ZMod n)) (f : ZMod n → FirstPrimes.BinaryCyclic.F) :
+  FirstPrimes.BinaryCyclic.act as f = 0 ↔ FirstPrimes.BinaryCyclic.annihilator f ∣ FirstPrimes.BinaryCyclic.factors as
+FirstPrimes.BinaryCyclic.convolution_product {n : ℕ} [NeZero n] (f g : ZMod n → FirstPrimes.BinaryCyclic.F) :
+  FirstPrimes.BinaryCyclic.imageOf (FirstPrimes.BinaryCyclic.convolution f g) =
+    FirstPrimes.BinaryCyclic.imageOf f * FirstPrimes.BinaryCyclic.imageOf g
+FirstPrimes.BinaryCyclic.convolution_eq {n : ℕ} [NeZero n] (mask signal : ZMod n → FirstPrimes.BinaryCyclic.F) :
+  FirstPrimes.BinaryCyclic.correlation mask signal =
+    FirstPrimes.BinaryCyclic.convolution (FirstPrimes.BinaryCyclic.reversed mask) signal
+FirstPrimes.BinaryCyclic.convolution_test {n : ℕ} [NeZero n] (as : List (ZMod n))
+  (f g : ZMod n → FirstPrimes.BinaryCyclic.F) :
+  FirstPrimes.BinaryCyclic.act as (FirstPrimes.BinaryCyclic.convolution f g) = 0 ↔
+    FirstPrimes.BinaryCyclic.modulus n /
+        EuclideanDomain.gcd (FirstPrimes.BinaryCyclic.modulus n)
+          (FirstPrimes.BinaryCyclic.encode f * FirstPrimes.BinaryCyclic.encode g) ∣
+      FirstPrimes.BinaryCyclic.factors as
+FirstPrimes.BinaryCyclic.correlation_test {n : ℕ} [NeZero n] (as : List (ZMod n))
+  (mask signal : ZMod n → FirstPrimes.BinaryCyclic.F) :
+  FirstPrimes.BinaryCyclic.act as (FirstPrimes.BinaryCyclic.correlation mask signal) = 0 ↔
+    FirstPrimes.BinaryCyclic.modulus n /
+        EuclideanDomain.gcd (FirstPrimes.BinaryCyclic.modulus n)
+          (FirstPrimes.BinaryCyclic.encode (FirstPrimes.BinaryCyclic.reversed mask) *
+            FirstPrimes.BinaryCyclic.encode signal) ∣
+      FirstPrimes.BinaryCyclic.factors as
+FirstPrimes.BinaryCyclic.act_shift {n : ℕ} (as : List (ZMod n)) (a : ZMod n) (f : ZMod n → FirstPrimes.BinaryCyclic.F) :
+  (FirstPrimes.BinaryCyclic.act as fun x => f (x + a)) = fun x => FirstPrimes.BinaryCyclic.act as f (x + a)
+FirstPrimes.BinaryCyclic.act_add {n : ℕ} (as : List (ZMod n)) (f g : ZMod n → FirstPrimes.BinaryCyclic.F) :
+  (FirstPrimes.BinaryCyclic.act as fun x => f x + g x) = fun x =>
+    FirstPrimes.BinaryCyclic.act as f x + FirstPrimes.BinaryCyclic.act as g x
+FirstPrimes.BinaryCyclic.block_test {n : ℕ} [NeZero n] (as : List (ZMod n))
+  (mask signal : ZMod n → FirstPrimes.BinaryCyclic.F) :
+  (∀ (r : ℕ),
+      FirstPrimes.BinaryCyclic.act as
+          (FirstPrimes.BinaryCyclic.correlation mask (FirstPrimes.BinaryCyclic.block signal r)) =
+        0) ↔
+    FirstPrimes.BinaryCyclic.modulus n /
+        EuclideanDomain.gcd (FirstPrimes.BinaryCyclic.modulus n)
+          (FirstPrimes.BinaryCyclic.encode (FirstPrimes.BinaryCyclic.reversed mask) *
+            FirstPrimes.BinaryCyclic.encode signal) ∣
+      FirstPrimes.BinaryCyclic.factors as
