@@ -24,6 +24,20 @@ At every Fibonacci index from 13 onward, some prime appears for the first time w
 
 ![Two example indices lead to one parity contradiction](working-notes/fibonacci/unrestricted.svg)
 
+**Lucas sequences · What does one zero tell us?**
+
+[Lean verifies the exact recognition test](working-notes/lucas-frontier/sieve/pair_zero.md) for every pair of distinct odd primes. A single position can force two columns to agree in any one chosen row. Matching the rest of the table is essential. Two independent computations rule out the complete system for all 233 eligible pairs through product 1,200. The unbounded exclusion is open.
+
+![Two intervals leave just one gap at product 77](working-notes/lucas-frontier/sieve/pair_zero.svg)
+
+The [quarter-cutoff argument](working-notes/lucas-frontier/sieve/pair_zero.md#the-quarter-cutoff) rules out both exceptional signs for every pair. When one prime is 3 it rules out the ordinary targets as well. This also removes the quarter cutoff in the system for any odd squarefree composite cofactor.
+
+![Five identities remove the last 192 residue classes at the quarter cutoff](working-notes/lucas-frontier/sieve/pair_quarter.svg)
+
+The [short-relation theorem](working-notes/lucas-frontier/sieve/pair_sparse.md) explains why a few selected equations rarely suffice as both primes grow. For any fixed row limit the fraction of cutoffs allowing even one such cancellation tends to zero.
+
+![Fraction of cutoffs with a cancellation of at most three rows](working-notes/lucas-frontier/sieve/pair_sparse.svg)
+
 **Lucas sequences · Two columns reveal the missing residue**
 
 Arrange the required answers in a table for two distinct odd primes. [The table has full row rank](working-notes/lucas-frontier/sieve/pair_transport.md) for every pair and both exceptional signs. For ordinary targets, two columns tell us which residue to use once we know the other. At product 77 a sum of three targets passes all the linear checks, showing why selecting exactly one matters. The general exclusion remains open.

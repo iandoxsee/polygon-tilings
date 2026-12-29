@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="409" viewBox="0 0 850 409" role="img" aria-labelledby="title desc">
+<title id="title">How often can three rows cancel?</title><desc id="desc">Fraction of cutoffs with a zero sum of one, two or three rows from any level.</desc>
+<rect width="850" height="409" rx="15" fill="#f6f7f2"/><g font-family="DejaVu Sans,sans-serif">
+<text x="29" y="41" text-anchor="start" fill="#17354b" font-size="24" font-weight="700">How often can three rows cancel?</text>
+<text x="30" y="72" text-anchor="start" fill="#17354b" font-size="16" font-weight="400">Fraction of cutoffs with a zero sum of one, two or three rows from any level.</text>
+<text x="31" y="115" text-anchor="start" fill="#17354b" font-size="17" font-weight="700">5 × 7</text>
+<rect x="133" y="95" width="475" height="26" rx="5" fill="#e2ebf2"/>
+<rect x="133" y="95" width="475" height="26" rx="5" fill="#146b61"/>
+<text x="637" y="115" text-anchor="start" fill="#17354b" font-size="16" font-weight="400">35 / 35</text>
+<text x="820" y="115" text-anchor="end" fill="#17354b" font-size="16" font-weight="700">100%</text>
+<text x="31" y="153" text-anchor="start" fill="#17354b" font-size="17" font-weight="700">7 × 11</text>
+<rect x="133" y="133" width="475" height="26" rx="5" fill="#e2ebf2"/>
+<rect x="133" y="133" width="475" height="26" rx="5" fill="#146b61"/>
+<text x="637" y="153" text-anchor="start" fill="#17354b" font-size="16" font-weight="400">77 / 77</text>
+<text x="820" y="153" text-anchor="end" fill="#17354b" font-size="16" font-weight="700">100%</text>
+<text x="31" y="191" text-anchor="start" fill="#17354b" font-size="17" font-weight="700">11 × 13</text>
+<rect x="133" y="171" width="475" height="26" rx="5" fill="#e2ebf2"/>
+<rect x="133" y="171" width="422" height="26" rx="5" fill="#146b61"/>
+<text x="637" y="191" text-anchor="start" fill="#17354b" font-size="16" font-weight="400">127 / 143</text>
+<text x="820" y="191" text-anchor="end" fill="#17354b" font-size="16" font-weight="700">89%</text>
+<text x="31" y="229" text-anchor="start" fill="#17354b" font-size="17" font-weight="700">13 × 17</text>
+<rect x="133" y="209" width="475" height="26" rx="5" fill="#e2ebf2"/>
+<rect x="133" y="209" width="389" height="26" rx="5" fill="#146b61"/>
+<text x="637" y="229" text-anchor="start" fill="#17354b" font-size="16" font-weight="400">181 / 221</text>
+<text x="820" y="229" text-anchor="end" fill="#17354b" font-size="16" font-weight="700">82%</text>
+<text x="31" y="267" text-anchor="start" fill="#17354b" font-size="17" font-weight="700">17 × 19</text>
+<rect x="133" y="247" width="475" height="26" rx="5" fill="#e2ebf2"/>
+<rect x="133" y="247" width="328" height="26" rx="5" fill="#146b61"/>
+<text x="637" y="267" text-anchor="start" fill="#17354b" font-size="16" font-weight="400">223 / 323</text>
+<text x="820" y="267" text-anchor="end" fill="#17354b" font-size="16" font-weight="700">69%</text>
+<text x="31" y="305" text-anchor="start" fill="#17354b" font-size="17" font-weight="700">19 × 23</text>
+<rect x="133" y="285" width="475" height="26" rx="5" fill="#e2ebf2"/>
+<rect x="133" y="285" width="301" height="26" rx="5" fill="#146b61"/>
+<text x="637" y="305" text-anchor="start" fill="#17354b" font-size="16" font-weight="400">277 / 437</text>
+<text x="820" y="305" text-anchor="end" fill="#17354b" font-size="16" font-weight="700">63%</text>
+<text x="31" y="343" text-anchor="start" fill="#17354b" font-size="17" font-weight="700">23 × 29</text>
+<rect x="133" y="323" width="475" height="26" rx="5" fill="#e2ebf2"/>
+<rect x="133" y="323" width="224" height="26" rx="5" fill="#146b61"/>
+<text x="637" y="343" text-anchor="start" fill="#17354b" font-size="16" font-weight="400">315 / 667</text>
+<text x="820" y="343" text-anchor="end" fill="#17354b" font-size="16" font-weight="700">47%</text>
+<text x="30" y="389" text-anchor="start" fill="#17354b" font-size="15" font-weight="400">Cancellation of coefficients is necessary for a short contradiction. It can also give 0 = 0.</text>
+</g></svg>
