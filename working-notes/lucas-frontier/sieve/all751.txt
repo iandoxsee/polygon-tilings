@@ -1,0 +1,3 @@
+ordered pairs 14100025
+orbit rows 22 distinct words 201
+complementary word pairs 0

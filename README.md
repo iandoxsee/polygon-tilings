@@ -62,6 +62,10 @@ For cube-full indices, the [lower-level argument](working-notes/lucas-frontier/s
 
 ![Two short shifts isolate one of three positions.](working-notes/lucas-frontier/sieve/small-orbits.svg)
 
+The [extension to growing orbits](working-notes/lucas-frontier/sieve/growing-orbits.md) gives a quantitative test. It also explains why 751 returning from index 125 forces a new prime of odd valuation at every $125\cdot751^a$ with $a\ge2$ under the complex-root hypotheses.
+
+![No two rows in the test at 751 are exact opposites.](working-notes/lucas-frontier/sieve/growing-orbits.svg)
+
 For complex roots with $Q\not\equiv2\pmod4$, a large failure requires [at least a constant times $\varphi(n)/\sqrt n$ independent missing unit sign patterns](working-notes/lucas-frontier/sieve/first-jumps.md). A separate [test with a growing number of negative signs](working-notes/lucas-frontier/sieve/growing-signs.md) allows up to $c\log n/\log\log n$ negatives for sufficiently small sequence-dependent $c$. For $Q\equiv2\pmod4$ these tests concern simultaneous failures of two distinct normalized sequences.
 
 ![First jumps give independent sign patterns.](working-notes/lucas-frontier/sieve/first-jumps.svg)
@@ -71,6 +75,10 @@ For complex roots with $Q\not\equiv2\pmod4$, a large failure requires [at least 
 At [prime squares and twice prime squares](working-notes/lucas-frontier/sieve/square-index.md), a second Padé argument gives eventual witnesses for real sequences meeting a divisor condition. This includes all sufficiently large $|P|$ at each fixed $Q$.
 
 ![The prime-square test compares the least guaranteed weight with three quarters.](working-notes/lucas-frontier/sieve/square-index.svg)
+
+[Lean verifies the two approximations](working-notes/lucas-frontier/sieve/pade-lean.md) in the prime-square proof, including coefficient sizes and simultaneous local error bounds. The global argument remains on paper.
+
+![At p equal to five the determinant has one nonzero term.](working-notes/lucas-frontier/sieve/pade-lean.svg)
 
 The [self-pairing argument](working-notes/lucas-frontier/sieve/self-pairing.md) gives an alternative test for **all complex-root coefficient classes**. For example, take indices with a bounded number of prime factors. If some power of two is $-1$ modulo the odd part of the exponent of the unit group modulo sign, all sufficiently large such indices have witnesses. The power may vary with the index.
 

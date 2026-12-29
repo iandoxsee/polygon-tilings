@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="339" viewBox="0 0 850 339" role="img" aria-labelledby="title desc"><title id="title">A return at 125 × 751ᵃ</title><desc id="desc">Each cutoff gives a row of 22 bits. Two rows would have to be exact opposites.</desc>
+<rect width="850" height="339" rx="16" fill="#f6f7f2"/>
+<g font-family="DejaVu Sans,sans-serif" fill="#17354b">
+<text x="28" y="42" text-anchor="start" fill="#17354b" font-size="24" font-weight="bold">A return at 125 × 751ᵃ</text>
+<text x="28" y="76" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">Each cutoff gives a row of 22 bits. Two rows would have to be exact opposites.</text>
+<text x="29" y="134" text-anchor="start" fill="#17354b" font-size="17" font-weight="bold">K = 60</text>
+<rect x="150" y="109" width="26" height="35" rx="8" fill="#d1ebe1"/>
+<text x="163.0" y="131.75" text-anchor="middle" fill="#135750" font-size="15" font-weight="bold">1</text>
+<rect x="180" y="109" width="26" height="35" rx="8" fill="#d1ebe1"/>
+<text x="193.0" y="131.75" text-anchor="middle" fill="#135750" font-size="15" font-weight="bold">1</text>
+<rect x="210" y="109" width="26" height="35" rx="8" fill="#d1ebe1"/>
+<text x="223.0" y="131.75" text-anchor="middle" fill="#135750" font-size="15" font-weight="bold">1</text>
+<rect x="240" y="109" width="26" height="35" rx="8" fill="#d1ebe1"/>
+<text x="253.0" y="131.75" text-anchor="middle" fill="#135750" font-size="15" font-weight="bold">1</text>
+<rect x="270" y="109" width="26" height="35" rx="8" fill="#e5ebef"/>
+<text x="283.0" y="131.75" text-anchor="middle" fill="#17354b" font-size="15" font-weight="bold">0</text>
+<rect x="300" y="109" width="26" height="35" rx="8" fill="#d1ebe1"/>
+<text x="313.0" y="131.75" text-anchor="middle" fill="#135750" font-size="15" font-weight="bold">1</text>
+<rect x="330" y="109" width="26" height="35" rx="8" fill="#d1ebe1"/>
+<text x="343.0" y="131.75" text-anchor="middle" fill="#135750" font-size="15" font-weight="bold">1</text>
+<rect x="360" y="109" width="26" height="35" rx="8" fill="#d1ebe1"/>
+<text x="373.0" y="131.75" text-anchor="middle" fill="#135750" font-size="15" font-weight="bold">1</text>
+<rect x="390" y="109" width="26" height="35" rx="8" fill="#d1ebe1"/>
+<text x="403.0" y="131.75" text-anchor="middle" fill="#135750" font-size="15" font-weight="bold">1</text>
+<rect x="420" y="109" width="26" height="35" rx="8" fill="#e5ebef"/>
+<text x="433.0" y="131.75" text-anchor="middle" fill="#17354b" font-size="15" font-weight="bold">0</text>
+<rect x="450" y="109" width="26" height="35" rx="8" fill="#d1ebe1"/>
+<text x="463.0" y="131.75" text-anchor="middle" fill="#135750" font-size="15" font-weight="bold">1</text>
+<rect x="480" y="109" width="26" height="35" rx="8" fill="#d1ebe1"/>
+<text x="493.0" y="131.75" text-anchor="middle" fill="#135750" font-size="15" font-weight="bold">1</text>
+<rect x="510" y="109" width="26" height="35" rx="8" fill="#d1ebe1"/>
+<text x="523.0" y="131.75" text-anchor="middle" fill="#135750" font-size="15" font-weight="bold">1</text>
+<rect x="540" y="109" width="26" height="35" rx="8" fill="#d1ebe1"/>
+<text x="553.0" y="131.75" text-anchor="middle" fill="#135750" font-size="15" font-weight="bold">1</text>
+<rect x="570" y="109" width="26" height="35" rx="8" fill="#e5ebef"/>
+<text x="583.0" y="131.75" text-anchor="middle" fill="#17354b" font-size="15" font-weight="bold">0</text>
+<rect x="600" y="109" width="26" height="35" rx="8" fill="#d1ebe1"/>
+<text x="613.0" y="131.75" text-anchor="middle" fill="#135750" font-size="15" font-weight="bold">1</text>
+<rect x="630" y="109" width="26" height="35" rx="8" fill="#d1ebe1"/>
+<text x="643.0" y="131.75" text-anchor="middle" fill="#135750" font-size="15" font-weight="bold">1</text>
+<rect x="660" y="109" width="26" height="35" rx="8" fill="#d1ebe1"/>
+<text x="673.0" y="131.75" text-anchor="middle" fill="#135750" font-size="15" font-weight="bold">1</text>
+<rect x="690" y="109" width="26" height="35" rx="8" fill="#d1ebe1"/>
+<text x="703.0" y="131.75" text-anchor="middle" fill="#135750" font-size="15" font-weight="bold">1</text>
+<rect x="720" y="109" width="26" height="35" rx="8" fill="#d1ebe1"/>
+<text x="733.0" y="131.75" text-anchor="middle" fill="#135750" font-size="15" font-weight="bold">1</text>
+<rect x="750" y="109" width="26" height="35" rx="8" fill="#e5ebef"/>
+<text x="763.0" y="131.75" text-anchor="middle" fill="#17354b" font-size="15" font-weight="bold">0</text>
+<rect x="780" y="109" width="26" height="35" rx="8" fill="#d1ebe1"/>
+<text x="793.0" y="131.75" text-anchor="middle" fill="#135750" font-size="15" font-weight="bold">1</text>
+<text x="29" y="188" text-anchor="start" fill="#17354b" font-size="17" font-weight="bold">K = 1875</text>
+<rect x="150" y="163" width="26" height="35" rx="8" fill="#e5ebef"/>
+<text x="163.0" y="185.75" text-anchor="middle" fill="#17354b" font-size="15" font-weight="bold">0</text>
+<rect x="180" y="163" width="26" height="35" rx="8" fill="#e5ebef"/>
+<text x="193.0" y="185.75" text-anchor="middle" fill="#17354b" font-size="15" font-weight="bold">0</text>
+<rect x="210" y="163" width="26" height="35" rx="8" fill="#e5ebef"/>
+<text x="223.0" y="185.75" text-anchor="middle" fill="#17354b" font-size="15" font-weight="bold">0</text>
+<rect x="240" y="163" width="26" height="35" rx="8" fill="#e5ebef"/>
+<text x="253.0" y="185.75" text-anchor="middle" fill="#17354b" font-size="15" font-weight="bold">0</text>
+<rect x="270" y="163" width="26" height="35" rx="8" fill="#e5ebef"/>
+<text x="283.0" y="185.75" text-anchor="middle" fill="#17354b" font-size="15" font-weight="bold">0</text>
+<rect x="300" y="163" width="26" height="35" rx="8" fill="#e5ebef"/>
+<text x="313.0" y="185.75" text-anchor="middle" fill="#17354b" font-size="15" font-weight="bold">0</text>
+<rect x="330" y="163" width="26" height="35" rx="8" fill="#e5ebef"/>
+<text x="343.0" y="185.75" text-anchor="middle" fill="#17354b" font-size="15" font-weight="bold">0</text>
+<rect x="360" y="163" width="26" height="35" rx="8" fill="#e5ebef"/>
+<text x="373.0" y="185.75" text-anchor="middle" fill="#17354b" font-size="15" font-weight="bold">0</text>
+<rect x="390" y="163" width="26" height="35" rx="8" fill="#e5ebef"/>
+<text x="403.0" y="185.75" text-anchor="middle" fill="#17354b" font-size="15" font-weight="bold">0</text>
+<rect x="420" y="163" width="26" height="35" rx="8" fill="#e5ebef"/>
+<text x="433.0" y="185.75" text-anchor="middle" fill="#17354b" font-size="15" font-weight="bold">0</text>
+<rect x="450" y="163" width="26" height="35" rx="8" fill="#e5ebef"/>
+<text x="463.0" y="185.75" text-anchor="middle" fill="#17354b" font-size="15" font-weight="bold">0</text>
+<rect x="480" y="163" width="26" height="35" rx="8" fill="#e5ebef"/>
+<text x="493.0" y="185.75" text-anchor="middle" fill="#17354b" font-size="15" font-weight="bold">0</text>
+<rect x="510" y="163" width="26" height="35" rx="8" fill="#e5ebef"/>
+<text x="523.0" y="185.75" text-anchor="middle" fill="#17354b" font-size="15" font-weight="bold">0</text>
+<rect x="540" y="163" width="26" height="35" rx="8" fill="#e5ebef"/>
+<text x="553.0" y="185.75" text-anchor="middle" fill="#17354b" font-size="15" font-weight="bold">0</text>
+<rect x="570" y="163" width="26" height="35" rx="8" fill="#e5ebef"/>
+<text x="583.0" y="185.75" text-anchor="middle" fill="#17354b" font-size="15" font-weight="bold">0</text>
+<rect x="600" y="163" width="26" height="35" rx="8" fill="#e5ebef"/>
+<text x="613.0" y="185.75" text-anchor="middle" fill="#17354b" font-size="15" font-weight="bold">0</text>
+<rect x="630" y="163" width="26" height="35" rx="8" fill="#e5ebef"/>
+<text x="643.0" y="185.75" text-anchor="middle" fill="#17354b" font-size="15" font-weight="bold">0</text>
+<rect x="660" y="163" width="26" height="35" rx="8" fill="#e5ebef"/>
+<text x="673.0" y="185.75" text-anchor="middle" fill="#17354b" font-size="15" font-weight="bold">0</text>
+<rect x="690" y="163" width="26" height="35" rx="8" fill="#e5ebef"/>
+<text x="703.0" y="185.75" text-anchor="middle" fill="#17354b" font-size="15" font-weight="bold">0</text>
+<rect x="720" y="163" width="26" height="35" rx="8" fill="#e5ebef"/>
+<text x="733.0" y="185.75" text-anchor="middle" fill="#17354b" font-size="15" font-weight="bold">0</text>
+<rect x="750" y="163" width="26" height="35" rx="8" fill="#e5ebef"/>
+<text x="763.0" y="185.75" text-anchor="middle" fill="#17354b" font-size="15" font-weight="bold">0</text>
+<rect x="780" y="163" width="26" height="35" rx="8" fill="#e5ebef"/>
+<text x="793.0" y="185.75" text-anchor="middle" fill="#17354b" font-size="15" font-weight="bold">0</text>
+<text x="28" y="247" text-anchor="start" fill="#17354b" font-size="17" font-weight="bold">3,755 cutoffs give just 201 distinct rows. No row has its opposite.</text>
+<text x="28" y="288" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">This excludes every pair of cutoffs at once, for each exponent a ≥ 2.</text>
+</g></svg>

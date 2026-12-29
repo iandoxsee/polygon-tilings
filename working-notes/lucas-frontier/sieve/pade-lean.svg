@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="426" viewBox="0 0 850 426" role="img" aria-labelledby="title desc"><title id="title">Why two approximations cannot agree at nonzero x</title><desc id="desc">For the degrees used at p = 5, read each row as the coefficients of a power series.</desc>
+<rect width="850" height="426" rx="16" fill="#f6f7f2"/>
+<g font-family="DejaVu Sans,sans-serif" fill="#17354b">
+<text x="28" y="42" text-anchor="start" fill="#17354b" font-size="24" font-weight="bold">Why two approximations cannot agree at nonzero x</text>
+<text x="28" y="76" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">For the degrees used at p = 5, read each row as the coefficients of a power series.</text>
+<text x="243" y="118" text-anchor="middle" fill="#17354b" font-size="19" font-weight="bold">1</text>
+<text x="347" y="118" text-anchor="middle" fill="#17354b" font-size="19" font-weight="bold">X</text>
+<text x="451" y="118" text-anchor="middle" fill="#17354b" font-size="19" font-weight="bold">X²</text>
+<text x="555" y="118" text-anchor="middle" fill="#17354b" font-size="19" font-weight="bold">X³</text>
+<text x="659" y="118" text-anchor="middle" fill="#17354b" font-size="19" font-weight="bold">X⁴</text>
+<text x="763" y="118" text-anchor="middle" fill="#17354b" font-size="19" font-weight="bold">X⁵</text>
+<text x="28" y="157" text-anchor="start" fill="#17354b" font-size="17" font-weight="bold">Larger pair</text>
+<text x="28" y="182" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">A − Bg</text>
+<rect x="194" y="139" width="98" height="52" rx="8" fill="#e5ebef"/>
+<text x="243.0" y="170.95" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">0</text>
+<rect x="298" y="139" width="98" height="52" rx="8" fill="#e5ebef"/>
+<text x="347.0" y="170.95" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">0</text>
+<rect x="402" y="139" width="98" height="52" rx="8" fill="#e5ebef"/>
+<text x="451.0" y="170.95" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">0</text>
+<rect x="506" y="139" width="98" height="52" rx="8" fill="#e5ebef"/>
+<text x="555.0" y="170.95" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">0</text>
+<rect x="610" y="139" width="98" height="52" rx="8" fill="#e5ebef"/>
+<text x="659.0" y="170.95" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">0</text>
+<rect x="714" y="139" width="98" height="52" rx="8" fill="#f8e0d2"/>
+<text x="763.0" y="170.95" text-anchor="middle" fill="#963c1c" font-size="17" font-weight="bold">−7/1024</text>
+<text x="28" y="231" text-anchor="start" fill="#17354b" font-size="17" font-weight="bold">Smaller pair</text>
+<text x="28" y="256" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">L − Dg</text>
+<rect x="194" y="213" width="98" height="52" rx="8" fill="#e5ebef"/>
+<text x="243.0" y="244.95" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">0</text>
+<rect x="298" y="213" width="98" height="52" rx="8" fill="#e5ebef"/>
+<text x="347.0" y="244.95" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">0</text>
+<rect x="402" y="213" width="98" height="52" rx="8" fill="#e5ebef"/>
+<text x="451.0" y="244.95" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">0</text>
+<rect x="506" y="213" width="98" height="52" rx="8" fill="#f8e0d2"/>
+<text x="555.0" y="244.95" text-anchor="middle" fill="#963c1c" font-size="17" font-weight="bold">−5/16</text>
+<rect x="610" y="213" width="98" height="52" rx="8" fill="#f8e0d2"/>
+<text x="659.0" y="244.95" text-anchor="middle" fill="#963c1c" font-size="17" font-weight="bold">−35/128</text>
+<rect x="714" y="213" width="98" height="52" rx="8" fill="#f8e0d2"/>
+<text x="763.0" y="244.95" text-anchor="middle" fill="#963c1c" font-size="17" font-weight="bold">−63/256</text>
+<text x="28" y="305" text-anchor="start" fill="#17354b" font-size="17" font-weight="bold">Determinant</text>
+<text x="28" y="330" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">AD − LB</text>
+<rect x="194" y="287" width="98" height="52" rx="8" fill="#e5ebef"/>
+<text x="243.0" y="318.95" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">0</text>
+<rect x="298" y="287" width="98" height="52" rx="8" fill="#e5ebef"/>
+<text x="347.0" y="318.95" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">0</text>
+<rect x="402" y="287" width="98" height="52" rx="8" fill="#e5ebef"/>
+<text x="451.0" y="318.95" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">0</text>
+<rect x="506" y="287" width="98" height="52" rx="8" fill="#d1ebe1"/>
+<text x="555.0" y="318.95" text-anchor="middle" fill="#135750" font-size="17" font-weight="bold">5/16</text>
+<rect x="610" y="287" width="98" height="52" rx="8" fill="#e5ebef"/>
+<text x="659.0" y="318.95" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">0</text>
+<rect x="714" y="287" width="98" height="52" rx="8" fill="#e5ebef"/>
+<text x="763.0" y="318.95" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">0</text>
+<text x="27" y="385" text-anchor="start" fill="#17354b" font-size="17" font-weight="bold">Degree bounds force the determinant to end at X³.</text>
+<text x="27" y="411" text-anchor="start" fill="#17354b" font-size="16" font-weight="normal">The smaller pair first misses at X³, so the coefficient there cannot vanish.</text>
+</g></svg>
