@@ -24,6 +24,8 @@ A witness at $n$ is a prime outside $\Delta$ first dividing $U$ there and occurr
 
 In particular the first row covers $p^2$ for all prime bases $p$ in 63 of the 64 reduced residue classes modulo 128. The first row at $k=1$ uses [the project's squarefree theorem](squarefree-complete.md) above index 30. The higher exponents use elementary local tests.
 
+**Scope of the method.** These are the classes covered by this particular test. For $(1,6)$ the [linear bound](linear.md) already supplies $p^k$ and $2p^k$ whenever $p^k>39$. In particular it covers every omitted $p\equiv1\bmod128$. More generally the [two-exponent bound](mixed-binary.md) covers every $2^j p^k>78$ for this pair. The point of the table is the local proof.
+
 ![Five inert primes of V at power-of-two indices and their use at p=41.](inert-ladder.svg)
 
 ## 1. The adjacent indices

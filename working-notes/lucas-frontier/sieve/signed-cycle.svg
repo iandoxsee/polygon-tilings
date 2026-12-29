@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="340" viewBox="0 0 850 340" role="img" aria-labelledby="title desc"><title id="title">Why negative residues are safe</title><desc id="desc">The possible correction differs from each entry in the first five bits alone.</desc>
+<rect width="850" height="340" rx="16" fill="#f6f7f2"/>
+<g font-family="DejaVu Sans,sans-serif" fill="#17354b">
+<text x="28" y="42" text-anchor="start" fill="#17354b" font-size="24" font-weight="bold">Why negative residues are safe</text>
+<text x="28" y="76" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">The possible correction differs from each entry in the first five bits alone.</text>
+<text x="30" y="126" text-anchor="start" fill="#17354b" font-size="18" font-weight="bold">Correction</text>
+<rect x="185" y="97" width="139" height="42" rx="8" fill="#f8e0d2"/>
+<text x="254.5" y="125.0" text-anchor="middle" fill="#963c1c" font-size="20" font-weight="bold">10100</text>
+<text x="355" y="124" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">Test primes in order   13, 41, 29, 281, 113</text>
+<text x="286" y="181" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">z = 1</text>
+<text x="485" y="181" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">z = 2</text>
+<text x="684" y="181" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">z = 4</text>
+<text x="30" y="222" text-anchor="start" fill="#17354b" font-size="18" font-weight="bold">k = 1</text>
+<rect x="194" y="194" width="184" height="44" rx="8" fill="#d1ebe1"/>
+<text x="286.0" y="223.0" text-anchor="middle" fill="#135750" font-size="20" font-weight="bold">10000</text>
+<rect x="393" y="194" width="184" height="44" rx="8" fill="#d1ebe1"/>
+<text x="485.0" y="223.0" text-anchor="middle" fill="#135750" font-size="20" font-weight="bold">10111</text>
+<rect x="592" y="194" width="184" height="44" rx="8" fill="#d1ebe1"/>
+<text x="684.0" y="223.0" text-anchor="middle" fill="#135750" font-size="20" font-weight="bold">00111</text>
+<text x="30" y="276" text-anchor="start" fill="#17354b" font-size="18" font-weight="bold">k = 2</text>
+<rect x="194" y="248" width="184" height="44" rx="8" fill="#d1ebe1"/>
+<text x="286.0" y="277.0" text-anchor="middle" fill="#135750" font-size="20" font-weight="bold">10101</text>
+<rect x="393" y="248" width="184" height="44" rx="8" fill="#d1ebe1"/>
+<text x="485.0" y="277.0" text-anchor="middle" fill="#135750" font-size="20" font-weight="bold">01110</text>
+<rect x="592" y="248" width="184" height="44" rx="8" fill="#d1ebe1"/>
+<text x="684.0" y="277.0" text-anchor="middle" fill="#135750" font-size="20" font-weight="bold">11011</text>
+<text x="30" y="322" text-anchor="start" fill="#17354b" font-size="16" font-weight="normal">Each green entry shows the start of a twelve-bit vector G for the indicated k and z.</text>
+</g></svg>

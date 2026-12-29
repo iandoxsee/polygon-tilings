@@ -175,13 +175,17 @@ A separate [analysis of sign orbits](sieve/orbit-rank.md) shows how few square r
 
 ![Adding a new prime preserves variation on a three-position cycle.](sieve/odd-orbit.svg)
 
-**The index picks the test prime.** [Inert primes in the companion sequence](sieve/inert-ladder.md) cover every odd squareful index above one for $(233,64)$. For the complex-root pair $(1,6)$ the draft includes $p^k$ and $2p^k$ for every odd prime $p\not\equiv1\bmod128$ and every $k\ge1$.
+**The index picks the test prime.** [Inert primes in the companion sequence](sieve/inert-ladder.md) cover every odd squareful index above one for $(233,64)$. For $(1,6)$ the local test and the earlier linear bound together cover $p^k$ and $2p^k$ for every odd prime $p$ and every $k\ge1$.
 
 ![The index selects a companion term and an inert prime.](sieve/inert-ladder.svg)
 
 **A conditional witness theorem in Lean.** [From character rows to a first divisor](sieve/orbit-witness.md) formalizes the quotient, the elimination of old factors and the transfer to the original sequence under explicit arithmetic inputs. The construction of the rows still requires a paper argument.
 
 ![Two equal quotient characters rule out a factor of eleven times a square.](sieve/orbit-witness.svg)
+
+**Independent exponents at 2, 3 and 5.** A [finite certificate](sieve/signed-cycle.md) for $(P,Q)=(1,2)$ gives a witness at $2^a3^b5^cN$ for every $a,b,c\ge0$ and every nonempty product of primes from an explicit set starting at 479. Repetitions in $N$ are allowed.
+
+![The negative residue correction compared with the possible vectors.](sieve/signed-cycle.svg)
 
 **Lehmer sequences.** The [extension beyond Lucas sequences](sieve/lehmer-support.md) gives the same density-one conclusion for prime sets. A stronger bound on multiples still needs extra hypotheses. The example below shows where one proof loses the information it needs.
 
