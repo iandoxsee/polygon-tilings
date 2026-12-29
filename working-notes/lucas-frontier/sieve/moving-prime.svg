@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="381" viewBox="0 0 850 381" role="img" aria-labelledby="title desc"><title id="title">Where the power of two matters</title><desc id="desc">Fix the moving prime p. The other primes have product B, counted without repetitions.</desc>
+<rect width="850" height="381" rx="16" fill="#f6f7f2"/>
+<g font-family="DejaVu Sans,sans-serif" fill="#17354b">
+<text x="28" y="42" text-anchor="start" fill="#17354b" font-size="24" font-weight="bold">Where the power of two matters</text>
+<text x="28" y="76" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">Fix the moving prime p. The other primes have product B, counted without repetitions.</text>
+<text x="26" y="121" text-anchor="start" fill="#17354b" font-size="17" font-weight="bold">Index</text>
+<text x="170" y="121" text-anchor="start" fill="#17354b" font-size="17" font-weight="bold">When B ≤ p⁰·⁰⁹</text>
+<text x="527" y="121" text-anchor="start" fill="#17354b" font-size="17" font-weight="bold">Main argument</text>
+<rect x="25" y="138" width="129" height="42" rx="8" fill="#e5ebef"/>
+<text x="89.5" y="164.95" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">p M</text>
+<rect x="167" y="138" width="345" height="42" rx="8" fill="#d1ebe1"/>
+<text x="339.5" y="164.95" text-anchor="middle" fill="#135750" font-size="17" font-weight="bold">Any multiplier M</text>
+<rect x="525" y="138" width="300" height="42" rx="8" fill="#e5ebef"/>
+<text x="675.0" y="164.95" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">Direct character sum</text>
+<rect x="25" y="190" width="129" height="42" rx="8" fill="#e5ebef"/>
+<text x="89.5" y="216.95" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">p² M</text>
+<rect x="167" y="190" width="345" height="42" rx="8" fill="#f8e0d2"/>
+<text x="339.5" y="216.95" text-anchor="middle" fill="#963c1c" font-size="17" font-weight="bold">Limit the power of 2 in M</text>
+<rect x="525" y="190" width="300" height="42" rx="8" fill="#e5ebef"/>
+<text x="675.0" y="216.95" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">Reflection and splitting</text>
+<rect x="25" y="242" width="129" height="42" rx="8" fill="#e5ebef"/>
+<text x="89.5" y="268.95" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">pᵃ M, a ≥ 3</text>
+<rect x="167" y="242" width="345" height="42" rx="8" fill="#d1ebe1"/>
+<text x="339.5" y="268.95" text-anchor="middle" fill="#135750" font-size="17" font-weight="bold">Any multiplier M</text>
+<rect x="525" y="242" width="300" height="42" rx="8" fill="#e5ebef"/>
+<text x="675.0" y="268.95" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">Height bound</text>
+<text x="27" y="328" text-anchor="start" fill="#17354b" font-size="17" font-weight="bold">For almost all p the three rows hold together. In row two one may take</text>
+<text x="27" y="358" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">any odd M, or allow its power of 2 to be as large as √(log p).</text>
+</g></svg>

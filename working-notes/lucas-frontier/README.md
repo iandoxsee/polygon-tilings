@@ -40,6 +40,10 @@ For [sets of a fixed number of primes](sieve/few-supports.md), a separate count 
 
 ![Choosing which primes to vary in the two-prime bound.](sieve/few-supports.svg)
 
+**Choosing a prime before its cofactor.** For almost every prime $p$, the [moving-prime draft](sieve/moving-prime.md) covers every $p^a M$ with $a\ge1$, $M$ odd and the product of its distinct primes at most $p^{0.09}$. For even $M$, only $a=2$ still needs a bound on the power of two at that scale.
+
+![The three different tests for the exponent of the moving prime.](sieve/moving-prime.svg)
+
 **Lehmer sequences.** The [extension beyond Lucas sequences](sieve/lehmer-support.md) gives the same density-one conclusion for prime sets. A stronger bound on multiples still needs extra hypotheses. The example below shows where one proof loses the information it needs.
 
 ![Splitting both places in a larger field can reduce a positive height gap to zero.](sieve/lehmer-support.svg)

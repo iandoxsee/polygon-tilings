@@ -28,6 +28,8 @@ $$
 $$
 The [unrestricted support argument](all-supports.md) covers arbitrarily many primes in density. Its divisor-tail estimate controls a union of multiples and does not establish convergence of the reciprocal sum. Here we get convergence for a growing number of primes. For instance one may take $c=0.4$ and $\delta=0.07$.
 
+For one large prime and a growing list of multipliers tested together, see the [moving-prime extension](moving-prime.md).
+
 ## 1. A common small part of the period
 
 The new idea is to keep many auxiliary primes whose periods have **the same small factor**. Progressions modulo that factor reduce the remaining frequencies to fractions with distinct prime denominators. To use the one-dimensional large sieve in a box of any dimension, separate each score into differences of successive conditional expectations.

@@ -58,6 +58,10 @@ For [sets of a fixed number of primes](working-notes/lucas-frontier/sieve/few-su
 
 ![Choosing which primes to vary in the two-prime bound.](working-notes/lucas-frontier/sieve/few-supports.svg)
 
+**Choosing a prime before its cofactor.** For almost every prime $p$, the [moving-prime draft](working-notes/lucas-frontier/sieve/moving-prime.md) covers every $p^a M$ with $a\ge1$, $M$ odd and the product of its distinct primes at most $p^{0.09}$. For even $M$, only $a=2$ still needs a bound on the power of two at that scale.
+
+![The three different tests for the exponent of the moving prime.](working-notes/lucas-frontier/sieve/moving-prime.svg)
+
 **Lehmer sequences.** The [extension beyond Lucas sequences](working-notes/lucas-frontier/sieve/lehmer-support.md) gives the same density-one conclusion for prime sets. A stronger bound on multiples still needs extra hypotheses. The example below shows where one proof loses the information it needs.
 
 ![Splitting both places in a larger field can reduce a positive height gap to zero.](working-notes/lucas-frontier/sieve/lehmer-support.svg)
