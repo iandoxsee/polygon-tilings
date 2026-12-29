@@ -17,6 +17,8 @@ The final check is whether a reader can reconstruct the argument, explain why it
 
 | Review | Main check |
 |---|---|
+| [Paired tests](../sieve/half-step.md) | [Lean parity proof](../sieve/HalfStep.lean) and [small-prime computation](../sieve/dyadic.py) |
+| [Odd prime pairs](../sieve/odd-pairs.md) | [Direct comparisons](../sieve/audit_pairs.py) against Jacobi symbols and checks on replacing a prime by a residue representative |
 | [Prime powers](../sieve/digits.md) | [Lean block proof](../sieve/Block.lean), [kernel-checked tables](../sieve/Digits.lean), and [checks of the transition from original symbols to digit tests](../sieve/audit_digits.py) |
 | [Two growing exponents](../sieve/mixed-digits.md) | [Exact area and residue checks](../sieve/mixed_digits.py), [sample symbol and boundary comparisons](../sieve/audit_mixed.py) and examples where the test cannot decide the question |
 | [Seven tests and fixed multiples](../sieve/comparison.md) | [Checks on actual sequences](../sieve/check_comparison.py), [the prime 23 and the hand proof](../sieve/seven.md#where-the-proof-stops), and [exhaustiveness of the fixed-multiple search](../sieve/multiples.md#4-why-the-finite-search-is-exhaustive) |

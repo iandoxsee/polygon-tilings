@@ -111,7 +111,7 @@ For $N=2^c p^a$ with $c,a\ge2$, this is even attained by a cutoff $k=hD+b<N/2$ i
 
 To see the obstruction, write $g(j)=\lfloor(\ell j+h)/p\rfloor\bmod2$. This is the parity of the nearest integer to $\ell j/p$. Since $\ell$ is even, it is also the parity of the centered remainder $\ell j-p\lfloor(\ell j+h)/p\rfloor$. In particular $g(p-j)=g(j)$. The odd integers $1,3,\ldots,p-2$ represent the nonzero residues modulo sign. Multiplication by $\ell$ permutes those pairs, so the absolute centered remainders on this list are precisely $1,\ldots,h$. The full sum of $g$ is constant.
 
-The cutoff $p-4$ omits just $p-2$, contributing the change $g(2)$. For $x=(\ell\bmod p)/p$, this is $[1/4<x<3/4]$. But this middle-half indicator is exactly $[x>1/2]+[\{2x\}>1/2]$ modulo two, the two target terms in (1). They cancel for every lift. A different set of units or another condition on $k$ is needed here.
+The cutoff $p-4$ omits just $p-2$, contributing the change $g(2)$. For $x=(\ell\bmod p)/p$, this is $[1/4<x<3/4]$. But this middle-half indicator is exactly $[x>1/2]+[\{2x\}>1/2]$ modulo two, the two target terms in (1). They cancel for every lift. The [half-step argument](half-step.md) now overcomes this obstruction by pairing each unit with one shifted by $N/2$.
 
 For $S=3$ and $p=7$, $(d,b)=(0,2)$ also gives a constant bit by substitution. Neither obstruction implies an exceptional Lucas sequence. The method further requires a repeated prime because it uses $N\mid D^2$. In particular it leaves squarefree indices untouched.
 

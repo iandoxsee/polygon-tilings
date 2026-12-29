@@ -24,6 +24,19 @@ At every Fibonacci index from 13 onward, some prime appears for the first time w
 
 ![Two example indices lead to one parity contradiction](working-notes/fibonacci/unrestricted.svg)
 
+**Lucas sequences with complex roots · Two primes and unbounded exponents**
+
+For $Q\equiv2\bmod4$ and $P^2<4Q$ with $P,Q$ coprime nonzero integers, a witness is a prime away from $P^2-4Q$ appearing for the first time with odd multiplicity in the Lucas term at the given index.
+
+* [Pairing the tests](working-notes/lucas-frontier/sieve/half-step.md) gives a witness at $2^c p^a$ for **every odd prime** $p$ and $a,c\ge2$. Lean checks the [floor identities and parity obstruction](working-notes/lucas-frontier/sieve/HalfStep.lean).
+* [Two odd primes](working-notes/lucas-frontier/sieve/odd-pairs.md) gives a witness at $p^a q^c$ and $2p^a q^c$ for odd primes $5\le p\le2000$ and $q\not\equiv0,\pm1\bmod p$, with $a\ge2,c\ge1$. There is no upper bound on $q$.
+
+![A cutoff that fails the paired test](working-notes/lucas-frontier/sieve/half-step.svg)
+
+![A third test rules out a cutoff the first two miss](working-notes/lucas-frontier/sieve/odd-pairs.svg)
+
+Both arguments use the [same sign equation](working-notes/lucas-frontier/sieve/half-step.md#1-the-common-input-for-both-two-prime-arguments). They await independent review. The arithmetic reduction and the exhaustive searches remain outside Lean.
+
 **[Prime powers for complex roots](working-notes/lucas-frontier/sieve/digits.md)** · [Two growing exponents](working-notes/lucas-frontier/sieve/mixed-digits.md) · [Lean checks](working-notes/lucas-frontier/sieve/Digits.lean)
 
 For coprime $P,Q$ with $P^2<4Q$ and $Q\equiv2\bmod4$, new drafts cover both $N$ and $2N$ for every prime power $N\ge25$, as well as $N=16$. A computer-assisted argument also covers $N=3^c p^a$ for every $c\ge1$, $a\ge2$ and prime $p\ge11$. Lean checks the complete-block cancellation and the finite prime-power tables. Neither draft has been formalized end to end.

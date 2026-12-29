@@ -1,0 +1,4 @@
+'HalfStep.paired' depends on axioms: [propext, Quot.sound]
+'HalfStep.evenFloor' depends on axioms: [propext, Quot.sound]
+'HalfStep.table' does not depend on any axioms
+'HalfStep.incompatible' depends on axioms: [propext, Classical.choice, Quot.sound]

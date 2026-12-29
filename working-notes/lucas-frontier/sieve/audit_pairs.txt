@@ -1,0 +1,5 @@
+half-step comparisons 102020
+six test formulas 333760
+odd-pair comparisons 858325
+residue replacements 294876
+direct first pass matches for every residue through p=47

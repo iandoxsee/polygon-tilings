@@ -1,0 +1,13 @@
+block 5 10 4 empty
+block 3 12 2 empty
+block 3 18 4 empty
+direct 36 empty by 23
+direct 72 empty by 35
+direct 108 empty by 23
+direct 216 empty by 53
+block 7 28 2 empty
+block 7 98 4 empty
+direct 196 empty by 25
+direct 392 empty by 37
+direct 1372 empty by 23
+direct 2744 empty by 45

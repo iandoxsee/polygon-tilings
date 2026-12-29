@@ -6,6 +6,19 @@ In the Lucas sequence $U_0=0$, $U_1=1$, $U_{n+2}=PU_{n+1}-QU_n$, ask whether a p
 
 An old prime can occur again. A new prime with an odd exponent cannot be cancelled by multiplying by earlier terms. This explains the link to square products. The original [Lean theorem](../lean/proof.md) gives a witness at **every** $n\ge13$ when both coefficients are odd and $P^2>4Q$. Here we investigate what survives when we leave that setting.
 
+## Two primes and unbounded exponents
+
+For $Q\equiv2\bmod4$ and $P^2<4Q$ under the opening hypotheses, two research drafts give the following results.
+
+* [Pairing the tests](sieve/half-step.md) gives a witness at $2^c p^a$ for **every odd prime** $p$ and $a,c\ge2$. Lean checks the [floor identities and parity obstruction](sieve/HalfStep.lean).
+* [Two odd primes](sieve/odd-pairs.md) gives a witness at $p^a q^c$ and $2p^a q^c$ for odd primes $5\le p\le2000$ and $q\not\equiv0,\pm1\bmod p$, with $a\ge2,c\ge1$. There is no upper bound on $q$.
+
+![A cutoff that fails the paired test](sieve/half-step.svg)
+
+![A third test rules out a cutoff the first two miss](sieve/odd-pairs.svg)
+
+Both arguments use the [same sign equation](sieve/half-step.md#1-the-common-input-for-both-two-prime-arguments). They await independent review. The arithmetic reduction and the exhaustive searches remain outside Lean.
+
 ## When the exponents grow
 
 For $Q\equiv2\bmod4$ and $P^2<4Q$ under the opening hypotheses, two proof drafts give a witness at both $N$ and $2N$ in the following families.
@@ -17,7 +30,7 @@ For $Q\equiv2\bmod4$ and $P^2<4Q$ under the opening hypotheses, two proof drafts
 
 ![Blocks with the same length for three different exponents](sieve/mixed-digits.svg)
 
-Both drafts await independent review. The arithmetic reduction remains on paper. A [surviving cutoff for every odd prime from 5 onward](sieve/mixed-digits.md#4-why-the-same-test-cannot-settle-powers-of-two-times-odd-prime-powers) explains why the same tests cannot cover $2^c p^a$ with $a,c\ge2$. The all-index conjecture is open.
+Both drafts await independent review. The arithmetic reduction remains on paper. A [surviving cutoff for every odd prime from 5 onward](sieve/mixed-digits.md#4-why-the-same-test-cannot-settle-powers-of-two-times-odd-prime-powers) explains why the [paired tests](sieve/half-step.md) were needed for $2^c p^a$ with $a,c\ge2$. The all-index conjecture is open.
 
 ## Every large prime and several fixed multiples
 

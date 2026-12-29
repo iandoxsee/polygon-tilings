@@ -1,0 +1,5 @@
+T=2 folded 18 remaining (p,s) [(5, 2), (7, 2), (7, 3), (17, 4)]
+after both reflections 60
+q other than 3 T 3 rows 0
+q=3 T 4 rows 3
+q=3 T 7 rows 0
