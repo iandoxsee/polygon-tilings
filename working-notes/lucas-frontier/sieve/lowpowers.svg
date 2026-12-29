@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="315" viewBox="0 0 850 315" role="img" aria-labelledby="title desc"><title id="title">Two indices impose incompatible conditions</title><desc id="desc">Fix a coprime Lucas sequence with nontorsion root ratio. Both root types are allowed.</desc>
+<rect width="850" height="315" rx="16" fill="#f6f7f2"/>
+<g font-family="DejaVu Sans,sans-serif" fill="#17354b">
+<text x="28" y="42" text-anchor="start" fill="#17354b" font-size="24" font-weight="bold">Two indices impose incompatible conditions</text>
+<text x="28" y="76" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">Fix a coprime Lucas sequence with nontorsion root ratio. Both root types are allowed.</text>
+<text x="86" y="119" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">Index</text>
+<text x="246" y="119" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">Q odd</text>
+<text x="471" y="119" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">Q even, 24 ∤ Q</text>
+<text x="697" y="119" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">24 divides Q</text>
+<rect x="30" y="134" width="108" height="43" rx="8" fill="#e5ebef"/>
+<text x="84.0" y="161.45" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">32</text>
+<rect x="148" y="134" width="195" height="43" rx="8" fill="#f8e0d2"/>
+<text x="245.5" y="161.45" text-anchor="middle" fill="#963c1c" font-size="17" font-weight="bold">Open cases</text>
+<rect x="373" y="134" width="195" height="43" rx="8" fill="#d1ebe1"/>
+<text x="470.5" y="161.45" text-anchor="middle" fill="#135750" font-size="17" font-weight="bold">Witness</text>
+<rect x="599" y="134" width="195" height="43" rx="8" fill="#d1ebe1"/>
+<text x="696.5" y="161.45" text-anchor="middle" fill="#135750" font-size="17" font-weight="bold">Witness</text>
+<rect x="30" y="188" width="108" height="43" rx="8" fill="#e5ebef"/>
+<text x="84.0" y="215.45" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">48</text>
+<rect x="148" y="188" width="195" height="43" rx="8" fill="#d1ebe1"/>
+<text x="245.5" y="215.45" text-anchor="middle" fill="#135750" font-size="17" font-weight="bold">Witness</text>
+<rect x="373" y="188" width="195" height="43" rx="8" fill="#d1ebe1"/>
+<text x="470.5" y="215.45" text-anchor="middle" fill="#135750" font-size="17" font-weight="bold">Witness</text>
+<rect x="599" y="188" width="195" height="43" rx="8" fill="#f8e0d2"/>
+<text x="696.5" y="215.45" text-anchor="middle" fill="#963c1c" font-size="17" font-weight="bold">Open cases</text>
+<text x="30" y="278" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">For any one sequence, at least one of the two indices has a new prime of odd valuation.</text>
+</g></svg>

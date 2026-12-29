@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="326" viewBox="0 0 850 326" role="img" aria-labelledby="title desc"><title id="title">One Pell identity tests all the divisors of 30</title><desc id="desc">U₁₅ × V₁₅ = U₃₀. The table shows primes that first appear with exponent one.</desc>
+<rect width="850" height="326" rx="16" fill="#f6f7f2"/>
+<g font-family="DejaVu Sans,sans-serif" fill="#17354b">
+<text x="28" y="42" text-anchor="start" fill="#17354b" font-size="24" font-weight="bold">One Pell identity tests all the divisors of 30</text>
+<text x="28" y="76" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">U₁₅ × V₁₅ = U₃₀. The table shows primes that first appear with exponent one.</text>
+<text x="25" y="140" text-anchor="start" fill="#17354b" font-size="16" font-weight="bold">Index d</text>
+<text x="25" y="205" text-anchor="start" fill="#17354b" font-size="16" font-weight="bold">Product at d</text>
+<rect x="160" y="108" width="74" height="50" rx="8" fill="#e5ebef"/>
+<text x="197.0" y="140.0" text-anchor="middle" fill="#17354b" font-size="20" font-weight="bold">1</text>
+<rect x="160" y="173" width="74" height="50" rx="8" fill="#e5ebef"/>
+<text x="197.0" y="205.0" text-anchor="middle" fill="#17354b" font-size="20" font-weight="bold">1</text>
+<rect x="243" y="108" width="74" height="50" rx="8" fill="#e5ebef"/>
+<text x="280.0" y="140.0" text-anchor="middle" fill="#17354b" font-size="20" font-weight="bold">2</text>
+<rect x="243" y="173" width="74" height="50" rx="8" fill="#e5ebef"/>
+<text x="280.0" y="205.0" text-anchor="middle" fill="#17354b" font-size="20" font-weight="bold">1</text>
+<rect x="326" y="108" width="74" height="50" rx="8" fill="#e5ebef"/>
+<text x="363.0" y="140.0" text-anchor="middle" fill="#17354b" font-size="20" font-weight="bold">3</text>
+<rect x="326" y="173" width="74" height="50" rx="8" fill="#d1ebe1"/>
+<text x="363.0" y="205.0" text-anchor="middle" fill="#135750" font-size="20" font-weight="bold">5</text>
+<rect x="409" y="108" width="74" height="50" rx="8" fill="#e5ebef"/>
+<text x="446.0" y="140.0" text-anchor="middle" fill="#17354b" font-size="20" font-weight="bold">5</text>
+<rect x="409" y="173" width="74" height="50" rx="8" fill="#d1ebe1"/>
+<text x="446.0" y="205.0" text-anchor="middle" fill="#135750" font-size="20" font-weight="bold">29</text>
+<rect x="492" y="108" width="74" height="50" rx="8" fill="#e5ebef"/>
+<text x="529.0" y="140.0" text-anchor="middle" fill="#17354b" font-size="20" font-weight="bold">6</text>
+<rect x="492" y="173" width="74" height="50" rx="8" fill="#d1ebe1"/>
+<text x="529.0" y="205.0" text-anchor="middle" fill="#135750" font-size="20" font-weight="bold">7</text>
+<rect x="575" y="108" width="74" height="50" rx="8" fill="#e5ebef"/>
+<text x="612.0" y="140.0" text-anchor="middle" fill="#17354b" font-size="20" font-weight="bold">10</text>
+<rect x="575" y="173" width="74" height="50" rx="8" fill="#d1ebe1"/>
+<text x="612.0" y="205.0" text-anchor="middle" fill="#135750" font-size="20" font-weight="bold">41</text>
+<rect x="658" y="108" width="74" height="50" rx="8" fill="#e5ebef"/>
+<text x="695.0" y="140.0" text-anchor="middle" fill="#17354b" font-size="20" font-weight="bold">15</text>
+<rect x="658" y="173" width="74" height="50" rx="8" fill="#d1ebe1"/>
+<text x="695.0" y="205.0" text-anchor="middle" fill="#135750" font-size="20" font-weight="bold">269</text>
+<rect x="741" y="108" width="74" height="50" rx="8" fill="#e5ebef"/>
+<text x="778.0" y="140.0" text-anchor="middle" fill="#17354b" font-size="20" font-weight="bold">30</text>
+<rect x="741" y="173" width="74" height="50" rx="8" fill="#f8e0d2"/>
+<text x="778.0" y="205.0" text-anchor="middle" fill="#963c1c" font-size="20" font-weight="bold">1</text>
+<text x="26" y="265" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">At index 30 the only new prime is 31. It occurs twice, so the empty product is 1.</text>
+<text x="26" y="297" text-anchor="start" fill="#17354b" font-size="16" font-weight="normal">The primes dividing the discriminant are excluded throughout.</text>
+</g></svg>

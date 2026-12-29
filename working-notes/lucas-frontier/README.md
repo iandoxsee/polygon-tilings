@@ -121,6 +121,14 @@ A separate [analysis of sign orbits](sieve/orbit-rank.md) shows how few square r
 
 ![Prime squares move both the step and the squarefree index.](sieve/support-tail.svg)
 
+**Partial results at 32 and 48.** [Elliptic descent](sieve/lowpowers.md) gives a witness at 32 for even $Q$ and at 48 unless $24\mid Q$. The argument covers both root types. The three ranks are checked by hand and with PARI/GP. Neither index is fully resolved.
+
+![The two remaining conditions on the recurrence coefficient cannot both occur.](sieve/lowpowers.svg)
+
+**Testing all divisors together.** [An explicit radical inequality](sieve/radical-budget.md) uses $U_mV_m=U_{2m}$ to track new primes occurring exactly once. The inequality is unconditional. Under rational $abc$ the draft gives a single eventual bound across all coefficient pairs when $\varphi(n)/n$ is bounded below. The argument for unrestricted indices requires a stronger rate.
+
+![The divisors of 30 in the Pell sequence.](sieve/radical-budget.svg)
+
 **Lehmer sequences.** The [extension beyond Lucas sequences](sieve/lehmer-support.md) gives the same density-one conclusion for prime sets. A stronger bound on multiples still needs extra hypotheses. The example below shows where one proof loses the information it needs.
 
 ![Splitting both places in a larger field can reduce a positive height gap to zero.](sieve/lehmer-support.svg)
