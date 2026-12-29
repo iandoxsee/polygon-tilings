@@ -195,6 +195,10 @@ A separate [analysis of sign orbits](sieve/orbit-rank.md) shows how few square r
 
 ![Two tests at 136 require incompatible parities.](sieve/binary-prime.svg)
 
+**Every product in four classes modulo seven.** A [finite calculation and proof](sieve/states.md) for $(33,128)$ cover every $n>2$ except 3 when its prime divisors are all $2,3,4,5\bmod7$. For $(1,6)$ the same method isolates the possible old prime and covers all products in those classes with largest prime at most 5000 except 8, again for $n>2$.
+
+![The calculation at index 2200 distinguishes both signs of a square.](sieve/states.svg)
+
 **Lehmer sequences.** The [extension beyond Lucas sequences](sieve/lehmer-support.md) gives the same density-one conclusion for prime sets. A stronger bound on multiples still needs extra hypotheses. The example below shows where one proof loses the information it needs.
 
 ![Splitting both places in a larger field can reduce a positive height gap to zero.](sieve/lehmer-support.svg)
