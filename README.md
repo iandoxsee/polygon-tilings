@@ -100,6 +100,14 @@ For [sets of a fixed number of primes](working-notes/lucas-frontier/sieve/few-su
 
 ![Matching one sign at the real place and at two.](working-notes/lucas-frontier/sieve/negative-signs.svg)
 
+**Cube-full indices.** The [auxiliary-prime proof](working-notes/lucas-frontier/sieve/missing-characters.md) gives eventual witnesses for complex roots when $PQ$ is even or $9\mid n$, with every index prime appearing at least three times. Together with the earlier real-root result, that leaves the complex case with both coefficients odd and $3\nmid n$ for this index family.
+
+![Independent signs from the first negative positions of sine functions.](working-notes/lucas-frontier/sieve/missing-characters.svg)
+
+A separate [analysis of sign orbits](working-notes/lucas-frontier/sieve/orbit-rank.md) shows how few square relations could survive at a complex return and gives a test for the remaining coefficients.
+
+![The seven nonzero linear forms in three dimensions and their possible orbits.](working-notes/lucas-frontier/sieve/orbit-rank.svg)
+
 **Lehmer sequences.** The [extension beyond Lucas sequences](working-notes/lucas-frontier/sieve/lehmer-support.md) gives the same density-one conclusion for prime sets. A stronger bound on multiples still needs extra hypotheses. The example below shows where one proof loses the information it needs.
 
 ![Splitting both places in a larger field can reduce a positive height gap to zero.](working-notes/lucas-frontier/sieve/lehmer-support.svg)

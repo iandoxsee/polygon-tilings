@@ -82,6 +82,14 @@ For [sets of a fixed number of primes](sieve/few-supports.md), a separate count 
 
 ![Matching one sign at the real place and at two.](sieve/negative-signs.svg)
 
+**Cube-full indices.** The [auxiliary-prime proof](sieve/missing-characters.md) gives eventual witnesses for complex roots when $PQ$ is even or $9\mid n$, with every index prime appearing at least three times. Together with the earlier real-root result, that leaves the complex case with both coefficients odd and $3\nmid n$ for this index family.
+
+![Independent signs from the first negative positions of sine functions.](sieve/missing-characters.svg)
+
+A separate [analysis of sign orbits](sieve/orbit-rank.md) shows how few square relations could survive at a complex return and gives a test for the remaining coefficients.
+
+![The seven nonzero linear forms in three dimensions and their possible orbits.](sieve/orbit-rank.svg)
+
 **Lehmer sequences.** The [extension beyond Lucas sequences](sieve/lehmer-support.md) gives the same density-one conclusion for prime sets. A stronger bound on multiples still needs extra hypotheses. The example below shows where one proof loses the information it needs.
 
 ![Splitting both places in a larger field can reduce a positive height gap to zero.](sieve/lehmer-support.svg)
