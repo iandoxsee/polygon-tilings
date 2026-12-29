@@ -259,6 +259,20 @@ A separate [analysis of sign orbits](sieve/orbit-rank.md) shows how few square r
 
 ![Two lifts at 29 that become identical after projection.](sieve/oriented.svg)
 
+**More Lucas sign tests, proof drafts.** For $Q\equiv2\bmod4$, [short rotations](sieve/small-rotation.md) weaken the condition on powers of two. For example every smaller odd prime works with $q=26874031$ at $p^a q^b$ and twice that index, for arbitrary positive exponents.
+
+![Three rotations.](sieve/small-rotation.svg)
+
+[Counting overlapping endpoints](sieve/overlap-groups.md) allows the largest prime to be smaller than the product of the others under a quotient size condition. [Comparing translated residue classes](sieve/translated-polynomial.md) completes a four-prime example for all exponents.
+
+![Counting orbits.](sieve/overlap-groups.svg)
+
+![Translating a residue class.](sieve/translated-polynomial.svg)
+
+[Complex roots for other coefficients](sieve/coefficient-signs.md) gives necessary angle bounds for failure with even $P$, $4\mid Q$, or both coefficients odd. These require a congruence and a sufficiently large prime power relative to the other primes.
+
+![Comparing blocks after translation.](sieve/coefficient-signs.svg)
+
 **Lehmer sequences.** The [extension beyond Lucas sequences](sieve/lehmer-support.md) gives the same density-one conclusion for prime sets. A stronger bound on multiples still needs extra hypotheses. The example below shows where one proof loses the information it needs.
 
 ![Splitting both places in a larger field can reduce a positive height gap to zero.](sieve/lehmer-support.svg)

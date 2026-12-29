@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="370" viewBox="0 0 850 370" role="img" aria-labelledby="title desc"><title id="title">How many partners can share an endpoint?</title><desc id="desc">Index primes 1,229 and 1,997 lie below q = 1,000,589. Their product exceeds q.</desc>
+<rect width="850" height="370" rx="16" fill="#f6f7f2"/>
+<g font-family="DejaVu Sans,sans-serif" fill="#17354b">
+<text x="28" y="42" text-anchor="start" fill="#17354b" font-size="24" font-weight="bold">How many partners can share an endpoint?</text>
+<text x="28" y="76" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">Index primes 1,229 and 1,997 lie below q = 1,000,589. Their product exceeds q.</text>
+<text x="113" y="122" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">Prime</text>
+<text x="336" y="122" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">Nonzero residues</text>
+<text x="545" y="122" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">Cosets</text>
+<text x="739" y="122" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">Per coset</text>
+<rect x="32" y="141" width="162" height="46" rx="8" fill="#e5ebef"/>
+<text x="113.0" y="171.0" text-anchor="middle" fill="#17354b" font-size="20" font-weight="bold">1,229</text>
+<rect x="237" y="141" width="197" height="46" rx="8" fill="#e5ebef"/>
+<text x="335.5" y="171.0" text-anchor="middle" fill="#17354b" font-size="20" font-weight="bold">1,228</text>
+<text x="455" y="171" text-anchor="middle" fill="#17354b" font-size="21" font-weight="bold">=</text>
+<rect x="485" y="141" width="119" height="46" rx="8" fill="#d1ebe1"/>
+<text x="544.5" y="171.0" text-anchor="middle" fill="#135750" font-size="20" font-weight="bold">307</text>
+<text x="638" y="171" text-anchor="middle" fill="#17354b" font-size="21" font-weight="bold">×</text>
+<rect x="677" y="141" width="124" height="46" rx="8" fill="#d1ebe1"/>
+<text x="739.0" y="171.0" text-anchor="middle" fill="#135750" font-size="20" font-weight="bold">4</text>
+<rect x="32" y="201" width="162" height="46" rx="8" fill="#e5ebef"/>
+<text x="113.0" y="231.0" text-anchor="middle" fill="#17354b" font-size="20" font-weight="bold">1,997</text>
+<rect x="237" y="201" width="197" height="46" rx="8" fill="#e5ebef"/>
+<text x="335.5" y="231.0" text-anchor="middle" fill="#17354b" font-size="20" font-weight="bold">1,996</text>
+<text x="455" y="231" text-anchor="middle" fill="#17354b" font-size="21" font-weight="bold">=</text>
+<rect x="485" y="201" width="119" height="46" rx="8" fill="#d1ebe1"/>
+<text x="544.5" y="231.0" text-anchor="middle" fill="#135750" font-size="20" font-weight="bold">499</text>
+<text x="638" y="231" text-anchor="middle" fill="#17354b" font-size="21" font-weight="bold">×</text>
+<rect x="677" y="201" width="124" height="46" rx="8" fill="#d1ebe1"/>
+<text x="739.0" y="231.0" text-anchor="middle" fill="#135750" font-size="20" font-weight="bold">4</text>
+<text x="33" y="298" text-anchor="start" fill="#17354b" font-size="18" font-weight="bold">Every endpoint needs a partner in its own coset at both primes.</text>
+<text x="33" y="336" text-anchor="start" fill="#17354b" font-size="18" font-weight="normal">This leaves only 4 × 4 = 16 possible positions, including the original one.</text>
+</g></svg>
