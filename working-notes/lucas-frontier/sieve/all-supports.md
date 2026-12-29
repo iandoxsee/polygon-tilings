@@ -34,6 +34,8 @@ For instance for any fixed finite list of primes, almost every sufficiently larg
 
 **More uniformity.** [Section 7](#7-the-coefficients-may-vary-too) allows every admissible pair $|P|,|Q|\le(\log R)^A$ simultaneously, for any fixed $A>0$. The bound is in terms of the original support.
 
+See the [sharper bound for few primes](few-supports.md) and the [application to domino tilings](support-domino.md).
+
 ## What changes in the sieve
 
 The earlier [index-density argument](../../../dominoes/lucas-density.md) counts individual integers. Sparsely repeated indices could defeat a conclusion about entire supports. The [power-box argument](power-box.md) allows arbitrary prescribed exponents in a fixed number of coordinates, but its exceptional set can change with those exponents.

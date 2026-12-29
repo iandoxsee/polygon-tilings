@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="373" viewBox="0 0 850 373" role="img" aria-labelledby="title desc"><title id="title">Which primes should vary together?</title><desc id="desc">Two-prime case, R = p × q with p &lt; q. The target saving is T in logarithmic units.</desc>
+<rect width="850" height="373" rx="16" fill="#f6f7f2"/>
+<g font-family="DejaVu Sans,sans-serif" fill="#17354b">
+<text x="28" y="42" text-anchor="start" fill="#17354b" font-size="24" font-weight="bold">Which primes should vary together?</text>
+<text x="28" y="76" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">Two-prime case, R = p × q with p &lt; q. The target saving is T in logarithmic units.</text>
+<text x="32" y="131" text-anchor="start" fill="#17354b" font-size="18" font-weight="bold">If log p &gt; uT</text>
+<rect x="33" y="156" width="115" height="47" rx="8" fill="#d1ebe1"/>
+<text x="90.5" y="186.85" text-anchor="middle" fill="#135750" font-size="21" font-weight="bold">p</text>
+<rect x="157" y="156" width="115" height="47" rx="8" fill="#d1ebe1"/>
+<text x="214.5" y="186.85" text-anchor="middle" fill="#135750" font-size="21" font-weight="bold">q</text>
+<text x="32" y="241" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">Both primes are large enough.</text>
+<text x="32" y="272" text-anchor="start" fill="#17354b" font-size="17" font-weight="bold">Vary p and q together.</text>
+<text x="416" y="131" text-anchor="start" fill="#17354b" font-size="18" font-weight="bold">If log p ≤ uT</text>
+<rect x="416" y="156" width="115" height="47" rx="8" fill="#e5ebef"/>
+<text x="473.5" y="186.85" text-anchor="middle" fill="#17354b" font-size="21" font-weight="bold">p</text>
+<rect x="540" y="156" width="250" height="47" rx="8" fill="#d1ebe1"/>
+<text x="665.0" y="186.85" text-anchor="middle" fill="#135750" font-size="21" font-weight="bold">q</text>
+<text x="416" y="241" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">Keep p in the small factor.</text>
+<text x="416" y="272" text-anchor="start" fill="#17354b" font-size="17" font-weight="bold">Vary q alone.</text>
+<text x="32" y="329" text-anchor="start" fill="#135750" font-size="16" font-weight="normal">Here u is just above 161/61 ≈ 2.639. The proof picks T so one of these tests works.</text>
+</g></svg>

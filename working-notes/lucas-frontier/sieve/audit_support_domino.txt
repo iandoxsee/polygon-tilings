@@ -1,0 +1,11 @@
+$ python3 -B audit_support_domino.py
+Odd indices from 3 through 5001: 2500, returns: 14, square indices: [7]
+Odd squarefree supports from 3 through 100: 40, candidate indices: 191, excluded divisors including 2: [2, 7]
+Modular audit through support 100000: 40526 supports, 870571 indices, maximum index 95936070787, largest certificate prime 257, surviving indices [7]
+Irreducible factor degrees by width: {1: [1, 1], 2: [2], 4: [4], 6: [1, 1, 3, 3], 8: [16], 10: [32], 12: [64]}
+
+$ python3 -B audit_support_domino.py --million
+Odd indices from 3 through 5001: 2500, returns: 14, square indices: [7]
+Odd squarefree supports from 3 through 100: 40, candidate indices: 191, excluded divisors including 2: [2, 7]
+Modular audit through support 1000000: 405285 supports, 13158661 indices, maximum index 9785946075901, largest certificate prime 263, surviving indices [7]
+Irreducible factor degrees by width: {1: [1, 1], 2: [2], 4: [4], 6: [1, 1, 3, 3], 8: [16], 10: [32], 12: [64]}
