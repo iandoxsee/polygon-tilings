@@ -13,6 +13,8 @@ $$
 $$
 Moreover $H$ is the first index of $q$. The signs in the last divisibility and the residue condition need not be identified. In particular the witness exists whenever $q\equiv3,5\bmod8$ or $H$ divides neither neighbor of $q$.
 
+**Relation to earlier drafts.** The [four-slope proof](crossings.md) already gives the nonreturn result, and [the prime-power tests](windows.md) include the returning case for $q\le100000$ under their stated hypotheses. This note gives another presentation of the square exclusion and a route to checking its parity argument in Lean. The return condition here is a necessary condition, not evidence that a witness fails.
+
 For instance take $N=5^a7^e$ with $a,e\ge2$. Since $5^a$ divides neither 6 nor 8, this gives a witness for every power of two multiplying $N$. At $3^2 17^2$ the order test alone allows a return because $9\mid18$.
 
 The proof compares a sign test at the original conductor with one at a divisor. Having every odd prime repeated aligns the starting points of all the counts. This makes it possible to use just four directions, regardless of the number of primes. Sections 1–4 treat $N,2N$. Section 5 covers all higher powers of two.

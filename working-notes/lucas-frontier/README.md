@@ -215,6 +215,10 @@ A separate [analysis of sign orbits](sieve/orbit-rank.md) shows how few square r
 
 ![Four possible sign patterns at conductor 27.](sieve/cube-trace.svg)
 
+**Three and a second odd prime.** For coprime nonzero $P,Q$ with $P^2<4Q$ and $Q\equiv2\bmod4$, the [paired comparison](sieve/paired-27.md) completes the proposed proof for $3^a q^b$ and $2\cdot3^a q^b$ above 30, for any prime $q>3$ and $a,b\ge1$. A [finite certificate](sieve/audit_paired_27.py) covers the last congruence classes, including a possible returning prime. This is a computer-assisted draft for review.
+
+![Aligning two periods in blocks of 27.](sieve/paired-27.svg)
+
 **Lehmer sequences.** The [extension beyond Lucas sequences](sieve/lehmer-support.md) gives the same density-one conclusion for prime sets. A stronger bound on multiples still needs extra hypotheses. The example below shows where one proof loses the information it needs.
 
 ![Splitting both places in a larger field can reduce a positive height gap to zero.](sieve/lehmer-support.svg)
