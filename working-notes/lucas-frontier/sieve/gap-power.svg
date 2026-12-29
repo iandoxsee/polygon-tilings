@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="394" viewBox="0 0 850 394" role="img" aria-labelledby="title desc"><title id="title">Why equality at the original threshold suffices</title><desc id="desc">Taking the nth power multiplies the height H by n. The gap η stays the same.</desc>
+<rect width="850" height="394" rx="16" fill="#f6f7f2"/>
+<g font-family="DejaVu Sans,sans-serif" fill="#17354b">
+<text x="28" y="42" text-anchor="start" fill="#17354b" font-size="24" font-weight="bold">Why equality at the original threshold suffices</text>
+<text x="28" y="76" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">Taking the nth power multiplies the height H by n. The gap η stays the same.</text>
+<text x="30" y="119" text-anchor="start" fill="#17354b" font-size="16" font-weight="bold">n</text>
+<text x="90" y="119" text-anchor="start" fill="#17354b" font-size="16" font-weight="bold">Upper bound if square</text>
+<text x="592" y="119" text-anchor="start" fill="#17354b" font-size="16" font-weight="bold">Hη² at either sign</text>
+<text x="30" y="164" text-anchor="start" fill="#17354b" font-size="19" font-weight="bold">3</text>
+<rect x="90" y="139" width="164" height="34" rx="5" fill="#e5ebef"/>
+<rect x="258" y="139" width="80" height="34" rx="5" fill="#b1dfcf"/>
+<text x="174" y="162" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">6</text>
+<text x="298" y="162" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">+3</text>
+<text x="720" y="163" text-anchor="middle" fill="#17354b" font-size="19" font-weight="bold">9</text>
+<text x="30" y="218" text-anchor="start" fill="#17354b" font-size="19" font-weight="bold">5</text>
+<rect x="90" y="193" width="332" height="34" rx="5" fill="#e5ebef"/>
+<rect x="426" y="193" width="80" height="34" rx="5" fill="#b1dfcf"/>
+<text x="258" y="216" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">12</text>
+<text x="466" y="216" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">+3</text>
+<text x="720" y="217" text-anchor="middle" fill="#17354b" font-size="19" font-weight="bold">15</text>
+<text x="30" y="272" text-anchor="start" fill="#17354b" font-size="19" font-weight="bold">7</text>
+<rect x="90" y="247" width="500" height="34" rx="5" fill="#e5ebef"/>
+<rect x="594" y="247" width="80" height="34" rx="5" fill="#b1dfcf"/>
+<text x="342" y="270" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">18</text>
+<text x="634" y="270" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">+3</text>
+<text x="720" y="271" text-anchor="middle" fill="#17354b" font-size="19" font-weight="bold">21</text>
+<text x="28" y="328" text-anchor="start" fill="#17354b" font-size="18" font-weight="bold">The polynomial has degree n − 1, so the bound for a square is 3(n − 1).</text>
+<text x="28" y="363" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">Starting from Hη² = 3 gives 3n, above the bound by three for every n ≥ 2.</text>
+</g></svg>

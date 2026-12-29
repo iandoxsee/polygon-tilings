@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 295" style="font-family:sans-serif;font-size:15px">
+<rect width="720" height="295" fill="#f8fafc"/>
+<text x="25" y="35" font-size="21" fill="#12263c" font-weight="bold">Separate the translates by their first jumps</text>
+<text x="25" y="62" fill="#36536b">k = 5, l = 3, x = 0.122. Each first jump has its own vertical line.</text>
+<g stroke="#8ac8dc" stroke-width="1.8" stroke-dasharray="4 3">
+<path d="M533.3333333333333,80V247"/>
+<path d="M446.6666666666667,80V247"/>
+<path d="M388.8888888888889,80V247"/>
+<path d="M347.6190476190476,80V247"/>
+</g>
+<text x="25" y="105" fill="#36536b">b = 4</text><path d="M100,91 H533.3333333333333v18H607.0v-18H670" fill="none" stroke="#243a51" stroke-width="2"/><circle cx="533.3333333333333" cy="100" r="5" fill="#007a9f"/><circle cx="607.0" cy="100" r="5" fill="#ce580c"/>
+<text x="25" y="148" fill="#36536b">b = 5</text><path d="M100,134 H446.6666666666667v18H505.6v-18H670" fill="none" stroke="#243a51" stroke-width="2"/><circle cx="446.6666666666667" cy="143" r="5" fill="#007a9f"/><circle cx="505.6" cy="143" r="5" fill="#ce580c"/>
+<text x="25" y="191" fill="#36536b">b = 6</text><path d="M100,177 H388.8888888888889v18H438.0v-18H670" fill="none" stroke="#243a51" stroke-width="2"/><circle cx="388.8888888888889" cy="186" r="5" fill="#007a9f"/><circle cx="438.0" cy="186" r="5" fill="#ce580c"/>
+<text x="25" y="234" fill="#36536b">b = 7</text><path d="M100,220 H347.6190476190476v18H389.7142857142857v-18H595.238v18H670" fill="none" stroke="#243a51" stroke-width="2"/><circle cx="347.6190476190476" cy="229" r="5" fill="#007a9f"/><circle cx="389.7142857142857" cy="229" r="5" fill="#ce580c"/><circle cx="595.238" cy="229" r="5" fill="#007a9f"/>
+<text x="25" y="275" fill="#007a9f">First blue at 1/(15b)</text><text x="225" y="275" fill="#ce580c">Orange at 0.078/b</text><text x="475" y="275" fill="#36536b">0 ≤ a ≤ 0.02192</text></svg>

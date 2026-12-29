@@ -1,0 +1,33 @@
+Lean (version 4.24.0, x86_64-unknown-linux-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+'FirstPrimes.HeightGap.geometric_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.HeightGap.geometric_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.HeightGap.geometric_nonsquare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.HeightGap.height_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.HeightGap.gap_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.HeightGap.power_nonsquare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.HeightGap.homogeneous_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.HeightGap.homogeneous_nonsquare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.HeightGap.homogeneous_integer' depends on axioms: [propext, Classical.choice, Quot.sound]
+@power_nonsquare : ∀ {K : Type u_1} [inst : Field K] [inst_1 : NumberField K] {z : K} {n : ℕ},
+  z ≠ 0 → 3 ≤ height z * gap z ^ 2 → 2 ≤ n → ∀ (b : Bool), ¬IsSquare (∑ i ∈ Finset.range n, signedPower z n b ^ i)
+@homogeneous_nonsquare : ∀ {K : Type u_1} [inst : Field K] [inst_1 : NumberField K] {a b : K} {n : ℕ},
+  a ≠ 0 → b ≠ 0 → 3 ≤ height (b / a) * gap (b / a) ^ 2 → 2 ≤ n → ∀ (sign : Bool), ¬IsSquare (homogeneous a b n sign)
+@homogeneous_integer : ∀ {n : ℕ} {a b : ℤ},
+  a ≠ 0 → b ≠ 0 → 3 ≤ height (↑b / ↑a) * gap (↑b / ↑a) ^ 2 → 2 ≤ n → ∀ (sign : Bool), ¬IsSquare (homogeneous a b n sign)
+'FirstPrimes.HeightGap.sumFactor_nonsquare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.HeightGap.higher_power_nonsquare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.HeightGap.excess_power_nonsquare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.HeightGap.uniform_exponents' depends on axioms: [propext, Classical.choice, Quot.sound]
+@sumFactor_nonsquare : ∀ {K : Type u_1} [inst : Field K] [inst_1 : NumberField K] {a b : K} {n m : ℕ},
+  a ≠ 0 →
+    b ≠ 0 →
+      2 ≤ n →
+        0 < m →
+          Even (m * (n - 1)) →
+            3 * (↑n - 1) < ↑m * (height (b / a) * gap (b / a) ^ 2) → ∀ (sign : Bool), ¬IsSquare (sumFactor a b n m sign)
+@uniform_exponents : ∀ {K : Type u_1} [inst : Field K] [inst_1 : NumberField K] {a b : K},
+  a ≠ 0 →
+    b ≠ 0 →
+      0 < height (b / a) →
+        0 < gap (b / a) →
+          ∃ J, ∀ (n : ℕ), 2 ≤ n → ∀ (j : ℕ), J ≤ j → ∀ (sign : Bool), ¬IsSquare (sumFactor a b n (n ^ (j + 1)) sign)

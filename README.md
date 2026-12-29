@@ -117,6 +117,14 @@ A separate [analysis of sign orbits](working-notes/lucas-frontier/sieve/orbit-ra
 
 ![Two short periods in the signature matrix.](working-notes/lucas-frontier/sieve/signature-periods.svg)
 
+**Complex roots and odd coefficients.** In the remaining cube-full case a counterexample would need [many missing unit signatures](working-notes/lucas-frontier/sieve/jump-rank.md). For the largest index prime $q$, the deficiency would be at least a constant times $q^{1/3}$ for large $q$. This is a necessary condition in a proof draft. The required upper bound remains open here.
+
+![Four rows distinguished by jumps in the sign pattern.](working-notes/lucas-frontier/sieve/jump-rank.svg)
+
+**Lean application to prime powers.** [The checked geometric-sum theorem](working-notes/lucas-frontier/sieve/gap-power.md) handles both signs and all lengths over number fields. For a positive height and weight gap, one cutoff in the exponent suffices for all prime bases. It proves nonsquareness of the factors. First occurrence still needs an arithmetic argument.
+
+![The degree is one less than the length, giving a strict inequality even at the threshold.](working-notes/lucas-frontier/sieve/gap-power.svg)
+
 **Lehmer sequences.** The [extension beyond Lucas sequences](working-notes/lucas-frontier/sieve/lehmer-support.md) gives the same density-one conclusion for prime sets. A stronger bound on multiples still needs extra hypotheses. The example below shows where one proof loses the information it needs.
 
 ![Splitting both places in a larger field can reduce a positive height gap to zero.](working-notes/lucas-frontier/sieve/lehmer-support.svg)
