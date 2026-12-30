@@ -8,6 +8,8 @@ The [real-root proof](squareful-real.md) and [nonreal proof](squareful-complex.m
 
 Here and below $m=\operatorname{rad}(n)$ is the product of the distinct index primes and $t=n/m$. The figure tests $t\ge\varphi(m)$ alone. A failed test says nothing about the actual presence of a witness.
 
+**Subsequent improvement.** The [sparse product bound](sparse-products.md) reduces the list of 54 in §2 to three at the half threshold. For indices divisible by three the [quadratic norm argument](three-sign.md) removes the remaining cases at this threshold. The earlier counts below record the two original tests.
+
 ## 1. How much repetition can a failure contain?
 
 Group the primes of $n$ according to their exponents and write
@@ -42,7 +44,7 @@ For any fixed $u$, take $c=1/\varphi(u)$ since $hb\ge\varphi(h)$. Only **finitel
 
 ### Only 54 real-root pairs remain in the test at half the threshold
 
-Take $c=1/2$. This covers the shape $3p^2$ for $p>3$, since $t=p$ and $\varphi(m)=2(p-1)$. More generally $u=3$ always gives $t\ge\varphi(m)/2$. The coefficient bound gives $W<6$, hence $|P|<128$. Also $L^2<2W<12$, so $|Q|\le10$ since $11^2>2^7$. In the range $W>1/2$ the two necessary conditions with the radicals retained become
+Take $c=1/2$. This covers the shape $3p^2$ for $p>3$, since $t=p$ and $\varphi(m)=2(p-1)$. More generally $u=3$ always gives $t\ge\varphi(m)/2$. The coefficient bound gives $W<6$, hence $|P|<128$. Using the tighter displayed bound gives $L^2<2W<6+4\sqrt2<35/3$. Thus $|Q|\le10$, because $11^7>2^{24}$ and $(24/7)^2>35/3$. In the range $W>1/2$ the two necessary conditions with the radicals retained become
 $$
               L^2\le 2W-1/4,\qquad
               (W-L)_+^2\le W-1/4 .

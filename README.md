@@ -24,13 +24,13 @@ At every Fibonacci index from 13 onward, some prime appears for the first time w
 
 ![Two example indices lead to one parity contradiction](working-notes/fibonacci/unrestricted.svg)
 
-**Lucas sequences · What would infinitely many failures look like?** · [Main argument and limits](working-notes/lucas-frontier/sieve/escape.md) · [Real roots](working-notes/lucas-frontier/sieve/squareful-real.md) · [Nonreal roots](working-notes/lucas-frontier/sieve/squareful-complex.md) · [Projected signs](working-notes/lucas-frontier/sieve/rigid.md) · [Lean checks](working-notes/lucas-frontier/sieve/escape-lean.txt)
+**Lucas sequences · Which indices could still fail?** · [A factor of three](working-notes/lucas-frontier/sieve/three-sign.md) · [Sparse products](working-notes/lucas-frontier/sieve/sparse-products.md) · [Missing signatures](working-notes/lucas-frontier/sieve/sparse-rank.md) · [Nonreal roots](working-notes/lucas-frontier/sieve/original-angle.md) · [Audit](working-notes/lucas-frontier/sieve/squareful-audit.md) · [Lean checks](working-notes/lucas-frontier/sieve/sparse-lean.txt)
 
-Fix a nondegenerate Lucas sequence with nonzero coprime integer coefficients. We seek a prime outside the discriminant appearing for the first time to an odd power. For real roots, the new proof draft gives one at **every sufficiently large index where each prime occurs at least twice**. In fact any sufficiently late failure must have an odd prime occurring exactly once. The same conclusions hold for nonreal roots when the coefficient product is even or the index is divisible by nine.
+Fix a nondegenerate Lucas sequence with coprime nonzero integer coefficients. We seek a prime outside the discriminant that appears for the first time at the given index with odd exponent. For real roots, our proof drafts now imply that **every sufficiently late failure needs a prime at least five appearing exactly once in the index**. This covers all sufficiently large $3p^2$ and $6p^2$ for prime $p$, and allows any number of repeated primes.
 
-![How the index changes the test](working-notes/lucas-frontier/sieve/singleton.svg)
+![Illustration of the proof when three is the only prime occurring once](working-notes/lucas-frontier/sieve/three-sign.svg)
 
-For real roots at $3p^2$, just [54 normalized coefficient pairs](working-notes/lucas-frontier/sieve/singleton-pairs.txt) remain possible candidates for infinitely many failures under these tests. The new prime can depend on the index and the threshold can depend on the sequence. Unrestricted squarefree indices remain open.
+The threshold may depend on the coefficients. The [earlier estimates](working-notes/lucas-frontier/sieve/escape.md) cover sufficiently large squareful indices for real roots, and for nonreal roots when the coefficient product is even or nine divides the index. The extension to the remaining nonreal squareful case requires a signature bound. General squarefree indices remain open. The Lean checks verify parts of the new arguments. Independent review is pending.
 
 ![Using the same sign row twice](working-notes/lucas-frontier/sieve/frobenius-signs.svg)
 
