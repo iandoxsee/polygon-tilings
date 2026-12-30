@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="322" viewBox="0 0 920 322" font-family="DejaVu Sans, sans-serif">
+<title>Two ranges where the shifted sign test forces the prefix to be the reference prefix</title>
+<rect width="920" height="322" rx="14" fill="#f5f7fb"/>
+<text x="28" y="38" font-size="22" font-weight="bold" fill="#162c44">How far the shifted sign test reaches</text>
+<text x="28" y="67" font-size="16" fill="#374e64">In teal, a failure must give exactly the same retained prefix as the marked reference.</text>
+<g fill="#18344b" font-size="16">
+<text x="28" y="119">c = +1</text>
+<text x="28" y="183">c = −1</text>
+<text x="28" y="243">c = −1*</text>
+</g>
+<g fill="#d6dde7">
+<rect x="140" y="98" width="720" height="29" rx="4"/>
+<rect x="140" y="162" width="720" height="29" rx="4"/>
+<rect x="140" y="222" width="720" height="29" rx="4"/>
+</g>
+<g fill="#147a73">
+<rect x="140" y="98" width="672" height="29" rx="4"/>
+<rect x="140" y="162" width="360" height="29" rx="4"/>
+<rect x="140" y="222" width="480" height="29" rx="4"/>
+</g>
+<g stroke="#f8d47a" stroke-width="5"><path d="M620 98v29 M380 162v29 M380 222v29"/></g>
+<g fill="#fff" font-weight="bold" font-size="15" text-anchor="end">
+<text x="800" y="118">7q/5</text><text x="488" y="182">3q/4</text><text x="608" y="242">q</text>
+</g>
+<g fill="#304b60" text-anchor="middle" font-size="15">
+<text x="620" y="92">q</text><text x="380" y="156">q/2</text><text x="380" y="216">q/2</text>
+<text x="140" y="275">0</text><text x="860" y="275">3q/2</text>
+</g>
+<text x="28" y="305" font-size="15" fill="#374e64">* Extended range for q not congruent to 23 modulo 24. Gray indicates a range left open.</text>
+</svg>

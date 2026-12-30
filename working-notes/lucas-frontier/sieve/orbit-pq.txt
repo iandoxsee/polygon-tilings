@@ -1,0 +1,12 @@
+p 5 q 17 E0 1 E1 0 extended 0
+p 7 q 127 E0 1 E1 0 extended 0
+p 43 q 127 E0 2 E1 0 extended 0
+p 113 q 127 E0 9 E1 0 extended 0
+p 17 q 241 E0 6 E1 0 extended 0
+p 5 q 257 E0 3 E1 0 extended 0
+p 17 q 257 E0 23 E1 0 extended 0
+p 97 q 257 E0 1 E1 0 extended 0
+p 241 q 257 E0 1 E1 0 extended 0
+p 5 q 2113 E0 1 E1 0 extended 0
+tests 9258, returns 995 places 8308, weak 10, strong 10
+residual cuts E0 48 E1 0 extended 0

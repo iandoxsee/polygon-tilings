@@ -24,6 +24,25 @@ At every Fibonacci index from 13 onward, some prime appears for the first time w
 
 ![Two example indices lead to one parity contradiction](working-notes/fibonacci/unrestricted.svg)
 
+**Lucas sequences · Two ends of the interval and a first square ratio**
+
+At $pq$ and $2pq$ above 30, take odd primes $p<q$ and assume $P$ is even or $4\mid Q$. The [first strip](working-notes/lucas-frontier/sieve/firststrip.md) proves a first prime divisor of odd valuation outside the discriminant when the sign cutoff lies strictly between 0 and $q$ and the prefix is nonempty. It works for every such pair, even when $q$ itself can return. The [opposite strip](working-notes/lucas-frontier/sieve/upperstrip.md) covers the short nonempty suffix for $p\equiv3,5\bmod8$. The notes give precise angle tests. The first also explains sampling at arbitrary exponents and projection from more prime factors.
+
+![The moving multiplier detects a quadratic character.](working-notes/lucas-frontier/sieve/firststrip.svg)
+![What remains when measured from the opposite end.](working-notes/lucas-frontier/sieve/upperstrip.svg)
+
+At $3q$ and $6q$ the [odd-coefficient argument](working-notes/lucas-frontier/sieve/shifted3.md) compares two prefixes against a moving reference. A [counterexample at 85](working-notes/lucas-frontier/sieve/orbit-pq.md) explains why three doubling orbits alone cannot extend the earlier proof. [Lean checks](working-notes/lucas-frontier/sieve/switches-lean.md) cover the counterexample and derive threshold counts and the odd-list descent. The small tables at [five](working-notes/lucas-frontier/sieve/FirstStripFive.lean) and [seven](working-notes/lucas-frontier/sieve/FirstStripSeven.lean) have separate Lean proofs.
+
+![Ranges for the two shifted sign tests.](working-notes/lucas-frontier/sieve/shifted3.svg)
+
+At $p,2p$ with $Q\not\equiv2\bmod4$, the [simultaneous annihilator](working-notes/lucas-frontier/sieve/annihilator.md) and [five further certificates](working-notes/lucas-frontier/sieve/ratio-last.md) force the adjusted conjugate ratios to be squares under failure, for all 424 primes $17\le p<3000$. This removes a class-number assumption in that step for those primes. Ruling out failure needs further arguments. A [telescoping identity](working-notes/lucas-frontier/sieve/binary-tangent.md) supplies one ingredient of the second tangent calculation for an infinite family.
+
+![At 277 the calculation descends to a cubic field.](working-notes/lucas-frontier/sieve/annihilator.svg)
+![The types of certificates for all 424 primes.](working-notes/lucas-frontier/sieve/ratio-last.svg)
+![The sum over a doubling orbit telescopes.](working-notes/lucas-frontier/sieve/binary-tangent.svg)
+
+These are proof drafts, computations and partial formalizations. The all-coefficient witness range in the drafts remains **31 through 500**. Ian Doxsee used Astra 6.3 extensively. ChatGPT and Codex assisted with the mathematics and verification.
+
 **Lucas sequences · Every index from 31 through 500 in the proof drafts**
 
 At **277 and 349** a known point had the very direction we hoped to exclude. [Subtracting its tangent](working-notes/lucas-frontier/sieve/curvature.md) exposes a second direction. Two implementations exclude it at both primes. The [odd-degree argument](working-notes/lucas-frontier/sieve/odd-bridge.md) also replaces two sextic field computations with cubic norm certificates. Together with earlier inputs and [sampling](working-notes/lucas-frontier/sieve/count_bases.py) this covers the entire interval for real and nonreal roots. The proofs still need independent mathematical review.

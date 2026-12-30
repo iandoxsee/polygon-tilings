@@ -6,6 +6,25 @@ In the Lucas sequence $U_0=0$, $U_1=1$, $U_{n+2}=PU_{n+1}-QU_n$, ask whether a p
 
 An old prime can occur again. A new prime with an odd exponent cannot be cancelled by multiplying by earlier terms. This explains the link to square products. The original [Lean theorem](../lean/proof.md) gives a witness at **every** $n\ge13$ when both coefficients are odd and $P^2>4Q$. Here we investigate what survives when we leave that setting.
 
+**Lucas sequences · Two ends of the interval and a first square ratio**
+
+At $pq$ and $2pq$ above 30, take odd primes $p<q$ and assume $P$ is even or $4\mid Q$. The [first strip](sieve/firststrip.md) proves a first prime divisor of odd valuation outside the discriminant when the sign cutoff lies strictly between 0 and $q$ and the prefix is nonempty. It works for every such pair, even when $q$ itself can return. The [opposite strip](sieve/upperstrip.md) covers the short nonempty suffix for $p\equiv3,5\bmod8$. The notes give precise angle tests. The first also explains sampling at arbitrary exponents and projection from more prime factors.
+
+![The moving multiplier detects a quadratic character.](sieve/firststrip.svg)
+![What remains when measured from the opposite end.](sieve/upperstrip.svg)
+
+At $3q$ and $6q$ the [odd-coefficient argument](sieve/shifted3.md) compares two prefixes against a moving reference. A [counterexample at 85](sieve/orbit-pq.md) explains why three doubling orbits alone cannot extend the earlier proof. [Lean checks](sieve/switches-lean.md) cover the counterexample and derive threshold counts and the odd-list descent. The small tables at [five](sieve/FirstStripFive.lean) and [seven](sieve/FirstStripSeven.lean) have separate Lean proofs.
+
+![Ranges for the two shifted sign tests.](sieve/shifted3.svg)
+
+At $p,2p$ with $Q\not\equiv2\bmod4$, the [simultaneous annihilator](sieve/annihilator.md) and [five further certificates](sieve/ratio-last.md) force the adjusted conjugate ratios to be squares under failure, for all 424 primes $17\le p<3000$. This removes a class-number assumption in that step for those primes. Ruling out failure needs further arguments. A [telescoping identity](sieve/binary-tangent.md) supplies one ingredient of the second tangent calculation for an infinite family.
+
+![At 277 the calculation descends to a cubic field.](sieve/annihilator.svg)
+![The types of certificates for all 424 primes.](sieve/ratio-last.svg)
+![The sum over a doubling orbit telescopes.](sieve/binary-tangent.svg)
+
+These are proof drafts, computations and partial formalizations. The all-coefficient witness range in the drafts remains **31 through 500**. Ian Doxsee used Astra 6.3 extensively. ChatGPT and Codex assisted with the mathematics and verification.
+
 **Lucas sequences · Every index from 31 through 500 in the proof drafts**
 
 At **277 and 349** a known point had the very direction we hoped to exclude. [Subtracting its tangent](sieve/curvature.md) exposes a second direction. Two implementations exclude it at both primes. The [odd-degree argument](sieve/odd-bridge.md) also replaces two sextic field computations with cubic norm certificates. Together with earlier inputs and [sampling](sieve/count_bases.py) this covers the entire interval for real and nonreal roots. The proofs still need independent mathematical review.

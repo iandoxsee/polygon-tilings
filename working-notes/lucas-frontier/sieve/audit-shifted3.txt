@@ -1,0 +1,1 @@
+92 primes, 34154 cutoffs checked
