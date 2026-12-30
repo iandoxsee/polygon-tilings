@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="410" viewBox="0 0 850 410" role="img" aria-labelledby="title desc"><title id="title">Several lines, one common starting edge</title><desc id="desc">Illustration with hK/q = 6.5 and gK/q = 2.5. Each line represents hx − gy = zq.</desc>
+<rect width="850" height="410" rx="16" fill="#f6f7f2"/>
+<g font-family="DejaVu Sans,sans-serif" fill="#17354b">
+<text x="28" y="42" text-anchor="start" fill="#17354b" font-size="24" font-weight="bold">Several lines, one common starting edge</text>
+<text x="28" y="76" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">Illustration with hK/q = 6.5 and gK/q = 2.5. Each line represents hx − gy = zq.</text>
+<rect x="65" y="138" width="430" height="220" fill="#ffffff" stroke="#49647a" stroke-width="1.5"/>
+<path d="M230.38461538461536 358.0 L395.7692307692307 138.0" fill="none" stroke="#13745e" stroke-width="3.5"/>
+<text x="230.38461538461536" y="383" text-anchor="middle" fill="#13745e" font-size="16" font-weight="bold">1</text>
+<path d="M263.46153846153845 358.0 L428.84615384615387 138.0" fill="none" stroke="#13745e" stroke-width="3.5"/>
+<text x="263.46153846153845" y="383" text-anchor="middle" fill="#13745e" font-size="16" font-weight="bold">2</text>
+<path d="M296.53846153846155 358.0 L461.92307692307696 138.0" fill="none" stroke="#13745e" stroke-width="3.5"/>
+<text x="296.53846153846155" y="383" text-anchor="middle" fill="#13745e" font-size="16" font-weight="bold">3</text>
+<path d="M329.61538461538464 358.0 L495.0 138.0" fill="none" stroke="#13745e" stroke-width="3.5"/>
+<text x="329.61538461538464" y="383" text-anchor="middle" fill="#13745e" font-size="16" font-weight="bold">4</text>
+<path d="M362.6923076923077 358.0 L495.0 182.0" fill="none" stroke="#b6531a" stroke-width="3.5"/>
+<text x="362.6923076923077" y="383" text-anchor="middle" fill="#b6531a" font-size="16" font-weight="bold">5</text>
+<path d="M395.7692307692307 358.0 L495.0 226.0" fill="none" stroke="#b6531a" stroke-width="3.5"/>
+<text x="395.7692307692307" y="383" text-anchor="middle" fill="#b6531a" font-size="16" font-weight="bold">6</text>
+<path d="M428.84615384615387 358.0 L495.0 270.0" fill="none" stroke="#b6531a" stroke-width="3.5"/>
+<text x="428.84615384615387" y="383" text-anchor="middle" fill="#b6531a" font-size="16" font-weight="bold">7</text>
+<path d="M461.92307692307696 358.0 L495.0 314.0" fill="none" stroke="#b6531a" stroke-width="3.5"/>
+<text x="461.92307692307696" y="383" text-anchor="middle" fill="#b6531a" font-size="16" font-weight="bold">8</text>
+<text x="35" y="390" text-anchor="start" fill="#17354b" font-size="16" font-weight="bold">z</text>
+<text x="50" y="144" text-anchor="middle" fill="#17354b" font-size="15" font-weight="normal">K</text>
+<text x="42" y="362" text-anchor="middle" fill="#17354b" font-size="15" font-weight="normal">−K</text>
+<text x="65" y="124" text-anchor="middle" fill="#17354b" font-size="15" font-weight="normal">−K</text>
+<text x="495" y="124" text-anchor="middle" fill="#17354b" font-size="15" font-weight="normal">K</text>
+<text x="280" y="119" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">x</text>
+<text x="32" y="253" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">y</text>
+<rect x="534" y="139" width="278" height="43" rx="8" fill="#d1ebe1"/>
+<text x="673.0" y="166.8" text-anchor="middle" fill="#135750" font-size="18" font-weight="bold">Complete lines 1–4</text>
+<text x="536" y="212" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">The first line reaches the top</text>
+<text x="536" y="235" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">and fixes the common scale.</text>
+<rect x="534" y="267" width="278" height="43" rx="8" fill="#f8e0d2"/>
+<text x="673.0" y="294.8" text-anchor="middle" fill="#963c1c" font-size="18" font-weight="bold">Clipped lines 5–8</text>
+<text x="536" y="340" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">Their upper endpoints reach</text>
+<text x="536" y="363" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">the right edge instead.</text>
+</g></svg>

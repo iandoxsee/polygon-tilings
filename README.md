@@ -277,6 +277,14 @@ A separate [analysis of sign orbits](working-notes/lucas-frontier/sieve/orbit-ra
 
 ![Two lifts at 29 that become identical after projection.](working-notes/lucas-frontier/sieve/oriented.svg)
 
+**Allowing the comparison exponent to grow.** In the [two-prime problem](working-notes/lucas-frontier/sieve/two-prime-map.md) the earlier asymptotic bound allowed $q\le p^C$ for each fixed $C$. The [new proof draft](working-notes/lucas-frontier/sieve/smooth.md) allows $C=10^{-4}\log\log p$ for all sufficiently large $p$, still assuming the smaller-prime test, $q\not\equiv\pm1\bmod p$ and $Q\equiv2\bmod4$. The gain is asymptotic. The threshold is far beyond practical examples.
+
+![Lines with a common starting edge and two different ending edges](working-notes/lucas-frontier/sieve/smooth.svg)
+
+When the two steps coincide at $p$, [short orbit sums](working-notes/lucas-frontier/sieve/short-orbit.md) give another sufficient condition for $q=2p\pm1$ and $q=4p\pm1$. A surviving segment would have to realize every ratio an even number of times. Lean checks two steps of the contradiction.
+
+![A segment whose two extreme ratios have odd multiplicity](working-notes/lucas-frontier/sieve/short-orbit.svg)
+
 **Larger ranges for two index primes.** For $Q\equiv2\bmod4$, the [updated table](working-notes/lucas-frontier/sieve/two-prime-map.md) includes an explicit range needing no sign test at either prime. The [six-symmetry argument and all-directions check](working-notes/lucas-frontier/sieve/six-symmetries.md) explain the improvement. The example at 29 shows why four symmetries alone can mislead.
 
 ![A sign pattern at 29 that survives the sine tests](working-notes/lucas-frontier/sieve/six-symmetries.svg)

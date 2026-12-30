@@ -23,9 +23,14 @@ For the test at $v$, let $r$ be the other prime modulo $v$. Any one of the follo
 | $q\not\equiv\pm1\bmod p$, $q\le p^C$ for fixed $C>1$, $p$ sufficiently large depending on $C$ | $p$ | [Reciprocal phases](power-gap.md) |
 | $q=4p\pm1$ | $p$ | [Twenty-seven multipliers](fourfold.md) |
 
-Consequently **no prime needs a test** if $p\le104976$ in the third, fourth or sixth row. These are sufficient conditions. Other proofs can overlap these ranges. The fifth row has **no numerical starting point** here. Choosing $C$ after seeing a pair does not remove that limitation.
+Consequently **no prime needs a test** if $p\le104976$ in the third, fourth or sixth row. These are sufficient conditions. Other proofs can overlap these ranges. The fifth row and its [strengthening to a growing exponent](smooth.md) have **no numerical starting point** here. Choosing $C$ after seeing a pair does not remove that limitation.
 
 ![Two slopes and the number of positions in each line.](clipped.svg)
+
+### Two further criteria
+
+* In the fifth row one may replace the fixed exponent by $C(p)=10^{-4}\log\log p$ for all sufficiently large $p$. The [proof](smooth.md) uses short progressions in which inversion is polynomial and a comparison of several overlapping lines.
+* For $q=2p\pm1$ or $4p\pm1$, the [short-orbit test](short-orbit.md) also suffices at $p$. In each case the old valuation is even if a witness is absent, as shown in the corresponding proof. Thus the equal-step identity at $p$ follows from orbit sums, and the respective tests at $q$ are unchanged.
 
 ## The explicit bound
 

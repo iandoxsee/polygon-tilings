@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="407" viewBox="0 0 850 407" role="img" aria-labelledby="title desc"><title id="title">A rotation can hide a segment, but ratios reveal it</title><desc id="desc">Take the four points x + i√3 with x = −3, −1, 1, 3. Opposite directions count as one.</desc>
+<rect width="850" height="407" rx="16" fill="#f6f7f2"/>
+<g font-family="DejaVu Sans,sans-serif" fill="#17354b">
+<text x="28" y="42" text-anchor="start" fill="#17354b" font-size="24" font-weight="bold">A rotation can hide a segment, but ratios reveal it</text>
+<text x="28" y="76" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">Take the four points x + i√3 with x = −3, −1, 1, 3. Opposite directions count as one.</text>
+<path d="M47 152H408 M227 95V266 M47 247H408" stroke="#aec1bf" fill="none" stroke-width="1.7"/>
+<path d="M227 247L62 152" stroke="#9e4623" stroke-width="2.5"/><circle cx="62" cy="152" r="7" fill="#9e4623"/>
+<text x="62" y="131" text-anchor="middle" fill="#9e4623" font-size="18" font-weight="bold">−3</text>
+<text x="62" y="183" text-anchor="middle" fill="#9e4623" font-size="16" font-weight="bold">150°</text>
+<path d="M227 247L172 152" stroke="#125e57" stroke-width="2.5"/><circle cx="172" cy="152" r="7" fill="#125e57"/>
+<text x="172" y="131" text-anchor="middle" fill="#125e57" font-size="18" font-weight="bold">−1</text>
+<text x="172" y="183" text-anchor="middle" fill="#125e57" font-size="16" font-weight="bold">120°</text>
+<path d="M227 247L282 152" stroke="#125e57" stroke-width="2.5"/><circle cx="282" cy="152" r="7" fill="#125e57"/>
+<text x="282" y="131" text-anchor="middle" fill="#125e57" font-size="18" font-weight="bold">1</text>
+<text x="282" y="183" text-anchor="middle" fill="#125e57" font-size="16" font-weight="bold">60°</text>
+<path d="M227 247L392 152" stroke="#9e4623" stroke-width="2.5"/><circle cx="392" cy="152" r="7" fill="#9e4623"/>
+<text x="392" y="131" text-anchor="middle" fill="#9e4623" font-size="18" font-weight="bold">3</text>
+<text x="392" y="183" text-anchor="middle" fill="#9e4623" font-size="16" font-weight="bold">30°</text>
+<text x="227" y="287" text-anchor="middle" fill="#17354b" font-size="16" font-weight="normal">Angles measured from the origin</text>
+<text x="555" y="116" text-anchor="middle" fill="#17354b" font-size="16" font-weight="bold">Outer / inner</text>
+<text x="716" y="116" text-anchor="middle" fill="#17354b" font-size="16" font-weight="bold">Angle mod 180°</text>
+<rect x="474" y="128" width="156" height="35" rx="8" fill="#e5ebef"/>
+<text x="552.0" y="151.1" text-anchor="middle" fill="#17354b" font-size="16" font-weight="bold">30° − 60°</text>
+<rect x="641" y="128" width="150" height="35" rx="8" fill="#d1ebe1"/>
+<text x="716.0" y="151.1" text-anchor="middle" fill="#135750" font-size="16" font-weight="bold">150°</text>
+<rect x="474" y="170" width="156" height="35" rx="8" fill="#e5ebef"/>
+<text x="552.0" y="193.1" text-anchor="middle" fill="#17354b" font-size="16" font-weight="bold">30° − 120°</text>
+<rect x="641" y="170" width="150" height="35" rx="8" fill="#e5ebef"/>
+<text x="716.0" y="193.1" text-anchor="middle" fill="#17354b" font-size="16" font-weight="bold">90°</text>
+<rect x="474" y="212" width="156" height="35" rx="8" fill="#e5ebef"/>
+<text x="552.0" y="235.1" text-anchor="middle" fill="#17354b" font-size="16" font-weight="bold">150° − 60°</text>
+<rect x="641" y="212" width="150" height="35" rx="8" fill="#e5ebef"/>
+<text x="716.0" y="235.1" text-anchor="middle" fill="#17354b" font-size="16" font-weight="bold">90°</text>
+<rect x="474" y="254" width="156" height="35" rx="8" fill="#e5ebef"/>
+<text x="552.0" y="277.1" text-anchor="middle" fill="#17354b" font-size="16" font-weight="bold">150° − 120°</text>
+<rect x="641" y="254" width="150" height="35" rx="8" fill="#d1ebe1"/>
+<text x="716.0" y="277.1" text-anchor="middle" fill="#135750" font-size="16" font-weight="bold">30°</text>
+<text x="30" y="343" text-anchor="start" fill="#17354b" font-size="19" font-weight="bold">The largest ratios all have length √3. Two of them occur just once.</text>
+<text x="30" y="376" text-anchor="start" fill="#17354b" font-size="18" font-weight="normal">That contradicts the even count required for every ratio.</text>
+</g></svg>
