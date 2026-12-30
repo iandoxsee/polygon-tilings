@@ -24,6 +24,24 @@ At every Fibonacci index from 13 onward, some prime appears for the first time w
 
 ![Two example indices lead to one parity contradiction](working-notes/fibonacci/unrestricted.svg)
 
+**Lucas sequences · Four equal square classes are enough** · [Orbit proof and scope](working-notes/lucas-frontier/sieve/square-orbits.md) · [Reflection](working-notes/lucas-frontier/sieve/reflection-grid.md) · [Sign separation](working-notes/lucas-frontier/sieve/isolated-jump.md) · [Depth three](working-notes/lucas-frontier/sieve/edge-support.md)
+
+The latest combined tests cover all **170 composite squarefree supports from 35 through 1200 coprime to six** for two coefficient families. For odd P and Q with Q congruent to 5 or 7 modulo eight, both index parities work and each odd prime can occur to any positive exponent. For Q divisible by four but not eight, the result here is at N and 2N. Both root types are allowed. The unrestricted theorem remains open.
+
+![Four of six labels at 221 suffice without doubling](working-notes/lucas-frontier/sieve/square-orbits.svg)
+
+The reflection argument gives an explicit way to append a prime to any nonempty squarefree support coprime to six and force a nonsquare ratio. With no added prime the ratio test passed all 4,808,665 eligible composite supports through 20 million. A separate arithmetic step connects that test to a first prime of odd valuation.
+
+![Four ways to extend a prescribed support](working-notes/lucas-frontier/sieve/reflection-grid.svg)
+
+One short relation between signs can distinguish all the cutoffs. At depth three, keeping track of collisions also allows larger steps between conjugates.
+
+![Isolating a boundary at 1537](working-notes/lucas-frontier/sieve/isolated-jump.svg)
+
+![The overlap equations at 655](working-notes/lucas-frontier/sieve/edge-support.svg)
+
+These are computer-assisted proof drafts. The scripts check finite certificates. Lean verifies selected algebraic steps. The arithmetic needs independent review. Ian Doxsee used Astra 6.3 extensively. ChatGPT and Codex assisted with the research, tests and writing.
+
 **Lucas sequences · Where the comparison still loses information** · [Sign recovery](working-notes/lucas-frontier/sieve/sign-recovery.md)
 
 On the same 170 supports as the comparison below, unit signs distinguish every cutoff up to the two equivalent ends. Separating signs from the class group calculation raises the combined count from 100 to **121 of 170** for the specified odd coefficients and index parity. The cutoff check is finite. The arithmetic remains a proof draft. Lean checks a common-kernel argument. Ian Doxsee used Astra 6.3 extensively.
