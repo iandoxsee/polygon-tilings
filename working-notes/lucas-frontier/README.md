@@ -6,6 +6,30 @@ In the Lucas sequence $U_0=0$, $U_1=1$, $U_{n+2}=PU_{n+1}-QU_n$, ask whether a p
 
 An old prime can occur again. A new prime with an odd exponent cannot be cancelled by multiplying by earlier terms. This explains the link to square products. The original [Lean theorem](../lean/proof.md) gives a witness at **every** $n\ge13$ when both coefficients are odd and $P^2>4Q$. Here we investigate what survives when we leave that setting.
 
+**Lucas sequences · The exact Fibonacci answer** · [Proof and Lean declarations](sieve/fib-exact.md)
+
+For a prime outside the discriminant appearing for the first time with odd exponent, the only positive Fibonacci exceptions are 1, 2, 5, 6 and 12. The Lean corollary specializes the existing theorem and checks every small index. Every squarefree index from 7 onward works.
+
+![New Fibonacci primes through index 13](sieve/fib-exact.svg)
+
+**Lucas sequences · One index prime for a whole family** · [Odd coefficients](sieve/odd-blocks.md) · [When four exactly divides Q](sieve/dyadic-blocks.md)
+
+For odd coefficients with Q congruent to 5 or 7 modulo 8, choose any finite set of primes above 3. The draft gives infinitely many choices of one extra prime. Include it and any subset of the set to arbitrary positive exponents, with optional single factors of 2 and 3. The same choice works for real and complex roots. A second argument uses independent characters at primes above two to handle other families, including every odd squarefree index with largest prime 6301 and its double when four exactly divides Q.
+
+![The degree-eight example with prime 1217](sieve/odd-blocks.svg)
+
+![Pulling two independent classes back up the field tower](sieve/dyadic-blocks.svg)
+
+**Lucas sequences · When square ratios are impossible** · [Four edges](sieve/edge-cycle.md) · [Binary lifts](sieve/depth-three.md) · [Forcing ratios with finite primes](sieve/polarization.md)
+
+At depth exactly three a product of four sums gives a parity obstruction. The proof drafts allow several primes above two and identify unbounded families where the obstruction works, subject to the stated square-class conditions. Another draft strengthens a way to obtain those conditions. Lean checks the algebra of polarization. The number-field arguments await review. The proposed universal range remains 31–606. Ian Doxsee used Astra 6.3 extensively throughout this work.
+
+![Why sign changes occur in pairs](sieve/edge-cycle.svg)
+
+![A parity contradiction at 19](sieve/depth-three.svg)
+
+![The two rotations used in polarization](sieve/polarization.svg)
+
 **Lucas sequences · One global test for all index shapes**
 
 The [block argument](sieve/block-dichotomy.md) gives equivalent formulations of the witness question for real and complex roots. At a first prime each conjugate factor has its own place of odd valuation. Grouping factors keeps those places distinct. This lets us work with a quartic over a larger field, or group all the way down to the field of the largest prime. The remaining task is to exclude the rational parameters that would yield a failure. [Lean checks](sieve/BlockDichotomy.lean) cover the grouping and parity deductions under explicit arithmetic hypotheses.
