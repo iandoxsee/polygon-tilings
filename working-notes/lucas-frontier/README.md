@@ -259,6 +259,24 @@ A separate [analysis of sign orbits](sieve/orbit-rank.md) shows how few square r
 
 ![Two lifts at 29 that become identical after projection.](sieve/oriented.svg)
 
+**Lucas sequences · Five intervals and a direct residue test**
+
+Take coprime nonzero integers $P,Q$ with $Q\equiv2\bmod4$ and $U_0=0,U_1=1,U_{j+2}=PU_{j+1}-QU_j$. A witness first divides the sequence at the index in question, avoids the discriminant and occurs to odd order. Write $m=Mq$ for the product of the distinct odd primes in the index, with $q$ the largest. These are proof drafts for review, developed with extensive use of Astra 6.3.
+
+* **No cutoff calculation.** When at least two odd primes occur and each occurs at least twice, [four small primes](sieve/return-filter.md) give a witness unless $q$ lies in 60 of 1920 reduced classes modulo 9240. This counts classes only. Both real and nonreal roots are allowed.
+
+![How four successive residue tests leave 60 classes](sieve/return-filter.svg)
+
+* **Allow individual primes to occur once.** For nonreal roots take $M\ge5$, exclude the indices $m,2m,4m$, and bound the number of distinct primes. For sufficiently large $m$ a witness exists if the [folded cutoff](sieve/separated-signs.md#2-a-short-sum-of-interval-indicators) lies within $10^{-6}m^{3/4}$ of any of $0,m/6,m/4,m/3,m/2$. Outside the same 60 classes the radius grows to $m^{1-\varepsilon}$ for each fixed $0<\varepsilon<1$. See [the fraction argument and combined statement](sieve/opposite-fraction.md) and [the three interior comparisons](sieve/shifted-centers.md). Arbitrary positive exponents are allowed subject to the exclusions. The gaps still leave most cutoffs untreated asymptotically.
+
+![Opposite parity for two multipliers in one class](sieve/opposite-fraction.svg)
+
+![How a shift changes the number of hits near one third](sieve/shifted-centers.svg)
+
+* [A limit on the earlier lifting strategy](sieve/barrier.md) explains why cancelling one position at a time can still require very large multipliers. [Eight checked Lean lemmas](sieve/opposite-fraction-lean.txt) cover the new fraction and its size obstruction. The distribution estimates and Lucas deductions remain paper arguments.
+
+![Three rows reproduce division by every small odd part](sieve/barrier.svg)
+
 **Lucas sequences · A larger gap at the half endpoint**
 
 The first three results constrain a possible missing witness in the [returning-prime case](sieve/inertia-overlap.md). Take nonreal roots, $Q\equiv2\bmod4$, odd radical $m=Mq$ with largest prime $q$ and $M\ge5$, and an index outside $m,2m,4m$. The old prime $q$ occurs to odd order in the cyclotomic factor. The distance of the folded cutoff $K$ from the last position is $(X+1)/2$ where $X=m-2K-2$. These are **proof drafts for review**. Ian Doxsee used Astra 6.3 extensively.

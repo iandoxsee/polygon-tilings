@@ -1,0 +1,8 @@
+'FirstPrimes.OppositeFraction.oddHit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.OppositeFraction.sumBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.OppositeFraction.noHitSmall' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.OppositeFraction.noUpperHit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.OppositeFraction.oppositeUnit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.OppositeFraction.oppositeFraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.OppositeFraction.determinantBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.OppositeFraction.heightBound' depends on axioms: [propext, Classical.choice, Quot.sound]

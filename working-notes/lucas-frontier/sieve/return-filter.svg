@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="830" height="286" viewBox="0 0 830 286" role="img" aria-labelledby="title desc">
+<title id="title">Four tests on a possible returning prime</title>
+<desc id="desc">The 960 reduced classes modulo 9240 satisfying the mod-eight test fall successively to 480, 240, 120 and 60.</desc>
+<rect width="830" height="286" fill="#f3f8fb" rx="15"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#153650" font-size="16">
+<text x="23" y="34" font-size="23" font-weight="bold">Possible classes of q modulo 9,240</text>
+<text x="23" y="60">Start with q ≡ ±1 mod 8. At each step require one more square modulo q.</text>
+<g text-anchor="end">
+<text x="147" y="96">Start</text>
+<text x="147" y="129">3 is a square</text>
+<text x="147" y="162">5 is a square</text>
+<text x="147" y="195">7 is a square</text>
+<text x="147" y="228">11 is a square</text>
+</g>
+<g fill="#397988">
+<rect x="165" y="80" width="560" height="21" rx="4"/>
+<rect x="165" y="113" width="280" height="21" rx="4"/>
+<rect x="165" y="146" width="140" height="21" rx="4"/>
+<rect x="165" y="179" width="70" height="21" rx="4"/>
+<rect x="165" y="212" width="35" height="21" rx="4" fill="#bd571f"/>
+</g>
+<g font-weight="bold">
+<text x="737" y="96">960</text>
+<text x="457" y="129">480</text>
+<text x="317" y="162">240</text>
+<text x="247" y="195">120</text>
+<text x="212" y="228" fill="#9e4619">60</text>
+</g>
+<text x="23" y="267">These counts concern congruence classes. An actual failure requires more conditions.</text>
+</g></svg>

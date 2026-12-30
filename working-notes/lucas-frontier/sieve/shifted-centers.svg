@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="272" viewBox="0 0 840 272" role="img" aria-labelledby="title">
+<title id="title">One boundary for s, four for the shifted comparison</title>
+<rect width="840" height="272" rx="14" fill="#f5f8fa"/>
+<g font-family="DejaVu Sans,sans-serif" fill="#193751" font-size="16">
+<text x="25" y="36" font-size="22" font-weight="bold">The required parity fails in this example</text>
+<text x="25" y="66">At m = 979 and K = 346, compare 38 and 104. Both are 5 modulo 11.</text>
+<path d="M143 110H800M143 165H800" stroke="#b1c3d2" stroke-width="18" stroke-linecap="round"/>
+<path d="M143 110H734M143 165H359M451 165H673M765 165H800" stroke="#10786f" stroke-width="18"/>
+<text x="25" y="116" font-weight="bold">s = 38</text>
+<text x="25" y="171" font-weight="bold">s + H = 104</text>
+<path d="M734 95V125M359 150V180M451 150V180M673 150V180M765 150V180" stroke="#df6f28" stroke-width="4"/>
+<text x="143" y="203">0</text>
+<text x="460" y="203" text-anchor="middle">Distance from the center, scaled by 3</text>
+<text x="800" y="203" text-anchor="end">59</text>
+<text x="25" y="244">Green shows hits. After the unit filter, 16 hits above and 13 below rule out this cutoff.</text>
+</g></svg>

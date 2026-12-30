@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 252" width="840" height="252" role="img" aria-labelledby="title">
+<title id="title">Two congruent multipliers give three hits versus zero for a hypothetical cutoff.</title>
+<rect width="840" height="252" fill="#f5f8fa" rx="14"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#173449">
+<text x="25" y="35" font-size="23" font-weight="bold">Same multiplier modulo 13, different parity</text>
+<text x="25" y="66" font-size="17">m = 13 × 53 = 689     ·     K = 329     ·     odd units through 29</text>
+<rect x="23" y="85" width="389" height="119" rx="12" fill="#d7f3ed"/>
+<rect x="427" y="85" width="390" height="119" rx="12" fill="#fbe4d7"/>
+<g font-size="20" font-weight="bold"><text x="42" y="118" fill="#075e59">5 gives three hits</text>
+<text x="446" y="118" fill="#933812">2/3 gives no hits</text></g>
+<g font-size="17"><text x="42" y="150">5x = y</text><text x="42" y="181">1 → 5       3 → 15       5 → 25</text>
+<text x="446" y="150">2x = 3y</text><text x="446" y="181">Even cannot equal odd.</text>
+<text x="25" y="233">5 × 3 − 2 = 13. The overlap law would require the two parities to agree.</text></g>
+</g></svg>
