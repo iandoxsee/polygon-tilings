@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="816" height="254" viewBox="0 0 816 254" role="img" aria-labelledby="title">
+<title id="title">At modulus 29 multiplication by 17 swaps positions eight and nine. Only nine goes down.</title>
+<rect width="816" height="254" rx="12" fill="#f5f8fa"/>
+<g font-family="DejaVu Sans,sans-serif" fill="#17364e" font-size="17">
+<text x="24" y="36" font-weight="bold" font-size="22">The projection forgets a pair. The direction recovers it.</text>
+<text x="24" y="67">Multiply by 17 modulo 29, then take the least magnitude. Twice gives the original pair.</text>
+<rect x="24" y="86" width="768" height="53" rx="8" fill="#d7f1eb"/>
+<rect x="24" y="146" width="768" height="53" rx="8" fill="#ffdfcc"/>
+<g font-weight="bold" font-size="20">
+<text x="56" y="120">8 → 9</text><text x="56" y="180">9 → 8</text>
+</g>
+<text x="181" y="119">17 × 8 ≡ −9</text><text x="181" y="179">17 × 9 ≡ 8</text>
+<text x="416" y="119">The magnitude increases.</text><text x="416" y="179">One downward crossing.</text>
+<text x="24" y="231">The two positions cancel in the orbit sum but contribute one directed hit.</text>
+</g></svg>

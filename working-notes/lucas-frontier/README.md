@@ -259,6 +259,28 @@ A separate [analysis of sign orbits](sieve/orbit-rank.md) shows how few square r
 
 ![Two lifts at 29 that become identical after projection.](sieve/oriented.svg)
 
+**Lucas sequences · A larger gap at the half endpoint**
+
+The first three results constrain a possible missing witness in the [returning-prime case](sieve/inertia-overlap.md). Take nonreal roots, $Q\equiv2\bmod4$, odd radical $m=Mq$ with largest prime $q$ and $M\ge5$, and an index outside $m,2m,4m$. The old prime $q$ occurs to odd order in the cyclotomic factor. The distance of the folded cutoff $K$ from the last position is $(X+1)/2$ where $X=m-2K-2$. These are **proof drafts for review**. Ian Doxsee used Astra 6.3 extensively.
+
+* [A prime beyond the list](sieve/rough-lift.md) replaces a long search through powers of two. For $m=pq$ the bound on $X$ improves from the square-root scale for comparable primes to $X>m^{2/3-\eta}$ for every fixed $\eta>0$ and sufficiently large $m$, with no relative size restriction on the primes. Combined with the earlier even-valuation result, this gives a witness near either endpoint without testing the old valuation. For more primes the new bound depends on the smallest one. The interior remains open.
+
+![Why the odd list through nine admits a multiplier of thirty-four](sieve/rough-lift.svg)
+
+* [Consecutive comparisons](sieve/adjacent-counts.md) push the second cutoff away from both ends even when small prime factors stay fixed. In the exponent $-C/\log\log M$ the old $C=10$ becomes any $C>\log 2$. This assumes boundedly many distinct primes and $X\le m^{1-\varepsilon}$. The same note shows why choosing a fixed menu of comparisons from the denominator alone can fail.
+
+![Matching neighboring common factors at modulus 435](sieve/adjacent-counts.svg)
+
+* [At both quarters](sieve/projected-quarters.md) we can now allow every fixed prime at once under the same size and support hypotheses. The proof tracks the shifts contributed by their divisors.
+
+![Removing the fixed factors three and five together](sieve/projected-quarters.svg)
+
+* [A different case with both coefficients odd](sieve/even-collision.md) gives witnesses at $N=p^a q^b$ and $2N$ under the linked size, inversion and digit conditions. When inversion holds modulo the whole odd part, the extra exclusion for a square root of minus one is gone. The direction of a crossing recovers information lost by adding the two positions.
+
+![Multiplication by 17 interchanges the magnitudes eight and nine modulo 29](sieve/even-collision.svg)
+
+[Run the ten Lean checks](sieve/verify_rough_lift.sh) or [inspect their axiom report](sieve/rough-lift-lean.txt). They verify selected steps. The full analytic and arithmetic arguments still require review.
+
 **Lucas sequences · Denominators that grow with the index**
 
 These four proof drafts concern complex roots. Ian Doxsee used Astra 6.3 extensively. [Fourteen Lean checks](sieve/moving-lifts-lean.txt) cover selected steps. Use the [runner](sieve/verify_moving_lifts.sh) to reproduce them. The full arguments still need independent review.

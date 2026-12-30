@@ -1,0 +1,10 @@
+'FirstPrimes.RoughLift.threeSlopes' depends on axioms: [propext, Quot.sound]
+'FirstPrimes.RoughLift.noTie' depends on axioms: [propext, Quot.sound]
+'FirstPrimes.RoughLift.unitSlope' depends on axioms: [propext, Quot.sound]
+'FirstPrimes.RoughLift.sameHistory' depends on axioms: [propext, Quot.sound]
+'FirstPrimes.AdjacentCounts.phase' depends on axioms: [propext, Quot.sound]
+'FirstPrimes.AdjacentCounts.move' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.ProjectedQuarters.impossible' depends on axioms: [propext, Quot.sound]
+'FirstPrimes.EvenCollision.fixed' does not depend on any axioms
+'FirstPrimes.EvenCollision.complete' depends on axioms: [propext]
+'FirstPrimes.EvenCollision.signed' depends on axioms: [propext, Classical.choice, Quot.sound]

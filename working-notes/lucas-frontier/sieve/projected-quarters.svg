@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 274" width="820" height="274" role="img" aria-labelledby="title">
+<title id="title">The fixed primes 3 and 5 give four terms. The one at step n is isolated.</title>
+<rect width="820" height="274" rx="16" fill="#f6f9fc"/>
+<g font-family="DejaVu Sans, sans-serif" font-size="16" fill="#153650">
+<text x="22" y="34" font-size="22" font-weight="bold">Project past 3 and 5 together</text>
+<text x="22" y="64">Each divisor of 15 contributes one term. Their sum must vanish modulo two.</text>
+<rect x="23" y="86" width="173" height="80" rx="8" fill="#ffe1cb"/>
+<rect x="219" y="86" width="173" height="80" rx="8" fill="#d8eee9"/>
+<rect x="415" y="86" width="173" height="80" rx="8" fill="#d8eee9"/>
+<rect x="611" y="86" width="173" height="80" rx="8" fill="#d8eee9"/>
+<g text-anchor="middle">
+<text x="109" y="113">Divisor 1</text>
+<text x="305" y="113">Divisor 3</text>
+<text x="501" y="113">Divisor 5</text>
+<text x="697" y="113">Divisor 15</text>
+<g font-size="20" font-weight="bold">
+<text x="109" y="149">E at n</text>
+<text x="305" y="149">O at 3n</text>
+<text x="501" y="149">O at 5n</text>
+<text x="697" y="149">E at 15n</text>
+<text x="207" y="137">+</text><text x="403" y="137">+</text><text x="599" y="137">+</text>
+</g></g>
+<path d="M242 175 v9 h519 v-9" stroke="#007a75" stroke-width="2.5" fill="none"/>
+<text x="503" y="207" text-anchor="middle" font-weight="bold" fill="#007a75">Each has order greater than n for large n.</text>
+<text x="22" y="248">The first term would have to follow them, but its recursion forbids that.</text>
+</g></svg>

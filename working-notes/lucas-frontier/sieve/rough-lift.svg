@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="816" height="234" viewBox="0 0 816 234" role="img" aria-labelledby="title">
+<title id="title">Thirty-four has an odd prime factor larger than every position on the list</title>
+<rect width="816" height="234" fill="#f5f8fa" rx="12"/>
+<g font-family="DejaVu Sans,sans-serif" fill="#17364e" font-size="16">
+<text x="24" y="34" font-size="22" font-weight="bold">An extra choice of multiplier when the list is short</text>
+<text x="24" y="63">For odd part 11, we can use 34 = 2 × 17. Its remainder modulo 11 is 1.</text>
+<rect x="27" y="91" width="407" height="61" rx="9" fill="#d7f1eb"/>
+<path d="M56 122H746" stroke="#7197ae" stroke-width="2"/>
+<g fill="#13786e" stroke="#f5f8fa" stroke-width="1.5">
+<circle cx="56" cy="122" r="7"/><circle cx="142" cy="122" r="7"/><circle cx="228" cy="122" r="7"/><circle cx="314" cy="122" r="7"/><circle cx="400" cy="122" r="7"/>
+<circle cx="744" cy="122" r="9" fill="#d76417"/></g>
+<g text-anchor="middle" font-weight="bold">
+<text x="56" y="111">1</text><text x="142" y="111">3</text><text x="228" y="111">5</text><text x="314" y="111">7</text><text x="400" y="111">9</text><text x="744" y="105">17</text>
+<text x="228" y="177">All five positions are coprime to 34</text><text x="689" y="153">First odd obstruction</text></g>
+<text x="24" y="213">Any even multiplier with all odd prime factors above 9 passes this coprimality check.</text>
+</g></svg>
