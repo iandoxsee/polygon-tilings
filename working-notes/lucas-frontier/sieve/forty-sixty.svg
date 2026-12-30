@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="394" viewBox="0 0 850 394" role="img" aria-labelledby="title desc"><title id="title">Sampling removes three extra residues</title><desc id="desc">In the four new twists the slope must be a negative square modulo p².</desc>
+<rect width="850" height="394" rx="16" fill="#f6f7f2"/>
+<g font-family="DejaVu Sans,sans-serif" fill="#17354b">
+<text x="28" y="42" text-anchor="start" fill="#17354b" font-size="24" font-weight="bold">Sampling removes three extra residues</text>
+<text x="28" y="76" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">In the four new twists the slope must be a negative square modulo p².</text>
+<text x="132" y="122" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">Index and twist</text>
+<text x="331" y="122" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">Modulus</text>
+<text x="542" y="122" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">Rejected</text>
+<text x="739" y="122" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">Retained</text>
+<rect x="33" y="136" width="199" height="39" rx="8" fill="#e5ebef"/>
+<text x="132.5" y="161.45" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">40     c − 1</text>
+<rect x="264" y="136" width="136" height="39" rx="8" fill="#e5ebef"/>
+<text x="332.0" y="161.45" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">169</text>
+<rect x="476" y="136" width="132" height="39" rx="8" fill="#f8e0d2"/>
+<text x="542.0" y="161.45" text-anchor="middle" fill="#963c1c" font-size="17" font-weight="bold">67</text>
+<rect x="675" y="136" width="130" height="39" rx="8" fill="#d1ebe1"/>
+<text x="740.0" y="161.45" text-anchor="middle" fill="#135750" font-size="17" font-weight="bold">168</text>
+<rect x="33" y="184" width="199" height="39" rx="8" fill="#e5ebef"/>
+<text x="132.5" y="209.45" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">60     c − 1</text>
+<rect x="264" y="184" width="136" height="39" rx="8" fill="#e5ebef"/>
+<text x="332.0" y="209.45" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">289</text>
+<rect x="476" y="184" width="132" height="39" rx="8" fill="#f8e0d2"/>
+<text x="542.0" y="209.45" text-anchor="middle" fill="#963c1c" font-size="17" font-weight="bold">250</text>
+<rect x="675" y="184" width="130" height="39" rx="8" fill="#d1ebe1"/>
+<text x="740.0" y="209.45" text-anchor="middle" fill="#135750" font-size="17" font-weight="bold">288</text>
+<rect x="33" y="232" width="199" height="39" rx="8" fill="#e5ebef"/>
+<text x="132.5" y="257.45" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">60     −1</text>
+<rect x="264" y="232" width="136" height="39" rx="8" fill="#e5ebef"/>
+<text x="332.0" y="257.45" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">169</text>
+<rect x="476" y="232" width="132" height="39" rx="8" fill="#f8e0d2"/>
+<text x="542.0" y="257.45" text-anchor="middle" fill="#963c1c" font-size="17" font-weight="bold">161</text>
+<rect x="675" y="232" width="130" height="39" rx="8" fill="#e5ebef"/>
+<text x="740.0" y="257.45" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">—</text>
+<rect x="33" y="280" width="199" height="39" rx="8" fill="#e5ebef"/>
+<text x="132.5" y="305.45" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">60     c(1 − c)</text>
+<rect x="264" y="280" width="136" height="39" rx="8" fill="#e5ebef"/>
+<text x="332.0" y="305.45" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">49</text>
+<rect x="476" y="280" width="132" height="39" rx="8" fill="#e5ebef"/>
+<text x="542.0" y="305.45" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">—</text>
+<rect x="675" y="280" width="130" height="39" rx="8" fill="#e5ebef"/>
+<text x="740.0" y="305.45" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">—</text>
+<text x="31" y="362" text-anchor="start" fill="#17354b" font-size="18" font-weight="normal">Both retained residues lift only to x = −1, which forces a root of unity.</text>
+</g></svg>

@@ -16,6 +16,8 @@ The following two statements are equivalent.
 
 Both statements are conjectural. Each listed index concerns infinitely many coefficient pairs. See the [fixed-sequence reduction](sample-boundary.md) and the [proposed proof at 36](thirty-six.md). The [finite screen](../threshold/README.md) motivates 30. The example at 30 with $P=1,Q=2$ prevents a smaller universal cutoff.
 
+**Update.** See [the eight-support reduction and the five universal proof drafts](sample-coverage.md). The compiled reduction there keeps the five arithmetic statements explicit as hypotheses.
+
 ## What changes under sampling
 
 Put $V_r=\alpha^r+\beta^r$. The recurrence with coefficients $P'=V_r,Q'=Q^r$ satisfies

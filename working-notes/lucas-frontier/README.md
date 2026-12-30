@@ -259,6 +259,18 @@ A separate [analysis of sign orbits](sieve/orbit-rank.md) shows how few square r
 
 ![Two lifts at 29 that become identical after projection.](sieve/oriented.svg)
 
+**Which squarefree result would finish the proof?** The [eight-support reduction](sieve/sample-coverage.md) in Lean shows why, for $Q\equiv2\bmod4$, the earlier small-radical draft covers all 28 additional tests under sampling. For arbitrary admissible coefficients, the five universal drafts would leave 23 such tests alongside squarefree indices.
+
+![Eight families for the additional indices.](sieve/sample-coverage.svg)
+
+**Four further index calculations.** At [32](sieve/thirty-two.md) and [40 and 60](sieve/forty-sixty.md), the sampled slope has to be a negative rational square. At [48](sieve/forty-eight.md), two curves give incompatible congruences. These proof drafts allow both discriminant signs. The [checks at 32](sieve/independent-32.md) and [40 and 60](sieve/independent-4060.md) recompute the finite certificates. Lean verifies the [numerator invariant](sieve/Numerator48.lean) from explicit arithmetic inputs.
+
+![The final residue test at 32.](sieve/thirty-two.svg)
+
+![The new residue tests at 40 and 60.](sieve/forty-sixty.svg)
+
+![Two conflicting tests of one numerator.](sieve/forty-eight.svg)
+
 **Squarefree indices under sampling.** The [Lean reduction](sieve/sample-boundary.md) works for one fixed sequence, even when sampling changes the coefficient class. The [quarter-interval proof draft](sieve/sampled-quarter.md) covers every $2^c p^a q^b>30$ with odd primes $p<q\le104976$ and nonnegative exponents when $Q\equiv2\bmod4$, for either sign of the discriminant. Lean checks parts of the interval argument.
 
 ![The same index can reduce to 54 or 36.](sieve/sample-boundary.svg)

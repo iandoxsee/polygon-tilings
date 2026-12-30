@@ -277,6 +277,18 @@ A separate [analysis of sign orbits](working-notes/lucas-frontier/sieve/orbit-ra
 
 ![Two lifts at 29 that become identical after projection.](working-notes/lucas-frontier/sieve/oriented.svg)
 
+**Which squarefree result would finish the proof?** The [eight-support reduction](working-notes/lucas-frontier/sieve/sample-coverage.md) in Lean shows why, for $Q\equiv2\bmod4$, the earlier small-radical draft covers all 28 additional tests under sampling. For arbitrary admissible coefficients, the five universal drafts would leave 23 such tests alongside squarefree indices.
+
+![Eight families for the additional indices.](working-notes/lucas-frontier/sieve/sample-coverage.svg)
+
+**Four further index calculations.** At [32](working-notes/lucas-frontier/sieve/thirty-two.md) and [40 and 60](working-notes/lucas-frontier/sieve/forty-sixty.md), the sampled slope has to be a negative rational square. At [48](working-notes/lucas-frontier/sieve/forty-eight.md), two curves give incompatible congruences. These proof drafts allow both discriminant signs. The [checks at 32](working-notes/lucas-frontier/sieve/independent-32.md) and [40 and 60](working-notes/lucas-frontier/sieve/independent-4060.md) recompute the finite certificates. Lean verifies the [numerator invariant](working-notes/lucas-frontier/sieve/Numerator48.lean) from explicit arithmetic inputs.
+
+![The final residue test at 32.](working-notes/lucas-frontier/sieve/thirty-two.svg)
+
+![The new residue tests at 40 and 60.](working-notes/lucas-frontier/sieve/forty-sixty.svg)
+
+![Two conflicting tests of one numerator.](working-notes/lucas-frontier/sieve/forty-eight.svg)
+
 **Squarefree indices under sampling.** The [Lean reduction](working-notes/lucas-frontier/sieve/sample-boundary.md) works for one fixed sequence, even when sampling changes the coefficient class. The [quarter-interval proof draft](working-notes/lucas-frontier/sieve/sampled-quarter.md) covers every $2^c p^a q^b>30$ with odd primes $p<q\le104976$ and nonnegative exponents when $Q\equiv2\bmod4$, for either sign of the discriminant. Lean checks parts of the interval argument.
 
 ![The same index can reduce to 54 or 36.](working-notes/lucas-frontier/sieve/sample-boundary.svg)

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="361" viewBox="0 0 850 361" role="img" aria-labelledby="title desc"><title id="title">One fraction, two incompatible tests</title><desc id="desc">A missing witness at 48 would put the same x = u / v² on both curves, with 6 dividing v.</desc>
+<rect width="850" height="361" rx="16" fill="#f6f7f2"/>
+<g font-family="DejaVu Sans,sans-serif" fill="#17354b">
+<text x="28" y="42" text-anchor="start" fill="#17354b" font-size="24" font-weight="bold">One fraction, two incompatible tests</text>
+<text x="28" y="76" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">A missing witness at 48 would put the same x = u / v² on both curves, with 6 dividing v.</text>
+<text x="217" y="125" text-anchor="middle" fill="#17354b" font-size="21" font-weight="bold">Y² = (x + 4)(x² − 24)</text>
+<rect x="27" y="147" width="380" height="47" rx="8" fill="#e5ebef"/>
+<text x="217.0" y="177.85" text-anchor="middle" fill="#17354b" font-size="21" font-weight="bold">7,777 / 6²</text>
+<text x="217" y="224" text-anchor="middle" fill="#17354b" font-size="18" font-weight="normal">Numerator ≡ 1 modulo 9</text>
+<rect x="27" y="243" width="380" height="47" rx="8" fill="#d1ebe1"/>
+<text x="217.0" y="272.8" text-anchor="middle" fill="#135750" font-size="18" font-weight="bold">Passes</text>
+<text x="630" y="125" text-anchor="middle" fill="#17354b" font-size="21" font-weight="bold">Y² = (x − 4)(x² − 24)</text>
+<rect x="440" y="147" width="380" height="47" rx="8" fill="#e5ebef"/>
+<text x="630.0" y="177.85" text-anchor="middle" fill="#17354b" font-size="21" font-weight="bold">91,528,321 / 3,420²</text>
+<text x="630" y="224" text-anchor="middle" fill="#17354b" font-size="18" font-weight="normal">Numerator ≡ 4 modulo 9</text>
+<rect x="440" y="243" width="380" height="47" rx="8" fill="#f8e0d2"/>
+<text x="630.0" y="272.8" text-anchor="middle" fill="#963c1c" font-size="18" font-weight="bold">Fails</text>
+<text x="31" y="333" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">On each rank-one curve, the test has the same answer for every eligible point.</text>
+</g></svg>

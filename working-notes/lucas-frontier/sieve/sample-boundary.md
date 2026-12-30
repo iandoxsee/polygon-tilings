@@ -39,11 +39,13 @@ For coprime nonzero $P,Q$ with distinct roots of nontorsion ratio, sampling pres
 
 ~~~sh
 lake build FirstPrimes.FibSampling
+lake env sh -c 'set -e
 D=../lucas-frontier/sieve
-lake env lean -o "$D/IndexReduction.olean" "$D/IndexReduction.lean"
-lake env sh -c 'export LEAN_PATH="$1:$LEAN_PATH"
-lean -o "$1/SupportReduction.olean" "$1/SupportReduction.lean" &&
-lean "$1/SampleBoundary.lean"' sh "$D"
+test -f "$D/IndexReduction.lean"
+export LEAN_PATH="$D:$LEAN_PATH"
+lean -R "$D" -o "$D/IndexReduction.olean" "$D/IndexReduction.lean"
+lean -R "$D" -o "$D/SupportReduction.olean" "$D/SupportReduction.lean"
+lean -R "$D" -o "$D/SampleBoundary.olean" "$D/SampleBoundary.lean"'
 ~~~
 
 The checked results use only propext, Classical.choice and Quot.sound. This equivalence makes no assertion that all its tests pass. Ian Doxsee used Astra 6.3 extensively. ChatGPT and Codex assisted with the mathematics, writing and formalization.
