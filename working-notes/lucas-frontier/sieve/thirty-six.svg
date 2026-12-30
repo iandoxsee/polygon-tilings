@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="392" viewBox="0 0 850 392" role="img" aria-labelledby="title desc"><title id="title">At index 36, two elliptic curves constrain one point</title><desc id="desc">Each map uses the same input t. Their heights give ten candidate classes at 5.</desc>
+<rect width="850" height="392" rx="16" fill="#f6f7f2"/>
+<g font-family="DejaVu Sans,sans-serif" fill="#17354b">
+<text x="28" y="42" text-anchor="start" fill="#17354b" font-size="24" font-weight="bold">At index 36, two elliptic curves constrain one point</text>
+<text x="28" y="76" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">Each map uses the same input t. Their heights give ten candidate classes at 5.</text>
+<rect x="31" y="102" width="372" height="54" rx="8" fill="#e5ebef"/>
+<text x="217.0" y="135.65" text-anchor="middle" fill="#17354b" font-size="19" font-weight="bold">First x-coordinate    t² − 2</text>
+<rect x="442" y="102" width="372" height="54" rx="8" fill="#e5ebef"/>
+<text x="628.0" y="135.65" text-anchor="middle" fill="#17354b" font-size="19" font-weight="bold">Second x-coordinate    −3/t²</text>
+<text x="32" y="201" text-anchor="start" fill="#17354b" font-size="19" font-weight="bold">Classes remaining after each reduction</text>
+<rect x="35" y="222" width="147" height="50" rx="8" fill="#e5ebef"/>
+<text x="108.5" y="255.05" text-anchor="middle" fill="#17354b" font-size="23" font-weight="bold">10</text>
+<text x="108" y="303" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">5-adic test</text>
+<text x="210" y="256" text-anchor="middle" fill="#17354b" font-size="25" font-weight="bold">→</text>
+<rect x="237" y="222" width="147" height="50" rx="8" fill="#e5ebef"/>
+<text x="310.5" y="255.05" text-anchor="middle" fill="#17354b" font-size="23" font-weight="bold">7</text>
+<text x="310" y="303" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">mod 11</text>
+<text x="412" y="256" text-anchor="middle" fill="#17354b" font-size="25" font-weight="bold">→</text>
+<rect x="439" y="222" width="147" height="50" rx="8" fill="#e5ebef"/>
+<text x="512.5" y="255.05" text-anchor="middle" fill="#17354b" font-size="23" font-weight="bold">5</text>
+<text x="512" y="303" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">mod 17</text>
+<text x="614" y="256" text-anchor="middle" fill="#17354b" font-size="25" font-weight="bold">→</text>
+<rect x="641" y="222" width="147" height="50" rx="8" fill="#d1ebe1"/>
+<text x="714.5" y="255.05" text-anchor="middle" fill="#135750" font-size="23" font-weight="bold">3</text>
+<text x="714" y="303" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">mod 19</text>
+<text x="32" y="353" text-anchor="start" fill="#17354b" font-size="18" font-weight="bold">The three surviving classes lift only to 1, 2 and infinity, up to signs.</text>
+</g></svg>

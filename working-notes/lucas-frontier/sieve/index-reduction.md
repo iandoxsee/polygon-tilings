@@ -14,7 +14,7 @@ The following two statements are equivalent.
 169 242  289  338  361  529  841
 ~~~
 
-Both statements are conjectural. Each listed index still poses a question over infinitely many coefficient pairs. The [finite screen](../threshold/README.md) motivates 30. The example at 30 with $P=1,Q=2$ prevents a smaller universal cutoff.
+Both statements are conjectural. Each listed index concerns infinitely many coefficient pairs. See the [fixed-sequence reduction](sample-boundary.md) and the [proposed proof at 36](thirty-six.md). The [finite screen](../threshold/README.md) motivates 30. The example at 30 with $P=1,Q=2$ prevents a smaller universal cutoff.
 
 ## What changes under sampling
 

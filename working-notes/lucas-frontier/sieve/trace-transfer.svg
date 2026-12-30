@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="810" height="384" viewBox="0 0 810 384" role="img" aria-labelledby="t d">
+<title id="t">Four old primes certify all exponents</title>
+<desc id="d">Each of the four recurring rows differs from the Legendre signs of 677 in at least one column.</desc>
+<rect width="810" height="384" rx="15" fill="#f4f7f9"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#17354b">
+<text x="30" y="42" font-size="24" font-weight="bold">Four old primes certify all exponents</text>
+<text x="30" y="75" font-size="16">P = 2, Q = 5 and H = 75. The required signs repeat after four exponents.</text>
+<text x="322" y="109" text-anchor="middle" font-size="16" font-weight="bold">2699</text>
+<text x="446" y="109" text-anchor="middle" font-size="16" font-weight="bold">2999</text>
+<text x="570" y="109" text-anchor="middle" font-size="16" font-weight="bold">3299</text>
+<text x="694" y="109" text-anchor="middle" font-size="16" font-weight="bold">5399</text>
+<text x="35" y="144" font-size="17" font-weight="bold">b ≡ 1 mod 4</text>
+<rect x="264" y="120" width="116" height="35" rx="5" fill="#f6ddbd"/><text x="322" y="146" font-size="24" font-weight="bold" text-anchor="middle" fill="#17354b">−</text>
+<rect x="388" y="120" width="116" height="35" rx="5" fill="#d5e3eb"/><text x="446" y="146" font-size="24" font-weight="bold" text-anchor="middle" fill="#17354b">+</text>
+<rect x="512" y="120" width="116" height="35" rx="5" fill="#d5e3eb"/><text x="570" y="146" font-size="24" font-weight="bold" text-anchor="middle" fill="#17354b">+</text>
+<rect x="636" y="120" width="116" height="35" rx="5" fill="#f6ddbd"/><text x="694" y="146" font-size="24" font-weight="bold" text-anchor="middle" fill="#17354b">−</text>
+<text x="35" y="186" font-size="17" font-weight="bold">b ≡ 2 mod 4</text>
+<rect x="264" y="162" width="116" height="35" rx="5" fill="#d5e3eb"/><text x="322" y="188" font-size="24" font-weight="bold" text-anchor="middle" fill="#17354b">+</text>
+<rect x="388" y="162" width="116" height="35" rx="5" fill="#d5e3eb"/><text x="446" y="188" font-size="24" font-weight="bold" text-anchor="middle" fill="#17354b">+</text>
+<rect x="512" y="162" width="116" height="35" rx="5" fill="#d5e3eb"/><text x="570" y="188" font-size="24" font-weight="bold" text-anchor="middle" fill="#17354b">+</text>
+<rect x="636" y="162" width="116" height="35" rx="5" fill="#f6ddbd"/><text x="694" y="188" font-size="24" font-weight="bold" text-anchor="middle" fill="#17354b">−</text>
+<text x="35" y="228" font-size="17" font-weight="bold">b ≡ 3 mod 4</text>
+<rect x="264" y="204" width="116" height="35" rx="5" fill="#d5e3eb"/><text x="322" y="230" font-size="24" font-weight="bold" text-anchor="middle" fill="#17354b">+</text>
+<rect x="388" y="204" width="116" height="35" rx="5" fill="#f6ddbd"/><text x="446" y="230" font-size="24" font-weight="bold" text-anchor="middle" fill="#17354b">−</text>
+<rect x="512" y="204" width="116" height="35" rx="5" fill="#f6ddbd"/><text x="570" y="230" font-size="24" font-weight="bold" text-anchor="middle" fill="#17354b">−</text>
+<rect x="636" y="204" width="116" height="35" rx="5" fill="#d5e3eb"/><text x="694" y="230" font-size="24" font-weight="bold" text-anchor="middle" fill="#17354b">+</text>
+<text x="35" y="270" font-size="17" font-weight="bold">b ≡ 0 mod 4</text>
+<rect x="264" y="246" width="116" height="35" rx="5" fill="#f6ddbd"/><text x="322" y="272" font-size="24" font-weight="bold" text-anchor="middle" fill="#17354b">−</text>
+<rect x="388" y="246" width="116" height="35" rx="5" fill="#f6ddbd"/><text x="446" y="272" font-size="24" font-weight="bold" text-anchor="middle" fill="#17354b">−</text>
+<rect x="512" y="246" width="116" height="35" rx="5" fill="#f6ddbd"/><text x="570" y="272" font-size="24" font-weight="bold" text-anchor="middle" fill="#17354b">−</text>
+<rect x="636" y="246" width="116" height="35" rx="5" fill="#d5e3eb"/><text x="694" y="272" font-size="24" font-weight="bold" text-anchor="middle" fill="#17354b">+</text>
+<text x="35" y="322" font-size="17" font-weight="bold">Signs of 677</text>
+<rect x="264" y="298" width="116" height="35" rx="5" fill="#175e57"/><text x="322" y="324" font-size="24" font-weight="bold" text-anchor="middle" fill="white">+</text>
+<rect x="388" y="298" width="116" height="35" rx="5" fill="#175e57"/><text x="446" y="324" font-size="24" font-weight="bold" text-anchor="middle" fill="white">−</text>
+<rect x="512" y="298" width="116" height="35" rx="5" fill="#175e57"/><text x="570" y="324" font-size="24" font-weight="bold" text-anchor="middle" fill="white">+</text>
+<rect x="636" y="298" width="116" height="35" rx="5" fill="#175e57"/><text x="694" y="324" font-size="24" font-weight="bold" text-anchor="middle" fill="white">−</text>
+<text x="30" y="365" font-size="16">The bottom row matches none of the four rows above it.</text></g></svg>

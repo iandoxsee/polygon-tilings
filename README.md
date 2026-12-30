@@ -277,6 +277,20 @@ A separate [analysis of sign orbits](working-notes/lucas-frontier/sieve/orbit-ra
 
 ![Two lifts at 29 that become identical after projection.](working-notes/lucas-frontier/sieve/oriented.svg)
 
+**Squarefree indices under sampling.** The [Lean reduction](working-notes/lucas-frontier/sieve/sample-boundary.md) works for one fixed sequence, even when sampling changes the coefficient class. The [quarter-interval proof draft](working-notes/lucas-frontier/sieve/sampled-quarter.md) covers every $2^c p^a q^b>30$ with odd primes $p<q\le104976$ and nonnegative exponents when $Q\equiv2\bmod4$, for either sign of the discriminant. Lean checks parts of the interval argument.
+
+![The same index can reduce to 54 or 36.](working-notes/lucas-frontier/sieve/sample-boundary.svg)
+
+![Odd positions and quarter intervals.](working-notes/lucas-frontier/sieve/sampled-quarter.svg)
+
+**One of the 28 additional indices.** The [proof draft at 36](working-notes/lucas-frontier/sieve/thirty-six.md) uses two elliptic curves, 5-adic heights and a finite sieve for all admissible coefficients. Its [conditional Lean consequence](working-notes/lucas-frontier/sieve/SampleBoundary.lean) covers every $2^a3^b$ with both exponents at least two. The arithmetic proof needs independent review.
+
+![The sieve leaves three classes.](working-notes/lucas-frontier/sieve/thirty-six.svg)
+
+**Testing a new factor against older primes.** The [trace-polynomial calculation](working-notes/lucas-frontier/sieve/trace-transfer.md) gives sufficient conditions at $Hq^b$ for all positive $b$ with any coefficient parity and either root type. Here four primes certify every exponent at $75\cdot677^b$ for $P=2,Q=5$.
+
+![The signs of 677 miss all four rows.](working-notes/lucas-frontier/sieve/trace-transfer.svg)
+
 **Two odd primes, every positive exponent.** For $Q\equiv2\bmod4$, the [sparse difference draft](working-notes/lucas-frontier/sieve/sparse-steps.md) covers $p^a q^b$ and $2p^a q^b$ above 30 for every odd prime pair $p<q\le104976$. It also gives a period criterion with no size cap. The finite check concerns the signs shared by all exponents.
 
 ![Counting partners on different lines.](working-notes/lucas-frontier/sieve/sparse-steps.svg)
