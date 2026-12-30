@@ -8,7 +8,7 @@ $$
 $$
 for the twelve odd squarefree supports in the table below. Together with the [earlier proof draft](composite-halves.md), this covers all 108 odd squarefree composite supports from 21 through 499. Both signs of the discriminant are allowed. There is no size cutoff on the exponents.
 
-**Combined range.** The [base count](count_bases.py) gives 467 of 469 indices from 31 to 499, including every index through 276. This calculation assumes the [small bases](PrimeBases.lean), [prime tables](half.md), [two prime-orbit calculations and remaining gaps](orbits.md), [last four](last-four.md) and both composite tables. It checks the sampling bookkeeping only. At 277 and 349 some even first coefficients remain unresolved.
+**Combined range.** The [base count](count_bases.py) gives all 469 indices from 31 to 499, and also 500 by sampling 50. This calculation assumes the [small bases](PrimeBases.lean), [prime tables](half.md), [two prime-orbit calculations and remaining gaps](orbits.md), [last four](last-four.md) and both composite tables. It checks the sampling bookkeeping only. The [second tangent](curvature.md) supplies the last two even-coefficient inputs at 277 and 349.
 
 The main new step is an alternative to computing a class group. In five rows it suffices to find **one** split prime where a particular quadratic radical fails to split. The same prime must also force square ratios between two sets of branches. The field argument in §3 works in arbitrary degree under its group hypotheses.
 

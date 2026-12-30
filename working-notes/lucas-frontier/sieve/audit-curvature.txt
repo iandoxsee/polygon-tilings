@@ -1,0 +1,12 @@
+prime 277 degree 138 places 3
+projection 23 132
+twice-odd sign patterns excluded
+projection 23 132
+traces [1, 113, 27, 4, 102, 108, 16, 131, 122, 64, 30, 66, 21, 120, 13, 84, 74, 52, 59, 19, 69, 41, 76, 5, 11, 135, 20, 44, 14, 80, 101, 56, 43, 127, 53, 105, 46, 65, 134, 93, 17, 18, 95, 68, 72, 103]
+torsion 132 tangent 2904 unit rank 5940 centers 2 first allowed, second excluded for both bits
+prime 349 degree 174 places 1
+projection 29 168
+twice-odd sign patterns excluded
+projection 29 168
+traces [1, 64, 92, 45, 88, 48, 69, 121, 66, 36, 139, 171, 125, 27, 17, 41, 168, 67, 100, 118, 126, 37, 75, 86, 80, 115, 31, 110, 60, 2, 128, 165, 90, 173, 96, 138, 107, 132, 72, 71, 7, 99, 54, 34, 82, 13, 134, 149, 113, 97, 74, 150, 172, 160, 119, 62, 129, 120]
+torsion 56 tangent 4816 unit rank 9576 centers 0 first allowed, second excluded for both bits

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="332" viewBox="0 0 920 332" font-family="DejaVu Sans, sans-serif">
+<title>A candidate and a known class have the same leading tangent at two. Subtraction detects a second direction.</title>
+<rect width="920" height="332" rx="15" fill="#f3f6fa"/>
+<text x="30" y="40" font-size="23" font-weight="bold" fill="#152840">Why halving one more time helps</text>
+<text x="30" y="72" font-size="16" fill="#364c66">Each column records a binary digit of the formal logarithm. The entries are vectors.</text>
+<g font-size="15" text-anchor="middle" fill="#445b73">
+<text x="334" y="106">First digit</text><text x="535" y="106">Second digit</text><text x="765" y="106">What the test sees</text>
+</g>
+<g fill="#15314f" font-size="17">
+<text x="32" y="146">Candidate X</text>
+<text x="32" y="202">Known class T</text>
+<text x="32" y="268" font-weight="bold">Difference X − T</text>
+</g>
+<g fill="#d0ebe6"><rect x="240" y="117" width="188" height="42" rx="6"/><rect x="240" y="173" width="188" height="42" rx="6"/></g>
+<g fill="#dfe8f3"><rect x="441" y="117" width="188" height="42" rx="6"/><rect x="441" y="173" width="188" height="42" rx="6"/><rect x="240" y="239" width="188" height="42" rx="6"/></g>
+<rect x="441" y="239" width="188" height="42" rx="6" fill="#ffe0ce"/>
+<path d="M30 226H887" stroke="#a8bace" stroke-width="1.3"/>
+<g font-size="17" text-anchor="middle" fill="#193752">
+<text x="334" y="144">v V</text><text x="334" y="200">v V</text>
+<text x="535" y="144">a</text><text x="535" y="200">b</text>
+<text x="334" y="267">0</text><text x="535" y="267" fill="#922e12" font-weight="bold">a − b</text>
+<text x="765" y="144">Allowed</text><text x="765" y="200">Allowed</text>
+<text x="765" y="267" font-weight="bold" fill="#922e12">Excluded after halving</text>
+</g>
+<text x="30" y="310" font-size="15.5" fill="#284561">At both 277 and 349 the second digit contains a derivative term that survives cancellation.</text>
+</svg>

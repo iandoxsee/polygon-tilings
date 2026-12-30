@@ -1,5 +1,7 @@
 # Two odd orbits remove a class number obstruction
 
+**Update.** The [second tangent](curvature.md) handles the remaining even coefficients at 277 and 349. The [odd-degree comparison](odd-bridge.md) replaces the two sextic calculations for the two-orbit curves.
+
 **Computer-assisted proof draft for independent review.** Write $U_0=0,U_1=1,U_{j+2}=PU_{j+1}-QU_j$, with coprime nonzero integers $P,Q$ and distinct characteristic roots of nontorsion ratio. A witness at $n$ is a prime outside $P^2-4Q$ first dividing the sequence there, to odd order.
 
 **Claim.** At $n=2^a p^b$, $a\ge0,b\ge1$, there is a witness in each of these cases.

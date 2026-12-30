@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="385" viewBox="0 0 850 385" role="img" aria-labelledby="title desc"><title id="title">A sign is counted twice at each peak</title><desc id="desc">At the embedding 6/19 the test unit is negative. The four real values alternate.</desc>
+<rect width="850" height="385" rx="16" fill="#f6f7f2"/>
+<g font-family="DejaVu Sans,sans-serif" fill="#17354b">
+<text x="28" y="42" text-anchor="start" fill="#17354b" font-size="24" font-weight="bold">A sign is counted twice at each peak</text>
+<text x="28" y="76" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">At the embedding 6/19 the test unit is negative. The four real values alternate.</text>
+<line x1="100" y1="196" x2="264" y2="256" stroke="#829baa" stroke-width="3"/>
+<line x1="264" y1="256" x2="425" y2="112" stroke="#829baa" stroke-width="3"/>
+<line x1="425" y1="112" x2="585" y2="281" stroke="#829baa" stroke-width="3"/>
+<line x1="585" y1="281" x2="746" y2="196" stroke="#829baa" stroke-width="3"/>
+<rect x="37" y="175" width="126" height="42" rx="8" fill="#d1ebe1"/>
+<text x="100.0" y="201.6" text-anchor="middle" fill="#135750" font-size="16" font-weight="bold">i = 1    0.55</text>
+<rect x="201" y="235" width="126" height="42" rx="8" fill="#e5ebef"/>
+<text x="264.0" y="261.6" text-anchor="middle" fill="#17354b" font-size="16" font-weight="bold">i = 2    0.42</text>
+<rect x="362" y="91" width="126" height="42" rx="8" fill="#d1ebe1"/>
+<text x="425.0" y="117.6" text-anchor="middle" fill="#135750" font-size="16" font-weight="bold">i = 4    0.86</text>
+<rect x="522" y="260" width="126" height="42" rx="8" fill="#e5ebef"/>
+<text x="585.0" y="286.6" text-anchor="middle" fill="#17354b" font-size="16" font-weight="bold">i = 8    0.34</text>
+<rect x="683" y="175" width="126" height="42" rx="8" fill="#d1ebe1"/>
+<text x="746.0" y="201.6" text-anchor="middle" fill="#135750" font-size="16" font-weight="bold">i = 1    0.55</text>
+<text x="425" y="342" text-anchor="middle" fill="#17354b" font-size="17" font-weight="normal">The peaks are at indices 1 and 4. Reversing the order swaps peaks and valleys.</text>
+<text x="425" y="367" text-anchor="middle" fill="#17354b" font-size="16" font-weight="normal">The final point repeats index 1 to close the cycle.</text>
+</g></svg>

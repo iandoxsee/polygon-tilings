@@ -1,0 +1,3 @@
+'FirstPrimes.UnitBlocks.sieve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.UnitBlocks.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.UnitBlocks.two_factors' depends on axioms: [propext, Classical.choice, Quot.sound]

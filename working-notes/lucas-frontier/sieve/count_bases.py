@@ -19,12 +19,14 @@ def covered(n):
         return any(n%b==0 and support(b)==support(n) for b in
                    (28,32,36,40,48,49,60,98,25,27,50,54,45,75,90,150))
     if m in (11,13):return n!=13
-    if len(odd)==1:return m<=499 and m not in (277,349)
+    if len(odd)==1:return m<=499
     return 21<=m<=499
 
 if __name__=='__main__':
     if not __debug__:raise SystemExit('Run without -O')
     composites=[m for m in range(21,500,2) if len(support(m))>=2 and prod(support(m))==m]
     assert len(composites)==108
-    assert [n for n in range(31,500) if not covered(n)]==[277,349]
-    print('467 of 469 indices from 31 to 499. Gaps at 277 and 349.')
+    primes=[n for n in range(17,500,2) if support(n)==[n]]
+    assert len(primes)==89 and all(covered(n) for n in primes)
+    assert all(covered(n) for n in range(31,501))
+    print('89 prime and 108 composite odd supports in the tables. All indices 31 through 500 covered.')

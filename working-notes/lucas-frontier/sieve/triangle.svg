@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="318" viewBox="0 0 850 318" role="img" aria-labelledby="title desc"><title id="title">A known sign at the middle value</title><desc id="desc">When the test unit is negative, one conjugate lies on each side of the known square.</desc>
+<rect width="850" height="318" rx="16" fill="#f6f7f2"/>
+<g font-family="DejaVu Sans,sans-serif" fill="#17354b">
+<text x="28" y="42" text-anchor="start" fill="#17354b" font-size="24" font-weight="bold">A known sign at the middle value</text>
+<text x="28" y="76" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">When the test unit is negative, one conjugate lies on each side of the known square.</text>
+<rect x="32" y="117" width="244" height="62" rx="8" fill="#e5ebef"/>
+<text x="154.0" y="155.0" text-anchor="middle" fill="#17354b" font-size="20" font-weight="bold">Smaller square</text>
+<rect x="302" y="117" width="244" height="62" rx="8" fill="#d1ebe1"/>
+<text x="424.0" y="155.0" text-anchor="middle" fill="#135750" font-size="20" font-weight="bold">P²</text>
+<rect x="572" y="117" width="244" height="62" rx="8" fill="#e5ebef"/>
+<text x="694.0" y="155.0" text-anchor="middle" fill="#17354b" font-size="20" font-weight="bold">Larger square</text>
+<text x="154" y="216" text-anchor="middle" fill="#17354b" font-size="18" font-weight="bold">No factor</text>
+<text x="424" y="216" text-anchor="middle" fill="#17354b" font-size="18" font-weight="bold">One factor</text>
+<text x="694" y="216" text-anchor="middle" fill="#17354b" font-size="18" font-weight="bold">Two factors</text>
+<text x="425" y="267" text-anchor="middle" fill="#17354b" font-size="17" font-weight="normal">The largest root contributes its sign twice. The middle root contributes once.</text>
+<text x="425" y="292" text-anchor="middle" fill="#17354b" font-size="16" font-weight="normal">Choosing the middle root positive makes the product positive.</text>
+</g></svg>

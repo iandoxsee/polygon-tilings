@@ -1,0 +1,24 @@
+prime 277 bound 61 split [2, 13, 19, 37, 41, 59, 61]
+  norm at 2 2218
+  norm at 13 14417
+  norm at 19 21071
+  norm at 37 41033
+  norm at 41 -45469
+  norm at 59 65431
+  norm at 61 67649
+  auxiliary 1109 twist 0 hits [2, 1107, 1109]
+  auxiliary 1109 twist 1 hits [1108]
+  auxiliary 1109 twist -1 hits [1]
+prime 349 bound 77 split [11, 17, 31, 37, 41, 47, 53, 61, 67]
+  norm at 11 -38401
+  norm at 17 -59347
+  norm at 31 108221
+  norm at 37 -37
+  norm at 41 -143131
+  norm at 47 164077
+  norm at 53 -185023
+  norm at 61 212951
+  norm at 67 -233897
+  auxiliary 3491 twist 0 hits [2, 3489, 3491]
+  auxiliary 3491 twist 1 hits [3490]
+  auxiliary 3491 twist -1 hits [1]

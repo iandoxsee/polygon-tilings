@@ -6,6 +6,26 @@ In the Lucas sequence $U_0=0$, $U_1=1$, $U_{n+2}=PU_{n+1}-QU_n$, ask whether a p
 
 An old prime can occur again. A new prime with an odd exponent cannot be cancelled by multiplying by earlier terms. This explains the link to square products. The original [Lean theorem](../lean/proof.md) gives a witness at **every** $n\ge13$ when both coefficients are odd and $P^2>4Q$. Here we investigate what survives when we leave that setting.
 
+**Lucas sequences · Every index from 31 through 500 in the proof drafts**
+
+At **277 and 349** a known point had the very direction we hoped to exclude. [Subtracting its tangent](sieve/curvature.md) exposes a second direction. Two implementations exclude it at both primes. The [odd-degree argument](sieve/odd-bridge.md) also replaces two sextic field computations with cubic norm certificates. Together with earlier inputs and [sampling](sieve/count_bases.py) this covers the entire interval for real and nonreal roots. The proofs still need independent mathematical review.
+
+![A second tangent distinguishes the hypothetical point from a known one](sieve/curvature.svg)
+
+**A test for arbitrarily large primes.** At [three times a prime](sieve/edge3.md), a missing witness would force successively larger powers of two into the same integer. The test works even when an old prime returns. It covers the stated interior angles at $3q,6q$ for even $P$ or $4\mid Q$. With [sampling](sieve/edge3.md#5-unbounded-exponents-including-both-odd-coefficients), every coefficient parity is eligible at $2^e3^a q^b$ when $a\ge2,b\ge1,q\ge11$ prime. The condition on the sampled angle still matters.
+
+![Successive tests at three times 47](sieve/edge3.svg)
+
+Lean verifies [both threshold inductions](sieve/third-step.md), [projection to divisors](sieve/levels-lean.md) and [why some complete periods always cancel](sieve/unit-blocks.md). The arithmetic and geometric inputs remain paper proofs.
+
+[Combining the shifted sign tests](sieve/prime-signs.md) removes the angular bounds from the shallow prime-center arguments under odd ordinary class number. A [four-term cycle](sieve/cycle.md) increases the rational obstruction at plus one from 24 to 34 of the 48 invertible classes modulo 144. In the separate all-coefficient criterion, inertness and full digit rank are still required.
+
+![Alternating extrema in a cycle of four square roots](sieve/cycle.svg)
+
+[A triangle using the known square](sieve/triangle.md) narrows that conditional criterion to 22 residual classes modulo 720. The general theorem for all indices above 30 remains open. Ian Doxsee used Astra 6.3 extensively for the proofs, code and exposition.
+
+![Three-term test using the rational point](sieve/triangle.svg)
+
 **Lucas sequences · A proof for every sign cutoff and twelve new composite families**
 
 The [two-mask theorem](sieve/two-masks.md) detects every proper prefix of real signs at **every prime $p\ge5$**. Two tests suffice, selected by the number of factors of two in an interval length. For even $P$ or $4\mid Q$ it forces any failure at $p,2p$ into the two outermost angular intervals. For $4\parallel Q$ and $p\ge17$, odd ordinary class number now suffices for **both** signs of the discriminant. [Lean checks](sieve/mask-lean.md) verify the arithmetic of both tests and part of the previous shallow argument.
@@ -20,7 +40,7 @@ The [opposite center](sieve/plus.md) has the corresponding obstruction in **24 o
 
 ![The 24 residue classes in pairs of opposite signs](sieve/plus.svg)
 
-The [twelve new families](sieve/twelve.md) complete the table of **108 odd squarefree composite supports from 21 through 499**. Each permits arbitrary positive exponents and any power of two. The [second implementation](sieve/audit-twelve.md) agrees on all 48 curve cases. A [general criterion](sieve/central-rank.md) explains when splitting primes can control the relevant class-group obstruction. The combined drafts cover **31 through 276** and **467 of the 469 indices from 31 through 499**. Some even-$P$ cases at 277 and 349 remain open.
+The [twelve new families](sieve/twelve.md) complete the table of **108 odd squarefree composite supports from 21 through 499**. Each permits arbitrary positive exponents and any power of two. The [second implementation](sieve/audit-twelve.md) agrees on all 48 curve cases. A [general criterion](sieve/central-rank.md) explains when splitting primes can control the relevant class-group obstruction. With the second tangent above, the combined drafts cover **31 through 500**.
 
 ![A splitting prime distinguishes two classes at 145](sieve/twelve.svg)
 
@@ -52,7 +72,7 @@ A [relative unit index argument](sieve/orbit_index.md) reaches four odd factors 
 
 **Lucas sequences · Two odd orbits and four remaining tests**
 
-The [new descent](sieve/orbits.md) gives proof drafts at **163, 397 and 491**, including all powers of each prime times arbitrary powers of two. The prime families now cover **87 of 89 primes from 17 through 499** for both real and nonreal roots. At 277 and 349 the drafts cover odd $P$ and some even $P$. The key change is to compare conjugates and arrange the branches in two odd orbits. This makes the comparison available again after every halving. See the [second implementation and limitations](sieve/orbit-audit.md).
+The [new descent](sieve/orbits.md) gives proof drafts at **163, 397 and 491**, including all powers of each prime times arbitrary powers of two. With the second tangent the prime families cover **all 89 primes from 17 through 499** for both real and nonreal roots. The key change is to compare conjugates and arrange the branches in two odd orbits. This makes the comparison available again after every halving. See the [second implementation and limitations](sieve/orbit-audit.md).
 
 ![The two cycles of length three at 163](sieve/orbits.svg)
 
