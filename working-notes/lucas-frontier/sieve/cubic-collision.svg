@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="455" viewBox="0 0 850 455" role="img" aria-labelledby="title desc"><title id="title">Four crossings limit the difference in lengths</title><desc id="desc">Each point on a green string must coincide with a point on a rotated string.</desc>
+<rect width="850" height="455" rx="16" fill="#f6f7f2"/>
+<g font-family="DejaVu Sans,sans-serif" fill="#17354b">
+<text x="28" y="42" text-anchor="start" fill="#17354b" font-size="24" font-weight="bold">Four crossings limit the difference in lengths</text>
+<text x="28" y="76" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">Each point on a green string must coincide with a point on a rotated string.</text>
+<line x1="360.4" y1="362.41971635445356" x2="204.6" y2="92.56620053522249" stroke="#dd9267" stroke-width="4" stroke-linecap="round"/>
+<line x1="237.4" y1="433.4337994647775" x2="81.60000000000002" y2="163.58028364554644" stroke="#dd9267" stroke-width="4" stroke-linecap="round"/>
+<line x1="237.39999999999998" y1="92.56620053522249" x2="81.60000000000002" y2="362.41971635445356" stroke="#dd9267" stroke-width="4" stroke-linecap="round"/>
+<line x1="360.4" y1="163.58028364554644" x2="204.60000000000002" y2="433.4337994647775" stroke="#dd9267" stroke-width="4" stroke-linecap="round"/>
+<line x1="65.20000000000002" y1="334.01408311032395" x2="376.79999999999995" y2="334.01408311032395" stroke="#00765e" stroke-width="4" stroke-linecap="round"/>
+<line x1="65.20000000000002" y1="191.98591688967605" x2="376.79999999999995" y2="191.98591688967605" stroke="#00765e" stroke-width="4" stroke-linecap="round"/>
+<circle cx="98.0" cy="334.01408311032395" r="7" fill="#17354b" stroke="#fff" stroke-width="2"/>
+<circle cx="180.0" cy="334.01408311032395" r="7" fill="#17354b" stroke="#fff" stroke-width="2"/>
+<circle cx="262.0" cy="334.01408311032395" r="7" fill="#17354b" stroke="#fff" stroke-width="2"/>
+<circle cx="344.0" cy="334.01408311032395" r="7" fill="#17354b" stroke="#fff" stroke-width="2"/>
+<circle cx="98.0" cy="191.98591688967605" r="7" fill="#17354b" stroke="#fff" stroke-width="2"/>
+<text x="98.0" y="176.98591688967605" text-anchor="middle" fill="#17354b" font-size="15" font-weight="bold">-3</text>
+<circle cx="180.0" cy="191.98591688967605" r="7" fill="#17354b" stroke="#fff" stroke-width="2"/>
+<text x="180.0" y="176.98591688967605" text-anchor="middle" fill="#17354b" font-size="15" font-weight="bold">-1</text>
+<circle cx="262.0" cy="191.98591688967605" r="7" fill="#17354b" stroke="#fff" stroke-width="2"/>
+<text x="262.0" y="176.98591688967605" text-anchor="middle" fill="#17354b" font-size="15" font-weight="bold">1</text>
+<circle cx="344.0" cy="191.98591688967605" r="7" fill="#17354b" stroke="#fff" stroke-width="2"/>
+<text x="344.0" y="176.98591688967605" text-anchor="middle" fill="#17354b" font-size="15" font-weight="bold">3</text>
+<text x="451" y="139" text-anchor="start" fill="#17354b" font-size="19" font-weight="bold">Two parallel strings</text>
+<text x="451" y="168" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">The two rows of dots represent</text>
+<text x="451" y="242" text-anchor="start" fill="#17354b" font-size="19" font-weight="bold">Two rotations</text>
+<text x="451" y="271" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">Turning by 120° and 240° gives</text>
+<text x="451" y="345" text-anchor="start" fill="#17354b" font-size="19" font-weight="bold">No fifth position</text>
+<text x="451" y="374" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">Each orange line meets a given</text>
+<text x="451" y="192" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">offsets of the interval endpoints.</text>
+<text x="451" y="295" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">the four orange lines.</text>
+<text x="451" y="398" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">green line only once.</text>
+</g></svg>

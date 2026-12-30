@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="416" viewBox="0 0 850 416" role="img" aria-labelledby="title desc"><title id="title">How one residue blocks the opposite boundary</title><desc id="desc">Modulo 145 = 5 × 29, compare multipliers congruent to 1 modulo 29.</desc>
+<rect width="850" height="416" rx="16" fill="#f6f7f2"/>
+<g font-family="DejaVu Sans,sans-serif" fill="#17354b">
+<text x="28" y="42" text-anchor="start" fill="#17354b" font-size="24" font-weight="bold">How one residue blocks the opposite boundary</text>
+<text x="28" y="76" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">Modulo 145 = 5 × 29, compare multipliers congruent to 1 modulo 29.</text>
+<text x="31" y="115" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">The interval [−14, 14] shifts by 5. Changes occur in two strips 29 apart.</text>
+<text x="31" y="169" text-anchor="start" fill="#17354b" font-size="18" font-weight="bold">First strip</text>
+<rect x="216" y="137" width="105" height="50" rx="8" fill="#d1ebe1"/>
+<text x="268.5" y="169.35" text-anchor="middle" fill="#135750" font-size="21" font-weight="bold">−19</text>
+<rect x="338" y="137" width="105" height="50" rx="8" fill="#e5ebef"/>
+<text x="390.5" y="169.35" text-anchor="middle" fill="#17354b" font-size="21" font-weight="bold">−18</text>
+<rect x="460" y="137" width="105" height="50" rx="8" fill="#e5ebef"/>
+<text x="512.5" y="169.35" text-anchor="middle" fill="#17354b" font-size="21" font-weight="bold">−17</text>
+<rect x="582" y="137" width="105" height="50" rx="8" fill="#e5ebef"/>
+<text x="634.5" y="169.35" text-anchor="middle" fill="#17354b" font-size="21" font-weight="bold">−16</text>
+<rect x="704" y="137" width="105" height="50" rx="8" fill="#e5ebef"/>
+<text x="756.5" y="169.35" text-anchor="middle" fill="#17354b" font-size="21" font-weight="bold">−15</text>
+<text x="31" y="243" text-anchor="start" fill="#17354b" font-size="18" font-weight="bold">Opposite strip</text>
+<rect x="216" y="211" width="105" height="50" rx="8" fill="#f8e0d2"/>
+<text x="268.5" y="243.35" text-anchor="middle" fill="#963c1c" font-size="21" font-weight="bold">10</text>
+<rect x="338" y="211" width="105" height="50" rx="8" fill="#e5ebef"/>
+<text x="390.5" y="243.35" text-anchor="middle" fill="#17354b" font-size="21" font-weight="bold">11</text>
+<rect x="460" y="211" width="105" height="50" rx="8" fill="#e5ebef"/>
+<text x="512.5" y="243.35" text-anchor="middle" fill="#17354b" font-size="21" font-weight="bold">12</text>
+<rect x="582" y="211" width="105" height="50" rx="8" fill="#e5ebef"/>
+<text x="634.5" y="243.35" text-anchor="middle" fill="#17354b" font-size="21" font-weight="bold">13</text>
+<rect x="704" y="211" width="105" height="50" rx="8" fill="#e5ebef"/>
+<text x="756.5" y="243.35" text-anchor="middle" fill="#17354b" font-size="21" font-weight="bold">14</text>
+<text x="31" y="305" text-anchor="start" fill="#17354b" font-size="18" font-weight="bold">At −18 a second multiplier can match the change</text>
+<text x="31" y="335" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">Indeed 88 × (−18) ≡ 11. Instead choose x ≡ 1 modulo 5, selecting −19.</text>
+<text x="31" y="375" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">Its only possible partner is 10, a multiple of 5. A unit cannot land there.</text>
+</g></svg>

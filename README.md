@@ -277,6 +277,22 @@ A separate [analysis of sign orbits](working-notes/lucas-frontier/sieve/orbit-ra
 
 ![Two lifts at 29 that become identical after projection.](working-notes/lucas-frontier/sieve/oriented.svg)
 
+**Sampling when the largest prime need not dominate.** For $Q\equiv2\bmod4$ the [uniform proof draft](working-notes/lucas-frontier/sieve/separated-signs.md) handles both root types and every exponent pattern on sufficiently large odd radicals with a fixed number of primes, under a shared power-of-two congruence after removing bounded factors. The [interval proof](working-notes/lucas-frontier/sieve/separated-grid.md) moves just the largest prime coordinate. [Lean](working-notes/lucas-frontier/sieve/GridParity.lean) checks simultaneous approximation and the last counting step. The example uses three primes of 71, 153 and 188 digits.
+
+![Choosing a residue to prevent cancellation at the other boundary.](working-notes/lucas-frontier/sieve/separated-grid.svg)
+
+**Two unbounded index primes.** Two additional arguments handle specific families above the finite cutoff. The [row comparison](working-notes/lucas-frontier/sieve/vandermonde-rows.md) keeps the smaller prime coordinate to detect a change that could disappear on summing all rows. The [order-three calculation](working-notes/lucas-frontier/sieve/cubic-collision.md) resolves certain collisions between the two interval steps. Each has explicit modular hypotheses.
+
+![Two frequencies on a block of consecutive rows.](working-notes/lucas-frontier/sieve/vandermonde-rows.svg)
+
+![The interval lengths left by an order-three rotation.](working-notes/lucas-frontier/sieve/cubic-collision.svg)
+
+**Which index primes can be retained together?** The [fixed-conductor test](working-notes/lucas-frontier/sieve/prescribed-support.md) loses fewer classes at modulus 49. Its [extension to odd prime powers](working-notes/lucas-frontier/sieve/faithful-lift.md) loses just four unit classes at $61^2$ before a separate check for old factors. These results vary one recurrence coefficient and give a prime set depending on the sequence. [Lean](working-notes/lucas-frontier/sieve/CharacterTransfer.lean) verifies the finite differences of one character.
+
+![Newly admitted classes at modulus 49.](working-notes/lucas-frontier/sieve/prescribed-support.svg)
+
+![Comparing the first filter at modulus 3721.](working-notes/lucas-frontier/sieve/faithful-lift.svg)
+
 **Which squarefree result would finish the proof?** The [eight-support reduction](working-notes/lucas-frontier/sieve/sample-coverage.md) in Lean shows why, for $Q\equiv2\bmod4$, the earlier small-radical draft covers all 28 additional tests under sampling. For arbitrary admissible coefficients, the five universal drafts would leave 23 such tests alongside squarefree indices.
 
 ![Eight families for the additional indices.](working-notes/lucas-frontier/sieve/sample-coverage.svg)
