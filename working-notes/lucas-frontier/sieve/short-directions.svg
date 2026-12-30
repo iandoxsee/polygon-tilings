@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="932" height="318" viewBox="0 0 932 318">
+<rect width="932" height="318" fill="#f1f7fb"/>
+<text x="24" y="39" fill="#112d47" font-size="26" font-family="DejaVu Sans,sans-serif" font-weight="bold" text-anchor="start">A large step becomes a single step</text>
+<text x="24" y="73" fill="#112d47" font-size="18" font-family="DejaVu Sans,sans-serif" font-weight="normal" text-anchor="start">p = 157, q = 313, T = 979. The two lengths after projection are 40 and 6.</text>
+<text x="24" y="121" fill="#112d47" font-size="17" font-family="DejaVu Sans,sans-serif" font-weight="bold" text-anchor="start">Original steps</text>
+<text x="24" y="218" fill="#112d47" font-size="17" font-family="DejaVu Sans,sans-serif" font-weight="bold" text-anchor="start">After doubling</text>
+<circle cx="200.6" cy="111" r="3.3" fill="#047875"/>
+<circle cx="209.2" cy="111" r="3.3" fill="#047875"/>
+<circle cx="217.8" cy="111" r="3.3" fill="#047875"/>
+<circle cx="226.4" cy="111" r="3.3" fill="#047875"/>
+<circle cx="235.0" cy="111" r="3.3" fill="#047875"/>
+<circle cx="243.6" cy="111" r="3.3" fill="#047875"/>
+<circle cx="252.2" cy="111" r="3.3" fill="#047875"/>
+<circle cx="260.8" cy="111" r="3.3" fill="#047875"/>
+<circle cx="269.4" cy="111" r="3.3" fill="#047875"/>
+<circle cx="278.0" cy="111" r="3.3" fill="#047875"/>
+<circle cx="286.6" cy="111" r="3.3" fill="#047875"/>
+<circle cx="295.2" cy="111" r="3.3" fill="#047875"/>
+<circle cx="303.8" cy="111" r="3.3" fill="#047875"/>
+<circle cx="312.4" cy="111" r="3.3" fill="#047875"/>
+<circle cx="321.0" cy="111" r="3.3" fill="#047875"/>
+<circle cx="329.6" cy="111" r="3.3" fill="#047875"/>
+<circle cx="338.2" cy="111" r="3.3" fill="#047875"/>
+<circle cx="346.79999999999995" cy="111" r="3.3" fill="#047875"/>
+<circle cx="355.4" cy="111" r="3.3" fill="#047875"/>
+<circle cx="364.0" cy="111" r="3.3" fill="#047875"/>
+<circle cx="372.6" cy="111" r="3.3" fill="#047875"/>
+<circle cx="381.2" cy="111" r="3.3" fill="#047875"/>
+<circle cx="389.79999999999995" cy="111" r="3.3" fill="#047875"/>
+<circle cx="398.4" cy="111" r="3.3" fill="#047875"/>
+<circle cx="407.0" cy="111" r="3.3" fill="#047875"/>
+<circle cx="415.6" cy="111" r="3.3" fill="#047875"/>
+<circle cx="424.2" cy="111" r="3.3" fill="#047875"/>
+<circle cx="432.79999999999995" cy="111" r="3.3" fill="#047875"/>
+<circle cx="441.4" cy="111" r="3.3" fill="#047875"/>
+<circle cx="450.0" cy="111" r="3.3" fill="#047875"/>
+<circle cx="458.59999999999997" cy="111" r="3.3" fill="#047875"/>
+<circle cx="467.2" cy="111" r="3.3" fill="#047875"/>
+<circle cx="475.8" cy="111" r="3.3" fill="#047875"/>
+<circle cx="484.4" cy="111" r="3.3" fill="#047875"/>
+<circle cx="493.0" cy="111" r="3.3" fill="#047875"/>
+<circle cx="501.59999999999997" cy="111" r="3.3" fill="#047875"/>
+<circle cx="510.2" cy="111" r="3.3" fill="#047875"/>
+<circle cx="518.8" cy="111" r="3.3" fill="#047875"/>
+<circle cx="527.4" cy="111" r="3.3" fill="#047875"/>
+<circle cx="536.0" cy="111" r="3.3" fill="#047875"/>
+<text x="192" y="139" fill="#047875" font-size="15" font-family="DejaVu Sans,sans-serif" font-weight="normal" text-anchor="start">1, 2, 3, …, 40</text>
+<text x="192" y="167" fill="#a63c22" font-size="17" font-family="DejaVu Sans,sans-serif" font-weight="bold" text-anchor="start">157</text>
+<text x="267" y="167" fill="#a63c22" font-size="17" font-family="DejaVu Sans,sans-serif" font-weight="bold" text-anchor="start">1</text>
+<text x="342" y="167" fill="#a63c22" font-size="17" font-family="DejaVu Sans,sans-serif" font-weight="bold" text-anchor="start">158</text>
+<text x="417" y="167" fill="#a63c22" font-size="17" font-family="DejaVu Sans,sans-serif" font-weight="bold" text-anchor="start">2</text>
+<text x="492" y="167" fill="#a63c22" font-size="17" font-family="DejaVu Sans,sans-serif" font-weight="bold" text-anchor="start">159</text>
+<text x="567" y="167" fill="#a63c22" font-size="17" font-family="DejaVu Sans,sans-serif" font-weight="bold" text-anchor="start">3</text>
+<circle cx="209.2" cy="208" r="3.3" fill="#047875"/>
+<circle cx="226.4" cy="208" r="3.3" fill="#047875"/>
+<circle cx="243.6" cy="208" r="3.3" fill="#047875"/>
+<circle cx="260.8" cy="208" r="3.3" fill="#047875"/>
+<circle cx="278.0" cy="208" r="3.3" fill="#047875"/>
+<circle cx="295.2" cy="208" r="3.3" fill="#047875"/>
+<circle cx="312.4" cy="208" r="3.3" fill="#047875"/>
+<circle cx="329.6" cy="208" r="3.3" fill="#047875"/>
+<circle cx="346.79999999999995" cy="208" r="3.3" fill="#047875"/>
+<circle cx="364.0" cy="208" r="3.3" fill="#047875"/>
+<circle cx="381.2" cy="208" r="3.3" fill="#047875"/>
+<circle cx="398.4" cy="208" r="3.3" fill="#047875"/>
+<circle cx="415.6" cy="208" r="3.3" fill="#047875"/>
+<circle cx="432.79999999999995" cy="208" r="3.3" fill="#047875"/>
+<circle cx="450.0" cy="208" r="3.3" fill="#047875"/>
+<circle cx="467.2" cy="208" r="3.3" fill="#047875"/>
+<circle cx="484.4" cy="208" r="3.3" fill="#047875"/>
+<circle cx="501.59999999999997" cy="208" r="3.3" fill="#047875"/>
+<circle cx="518.8" cy="208" r="3.3" fill="#047875"/>
+<circle cx="536.0" cy="208" r="3.3" fill="#047875"/>
+<circle cx="553.2" cy="208" r="3.3" fill="#047875"/>
+<circle cx="570.4" cy="208" r="3.3" fill="#047875"/>
+<circle cx="587.5999999999999" cy="208" r="3.3" fill="#047875"/>
+<circle cx="604.8" cy="208" r="3.3" fill="#047875"/>
+<circle cx="622.0" cy="208" r="3.3" fill="#047875"/>
+<circle cx="639.2" cy="208" r="3.3" fill="#047875"/>
+<circle cx="656.4" cy="208" r="3.3" fill="#047875"/>
+<circle cx="673.5999999999999" cy="208" r="3.3" fill="#047875"/>
+<circle cx="690.8" cy="208" r="3.3" fill="#047875"/>
+<circle cx="708.0" cy="208" r="3.3" fill="#047875"/>
+<circle cx="725.1999999999999" cy="208" r="3.3" fill="#047875"/>
+<circle cx="742.4" cy="208" r="3.3" fill="#047875"/>
+<circle cx="759.6" cy="208" r="3.3" fill="#047875"/>
+<circle cx="776.8" cy="208" r="3.3" fill="#047875"/>
+<circle cx="794.0" cy="208" r="3.3" fill="#047875"/>
+<circle cx="811.1999999999999" cy="208" r="3.3" fill="#047875"/>
+<circle cx="828.4" cy="208" r="3.3" fill="#047875"/>
+<circle cx="845.6" cy="208" r="3.3" fill="#047875"/>
+<circle cx="862.8" cy="208" r="3.3" fill="#047875"/>
+<circle cx="880.0" cy="208" r="3.3" fill="#047875"/>
+<text x="192" y="236" fill="#047875" font-size="15" font-family="DejaVu Sans,sans-serif" font-weight="normal" text-anchor="start">2, 4, 6, …, 80</text>
+<text x="192" y="264" fill="#a63c22" font-size="17" font-family="DejaVu Sans,sans-serif" font-weight="bold" text-anchor="start">1</text>
+<text x="267" y="264" fill="#a63c22" font-size="17" font-family="DejaVu Sans,sans-serif" font-weight="bold" text-anchor="start">2</text>
+<text x="342" y="264" fill="#a63c22" font-size="17" font-family="DejaVu Sans,sans-serif" font-weight="bold" text-anchor="start">3</text>
+<text x="417" y="264" fill="#a63c22" font-size="17" font-family="DejaVu Sans,sans-serif" font-weight="bold" text-anchor="start">4</text>
+<text x="492" y="264" fill="#a63c22" font-size="17" font-family="DejaVu Sans,sans-serif" font-weight="bold" text-anchor="start">5</text>
+<text x="567" y="264" fill="#a63c22" font-size="17" font-family="DejaVu Sans,sans-serif" font-weight="bold" text-anchor="start">6</text>
+<text x="24" y="297" fill="#112d47" font-size="18" font-family="DejaVu Sans,sans-serif" font-weight="normal" text-anchor="start">The orange residues advance by one because 2 × 157 ≡ 1 modulo 313.</text>
+</svg>

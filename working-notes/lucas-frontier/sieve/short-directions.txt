@@ -1,0 +1,7 @@
+small prime pairs 1953, full tests 33
+denominator 60 initial 3840 left 53
+denominator 120 initial 53 left 11
+denominator 90 initial 11 left 9
+denominator 84 initial 9 left 5
+denominator 132 initial 5 left 1
+denominator 156 initial 1 left 0

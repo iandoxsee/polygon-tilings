@@ -6,6 +6,21 @@ In the Lucas sequence $U_0=0$, $U_1=1$, $U_{n+2}=PU_{n+1}-QU_n$, ask whether a p
 
 An old prime can occur again. A new prime with an odd exponent cannot be cancelled by multiplying by earlier terms. This explains the link to square products. The original [Lean theorem](../lean/proof.md) gives a witness at **every** $n\ge13$ when both coefficients are odd and $P^2>4Q$. Here we investigate what survives when we leave that setting.
 
+**Lucas sequences · When three tests all go silent**
+
+For one [explicit prime set](sieve/cancellation.md) the first three starting multipliers keep every one of 147,456 interior grid candidates at every exponent of the repeated prime. Twenty comparisons starting at 5 reject all of them. With twelve more comparisons starting at 4, the grid positions have pairwise distinct vectors. This is a counterexample to a proposed shortcut. It supplies no counterexample to the Lucas witness conjecture.
+
+![Changing the multiplier breaks a cancellation among 625 prime factors.](sieve/cancellation.svg)
+
+The [new Lean package](sieve/grid-lean.md) proves that a full prefix always cancels at mixed odd conductors. It also checks how the squarefree base and single-prime grid tests imply the zero-target conclusion through arbitrary powers. Those input tests remain separate proof obligations.
+
+![The full prefix cancels by filtering two primes at a time.](sieve/grid-lean.svg)
+
+The [two-prime argument](sieve/short-directions.md) excludes the inverse target for several infinite families, including twin primes with product above 15. The [character argument](sieve/three-anchors.md) uses earlier cyclotomic values at primes already in the index to certify whole families of higher indices. It includes the real-root example $P=2,Q=-625$ under explicit prime conditions. Both are proof drafts for review. Ian Doxsee used Astra 6.3 extensively.
+
+![Two interval directions become small simultaneously.](sieve/short-directions.svg)
+![The three equations are inconsistent for all choices of exponents.](sieve/three-anchors.svg)
+
 **Lucas sequences · Why arbitrarily high powers can be easier**
 
 For $N$ odd with at least two distinct prime divisors, the [grid argument](sieve/grid.md) removes a repeated prime and tests the same cutoff one level down. Two different removals can pin down that cutoff completely. One removal leaves periodic tests in the exponent. For $Q\equiv2\bmod4$ this gives the proposed witness at $N,2N>30$ whenever the product of the distinct primes is at most 15001, including arbitrary positive powers of 3, 5, 7 and 103 together. The [Lean replay](sieve/spacing-lean.md) checks the arithmetic correction and a congruence step. The exponent calculation is computer-assisted.
