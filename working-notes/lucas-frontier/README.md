@@ -259,6 +259,24 @@ A separate [analysis of sign orbits](sieve/orbit-rank.md) shows how few square r
 
 ![Two lifts at 29 that become identical after projection.](sieve/oriented.svg)
 
+**Lucas sequences and repeated primes.** Four proof drafts for review, developed with extensive use of Astra 6.3. A witness is a prime outside the discriminant dividing the term to odd valuation at its first appearance. [Eight Lean checks](sieve/overlap-descent-lean.txt) cover selected steps. The arithmetic arguments still require review.
+
+* [Measuring both exponents at the larger prime](sieve/larger-digit.md) treats odd coefficients with complex roots, subject to the stated tests and size conditions. It handles every positive exponent at the smaller prime once the larger one occurs at least twice.
+
+![A bound at the larger prime selects one of the candidate lifts](sieve/larger-digit.svg)
+
+* [Recovering every overlap](sieve/lower-overlap.md) determines the full parity table from two shorter prefixes and a character when the largest prime returns to odd order.
+
+![Counting each directed edge at its larger endpoint](sieve/lower-overlap.svg)
+
+* [Five excluded neighborhoods](sieve/character-gaps.md) uses that character to rule out cutoffs near zero, one sixth, one quarter, one third and one half. The bound is uniform in the number of index primes in this returning case.
+
+![Two multipliers with different characters send the three added positions inside the prefix](sieve/character-gaps.svg)
+
+* [Two additive differences](sieve/two-differences.md) weakens the required symmetry bound for a growing number of index primes when the product of the other primes is comparable to the largest. A substantial symmetry assumption remains.
+
+![Two orders of taking differences give the same array](sieve/two-differences.svg)
+
 **Lucas sequences with unbounded exponents.** These are proof drafts for review, prepared with extensive use of Astra 6.3. Take nonzero coprime coefficients in $U_{j+2}=PU_{j+1}-QU_j$, starting at $0,1$. A witness is a prime outside $P^2-4Q$ first dividing the sequence to odd order at the indicated index, with no earlier occurrence.
 
 For $Q\equiv2\bmod4$, the [determinant argument](sieve/rotation-determinant.md) gives a witness at every $2^c N$, $c\ge0$, with odd radical $\operatorname{rad}N=Mq$, $M>1$ and $q$ prime, when $(q-1)/t_q\ge 2r$ and $q>\max(200rM,(3M)^{r/(r-1)})$ for some integer $r\ge2$. The period $t_q$ is computed at $q$ alone. There is no cap on the number of primes in $M$. A [large minor](sieve/rotation-determinant.md#a-stronger-bound-from-a-large-minor) gives a further tradeoff.

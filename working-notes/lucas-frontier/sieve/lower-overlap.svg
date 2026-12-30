@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="295" viewBox="0 0 780 295">
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#0a7c69"/></marker></defs>
+<rect width="780" height="295" fill="#f5f8fc"/>
+<g font-family="sans-serif" text-anchor="middle" fill="#122f4b">
+<text x="390" y="31" font-size="19">Multiplication by 2 modulo 11, identifying opposite residues</text>
+<rect x="44" y="57" width="565" height="153" rx="10" fill="#def0ea"/>
+<g stroke="#0a7c69" fill="none" stroke-width="3" marker-end="url(#arrow)">
+<path d="M128 147 H210"/><path d="M257 140 Q387 23 519 140"/><path d="M520 147 H437"/>
+</g>
+<g font-size="19">
+<circle cx="106" cy="147" r="21" fill="#fff"/><text x="106" y="154">1</text>
+<circle cx="234" cy="147" r="21" fill="#fff"/><text x="234" y="154">2</text>
+<circle cx="414" cy="147" r="21" fill="#fff"/><text x="414" y="154">3</text>
+<circle cx="543" cy="147" r="21" fill="#fff"/><text x="543" y="154">4</text>
+<circle cx="688" cy="147" r="21" fill="#e7e6e3"/><text x="688" y="154">5</text>
+</g>
+<g font-size="15"><text x="234" y="194">1 edge</text><text x="543" y="194">2 edges</text><text x="688" y="194">Outside</text></g>
+<text x="390" y="244" font-size="17">Keep edges inside the prefix through 4. Count each at its larger endpoint.</text>
+<text x="390" y="271" font-size="17">The overlap is 3, giving parity 1.</text>
+</g></svg>

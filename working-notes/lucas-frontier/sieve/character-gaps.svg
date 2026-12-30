@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="317" viewBox="0 0 850 317" role="img" aria-labelledby="title desc"><title id="title">Two opposite characters give the same hits</title><desc id="desc">m = 5 × 241. The cutoff at 404 adds three positions beyond one third of m.</desc>
+<rect width="850" height="317" rx="16" fill="#f6f7f2"/>
+<g font-family="DejaVu Sans,sans-serif" fill="#17354b">
+<text x="28" y="42" text-anchor="start" fill="#17354b" font-size="24" font-weight="bold">Two opposite characters give the same hits</text>
+<text x="28" y="76" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">m = 5 × 241. The cutoff at 404 adds three positions beyond one third of m.</text>
+<text x="268" y="115" text-anchor="middle" fill="#17354b" font-size="18" font-weight="bold">402</text>
+<rect x="223" y="128" width="90" height="46" rx="8" fill="#d1ebe1"/>
+<text x="268.0" y="157.65" text-anchor="middle" fill="#135750" font-size="19" font-weight="bold">397</text>
+<rect x="223" y="182" width="90" height="46" rx="8" fill="#d1ebe1"/>
+<text x="268.0" y="211.65" text-anchor="middle" fill="#135750" font-size="19" font-weight="bold">392</text>
+<text x="367" y="115" text-anchor="middle" fill="#17354b" font-size="18" font-weight="bold">403</text>
+<rect x="322" y="128" width="90" height="46" rx="8" fill="#d1ebe1"/>
+<text x="367.0" y="157.65" text-anchor="middle" fill="#135750" font-size="19" font-weight="bold">383</text>
+<rect x="322" y="182" width="90" height="46" rx="8" fill="#d1ebe1"/>
+<text x="367.0" y="211.65" text-anchor="middle" fill="#135750" font-size="19" font-weight="bold">363</text>
+<text x="466" y="115" text-anchor="middle" fill="#17354b" font-size="18" font-weight="bold">404</text>
+<rect x="421" y="128" width="90" height="46" rx="8" fill="#d1ebe1"/>
+<text x="466.0" y="157.65" text-anchor="middle" fill="#135750" font-size="19" font-weight="bold">369</text>
+<rect x="421" y="182" width="90" height="46" rx="8" fill="#d1ebe1"/>
+<text x="466.0" y="211.65" text-anchor="middle" fill="#135750" font-size="19" font-weight="bold">334</text>
+<text x="31" y="157" text-anchor="start" fill="#17354b" font-size="18" font-weight="bold">Multiply by -14</text>
+<rect x="555" y="128" width="252" height="46" rx="8" fill="#f8e0d2"/>
+<text x="681.0" y="156.95" text-anchor="middle" fill="#963c1c" font-size="17" font-weight="bold">Nonsquare mod 241</text>
+<text x="31" y="211" text-anchor="start" fill="#17354b" font-size="18" font-weight="bold">Multiply by -29</text>
+<rect x="555" y="182" width="252" height="46" rx="8" fill="#e5ebef"/>
+<text x="681.0" y="210.95" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">Square mod 241</text>
+<text x="28" y="277" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">Every product returns to the prefix. The overlap law requires opposite parities.</text>
+</g></svg>

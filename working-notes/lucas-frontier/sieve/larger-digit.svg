@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 930 280" role="img" aria-labelledby="h d">
+<title id="h">Spacing between consecutive possible lifts</title>
+<desc id="d">The correct lift at index m lands within one of the true rational cutoff. Other candidates lie a full previous modulus V away. The larger-prime measurement allows at most V divided by three.</desc>
+<rect width="930" height="280" rx="15" fill="#f3f7fa"/>
+<g fill="#163451" font-family="DejaVu Sans,sans-serif">
+<text x="26" y="40" font-size="22" font-weight="bold">One measurement works for either prime</text>
+<text x="26" y="76" font-size="16">After choosing the orientation, possible cutoffs are spaced by the old modulus V.</text>
+<rect x="359" y="110" width="212" height="70" rx="8" fill="#c5e9dc"/>
+<path d="M76 145 H854" stroke-width="2" stroke="#7790a1"/>
+<g stroke="#a54321" stroke-width="4"><path d="M135 134l22 22m0 -22l-22 22 M775 134l22 22m0 -22l-22 22"/></g>
+<circle cx="465" cy="145" r="8" fill="#006766"/>
+<g text-anchor="middle" font-size="16">
+<text x="146" y="194">R − V</text>
+<text x="465" y="203">R</text>
+<text x="786" y="194">R + V</text>
+<text x="465" y="133" fill="#005858">Allowed by q</text>
+</g>
+<text x="26" y="248" font-size="16">The error is at most V / 3 from the rational target. Only its floor R remains.</text>
+</g></svg>
