@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 810 292" width="810" height="292" font-family="system-ui, sans-serif">
+<title>One possible cancellation for a gap of two</title>
+<desc>At q equal to 23, one over s and four over s plus one coincide only at s equal to eight. Other terms still have to cancel.</desc>
+<rect width="810" height="292" rx="16" fill="#f3f7fa"/>
+<g fill="#17324d">
+<text x="30" y="38" font-size="23" font-weight="bold">One partner, one possible starting point</text>
+<text x="30" y="68" font-size="16">Gap 2 · q = 23 · a = 5 · z = 1 · strip exponents 1, 4, 6, 22</text>
+<rect x="580" y="86" width="53" height="130" fill="#bcf0df" rx="8"/>
+<g font-size="18" text-anchor="middle">
+<text x="118" y="110">Start s</text>
+<text x="118" y="153">1 / s</text>
+<text x="118" y="196">4 / (s + 1)</text>
+<text x="200" y="110">1</text>
+<text x="200" y="153">1</text>
+<text x="200" y="196">2</text>
+<text x="258" y="110">2</text>
+<text x="258" y="153">12</text>
+<text x="258" y="196">9</text>
+<text x="316" y="110">3</text>
+<text x="316" y="153">8</text>
+<text x="316" y="196">1</text>
+<text x="374" y="110">4</text>
+<text x="374" y="153">6</text>
+<text x="374" y="196">10</text>
+<text x="432" y="110">5</text>
+<text x="432" y="153">14</text>
+<text x="432" y="196">16</text>
+<text x="490" y="110">6</text>
+<text x="490" y="153">4</text>
+<text x="490" y="196">17</text>
+<text x="548" y="110">7</text>
+<text x="548" y="153">10</text>
+<text x="548" y="196">12</text>
+<text x="606" y="110">8</text>
+<text x="606" y="153">3</text>
+<text x="606" y="196">3</text>
+<text x="664" y="110">9</text>
+<text x="664" y="153">18</text>
+<text x="664" y="196">5</text>
+<text x="722" y="110">10</text>
+<text x="722" y="153">7</text>
+<text x="722" y="196">15</text>
+</g>
+<text x="30" y="248" font-size="17" font-weight="bold">The rows meet only at s = 8 because 3s = 1 modulo 23.</text>
+<text x="30" y="273" font-size="16">This is one collision. Every remaining term would still need a partner.</text>
+</g>
+</svg>

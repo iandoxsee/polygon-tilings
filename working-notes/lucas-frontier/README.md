@@ -259,6 +259,26 @@ A separate [analysis of sign orbits](sieve/orbit-rank.md) shows how few square r
 
 ![Two lifts at 29 that become identical after projection.](sieve/oriented.svg)
 
+**Lucas sequences · When the angle drops out**
+
+For the recurrence $U_{i+2}=PU_{i+1}-QU_i$, a witness is a prime outside the discriminant that first appears at the specified index to odd order. The following are research drafts for coprime nonzero integer coefficients with complex roots and nontorsion root ratio. Ian Doxsee used Astra 6.3 extensively. Independent mathematical review is pending.
+
+* Suppose an odd prime $q$ outside the discriminant first appears at $H$ with odd part at least five. The [period argument](sieve/period-switch.md) gives witnesses at **all $Hq^b$, $b\ge1$**, if the sine units at $q$ have full signature rank. There are also tests with missing signatures. For $q=46489$ this removes the old angle restriction completely. The [Lean parity proof](sieve/PeriodSwitch.lean) and [conditional multiplier proof](sieve/TwoMultipliers.lean) cover finite steps. Reciprocity remains a paper argument.
+
+![Twenty signs for the return from 5 to 205](sieve/period-switch.svg)
+
+* [Translated intervals](sieve/offset-grid.md) remove the angular radius for sufficiently large retained conductors under a simultaneous congruence, including cases without an old prime. The normalization and nonconstant word requirements matter.
+
+![Two translated intervals have four surviving endpoints](sieve/offset-grid.svg)
+
+* Without a signature test, [successive samples](sieve/digit-spacing.md) constrain the leading digits of a hypothetical failure to one common set. The bound concerns continuous angles. It does not exclude an individual sequence.
+
+![An isolated exponent can cancel against a given partner at just one start in this example](sieve/digit-spacing.svg)
+
+* The [smooth-number argument](sieve/smooth-twist.md) removes the exceptional set of primes for a narrower coefficient range. At fixed $H$ the exponent threshold for the small ratio drops from $1/4$ to $1/(4\sqrt e)$.
+
+![How two residues are compared in one progression](sieve/smooth-twist.svg)
+
 **Lucas sequences · A small exceptional set for varying coefficients**
 
 Suppose $q$ first divides a nondegenerate coprime Lucas sequence at $H$, outside the discriminant. The [multiplier sieve](sieve/multiplier-sieve.md) combines the angular test below with Heath-Brown’s quadratic large sieve. Take nonreal roots, odd part of $H$ at least five, $H\le B=o(\log X/\log\log X)$ and $|P|\le q^{(1-\eta)/\varphi(H)}$ for fixed $0<\eta<1$. Apart from at most $X^{o(1)}$ primes $q$ between $X$ and $2X$, **every** such sequence has a witness at every $Hq^b$, $b\ge1$. The exceptional set is shared across the allowed coefficients. This is a proof draft about varying sequences and gives no eventual bound for a fixed sequence. Ian Doxsee used Astra 6.3 extensively.
