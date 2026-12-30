@@ -259,6 +259,26 @@ A separate [analysis of sign orbits](sieve/orbit-rank.md) shows how few square r
 
 ![Two lifts at 29 that become identical after projection.](sieve/oriented.svg)
 
+**Lucas sequences · Denominators that grow with the index**
+
+These four proof drafts concern complex roots. Ian Doxsee used Astra 6.3 extensively. [Fourteen Lean checks](sieve/moving-lifts-lean.txt) cover selected steps. Use the [runner](sieve/verify_moving_lifts.sh) to reproduce them. The full arguments still need independent review.
+
+* [Moving rational cutoffs](sieve/moving-lifts.md). In the returning-prime case with the stated growth conditions, the near-half exclusion now holds simultaneously through denominator $c\log_2\log m$ for each fixed $0<c<2$ and for certain families up to $m^\delta$. Multiplying a denominator by two leaves the bound on possible boundary visits unchanged. Other growing odd parts remain open.
+
+![The allowed starting slopes leave only one candidate step for denominator 28](sieve/moving-lifts.svg)
+
+* [Keeping the direction of each crossing](sieve/directed-lists.md) replaces an arbitrary fixed exponent loss at both lower endpoints by $10/\log\log M$ for sufficiently large $M$ with the specified prime factors. [Combining both arguments](sieve/moving-lifts.md#6-combining-the-two-restrictions) restricts the numerator and denominator of any surviving approximation.
+
+![Only the point at 13 crosses the first multiple](sieve/directed-lists.svg)
+
+* [Projection past a small prime](sieve/projected-thirds.md) removes the growth condition on individual prime factors for the two centers $1/3,2/3$, including when three divides the radical. A bound on the number of prime factors remains.
+
+![Two lifts recover the effect of a missing multiplier](sieve/projected-thirds.svg)
+
+* [Excluding the other reference](sieve/wrong-anchors.md) for odd coefficients and two nonreturning primes rules out three misplaced cutoffs without inversion. The separate witness criterion retains inversion at one prime and reduces the separation exclusions from at most $10l$ to at most $2l$ residues under a larger size bound.
+
+![One extra hit at a displaced sixth](sieve/wrong-anchors.svg)
+
 **Lucas sequences · What changed at the endpoints**
 
 These four proof drafts concern complex roots. Ian Doxsee used Astra 6.3 extensively. [Six Lean results](sieve/folded-lifts-lean.txt) check local steps. The analytic estimates and arithmetic reductions still need independent review.

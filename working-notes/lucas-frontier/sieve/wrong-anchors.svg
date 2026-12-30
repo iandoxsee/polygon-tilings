@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="804" height="256" viewBox="0 0 804 256" role="img" aria-labelledby="title desc">
+<title id="title">The same ten points give odd and even counts</title>
+<desc id="desc">For m equal to 101 times 103, the ten points between 1733 and 1743 become 1,7,...,55. After multiplication by 35 only 55 hits the interval from 1744 to 3467. With multiplier 37 both 49 and 55 hit.</desc>
+<rect width="804" height="256" rx="12" fill="#f4f8fb"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#163247">
+<text x="24" y="34" font-size="21" font-weight="bold">A wrong sixth gives away one extra hit</text>
+<text x="24" y="62" font-size="15">At m = 101 × 103, rescale the ten points from 1734 to 1743 by x = 6j − m.</text>
+<rect x="132" y="81" width="526" height="125" rx="8" fill="#e0eef4"/>
+<g fill="#fddcc0"><rect x="603" y="122" width="51" height="39" rx="6"/>
+<rect x="550" y="163" width="104" height="39" rx="6"/></g>
+<g font-size="15" text-anchor="middle">
+<text x="75" y="107">x</text><text x="75" y="147">35x</text><text x="75" y="188">37x</text>
+<text y="107" x="158">1</text>
+<text y="107" x="210">7</text><text y="107" x="262">13</text><text y="107" x="314">19</text><text y="107" x="366">25</text><text y="107" x="418">31</text><text y="107" x="470">37</text><text y="107" x="522">43</text><text y="107" x="574">49</text><text y="107" x="628">55</text>
+<text y="147" x="158">35</text><text y="147" x="210">245</text><text y="147" x="262">455</text><text y="147" x="314">665</text><text y="147" x="366">875</text><text y="147" x="418">1085</text><text y="147" x="470">1295</text><text y="147" x="522">1505</text><text y="147" x="574">1715</text><text y="147" x="628">1925</text>
+<text y="188" x="158">37</text><text y="188" x="210">259</text><text y="188" x="262">481</text><text y="188" x="314">703</text><text y="188" x="366">925</text><text y="188" x="418">1147</text><text y="188" x="470">1369</text><text y="188" x="522">1591</text><text y="188" x="574">1813</text><text y="188" x="628">2035</text>
+<text x="725" y="147" font-weight="bold">1 hit</text><text x="725" y="188" font-weight="bold">2 hits</text>
+</g>
+<text x="24" y="236" font-size="15">Orange products lie between 1744 and 3467. The two counts must have the same parity.</text>
+</g></svg>

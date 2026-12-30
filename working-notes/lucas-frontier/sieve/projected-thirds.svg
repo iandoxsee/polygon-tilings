@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="806" height="232" viewBox="0 0 806 232" role="img" aria-labelledby="title desc">
+<title id="title">A nonunit ratio at modulus 33</title>
+<desc id="desc">Six divided by five equals ten modulo eleven. Its lifts to modulus thirty-three are ten, twenty-one and thirty-two. Delete twenty-one to keep both unit lifts.</desc>
+<rect width="806" height="232" rx="14" fill="#f5f8fa"/>
+<g font-family="DejaVu Sans,sans-serif" fill="#16354b">
+<text x="24" y="35" font-weight="bold" font-size="22">Recover a forbidden multiplier by lifting</text>
+<text x="24" y="66" font-size="16">Modulo 11, the ratio 6/5 is 10. Here are all three lifts modulo 33.</text>
+<rect x="24" y="88" rx="8" width="238" height="82" fill="#d3f0e8"/>
+<rect x="284" y="88" rx="8" width="238" height="82" fill="#ffe1d1"/>
+<rect x="544" y="88" rx="8" width="238" height="82" fill="#d3f0e8"/>
+<g text-anchor="middle">
+<g font-weight="bold" font-size="23"><text x="143" y="120">10</text><text x="403" y="120">21</text><text x="663" y="120">32</text></g>
+<g font-size="16"><text x="143" y="150">Keep this unit</text><text x="403" y="150">Delete the multiple of 3</text><text x="663" y="150">Keep this unit</text></g>
+</g><text x="24" y="206" font-size="16">The deleted lift carries the term missing from the original comparison.</text>
+</g></svg>

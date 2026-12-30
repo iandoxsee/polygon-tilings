@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="804" height="240" viewBox="0 0 804 240" role="img" aria-labelledby="title desc">
+<title id="title">A single hit at the first crossing</title>
+<desc id="desc">For p equal to 101, Z equal to 17 and multiplier 15, the only odd integer between 101 over 8 and 101 over 7 is 13.</desc>
+<rect width="804" height="240" rx="12" fill="#f5f8fb"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#18364b">
+<text x="24" y="34" font-size="21" font-weight="bold">A single hit at the first crossing</text>
+<text x="24" y="65" font-size="16">Take p = 101 and the odd list through 17. Multiply each position by 15.</text>
+<rect x="374" y="85" width="122" height="89" rx="6" fill="#d2efe7"/>
+<path d="M66 132 H733 M374 87 V174 M496 87 V174" stroke="#7793a4" stroke-width="1.5"/>
+<g font-size="16" text-anchor="middle">
+<text x="359" y="105" text-anchor="end">101 / 8</text>
+<text x="510" y="105" text-anchor="start">101 / 7</text>
+<g fill="#2779a0">
+<circle cx="126" cy="132" r="5"/><circle cx="263" cy="132" r="5"/><circle cx="400" cy="132" r="7" fill="#00806a"/><circle cx="537" cy="132" r="5"/><circle cx="674" cy="132" r="5"/>
+</g>
+<text x="126" y="161">9</text><text x="263" y="161">11</text><text x="400" y="161" font-weight="bold">13</text><text x="537" y="161">15</text><text x="674" y="161">17</text>
+</g>
+<text x="24" y="211" font-size="16">Only 13 lands closer to zero. Its new distance is |15 × 13 − 202| = 7.</text>
+</g>
+</svg>

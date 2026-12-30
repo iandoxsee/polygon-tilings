@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="816" height="266" viewBox="0 0 816 266" role="img" aria-labelledby="title">
+<title id="title">Denominators 20, 28 and 36 have at most one possible pair of slopes at a boundary.</title>
+<rect width="816" height="266" rx="14" fill="#f5f8fa"/>
+<g font-family="DejaVu Sans,sans-serif" fill="#17364e" font-size="16">
+<text x="24" y="35" font-size="22" font-weight="bold">Which slopes can land on a boundary?</text>
+<text x="24" y="64">The slope must be a multiple of the denominator and below the starting slope.</text>
+<g font-weight="bold"><text x="24" y="100">Denominator</text><text x="189" y="100">Odd part</text><text x="310" y="100">Start</text><text x="427" y="100">Possible last step into a tie</text></g>
+<rect x="18" y="111" width="780" height="32" rx="6" fill="#d7f1eb"/>
+<rect x="18" y="148" width="780" height="32" rx="6" fill="#ffdfcc"/>
+<rect x="18" y="185" width="780" height="32" rx="6" fill="#d7f1eb"/>
+<g text-anchor="middle" font-weight="bold">
+<text x="76" y="133">20</text><text x="224" y="133">5</text><text x="330" y="133">16</text>
+<text x="76" y="170">28</text><text x="224" y="170">7</text><text x="330" y="170">32</text>
+<text x="76" y="207">36</text><text x="224" y="207">9</text><text x="330" y="207">32</text>
+</g>
+<text x="427" y="133">None</text><text x="427" y="170">Only 29 → 28</text><text x="427" y="207">None</text>
+<text x="24" y="248">Multiplying the denominator by a power of two preserves the count of candidates.</text>
+</g></svg>
