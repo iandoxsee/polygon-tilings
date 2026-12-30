@@ -49,6 +49,8 @@ $$
 $$
 The last equality uses $D_h^{\ell+1}=C_h$ in the residue field and the oddness of $\ell^{v-1}$. On the other hand every prime $\lambda\mid y$ satisfies $\lambda\equiv(\Delta/\lambda)\bmod n$ by exact order, so $y\equiv(\Delta/y)\bmod n$. Comparing the two expressions modulo $\ell$ proves (1), since the two signs are distinct there.
 
+**Relation to earlier work.** For the family at $P=10$ below and its extension in §4, [the earlier prime-block test](three-anchors.md#2-a-character-at-every-prime-dividing-the-odd-conductor) already gives the contradiction at 17 alone. Indeed the cofactor has at least two odd primes, so its symbol must be positive. The calculation here gives an alternative derivation and an explicit evaluation for a family of indices. We do not count it as an improvement on that general test.
+
 ## 3. Two applications
 
 **For $P=8$**, $(\Delta/y)=(y/13)=1$. Indeed $C_n\equiv4^{\varphi(n)}\bmod13$ at the repeated root, since $\Phi_n(1)=1$. Both signs of $4^{j_n}$ are squares there. For $\ell=5,29$ we have $P^2/3-2\equiv1,0$ respectively modulo $\ell$. Hence
@@ -137,3 +139,5 @@ $$
 All quantities here are units since $\ell\nmid yQX$. Multiply by $Q^{j_s/2}$, whose residue is $(Q/\ell)^{j_h}$. This cancels the factor from $Q$ in $N A_h$. As $y\equiv(\Delta/y)\bmod\ell$ we obtain (3) with $c=\varepsilon(\Delta/y)$.
 
 This argument requires the positive primitive square supplied by the return theorem. For nonreal roots it gives the same **conditional** test if $C_n=y^2>0$ with the specified primitive factors. A negative cyclotomic value or a returning prime times a square is outside this deduction. When no eligible inert primes occur the test gives no information.
+
+[InertSign.lean](InertSign.lean) verifies the Frobenius calculation and the two integer sign implications given their reduction and norm hypotheses. See the [axiom log](inert-lean.txt). For the scaled version in §5 use $D=Q^{j_s/2}A_s$, an algebraic integer since $QT^2$ is integral and $j_s$ even. Then $N D=y^2$, so the squarefree multiplier for this scaled version can be supported just on ramified primes by coprimality of the conjugates. At primes dividing $Q$ this follows since $y$ is a unit there. The support statement concerns the multiplier after rescaling.

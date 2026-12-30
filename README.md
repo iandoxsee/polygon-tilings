@@ -24,9 +24,19 @@ At every Fibonacci index from 13 onward, some prime appears for the first time w
 
 ![Two example indices lead to one parity contradiction](working-notes/fibonacci/unrestricted.svg)
 
+**Lucas sequences · Every sufficiently large cube** · [Main proof draft](working-notes/lucas-frontier/sieve/third-power.md) · [Two signs](working-notes/lucas-frontier/sieve/odd-phase.md) · [Higher powers of two](working-notes/lucas-frontier/sieve/four-q.md)
+
+For each fixed nondegenerate Lucas sequence with coprime nonzero integer coefficients, our draft gives a new prime outside the discriminant occurring to odd order at every sufficiently large index where **each prime occurs at least twice and the largest at least three times**. The earlier three-copy argument required a common prime with $Q$. The starting point depends on the sequence.
+
+![Three copies of the largest prime](working-notes/lucas-frontier/sieve/third-power.svg)
+
+For [squarefree indices with nonreal roots](working-notes/lucas-frontier/sieve/moving-gap.md), the new tests permit missing signatures and remove the generator requirement. They still leave cases open, including products of two primes. The [Lean sign contradiction](working-notes/lucas-frontier/sieve/OddPhase.lean) and [Lean Frobenius calculation](working-notes/lucas-frontier/sieve/InertSign.lean) check intermediate steps. The number-field and height arguments await independent review.
+
+![How a short period constrains the possible divisors](working-notes/lucas-frontier/sieve/moving-gap.svg)
+
 **Lucas sequences · Can one more sign rule out a square?** · [Inverse character](working-notes/lucas-frontier/sieve/inverse-orbit.md) · [Second conductor](working-notes/lucas-frontier/sieve/second-conductor.md) · [Squarefree tests](working-notes/lucas-frontier/sieve/opposite-sign.md) · [Inert primes](working-notes/lucas-frontier/sieve/inert-sign.md)
 
-For a fixed sequence, our proof draft lowers the largest prime’s required multiplicity from four to **three** when the index shares a prime with $Q$ and every other prime occurs at least twice. This applies to all sufficiently large such indices. A second space of square roots supplies the extra information.
+For a fixed sequence, our proof draft lowers the largest prime’s required multiplicity from four to **three** when the index shares a prime with $Q$ and every other prime occurs at least twice. The newer proof above removes the shared-prime restriction. A second space of square roots supplies the extra information.
 
 ![How a second space increases the number of comparisons](working-notes/lucas-frontier/sieve/inverse-orbit.svg)
 

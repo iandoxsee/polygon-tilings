@@ -1,0 +1,6 @@
+'FirstPrimes.InertSign.inert_conjugation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.InertSign.inert_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.InertSign.frobenius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.InertSign.signed_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.InertSign.common_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.InertSign.unscaled_test' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'FirstPrimes.OddPhase.companion' depends on axioms: [propext]
+'FirstPrimes.OddPhase.cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.OddPhase.endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.OddPhase.impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
