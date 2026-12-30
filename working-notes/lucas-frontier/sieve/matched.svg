@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="413" viewBox="0 0 850 413" role="img" aria-labelledby="title desc"><title id="title">The largest prime reveals a missing parity</title><desc id="desc">At N = 3qᵉ, the trace reduces to −1 at q. The sign interval fixes the twist.</desc>
+<rect width="850" height="413" rx="16" fill="#f6f7f2"/>
+<g font-family="DejaVu Sans,sans-serif" fill="#17354b">
+<text x="28" y="42" text-anchor="start" fill="#17354b" font-size="24" font-weight="bold">The largest prime reveals a missing parity</text>
+<text x="28" y="76" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">At N = 3qᵉ, the trace reduces to −1 at q. The sign interval fixes the twist.</text>
+<text x="30" y="117" text-anchor="start" fill="#17354b" font-size="19" font-weight="bold">If there is no witness and the signs match</text>
+<rect x="31" y="144" width="227" height="60" rx="8" fill="#e5ebef"/>
+<text x="144.5" y="181.0" text-anchor="middle" fill="#17354b" font-size="20" font-weight="bold">Valuation of D₁</text>
+<text x="277" y="182" text-anchor="middle" fill="#17354b" font-size="25" font-weight="bold">=</text>
+<rect x="299" y="144" width="301" height="60" rx="8" fill="#e5ebef"/>
+<text x="449.5" y="181.0" text-anchor="middle" fill="#17354b" font-size="20" font-weight="bold">Valuation of 1 + cη₁</text>
+<text x="715" y="182" text-anchor="middle" fill="#17354b" font-size="19" font-weight="bold">modulo 2</text>
+<rect x="30" y="239" width="383" height="50" rx="8" fill="#d1ebe1"/>
+<text x="221.5" y="271.0" text-anchor="middle" fill="#135750" font-size="20" font-weight="bold">c = 0 or −1</text>
+<rect x="434" y="239" width="383" height="50" rx="8" fill="#f8e0d2"/>
+<text x="625.5" y="271.0" text-anchor="middle" fill="#963c1c" font-size="20" font-weight="bold">c = 1</text>
+<text x="221" y="328" text-anchor="middle" fill="#17354b" font-size="20" font-weight="bold">q cannot return</text>
+<text x="625" y="328" text-anchor="middle" fill="#17354b" font-size="20" font-weight="bold">q must return</text>
+<text x="424" y="389" text-anchor="middle" fill="#17354b" font-size="18" font-weight="bold">Violation of either requirement gives a new prime of odd valuation.</text>
+</g></svg>

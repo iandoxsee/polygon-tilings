@@ -24,6 +24,21 @@ At every Fibonacci index from 13 onward, some prime appears for the first time w
 
 ![Two example indices lead to one parity contradiction](working-notes/fibonacci/unrestricted.svg)
 
+**Lucas sequences · Why arbitrarily high powers can be easier**
+
+For $N$ odd with at least two distinct prime divisors, the [grid argument](working-notes/lucas-frontier/sieve/grid.md) removes a repeated prime and tests the same cutoff one level down. Two different removals can pin down that cutoff completely. One removal leaves periodic tests in the exponent. For $Q\equiv2\bmod4$ this gives the proposed witness at $N,2N>30$ whenever the product of the distinct primes is at most 15001, including arbitrary positive powers of 3, 5, 7 and 103 together. The [Lean replay](working-notes/lucas-frontier/sieve/spacing-lean.md) checks the arithmetic correction and a congruence step. The exponent calculation is computer-assisted.
+
+![The two ways to lower a conductor of 225 leave only extreme cutoffs.](working-notes/lucas-frontier/sieve/grid.svg)
+
+A [two-prime criterion](working-notes/lucas-frontier/sieve/two-prime-separation.md) separates every pair of cells subject to size and binary rank conditions. A [gap theorem](working-notes/lucas-frontier/sieve/fold-gap.md) separates nearby cells when the largest prime repeats and the lower conductor separates every cell.
+
+![Two labels can coincide at the large prime but separate at the original modulus.](working-notes/lucas-frontier/sieve/two-prime-separation.svg)
+![A larger multiplier distinguishes a reflected pair.](working-notes/lucas-frontier/sieve/fold-gap.svg)
+
+The [returning-prime test and descent calculations](working-notes/lucas-frontier/sieve/matched.md) extend the proposed range for all admissible Lucas sequences from 31–500 to **31–606**. These proof drafts rely on the earlier arithmetic and geometric arguments. Independent human review remains important. Ian Doxsee used Astra 6.3 extensively.
+
+![The parity of the returning prime in the remaining sign cell.](working-notes/lucas-frontier/sieve/matched.svg)
+
 **Lucas sequences · Can an interval sieve leave no room for a square?**
 
 An angle can move through a whole interval without changing any sign. Treat that interval as one cell. For odd $N$ with at least two distinct prime factors, the [spacing theorem and verifier](working-notes/lucas-frontier/sieve/spacing.md) give a growing lower bound on the separation of surviving cells. Through $N=15001$ the exact comparisons distinguish every cell after identifying the two extreme cells. For $Q\equiv2\bmod4$ the target is absent on all 5,700 such conductors from 21 through 15,001. The draft thus gives witnesses at $N,2N$ in that class for both root types, including 1,373 conductors with repeated factors.

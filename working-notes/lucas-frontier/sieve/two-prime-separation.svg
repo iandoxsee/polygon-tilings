@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="315" viewBox="0 0 880 315">
+<rect width="880" height="315" fill="#f3f7fb"/>
+<text x="24" y="37" fill="#112d47" font-size="26" font-family="DejaVu Sans,sans-serif" font-weight="bold" text-anchor="start">One conductor sees what the other misses</text>
+<text x="24" y="68" fill="#112d47" font-size="18" font-family="DejaVu Sans,sans-serif" font-weight="normal" text-anchor="start">N = 7 × 53. Compare cutoffs 50 and 55. The sieve deletes 53.</text>
+<text x="24" y="112" fill="#112d47" font-size="18" font-family="DejaVu Sans,sans-serif" font-weight="bold" text-anchor="start">Position j</text>
+<rect x="273" y="88" width="92" height="34" rx="6" fill="#dce8f2"/>
+<text x="319" y="112" fill="#112d47" font-size="18" font-family="DejaVu Sans,sans-serif" font-weight="normal" text-anchor="middle">51</text>
+<rect x="383" y="88" width="92" height="34" rx="6" fill="#cde9e5"/>
+<text x="429" y="112" fill="#112d47" font-size="18" font-family="DejaVu Sans,sans-serif" font-weight="normal" text-anchor="middle">52</text>
+<rect x="493" y="88" width="92" height="34" rx="6" fill="#cde9e5"/>
+<text x="539" y="112" fill="#112d47" font-size="18" font-family="DejaVu Sans,sans-serif" font-weight="normal" text-anchor="middle">54</text>
+<rect x="603" y="88" width="92" height="34" rx="6" fill="#dce8f2"/>
+<text x="649" y="112" fill="#112d47" font-size="18" font-family="DejaVu Sans,sans-serif" font-weight="normal" text-anchor="middle">55</text>
+<text x="24" y="155" fill="#112d47" font-size="18" font-family="DejaVu Sans,sans-serif" font-weight="bold" text-anchor="start">Distance mod 53</text>
+<rect x="273" y="131" width="92" height="34" rx="6" fill="#dce8f2"/>
+<text x="319" y="155" fill="#112d47" font-size="18" font-family="DejaVu Sans,sans-serif" font-weight="normal" text-anchor="middle">2</text>
+<rect x="383" y="131" width="92" height="34" rx="6" fill="#cde9e5"/>
+<text x="429" y="155" fill="#112d47" font-size="18" font-family="DejaVu Sans,sans-serif" font-weight="normal" text-anchor="middle">1</text>
+<rect x="493" y="131" width="92" height="34" rx="6" fill="#cde9e5"/>
+<text x="539" y="155" fill="#112d47" font-size="18" font-family="DejaVu Sans,sans-serif" font-weight="normal" text-anchor="middle">1</text>
+<rect x="603" y="131" width="92" height="34" rx="6" fill="#dce8f2"/>
+<text x="649" y="155" fill="#112d47" font-size="18" font-family="DejaVu Sans,sans-serif" font-weight="normal" text-anchor="middle">2</text>
+<text x="24" y="198" fill="#112d47" font-size="18" font-family="DejaVu Sans,sans-serif" font-weight="bold" text-anchor="start">Bit at multiplier 6</text>
+<rect x="273" y="174" width="92" height="34" rx="6" fill="#dce8f2"/>
+<text x="319" y="198" fill="#112d47" font-size="18" font-family="DejaVu Sans,sans-serif" font-weight="normal" text-anchor="middle">1</text>
+<rect x="383" y="174" width="92" height="34" rx="6" fill="#cde9e5"/>
+<text x="429" y="198" fill="#112d47" font-size="18" font-family="DejaVu Sans,sans-serif" font-weight="normal" text-anchor="middle">1</text>
+<rect x="493" y="174" width="92" height="34" rx="6" fill="#cde9e5"/>
+<text x="539" y="198" fill="#112d47" font-size="18" font-family="DejaVu Sans,sans-serif" font-weight="normal" text-anchor="middle">1</text>
+<rect x="603" y="174" width="92" height="34" rx="6" fill="#dce8f2"/>
+<text x="649" y="198" fill="#112d47" font-size="18" font-family="DejaVu Sans,sans-serif" font-weight="normal" text-anchor="middle">1</text>
+<text x="24" y="241" fill="#112d47" font-size="18" font-family="DejaVu Sans,sans-serif" font-weight="bold" text-anchor="start">Bit at multiplier 104</text>
+<rect x="273" y="217" width="92" height="34" rx="6" fill="#dce8f2"/>
+<text x="319" y="241" fill="#112d47" font-size="18" font-family="DejaVu Sans,sans-serif" font-weight="normal" text-anchor="middle">0</text>
+<rect x="383" y="217" width="92" height="34" rx="6" fill="#cde9e5"/>
+<text x="429" y="241" fill="#112d47" font-size="18" font-family="DejaVu Sans,sans-serif" font-weight="normal" text-anchor="middle">1</text>
+<rect x="493" y="217" width="92" height="34" rx="6" fill="#cde9e5"/>
+<text x="539" y="241" fill="#112d47" font-size="18" font-family="DejaVu Sans,sans-serif" font-weight="normal" text-anchor="middle">1</text>
+<rect x="603" y="217" width="92" height="34" rx="6" fill="#dce8f2"/>
+<text x="649" y="241" fill="#112d47" font-size="18" font-family="DejaVu Sans,sans-serif" font-weight="normal" text-anchor="middle">1</text>
+<text x="720" y="112" fill="#006358" font-size="17" font-family="DejaVu Sans,sans-serif" font-weight="bold" text-anchor="start"></text>
+<text x="720" y="155" fill="#006358" font-size="17" font-family="DejaVu Sans,sans-serif" font-weight="bold" text-anchor="start">pairs cancel</text>
+<text x="720" y="198" fill="#006358" font-size="17" font-family="DejaVu Sans,sans-serif" font-weight="bold" text-anchor="start">even sum</text>
+<text x="720" y="241" fill="#9c3c1b" font-size="17" font-family="DejaVu Sans,sans-serif" font-weight="bold" text-anchor="start">odd sum</text>
+<text x="24" y="288" fill="#112d47" font-size="18" font-family="DejaVu Sans,sans-serif" font-weight="normal" text-anchor="start">6 and 104 agree modulo 7. Their different parities rule out a shared vector.</text>
+</svg>

@@ -62,7 +62,7 @@ def sqr(a):
 
 def component(n,m):
     g=cyclo(n)
-    for i in range(1,m):
+    for i in range(1,n):
         if g.bit_length()==m+1:break
         a=1<<i
         t=0
@@ -98,8 +98,12 @@ def audit(n,q,r,b,l0):
         return x
     def times(*a):return reduce(mul,a,1)
     def sqrt(a):
-        t=a
-        for _ in range(m-1):t=sq(t)
+        t=0
+        word=enc(a)
+        while word:
+            i=word.bit_length()-1
+            t^=root_basis[i]
+            word^=1<<i
         assert sq(t)==a
         return t
     def artin(a):
@@ -137,6 +141,10 @@ def audit(n,q,r,b,l0):
     rec=[0]+[inv(1^x) for x in powers[1:]]
     basis=[1]
     for i in range(1,m):basis.append(mul(eta(1),basis[-1]))
+    root_basis=[1]
+    for i in range(1,m):
+        root_basis.append(mul(eta((n+1)//2),root_basis[-1]))
+    assert all(sq(x)==y for x,y in zip(root_basis,basis))
     piv={}
     for i,e in enumerate(basis):
         y=1<<i
@@ -153,17 +161,17 @@ def audit(n,q,r,b,l0):
         return y
     def pack(cols):return sum(enc(x)<<(i*m) for i,x in enumerate(cols))
     def signs(fn):return sum(1<<j for j,a in enumerate(ids) if fn(a))
-    factors=[j for j in range(3,n) if n%j==0 and all(j%k for k in range(2,isqrt(j)+1))]
+    factors=[j for j in range(3,n+1) if n%j==0 and all(j%k for k in range(2,isqrt(j)+1))]
     assert prod(factors)==n
-    tau=min(i for i in range(2,n) if i%(n//q)==1 and pow(i,r,n)==1 and all(pow(i,j,n)!=1 for j in range(1,r)))
+    tau=min(i for i in range(2,n) if (i-1)%(n//q)==0 and pow(i,r,n)==1 and all(pow(i,j,n)!=1 for j in range(1,r)))
     t=next(j for j in factors if b%j!=1)
-    assert b%(n//t)==1 and (q==t or any((tau-s*pow(t,j,n//t))%(n//t)==0 for j in range(d) for s in [-1,1]))
+    assert (b-1)%(n//t)==0 and (q==t or any((tau-s*pow(t,j,n//t))%(n//t)==0 for j in range(d) for s in [-1,1]))
     print('N',n,'residue degree',m,'places',h,flush=True)
     def projected(u,rk):
         order=next(j for j in range(1,d+1) if pow(u,j,n)==1)
         assert order%2
         r=next(i for i in factors if u%i!=1)
-        assert u%(n//r)==1
+        assert (u-1)%(n//r)==0
         chosen=Space([])
         def selected(a):
             g=gcd(a,n)

@@ -117,7 +117,7 @@ def audit(p,Q,r,b0,l):
         i=n%p
         return min(i,p-i)
     def action(q,h):
-        return next(j for j in range(1,p) if gcd(j,p)==1 and j%(p//q)==1 and len({pow(j,u,q) for u in range(q-1)})==h)
+        return next(j for j in range(1,p) if gcd(j,p)==1 and (j-1)%(p//q)==0 and len({pow(j,u,q) for u in range(q-1)})==h)
     gamma=action(Q,r)
     tau=gamma
     assert p==prod(ps) and r%2==1
@@ -261,7 +261,7 @@ def audit(p,Q,r,b0,l):
     else:
         other,=[u for u in ps if (b0-1)%u]
         H=len({pow(b0,i,p) for i in range(d)})
-        assert H%2==1 and b0%(p//other)==1
+        assert H%2==1 and (b0-1)%(p//other)==0
         projected(b0,H,other)
     for q in ps:
         M=p//q
