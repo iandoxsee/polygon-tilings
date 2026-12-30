@@ -22,8 +22,9 @@ For the test at $v$, let $r$ be the other prime modulo $v$. Any one of the follo
 | $q\not\equiv\pm1\bmod p$ and either $q<p^2$ or $150(\lfloor q/p^2\rfloor+1)<p$ | $p$ | Explicit proof below |
 | $q\not\equiv\pm1\bmod p$, $q\le p^C$ for fixed $C>1$, $p$ sufficiently large depending on $C$ | $p$ | [Reciprocal phases](power-gap.md) |
 | $q=4p\pm1$ | $p$ | [Twenty-seven multipliers](fourfold.md) |
+| $p\ge100000$ and $q\not\equiv\pm1\bmod p$, arbitrary $q>p$ | $p$ | [Common remainders](unbounded.md) |
 
-Consequently **no prime needs a test** if $p\le104976$ in the third, fourth or sixth row. These are sufficient conditions. Other proofs can overlap these ranges. The fifth row and its [strengthening to a growing exponent](smooth.md) have **no numerical starting point** here. Choosing $C$ after seeing a pair does not remove that limitation.
+Consequently **no prime needs a test** if $p\le104976$ in the third, fourth, sixth or seventh row. These are sufficient conditions. Other proofs can overlap these ranges. The fifth row and its [strengthening to a growing exponent](smooth.md) have **no numerical starting point** here. Choosing $C$ after seeing a pair does not remove that limitation.
 
 ![Two slopes and the number of positions in each line.](clipped.svg)
 
@@ -60,4 +61,6 @@ lake env lean ../lucas-frontier/sieve/NoWrap.lean
 
 A [further restriction](full-strip.md) for $q\not\equiv\pm1\bmod p$ shows that every surviving list has $\lfloor q/K\rfloor>p^{2-\epsilon}$ for sufficiently large $p$, with no upper bound on $q$.
 
-The prime signature tests, arithmetic reductions and the new analytic and combinatorial theorems have no end-to-end Lean proof. Some remaining issues are the two residue classes for larger $q$, short lists when $q$ grows faster than every fixed power of $p$, and removing the smaller-prime test when the larger one is unavailable. The [quarter argument](rational-centers.md) addresses some interior cutoffs without either test. Nothing here extends the stated conclusions to arbitrary coefficients. Ian Doxsee used Astra 6.3 extensively. ChatGPT and Codex assisted with the proofs, formalization and verification. No priority claim is made.
+The [common remainder proof](unbounded.md) removes the growth condition altogether in the seventh row. Even if both prime tests are dropped, it rules out the two extreme blocks of the folded cutoff under that row's size and residue assumptions.
+
+The prime signature tests, arithmetic reductions and the new analytic and combinatorial theorems have no end-to-end Lean proof. Some remaining issues are the two residue classes for larger $q$, unrestricted $q$ for smaller fixed $p$, and removing the smaller-prime test when the larger one is unavailable. The [quarter argument](rational-centers.md) addresses some interior cutoffs without either test. Nothing here extends the stated conclusions to arbitrary coefficients. Ian Doxsee used Astra 6.3 extensively. ChatGPT and Codex assisted with the proofs, formalization and verification. No priority claim is made.

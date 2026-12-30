@@ -259,6 +259,14 @@ A separate [analysis of sign orbits](sieve/orbit-rank.md) shows how few square r
 
 ![Two lifts at 29 that become identical after projection.](sieve/oriented.svg)
 
+**An explicit lower threshold and no upper comparison.** For $Q\equiv2\bmod4$, $100000\le p<q$ prime and $q\not\equiv\pm1\bmod p$, the [common remainder draft](sieve/unbounded.md) treats every $2^c p^a q^b$ with $c\ge0$ and $a,b\ge1$. Only $p$ needs a [sign test](sieve/two-prime-map.md), waived for $p\le104976$. Two Lean files check parts of the proof. The argument uses the fact that two small remainders must agree if their difference is divisible by a sufficiently large common factor.
+
+![A chain of four denominators with large shared factors](sieve/unbounded.svg)
+
+**More than two index primes.** The [growing-support draft](sieve/growing-overlap.md) uses a single tested prime, which can be smaller than the largest. It allows some coincidences between divisor residues. The hypotheses still require a sufficiently large radical, a bound on the number of distinct primes, and the stated residue and sign conditions.
+
+![Two divisor residues coincide, but the final denominator still constrains the cutoff](sieve/growing-overlap.svg)
+
 **Allowing the comparison exponent to grow.** In the [two-prime problem](sieve/two-prime-map.md) the earlier asymptotic bound allowed $q\le p^C$ for each fixed $C$. The [new proof draft](sieve/smooth.md) allows $C=10^{-4}\log\log p$ for all sufficiently large $p$, still assuming the smaller-prime test, $q\not\equiv\pm1\bmod p$ and $Q\equiv2\bmod4$. The gain is asymptotic. The threshold is far beyond practical examples.
 
 ![Lines with a common starting edge and two different ending edges](sieve/smooth.svg)
