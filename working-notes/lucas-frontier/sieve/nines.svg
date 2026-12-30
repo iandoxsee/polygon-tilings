@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="176" viewBox="0 0 760 176">
+<rect width="760" height="176" fill="#f4f8fa"/>
+<g font-family="sans-serif" text-anchor="middle" fill="#16354b">
+<text x="380" y="30" font-size="19">M = 17 × 23     •     Pair the divisors by multiplying by 17</text>
+<g font-size="18" fill="#006459"><text x="170" y="76">1 → 17</text><text x="590" y="76">23 → 391</text><text x="170" y="106">1 → −1 (mod 9)</text><text x="590" y="106">5 → −5 (mod 9)</text></g>
+<text x="380" y="150" font-size="17">The residue set {1, 4, 5, 8} is stable under negation. No surviving set is.</text>
+</g></svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 234" width="820" height="234" role="img" aria-labelledby="t d">
+<title id="t">The trace determines which cubic is positive</title>
+<desc id="d">From negative to positive Z the signs of Z times Z squared minus three alternate at minus square root of three, zero and square root of three. In the negative regions use the reflected ratio, and in the positive regions the direct ratio.</desc>
+<rect width="820" height="234" rx="12" fill="#f7f9fc"/>
+<g font-family="DejaVu Sans,sans-serif" fill="#19334d">
+<text x="24" y="34" font-size="21" font-weight="bold">Which cubic must be positive?</text>
+<text x="24" y="72" font-size="17">Z</text>
+<path d="M192 66H794" stroke="#19334d" stroke-width="2"/>
+<path d="M341 58v16M493 58v16M645 58v16" stroke="#19334d" stroke-width="2"/>
+<g font-size="16" text-anchor="middle">
+<text x="341" y="51">−√3</text><text x="493" y="51">0</text><text x="645" y="51">√3</text>
+<path d="M192 86h145v63H192zM497 86h144v63H497z" fill="#fce5cb"/>
+<path d="M345 86h144v63H345zM649 86h145v63H649z" fill="#ccece7"/>
+<g font-size="24"><text x="264" y="110">−</text><text x="417" y="110">+</text><text x="569" y="110">−</text><text x="721" y="110">+</text></g>
+<text x="264" y="139">Reflected</text><text x="417" y="139">Direct</text><text x="569" y="139">Reflected</text><text x="721" y="139">Direct</text>
+</g>
+<g font-size="16">
+<text x="24" y="110">Sign of Z(Z² − 3)</text>
+<text x="24" y="139">Comparison</text>
+<text x="24" y="184" font-weight="bold" fill="#0f655f">Direct</text><text x="190" y="184">(Z − 1)(Z² − 3) &gt; 0</text>
+<text x="24" y="213" font-weight="bold" fill="#863d0d">Reflected</text><text x="190" y="213">−(Z + 1)(Z² − 3) &gt; 0</text>
+</g></g></svg>

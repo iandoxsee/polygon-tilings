@@ -259,6 +259,30 @@ A separate [analysis of sign orbits](sieve/orbit-rank.md) shows how few square r
 
 ![Two lifts at 29 that become identical after projection.](sieve/oriented.svg)
 
+**Sampling at stride four.** These are proof drafts for independent review, developed with extensive use of Astra 6.3. Suppose $P,Q$ are coprime nonzero integers with $Q\equiv2\bmod4$. A witness first divides $U_n$ at this index, avoids $P^2-4Q$ and occurs to odd order. Both real and complex roots are allowed.
+
+At $n=8m$, with $m=Mq$ odd squarefree and composite and $q$ its largest prime, the [two floors](sieve/aligned-slopes.md) and [level 24 argument](sieve/twenty-four.md) exclude both signs of a square. A [returning prime](sieve/returning-eight.md) could still obstruct a witness only if $q\equiv\pm1\bmod\operatorname{lcm}(16M,3)$. There is no limit on the number of primes in this test.
+
+![At index 280 the upper and lower counts agree term by term.](sieve/aligned-slopes.svg)
+
+![The two cutoff regions at a multiple of 24.](sieve/twenty-four.svg)
+
+![Real signs control a cubic in the returning-prime argument.](sieve/returning-eight.svg)
+
+The [finite reduction](sieve/returning-blocks.md) gives a witness for **all** larger primes $q$ if $1<M\le88$. In particular the drafts cover every $30<8m\le10^6$ for odd squarefree $m$. The reduction itself works at arbitrary fixed cofactors. Only the [floor comparison](sieve/AlignedSlopes.lean), [level 24 identities](sieve/Level24.lean) and [block identities](sieve/BlockSlope.lean) have been checked in Lean here.
+
+![A whole period can be dropped without changing the test.](sieve/returning-blocks.svg)
+
+**Other strides and prime counts.** At $9M,18M$ with $M>1$ squarefree and prime to six, [divisor counts](sieve/nines.md) give a witness when some prime in $M$ is $\pm1\bmod9$ and its largest prime $q$ is outside $\pm1\bmod(9M/q)$. For arbitrary exponents on any odd radical $Mq$, the [rotation argument](sieve/rotating-mask.md) suffices when $q>12M^2$, $M>1$ and $(q-1)/t_q\ge4$ for the signature period defined there.
+
+![Pairing divisors modulo nine.](sieve/nines.svg)
+
+![A period of the coprimality pattern detects a forbidden rotation.](sieve/rotating-mask.svg)
+
+**Both coefficients odd and roots complex.** The [two-prime argument](sieve/anchored-powers.md) gives a witness for example at every $n=2^c19^a163^b>24\pi Q$ with $c\ge0$ and $a,b\ge1$, assuming a nontorsion root ratio. Other prime pairs require the stated size, congruence and sign hypotheses.
+
+![Intervals beginning or ending at a third give different sets after multiplication.](sieve/anchored-powers.svg)
+
 **A two-prime criterion with six residue classes left.** For $Q\equiv2\bmod4$ and each of the 7,760 primes $20000<p\le104976$, the [combined draft](sieve/two-prime-map.md#six-residue-classes-left-by-the-combined-test) gives a first prime divisor outside the discriminant to odd valuation at every $2^c p^a q^b$ with $a,b\ge1$, $c\ge0$, for larger primes $q$ outside $\pm1$ modulo **both** $8p$ and $12p$. Exactly six invertible classes modulo $24p$ lie outside this criterion. The proof uses [three crossings](sieve/aligned-neighbors.md) and [four and eight crossings](sieve/quarter-neighbors.md). A [finite residue calculation](sieve/quarter-sieve.md) handles six offsets near the quarter point. The larger prime has no upper bound.
 
 ![A three-step sum becomes a middle-third count.](sieve/aligned-neighbors.svg)

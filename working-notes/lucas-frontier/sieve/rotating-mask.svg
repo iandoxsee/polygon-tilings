@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 304" width="800" height="304" role="img" aria-labelledby="title desc">
+<title id="title">The rotation fails in two periods</title>
+<desc id="desc">For modulus 3067 and step 740, the first fifteen entries starting from x equals 3 differ from the shifted entries in ten positions. Two periods exceed the bound of sixteen differences.</desc>
+<rect width="800" height="304" rx="12" fill="#f7f9fc"/>
+<g font-family="DejaVu Sans,sans-serif" fill="#19334d">
+<text x="28" y="38" font-size="23" font-weight="bold">A rotation fails in two periods</text>
+<text x="28" y="68" font-size="16">M = 15    ·    q = 3067    ·    K = 3069    ·    shift = 740</text>
+<text x="28" y="141" font-size="17">F(x)</text>
+<text x="28" y="187" font-size="17">F(x + 740)</text>
+<text x="28" y="102" font-size="15">x</text>
+<text x="170" y="102" font-size="14" text-anchor="middle">3</text>
+<rect x="152" y="114" width="36" height="38" rx="4" fill="#14686d"/><text x="170" y="140" font-size="19" text-anchor="middle" fill="#ffffff">1</text>
+<rect x="152" y="160" width="36" height="38" rx="4" fill="#e1e8f1"/><text x="170" y="186" font-size="19" text-anchor="middle" fill="#19334d">0</text>
+<rect x="152" y="205" width="36" height="6" rx="3" fill="#ba481f"/>
+<text x="211" y="102" font-size="14" text-anchor="middle">4</text>
+<rect x="193" y="114" width="36" height="38" rx="4" fill="#14686d"/><text x="211" y="140" font-size="19" text-anchor="middle" fill="#ffffff">1</text>
+<rect x="193" y="160" width="36" height="38" rx="4" fill="#14686d"/><text x="211" y="186" font-size="19" text-anchor="middle" fill="#ffffff">1</text>
+<text x="252" y="102" font-size="14" text-anchor="middle">5</text>
+<rect x="234" y="114" width="36" height="38" rx="4" fill="#14686d"/><text x="252" y="140" font-size="19" text-anchor="middle" fill="#ffffff">1</text>
+<rect x="234" y="160" width="36" height="38" rx="4" fill="#e1e8f1"/><text x="252" y="186" font-size="19" text-anchor="middle" fill="#19334d">0</text>
+<rect x="234" y="205" width="36" height="6" rx="3" fill="#ba481f"/>
+<text x="293" y="102" font-size="14" text-anchor="middle">6</text>
+<rect x="275" y="114" width="36" height="38" rx="4" fill="#14686d"/><text x="293" y="140" font-size="19" text-anchor="middle" fill="#ffffff">1</text>
+<rect x="275" y="160" width="36" height="38" rx="4" fill="#e1e8f1"/><text x="293" y="186" font-size="19" text-anchor="middle" fill="#19334d">0</text>
+<rect x="275" y="205" width="36" height="6" rx="3" fill="#ba481f"/>
+<text x="334" y="102" font-size="14" text-anchor="middle">7</text>
+<rect x="316" y="114" width="36" height="38" rx="4" fill="#14686d"/><text x="334" y="140" font-size="19" text-anchor="middle" fill="#ffffff">1</text>
+<rect x="316" y="160" width="36" height="38" rx="4" fill="#e1e8f1"/><text x="334" y="186" font-size="19" text-anchor="middle" fill="#19334d">0</text>
+<rect x="316" y="205" width="36" height="6" rx="3" fill="#ba481f"/>
+<text x="375" y="102" font-size="14" text-anchor="middle">8</text>
+<rect x="357" y="114" width="36" height="38" rx="4" fill="#e1e8f1"/><text x="375" y="140" font-size="19" text-anchor="middle" fill="#19334d">0</text>
+<rect x="357" y="160" width="36" height="38" rx="4" fill="#14686d"/><text x="375" y="186" font-size="19" text-anchor="middle" fill="#ffffff">1</text>
+<rect x="357" y="205" width="36" height="6" rx="3" fill="#ba481f"/>
+<text x="416" y="102" font-size="14" text-anchor="middle">9</text>
+<rect x="398" y="114" width="36" height="38" rx="4" fill="#14686d"/><text x="416" y="140" font-size="19" text-anchor="middle" fill="#ffffff">1</text>
+<rect x="398" y="160" width="36" height="38" rx="4" fill="#e1e8f1"/><text x="416" y="186" font-size="19" text-anchor="middle" fill="#19334d">0</text>
+<rect x="398" y="205" width="36" height="6" rx="3" fill="#ba481f"/>
+<text x="457" y="102" font-size="14" text-anchor="middle">10</text>
+<rect x="439" y="114" width="36" height="38" rx="4" fill="#e1e8f1"/><text x="457" y="140" font-size="19" text-anchor="middle" fill="#19334d">0</text>
+<rect x="439" y="160" width="36" height="38" rx="4" fill="#14686d"/><text x="457" y="186" font-size="19" text-anchor="middle" fill="#ffffff">1</text>
+<rect x="439" y="205" width="36" height="6" rx="3" fill="#ba481f"/>
+<text x="498" y="102" font-size="14" text-anchor="middle">11</text>
+<rect x="480" y="114" width="36" height="38" rx="4" fill="#e1e8f1"/><text x="498" y="140" font-size="19" text-anchor="middle" fill="#19334d">0</text>
+<rect x="480" y="160" width="36" height="38" rx="4" fill="#14686d"/><text x="498" y="186" font-size="19" text-anchor="middle" fill="#ffffff">1</text>
+<rect x="480" y="205" width="36" height="6" rx="3" fill="#ba481f"/>
+<text x="539" y="102" font-size="14" text-anchor="middle">12</text>
+<rect x="521" y="114" width="36" height="38" rx="4" fill="#e1e8f1"/><text x="539" y="140" font-size="19" text-anchor="middle" fill="#19334d">0</text>
+<rect x="521" y="160" width="36" height="38" rx="4" fill="#14686d"/><text x="539" y="186" font-size="19" text-anchor="middle" fill="#ffffff">1</text>
+<rect x="521" y="205" width="36" height="6" rx="3" fill="#ba481f"/>
+<text x="580" y="102" font-size="14" text-anchor="middle">13</text>
+<rect x="562" y="114" width="36" height="38" rx="4" fill="#14686d"/><text x="580" y="140" font-size="19" text-anchor="middle" fill="#ffffff">1</text>
+<rect x="562" y="160" width="36" height="38" rx="4" fill="#14686d"/><text x="580" y="186" font-size="19" text-anchor="middle" fill="#ffffff">1</text>
+<text x="621" y="102" font-size="14" text-anchor="middle">14</text>
+<rect x="603" y="114" width="36" height="38" rx="4" fill="#e1e8f1"/><text x="621" y="140" font-size="19" text-anchor="middle" fill="#19334d">0</text>
+<rect x="603" y="160" width="36" height="38" rx="4" fill="#14686d"/><text x="621" y="186" font-size="19" text-anchor="middle" fill="#ffffff">1</text>
+<rect x="603" y="205" width="36" height="6" rx="3" fill="#ba481f"/>
+<text x="662" y="102" font-size="14" text-anchor="middle">15</text>
+<rect x="644" y="114" width="36" height="38" rx="4" fill="#14686d"/><text x="662" y="140" font-size="19" text-anchor="middle" fill="#ffffff">1</text>
+<rect x="644" y="160" width="36" height="38" rx="4" fill="#14686d"/><text x="662" y="186" font-size="19" text-anchor="middle" fill="#ffffff">1</text>
+<text x="703" y="102" font-size="14" text-anchor="middle">16</text>
+<rect x="685" y="114" width="36" height="38" rx="4" fill="#14686d"/><text x="703" y="140" font-size="19" text-anchor="middle" fill="#ffffff">1</text>
+<rect x="685" y="160" width="36" height="38" rx="4" fill="#14686d"/><text x="703" y="186" font-size="19" text-anchor="middle" fill="#ffffff">1</text>
+<text x="744" y="102" font-size="14" text-anchor="middle">17</text>
+<rect x="726" y="114" width="36" height="38" rx="4" fill="#14686d"/><text x="744" y="140" font-size="19" text-anchor="middle" fill="#ffffff">1</text>
+<rect x="726" y="160" width="36" height="38" rx="4" fill="#14686d"/><text x="744" y="186" font-size="19" text-anchor="middle" fill="#ffffff">1</text>
+<text x="28" y="245" font-size="17" fill="#a83913" font-weight="bold">10 mismatches per period</text>
+<text x="28" y="275" font-size="17">Two periods give 20 differences. A symmetry permits at most 16 in total.</text>
+</g>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="790" height="202" viewBox="0 0 790 202">
+<rect width="790" height="202" fill="#f3f8fc"/>
+<g font-family="sans-serif" font-size="16" fill="#18405b">
+<text x="395" y="28" text-anchor="middle" font-size="18">One block at H = 24 and q ≡ 1 (mod 24)</text>
+<text x="30" y="74">Prime q = 97</text><text x="30" y="133">Test q₀ = 49</text>
+<g fill="#335982"><rect x="193" y="50" width="126" height="34"/><rect x="323" y="50" width="126" height="34"/><rect x="453" y="50" width="126" height="34"/><rect x="583" y="50" width="126" height="34"/><rect x="193" y="109" width="126" height="34"/><rect x="323" y="109" width="126" height="34"/></g>
+<g fill="#009475"><rect x="713" y="50" width="6" height="34"/><rect x="453" y="109" width="6" height="34"/></g>
+<g fill="#ffffff" text-anchor="middle"><text x="256" y="74">24</text><text x="386" y="74">24</text><text x="516" y="74">24</text><text x="646" y="74">24</text><text x="256" y="133">24</text><text x="386" y="133">24</text></g>
+<text x="731" y="74">1</text><text x="471" y="133">1</text>
+<text x="395" y="179" text-anchor="middle">Each blue period contributes zero parity. Both blocks leave the same last position.</text>
+</g></svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 318" role="img" aria-labelledby="heading desc">
+<title id="heading">An interval cannot usually jump across its anchor</title>
+<desc id="desc">Modulo 163 the one-third cutoff is 54. Multiplying the three positions 52, 53, 54 by 19 and folding modulo sign gives 10, 29, 48. These positions do not match the required interval 55, 56, 57.</desc>
+<rect width="920" height="318" rx="14" fill="#f5f8fa"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#132c3b">
+<text x="28" y="38" font-size="22" font-weight="bold">Two intervals of length three at the one-third cutoff</text>
+<text x="28" y="68" font-size="16">Opposite pairs modulo 163 are represented by 1 through 81. The cutoff is 54.</text>
+<g stroke="#94a3b8" stroke-width="2"><path d="M225 118 H873 M225 184 H873 M225 250 H873"/></g>
+<path d="M653 86V275" stroke="#667788" stroke-dasharray="5 4" stroke-width="2"/>
+<g font-size="16">
+<text x="28" y="123">Below the cutoff</text>
+<text x="28" y="189">Multiply by 19, fold</text>
+<text x="28" y="255">Required above</text>
+</g>
+<g fill="#006965"><rect x="629" y="108" width="24" height="20" rx="4"/><circle cx="297" cy="184" r="7"/><circle cx="449" cy="184" r="7"/><circle cx="601" cy="184" r="7"/></g>
+<rect x="653" y="240" width="24" height="20" rx="4" fill="#aa4b0b"/>
+<g font-size="16" font-weight="bold">
+<text x="677" y="110" fill="#006965">52, 53, 54</text>
+<g text-anchor="middle" fill="#006965"><text x="297" y="168">10</text><text x="449" y="168">29</text><text x="601" y="168">48</text></g>
+<text x="692" y="239" fill="#aa4b0b">55, 56, 57</text>
+</g>
+<text x="28" y="297" font-size="16">The sets disagree. The moment argument tests every possible interval length at once.</text>
+</g></svg>
