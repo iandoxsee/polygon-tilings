@@ -1,0 +1,2 @@
+'FirstPrimes.ShiftEquation.differentiate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.ShiftEquation.folded' depends on axioms: [propext, Classical.choice, Quot.sound]

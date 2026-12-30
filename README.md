@@ -24,6 +24,20 @@ At every Fibonacci index from 13 onward, some prime appears for the first time w
 
 ![Two example indices lead to one parity contradiction](working-notes/fibonacci/unrestricted.svg)
 
+**Lucas sequences · Can one more sign rule out a square?** · [Inverse character](working-notes/lucas-frontier/sieve/inverse-orbit.md) · [Second conductor](working-notes/lucas-frontier/sieve/second-conductor.md) · [Squarefree tests](working-notes/lucas-frontier/sieve/opposite-sign.md) · [Inert primes](working-notes/lucas-frontier/sieve/inert-sign.md)
+
+For a fixed sequence, our proof draft lowers the largest prime’s required multiplicity from four to **three** when the index shares a prime with $Q$ and every other prime occurs at least twice. This applies to all sufficiently large such indices. A second space of square roots supplies the extra information.
+
+![How a second space increases the number of comparisons](working-notes/lucas-frontier/sieve/inverse-orbit.svg)
+
+For nonreal roots with odd coefficients, a different argument tests indices $pq$ and $2pq$ with $3<p<q$ prime. Both primes can grow together. The draft requires a [binary rank test at the larger prime](working-notes/lucas-frontier/sieve/opposite-sign.md) and sufficiently large $q$. For real roots, [two primes dividing the index](working-notes/lucas-frontier/sieve/inert-sign.md) can sometimes force incompatible signs even at squarefree indices.
+
+![Tripling the folded residues modulo 17](working-notes/lucas-frontier/sieve/opposite-sign.svg)
+
+![Two conflicting signs at index 1105](working-notes/lucas-frontier/sieve/inert-sign.svg)
+
+[Lean sign averages](working-notes/lucas-frontier/sieve/MersenneBias.lean) and [Lean difference equation](working-notes/lucas-frontier/sieve/ShiftEquation.lean) verify intermediate steps. The full arguments await independent review.
+
 **Lucas sequences · How much repetition is enough?** · [Largest-prime bound](working-notes/lucas-frontier/sieve/fourth-full.md) · [Complex roots](working-notes/lucas-frontier/sieve/one-character.md) · [Quadratic descent](working-notes/lucas-frontier/sieve/quadratic-orbits.md) · [Composite moduli](working-notes/lucas-frontier/sieve/composite-negative.md)
 
 For each fixed nondegenerate Lucas sequence with nonzero coprime integer coefficients, our new proof draft gives a first prime outside the discriminant with odd valuation at **every sufficiently large index where each prime occurs at least twice and the largest occurs at least four times**. This includes all sufficiently large fourth powers. It allows both real and nonreal roots. The starting index may depend on the sequence.

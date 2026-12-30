@@ -1,0 +1,6 @@
+'FirstPrimes.MersenneBias.orth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.MersenneBias.parseval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.MersenneBias.energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.MersenneBias.contrast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.MersenneBias.grouped' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.MersenneBias.simplex' depends on axioms: [propext, Classical.choice, Quot.sound]
