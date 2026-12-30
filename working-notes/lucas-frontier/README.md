@@ -6,6 +6,12 @@ In the Lucas sequence $U_0=0$, $U_1=1$, $U_{n+2}=PU_{n+1}-QU_n$, ask whether a p
 
 An old prime can occur again. A new prime with an odd exponent cannot be cancelled by multiplying by earlier terms. This explains the link to square products. The original [Lean theorem](../lean/proof.md) gives a witness at **every** $n\ge13$ when both coefficients are odd and $P^2>4Q$. Here we investigate what survives when we leave that setting.
 
+**Lucas sequences · Where the comparison still loses information** · [Sign recovery](sieve/sign-recovery.md)
+
+On the same 170 supports as the comparison below, unit signs distinguish every cutoff up to the two equivalent ends. Separating signs from the class group calculation raises the combined count from 100 to **121 of 170** for the specified odd coefficients and index parity. The cutoff check is finite. The arithmetic remains a proof draft. Lean checks a common-kernel argument. Ian Doxsee used Astra 6.3 extensively.
+
+![The first 100 supports, then 13 and 8 more by two further comparisons](sieve/sign-recovery.svg)
+
 **Lucas sequences · What can one test see when another fails?** · [A trace across the whole index](sieve/paired-support.md) · [Fourth powers](sieve/fourth-powers.md) · [Halving at composite indices](sieve/composite-half.md) · [What a missing pair means](sieve/paired-signs.md)
 
 A new prime must appear to an odd power and stay outside the discriminant. For 655 the earlier character comparison has no usable character. Halving on an elliptic curve now gives a draft proof there for all admissible coefficients, including complex roots, and at every index made from positive powers of 5 and 131 and any power of 2.
