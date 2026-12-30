@@ -1,0 +1,126 @@
+N 145 residue degree 14 places 4
+  order 7 digits 42 joint 48
+  prefix 0 [0, 56]
+  prefix 1 [38]
+  prefix -1 [20]
+  prefix 2 []
+  twist 4 global 624 torsion 48 tangent 288 centers 3 deep matrix shallow AS
+  twist 0 global 624 torsion 48 tangent 288 centers 3 deep matrix shallow inapplicable
+  twist 1 global 624 torsion 48 tangent 288 centers 3 deep matrix shallow matrix
+  twist -1 global 624 torsion 48 tangent 288 centers 3 deep matrix shallow matrix
+N 183 residue degree 60 places 1
+  order 5 digits 48 joint 48
+  prefix 0 [0, 60]
+  prefix 1 [40]
+  prefix -1 [20]
+  prefix 2 []
+  twist 4 global 432 torsion 8 tangent 232 centers 0 deep matrix shallow matrix
+  twist 0 global 432 torsion 8 tangent 232 centers 0 deep matrix shallow inapplicable
+  twist 1 global 432 torsion 8 tangent 232 centers 0 deep matrix shallow matrix
+  twist -1 global 432 torsion 8 tangent 232 centers 0 deep matrix shallow matrix
+N 205 residue degree 10 places 8
+  order 5 digits 64 joint 64
+  prefix 0 [0, 80]
+  prefix 1 [54]
+  prefix -1 [28]
+  prefix 2 []
+  twist 4 global 576 torsion 64 tangent 256 centers 7 deep matrix shallow AS
+  twist 0 global 576 torsion 64 tangent 256 centers 7 deep matrix shallow inapplicable
+  twist 1 global 576 torsion 64 tangent 256 centers 7 deep matrix shallow AS
+  twist -1 global 576 torsion 64 tangent 256 centers 7 deep matrix shallow AS
+N 221 residue degree 24 places 4
+  order 3 digits 64 joint 64
+  prefix 0 [0, 96]
+  prefix 1 [64]
+  prefix -1 [32]
+  prefix 2 []
+  twist 4 global 320 torsion 16 tangent 176 centers 3 deep matrix shallow matrix
+  twist 0 global 320 torsion 16 tangent 176 centers 3 deep matrix shallow inapplicable
+  twist 1 global 320 torsion 16 tangent 176 centers 3 deep matrix shallow matrix
+  twist -1 global 320 torsion 16 tangent 176 centers 3 deep matrix shallow matrix
+N 301 residue degree 42 places 3
+  order 3 digits 84 joint 84
+  order 3 digits 82 joint 84
+  prefix 0 [0, 126]
+  prefix 1 [84]
+  prefix -1 [42]
+  prefix 2 []
+  twist 4 global 420 torsion 12 tangent 240 centers 2 deep local shallow local
+  twist 0 global 420 torsion 12 tangent 240 centers 2 deep local shallow inapplicable
+  twist 1 global 420 torsion 12 tangent 240 centers 2 deep local shallow local
+  twist -1 global 420 torsion 12 tangent 240 centers 2 deep local shallow local
+N 305 residue degree 30 places 4
+  order 3 digits 80 joint 80
+  order 15 digits 112 joint 112
+  prefix 0 [0, 120]
+  prefix 1 [80]
+  prefix -1 [40]
+  prefix 2 []
+  twist 4 global 400 torsion 16 tangent 224 centers 3 deep matrix shallow matrix
+  twist 0 global 400 torsion 16 tangent 224 centers 3 deep matrix shallow inapplicable
+  twist 1 global 400 torsion 16 tangent 224 centers 3 deep matrix shallow matrix
+  twist -1 global 400 torsion 16 tangent 224 centers 3 deep matrix shallow matrix
+N 377 residue degree 42 places 4
+  order 3 digits 112 joint 112
+  order 7 digits 138 joint 144
+  prefix 0 [0, 168]
+  prefix 1 [112]
+  prefix -1 [56]
+  prefix 2 []
+  twist 4 global 560 torsion 16 tangent 320 centers 3 deep matrix shallow matrix
+  twist 0 global 560 torsion 16 tangent 320 centers 3 deep matrix shallow inapplicable
+  twist 1 global 560 torsion 16 tangent 320 centers 3 deep matrix shallow matrix
+  twist -1 global 560 torsion 16 tangent 320 centers 3 deep matrix shallow matrix
+N 407 residue degree 180 places 1
+  order 3 digits 120 joint 120
+  order 5 digits 144 joint 144
+  prefix 0 [0, 180]
+  prefix 1 [120]
+  prefix -1 [60]
+  prefix 2 []
+  twist 4 global 600 torsion 4 tangent 356 centers 0 deep matrix shallow matrix
+  twist 0 global 600 torsion 4 tangent 356 centers 0 deep matrix shallow inapplicable
+  twist 1 global 600 torsion 4 tangent 356 centers 0 deep matrix shallow matrix
+  twist -1 global 600 torsion 4 tangent 356 centers 0 deep matrix shallow matrix
+N 435 residue degree 28 places 4
+  order 7 digits 84 joint 96
+  prefix 0 [0, 112]
+  prefix 1 [74]
+  prefix -1 [36]
+  prefix 2 []
+  twist 4 global 1248 torsion 48 tangent 624 centers 3 deep matrix shallow AS
+  twist 0 global 1248 torsion 48 tangent 624 centers 3 deep matrix shallow inapplicable
+  twist 1 global 1248 torsion 48 tangent 624 centers 3 deep matrix shallow matrix
+  twist -1 global 1248 torsion 48 tangent 624 centers 3 deep matrix shallow matrix
+N 445 residue degree 44 places 4
+  order 11 digits 160 joint 160
+  prefix 0 [0, 176]
+  prefix 1 [118]
+  prefix -1 [60]
+  prefix 2 []
+  twist 4 global 3360 torsion 80 tangent 1680 centers 3 deep matrix shallow matrix
+  twist 0 global 3360 torsion 80 tangent 1680 centers 3 deep matrix shallow inapplicable
+  twist 1 global 3360 torsion 80 tangent 1680 centers 3 deep matrix shallow matrix
+  twist -1 global 3360 torsion 80 tangent 1680 centers 3 deep matrix shallow matrix
+N 473 residue degree 35 places 6
+  order 7 digits 180 joint 180
+  order 5 digits 164 joint 168
+  prefix 0 [0, 210]
+  prefix 1 [140]
+  prefix -1 [70]
+  prefix 2 []
+  twist 4 global 2340 torsion 72 tangent 1188 centers 5 deep matrix shallow matrix
+  twist 0 global 2340 torsion 72 tangent 1188 centers 5 deep matrix shallow inapplicable
+  twist 1 global 2340 torsion 72 tangent 1188 centers 5 deep matrix shallow matrix
+  twist -1 global 2340 torsion 72 tangent 1188 centers 5 deep matrix shallow matrix
+N 489 residue degree 81 places 2
+  order 3 digits 108 joint 108
+  order 9 digits 144 joint 144
+  prefix 0 [0, 162]
+  prefix 1 [108]
+  prefix -1 [54]
+  prefix 2 []
+  twist 4 global 540 torsion 8 tangent 316 centers 1 deep matrix shallow matrix
+  twist 0 global 540 torsion 8 tangent 316 centers 1 deep matrix shallow inapplicable
+  twist 1 global 540 torsion 8 tangent 316 centers 1 deep matrix shallow matrix
+  twist -1 global 540 torsion 8 tangent 316 centers 1 deep matrix shallow matrix

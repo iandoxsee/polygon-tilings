@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="365" viewBox="0 0 850 365" role="img" aria-labelledby="title desc"><title id="title">Each doubling rules out one lift</title><desc id="desc">The class 7 survives at every stage. The other lift has trace one and is excluded.</desc>
+<rect width="850" height="365" rx="16" fill="#f6f7f2"/>
+<g font-family="DejaVu Sans,sans-serif" fill="#17354b">
+<text x="28" y="42" text-anchor="start" fill="#17354b" font-size="24" font-weight="bold">Each doubling rules out one lift</text>
+<text x="28" y="76" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">The class 7 survives at every stage. The other lift has trace one and is excluded.</text>
+<text x="88" y="117" text-anchor="middle" fill="#17354b" font-size="18" font-weight="bold">m</text>
+<text x="255" y="117" text-anchor="middle" fill="#17354b" font-size="18" font-weight="bold">Input class</text>
+<text x="475" y="117" text-anchor="middle" fill="#17354b" font-size="18" font-weight="bold">Survives</text>
+<text x="694" y="117" text-anchor="middle" fill="#17354b" font-size="18" font-weight="bold">Excluded</text>
+<rect x="45" y="132" width="86" height="53" rx="8" fill="#e5ebef"/>
+<text x="88.0" y="165.15" text-anchor="middle" fill="#17354b" font-size="19" font-weight="bold">4</text>
+<rect x="155" y="132" width="195" height="53" rx="8" fill="#e5ebef"/>
+<text x="252.5" y="165.15" text-anchor="middle" fill="#17354b" font-size="19" font-weight="bold">7 mod 24</text>
+<rect x="377" y="132" width="195" height="53" rx="8" fill="#d1ebe1"/>
+<text x="474.5" y="165.15" text-anchor="middle" fill="#135750" font-size="19" font-weight="bold">7 mod 48</text>
+<rect x="599" y="132" width="195" height="53" rx="8" fill="#f8e0d2"/>
+<text x="696.5" y="165.15" text-anchor="middle" fill="#963c1c" font-size="19" font-weight="bold">31 mod 48</text>
+<rect x="45" y="198" width="86" height="53" rx="8" fill="#e5ebef"/>
+<text x="88.0" y="231.15" text-anchor="middle" fill="#17354b" font-size="19" font-weight="bold">8</text>
+<rect x="155" y="198" width="195" height="53" rx="8" fill="#e5ebef"/>
+<text x="252.5" y="231.15" text-anchor="middle" fill="#17354b" font-size="19" font-weight="bold">7 mod 48</text>
+<rect x="377" y="198" width="195" height="53" rx="8" fill="#d1ebe1"/>
+<text x="474.5" y="231.15" text-anchor="middle" fill="#135750" font-size="19" font-weight="bold">7 mod 96</text>
+<rect x="599" y="198" width="195" height="53" rx="8" fill="#f8e0d2"/>
+<text x="696.5" y="231.15" text-anchor="middle" fill="#963c1c" font-size="19" font-weight="bold">55 mod 96</text>
+<rect x="45" y="264" width="86" height="53" rx="8" fill="#e5ebef"/>
+<text x="88.0" y="297.15" text-anchor="middle" fill="#17354b" font-size="19" font-weight="bold">16</text>
+<rect x="155" y="264" width="195" height="53" rx="8" fill="#e5ebef"/>
+<text x="252.5" y="297.15" text-anchor="middle" fill="#17354b" font-size="19" font-weight="bold">7 mod 96</text>
+<rect x="377" y="264" width="195" height="53" rx="8" fill="#d1ebe1"/>
+<text x="474.5" y="297.15" text-anchor="middle" fill="#135750" font-size="19" font-weight="bold">7 mod 192</text>
+<rect x="599" y="264" width="195" height="53" rx="8" fill="#f8e0d2"/>
+<text x="696.5" y="297.15" text-anchor="middle" fill="#963c1c" font-size="19" font-weight="bold">103 mod 192</text>
+<text x="425" y="348" text-anchor="middle" fill="#17354b" font-size="16" font-weight="normal">The same rule applies to the other seven signed classes.</text>
+</g></svg>

@@ -24,6 +24,26 @@ At every Fibonacci index from 13 onward, some prime appears for the first time w
 
 ![Two example indices lead to one parity contradiction](working-notes/fibonacci/unrestricted.svg)
 
+**Lucas sequences · A proof for every sign cutoff and twelve new composite families**
+
+The [two-mask theorem](working-notes/lucas-frontier/sieve/two-masks.md) detects every proper prefix of real signs at **every prime $p\ge5$**. Two tests suffice, selected by the number of factors of two in an interval length. For even $P$ or $4\mid Q$ it forces any failure at $p,2p$ into the two outermost angular intervals. For $4\parallel Q$ and $p\ge17$, odd ordinary class number now suffices for **both** signs of the discriminant. [Lean checks](working-notes/lucas-frontier/sieve/mask-lean.md) verify the arithmetic of both tests and part of the previous shallow argument.
+
+![The cut chooses a pair of parity tests at 23](working-notes/lucas-frontier/sieve/two-masks.svg)
+
+At [the shallow center minus one](working-notes/lucas-frontier/sieve/paired.md), a new powers-of-two argument excludes equal square classes at every prime $p\ge13$. Pairing a square root with its Frobenius conjugate fixes the same sign choice at every place above two.
+
+![Each doubling eliminates one of the two lifts](working-notes/lucas-frontier/sieve/paired.svg)
+
+The [opposite center](working-notes/lucas-frontier/sieve/plus.md) has the corresponding obstruction in **24 of 48** invertible classes modulo 144. Together the results give an [all-coefficient criterion](working-notes/lucas-frontier/sieve/plus.md#4-putting-the-centers-together) under explicit field and congruence hypotheses. For example it covers $2^a587^b$ for every $a\ge0,b\ge1$. A general proof at all prime indices remains open.
+
+![The 24 residue classes in pairs of opposite signs](working-notes/lucas-frontier/sieve/plus.svg)
+
+The [twelve new families](working-notes/lucas-frontier/sieve/twelve.md) complete the table of **108 odd squarefree composite supports from 21 through 499**. Each permits arbitrary positive exponents and any power of two. The [second implementation](working-notes/lucas-frontier/sieve/audit-twelve.md) agrees on all 48 curve cases. A [general criterion](working-notes/lucas-frontier/sieve/central-rank.md) explains when splitting primes can control the relevant class-group obstruction. The combined drafts cover **31 through 276** and **467 of the 469 indices from 31 through 499**. Some even-$P$ cases at 277 and 349 remain open.
+
+![A splitting prime distinguishes two classes at 145](working-notes/lucas-frontier/sieve/twelve.svg)
+
+These are proof drafts for external review. The global arithmetic and geometric descent have not been formalized end to end. Ian Doxsee used Astra 6.3 extensively. ChatGPT and Codex assisted with the research, checks, writing and formalization.
+
 **Lucas sequences · Reducing the index-31 question to squarefree indices**
 
 The [proof draft at 45, 75, 90 and 150](working-notes/lucas-frontier/sieve/last-four.md) would close all four remaining exceptions to the reduction. Two implementations agree on all 18 local cases. [Lean](working-notes/lucas-frontier/sieve/PrimeBases.lean) verifies that, **given the listed arithmetic inputs**, a witness at every squarefree index above 30 for every admissible sequence is equivalent to a witness at every index above 30. For one fixed recurrence the squarefree tests must also include the supported samples of that recurrence. The infinite squarefree assertion remains open.

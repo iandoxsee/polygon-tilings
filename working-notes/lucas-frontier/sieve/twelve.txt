@@ -1,0 +1,158 @@
+row 145 29 16 7 86 5801
+projection 145 29 7 56 42 48 48
+split 145 5801 0 [2, 5799, 5801]
+split 145 5801 1 [5800]
+split 145 5801 -1 [1]
+initial 0 [0, 56]
+initial 1 [38]
+initial -1 [20]
+initial 2 []
+traces [1, 16, 34, 36, 4, 64, 9, 59, 71, 24, 51, 54, 6, 49]
+twist infinity torsion 48 tangent 288 unit rank 624 deep matrix shallow AS
+twist 0 torsion 48 tangent 288 unit rank 624 deep matrix shallow inapplicable
+twist 1 torsion 48 tangent 288 unit rank 624 deep matrix shallow matrix
+twist -1 torsion 48 tangent 288 unit rank 624 deep matrix shallow matrix
+row 183 61 34 5 4 367
+projection 183 61 5 60 48 48 48
+split 183 367 0 [2, 365, 367]
+split 183 367 1 [366]
+split 183 367 -1 [1]
+initial 0 [0, 60]
+initial 1 [40]
+initial -1 [20]
+initial 2 []
+traces [1, 34, 58, 41, 70, 4, 47, 49, 19, 86]
+twist infinity torsion 8 tangent 232 unit rank 432 deep matrix shallow matrix
+twist 0 torsion 8 tangent 232 unit rank 432 deep matrix shallow inapplicable
+twist 1 torsion 8 tangent 232 unit rank 432 deep matrix shallow matrix
+twist -1 torsion 8 tangent 232 unit rank 432 deep matrix shallow matrix
+row 205 41 16 5 81 13121
+projection 205 41 5 80 64 64 64
+split 205 13121 0 [2, 13119, 13121]
+split 205 13121 1 [13120]
+split 205 13121 -1 [1]
+initial 0 [0, 80]
+initial 1 [54]
+initial -1 [28]
+initial 2 []
+traces [1, 16, 51, 4, 64, 81, 66, 31, 86, 59]
+twist infinity torsion 64 tangent 256 unit rank 576 deep matrix shallow AS
+twist 0 torsion 64 tangent 256 unit rank 576 deep matrix shallow inapplicable
+twist 1 torsion 64 tangent 256 unit rank 576 deep matrix shallow AS
+twist -1 torsion 64 tangent 256 unit rank 576 deep matrix shallow AS
+row 221 13 35 3 103 15913
+projection 221 13 3 96 64 64 64
+split 221 15913 0 [2, 15911, 15913]
+split 221 15913 1 [15912]
+split 221 15913 -1 [1]
+initial 0 [0, 96]
+initial 1 [64]
+initial -1 [32]
+initial 2 []
+traces [1, 35, 101, 103, 69, 16]
+twist infinity torsion 16 tangent 176 unit rank 320 deep matrix shallow matrix
+twist 0 torsion 16 tangent 176 unit rank 320 deep matrix shallow inapplicable
+twist 1 torsion 16 tangent 176 unit rank 320 deep matrix shallow matrix
+twist -1 torsion 16 tangent 176 unit rank 320 deep matrix shallow matrix
+row 301 43 36 3 44 0
+projection 301 43 3 126 84 84 84
+projection 301 7 3 126 82 84 84
+initial 0 [0, 126]
+initial 1 [84]
+initial -1 [42]
+initial 2 []
+traces [1, 36, 92, 44, 79, 135]
+twist infinity torsion 12 tangent 240 unit rank 420 deep local shallow local
+twist 0 torsion 12 tangent 240 unit rank 420 deep local shallow inapplicable
+twist 1 torsion 12 tangent 240 unit rank 420 deep local shallow local
+twist -1 torsion 12 tangent 240 unit rank 420 deep local shallow local
+row 305 61 196 3 16 0
+projection 305 61 3 120 80 80 80
+projection 305 61 15 120 112 112 112
+initial 0 [0, 120]
+initial 1 [80]
+initial -1 [40]
+initial 2 []
+traces [1, 109, 14, 16, 86, 81]
+twist infinity torsion 16 tangent 224 unit rank 400 deep matrix shallow matrix
+twist 0 torsion 16 tangent 224 unit rank 400 deep matrix shallow inapplicable
+twist 1 torsion 16 tangent 224 unit rank 400 deep matrix shallow matrix
+twist -1 torsion 16 tangent 224 unit rank 400 deep matrix shallow matrix
+row 377 13 146 3 53 0
+projection 377 13 3 168 112 112 112
+projection 377 29 7 168 138 144 144
+initial 0 [0, 168]
+initial 1 [112]
+initial -1 [56]
+initial 2 []
+traces [1, 146, 173, 53, 179, 121]
+twist infinity torsion 16 tangent 320 unit rank 560 deep matrix shallow matrix
+twist 0 torsion 16 tangent 320 unit rank 560 deep matrix shallow inapplicable
+twist 1 torsion 16 tangent 320 unit rank 560 deep matrix shallow matrix
+twist -1 torsion 16 tangent 320 unit rank 560 deep matrix shallow matrix
+row 407 37 100 3 38 0
+projection 407 37 3 180 120 120 120
+projection 407 11 5 180 144 144 144
+initial 0 [0, 180]
+initial 1 [120]
+initial -1 [60]
+initial 2 []
+traces [1, 100, 175, 38, 137, 138]
+twist infinity torsion 4 tangent 356 unit rank 600 deep matrix shallow matrix
+twist 0 torsion 4 tangent 356 unit rank 600 deep matrix shallow inapplicable
+twist 1 torsion 4 tangent 356 unit rank 600 deep matrix shallow matrix
+twist -1 torsion 4 tangent 356 unit rank 600 deep matrix shallow matrix
+row 435 29 16 7 31 13921
+projection 435 29 7 112 84 96 96
+split 435 13921 0 [2, 13919, 13921]
+split 435 13921 1 [13920]
+split 435 13921 -1 [1]
+initial 0 [0, 112]
+initial 1 [74]
+initial -1 [36]
+initial 2 []
+traces [1, 16, 179, 181, 149, 209, 136, 31, 61, 106, 44, 166, 46, 134]
+twist infinity torsion 48 tangent 624 unit rank 1248 deep matrix shallow AS
+twist 0 torsion 48 tangent 624 unit rank 1248 deep matrix shallow inapplicable
+twist 1 torsion 48 tangent 624 unit rank 1248 deep matrix shallow matrix
+twist -1 torsion 48 tangent 624 unit rank 1248 deep matrix shallow matrix
+row 445 89 16 11 266 7121
+projection 445 89 11 176 160 160 160
+split 445 7121 0 [2, 7119, 7121]
+split 445 7121 1 [7120]
+split 445 7121 -1 [1]
+initial 0 [0, 176]
+initial 1 [118]
+initial -1 [60]
+initial 2 []
+traces [1, 16, 189, 91, 121, 156, 174, 114, 44, 186, 139, 179, 194, 11, 176, 146, 111, 4, 64, 134, 81, 39]
+twist infinity torsion 80 tangent 1680 unit rank 3360 deep matrix shallow matrix
+twist 0 torsion 80 tangent 1680 unit rank 3360 deep matrix shallow inapplicable
+twist 1 torsion 80 tangent 1680 unit rank 3360 deep matrix shallow matrix
+twist -1 torsion 80 tangent 1680 unit rank 3360 deep matrix shallow matrix
+row 473 43 78 7 130 0
+projection 473 43 7 210 180 180 180
+projection 473 11 5 210 164 168 168
+initial 0 [0, 210]
+initial 1 [140]
+initial -1 [70]
+initial 2 []
+traces [1, 78, 65, 133, 32, 131, 188, 130, 207, 64, 211, 97, 2, 156]
+twist infinity torsion 72 tangent 1188 unit rank 2340 deep matrix shallow matrix
+twist 0 torsion 72 tangent 1188 unit rank 2340 deep matrix shallow inapplicable
+twist 1 torsion 72 tangent 1188 unit rank 2340 deep matrix shallow matrix
+twist -1 torsion 72 tangent 1188 unit rank 2340 deep matrix shallow matrix
+row 489 163 58 3 40 0
+projection 489 163 3 162 108 108 108
+projection 489 163 9 162 144 144 144
+initial 0 [0, 162]
+initial 1 [108]
+initial -1 [54]
+initial 2 []
+traces [1, 58, 59, 40, 125, 85]
+twist infinity torsion 8 tangent 316 unit rank 540 deep matrix shallow matrix
+twist 0 torsion 8 tangent 316 unit rank 540 deep matrix shallow inapplicable
+twist 1 torsion 8 tangent 316 unit rank 540 deep matrix shallow matrix
+twist -1 torsion 8 tangent 316 unit rank 540 deep matrix shallow matrix
+sign and character rows: [[1, 1, 0, 1, 0, 1], [1, 1, 1, 1, 0, 0], [1, 0, 1, 0, 0, 1], [1, 1, 1, 0, 0, 0], [1, 0, 1, 0, 0, 0], [1, 1, 0, 1, 1, 1]]
+all 63 nonempty products excluded

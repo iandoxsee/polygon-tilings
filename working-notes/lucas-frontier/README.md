@@ -6,6 +6,26 @@ In the Lucas sequence $U_0=0$, $U_1=1$, $U_{n+2}=PU_{n+1}-QU_n$, ask whether a p
 
 An old prime can occur again. A new prime with an odd exponent cannot be cancelled by multiplying by earlier terms. This explains the link to square products. The original [Lean theorem](../lean/proof.md) gives a witness at **every** $n\ge13$ when both coefficients are odd and $P^2>4Q$. Here we investigate what survives when we leave that setting.
 
+**Lucas sequences · A proof for every sign cutoff and twelve new composite families**
+
+The [two-mask theorem](sieve/two-masks.md) detects every proper prefix of real signs at **every prime $p\ge5$**. Two tests suffice, selected by the number of factors of two in an interval length. For even $P$ or $4\mid Q$ it forces any failure at $p,2p$ into the two outermost angular intervals. For $4\parallel Q$ and $p\ge17$, odd ordinary class number now suffices for **both** signs of the discriminant. [Lean checks](sieve/mask-lean.md) verify the arithmetic of both tests and part of the previous shallow argument.
+
+![The cut chooses a pair of parity tests at 23](sieve/two-masks.svg)
+
+At [the shallow center minus one](sieve/paired.md), a new powers-of-two argument excludes equal square classes at every prime $p\ge13$. Pairing a square root with its Frobenius conjugate fixes the same sign choice at every place above two.
+
+![Each doubling eliminates one of the two lifts](sieve/paired.svg)
+
+The [opposite center](sieve/plus.md) has the corresponding obstruction in **24 of 48** invertible classes modulo 144. Together the results give an [all-coefficient criterion](sieve/plus.md#4-putting-the-centers-together) under explicit field and congruence hypotheses. For example it covers $2^a587^b$ for every $a\ge0,b\ge1$. A general proof at all prime indices remains open.
+
+![The 24 residue classes in pairs of opposite signs](sieve/plus.svg)
+
+The [twelve new families](sieve/twelve.md) complete the table of **108 odd squarefree composite supports from 21 through 499**. Each permits arbitrary positive exponents and any power of two. The [second implementation](sieve/audit-twelve.md) agrees on all 48 curve cases. A [general criterion](sieve/central-rank.md) explains when splitting primes can control the relevant class-group obstruction. The combined drafts cover **31 through 276** and **467 of the 469 indices from 31 through 499**. Some even-$P$ cases at 277 and 349 remain open.
+
+![A splitting prime distinguishes two classes at 145](sieve/twelve.svg)
+
+These are proof drafts for external review. The global arithmetic and geometric descent have not been formalized end to end. Ian Doxsee used Astra 6.3 extensively. ChatGPT and Codex assisted with the research, checks, writing and formalization.
+
 **Lucas sequences · Reducing the index-31 question to squarefree indices**
 
 The [proof draft at 45, 75, 90 and 150](sieve/last-four.md) would close all four remaining exceptions to the reduction. Two implementations agree on all 18 local cases. [Lean](sieve/PrimeBases.lean) verifies that, **given the listed arithmetic inputs**, a witness at every squarefree index above 30 for every admissible sequence is equivalent to a witness at every index above 30. For one fixed recurrence the squarefree tests must also include the supported samples of that recurrence. The infinite squarefree assertion remains open.

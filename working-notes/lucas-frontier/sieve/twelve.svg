@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="310" viewBox="0 0 920 310" font-family="DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="920" height="310" rx="18" fill="#f5f7fb"/>
+<text x="32" y="40" font-size="23" font-weight="bold" fill="#152840">At conductor 145, one prime links two orbits</text>
+<text x="32" y="70" font-size="16" fill="#374961">Multiply each trace index by 16 modulo 145, identifying opposite indices.</text>
+<g stroke="#0d766d" stroke-width="2" fill="none">
+<path d="M55 120H425M55 203H425"/>
+<path d="M55 120V203" stroke-dasharray="5 4" stroke="#6d8297"/>
+</g>
+<g fill="#d2eee7" stroke="#0d766d" stroke-width="1.7">
+<circle cx="55" cy="120" r="21"/><circle cx="116" cy="120" r="21"/><circle cx="177" cy="120" r="21"/><circle cx="238" cy="120" r="21"/><circle cx="299" cy="120" r="21"/><circle cx="360" cy="120" r="21"/><circle cx="421" cy="120" r="21"/>
+<circle cx="55" cy="203" r="21"/><circle cx="116" cy="203" r="21"/><circle cx="177" cy="203" r="21"/><circle cx="238" cy="203" r="21"/><circle cx="299" cy="203" r="21"/><circle cx="360" cy="203" r="21"/><circle cx="421" cy="203" r="21"/>
+</g>
+<g text-anchor="middle" font-size="16" fill="#064c49">
+<text y="126"><tspan x="55">1</tspan><tspan x="116">16</tspan><tspan x="177">34</tspan><tspan x="238">36</tspan><tspan x="299">4</tspan><tspan x="360">64</tspan><tspan x="421">9</tspan></text>
+<text y="209"><tspan x="55">59</tspan><tspan x="116">71</tspan><tspan x="177">24</tspan><tspan x="238">51</tspan><tspan x="299">54</tspan><tspan x="360">6</tspan><tspan x="421">49</tspan></text>
+</g>
+<g font-size="16" fill="#243653">
+<text x="80" y="167">Do the two rows share a square class?</text>
+<text x="488" y="111" font-weight="bold">Reduce modulo 5801</text>
+<text x="488" y="140">The candidate ratios must be squares.</text>
+<text x="488" y="175">But √5 can reduce to 332, and</text>
+<text x="488" y="204" font-size="17" fill="#a3321a" font-weight="bold">7 + 2 × 332 = 671 is a nonsquare.</text>
+</g>
+<rect x="30" y="247" width="860" height="43" fill="#193752" rx="7"/>
+<text x="460" y="274" fill="#fff" font-size="16" text-anchor="middle">The central extension test rules out distinct classes. Both rows can be used together.</text>
+</svg>
