@@ -6,6 +6,30 @@ In the Lucas sequence $U_0=0$, $U_1=1$, $U_{n+2}=PU_{n+1}-QU_n$, ask whether a p
 
 An old prime can occur again. A new prime with an odd exponent cannot be cancelled by multiplying by earlier terms. This explains the link to square products. The original [Lean theorem](../lean/proof.md) gives a witness at **every** $n\ge13$ when both coefficients are odd and $P^2>4Q$. Here we investigate what survives when we leave that setting.
 
+**Lucas sequences · Reducing the index-31 question to squarefree indices**
+
+The [proof draft at 45, 75, 90 and 150](sieve/last-four.md) would close all four remaining exceptions to the reduction. Two implementations agree on all 18 local cases. [Lean](sieve/PrimeBases.lean) verifies that, **given the listed arithmetic inputs**, a witness at every squarefree index above 30 for every admissible sequence is equivalent to a witness at every index above 30. For one fixed recurrence the squarefree tests must also include the supported samples of that recurrence. The infinite squarefree assertion remains open.
+
+![Choosing a base for each index supported on 3 and 5](sieve/last-four.svg)
+
+[Moving the four branches](sieve/gram.md) removes the residue restriction on the prime for even $P$ under inertness of two and full digit rank. Under these field assumptions the combined drafts now cover **all coefficients** at $2^a p^b$ for $p\ge17$, $a\ge2$ and $b\ge1$.
+
+![Two overlap contradictions at 23](sieve/gram.svg)
+
+The [new ratio obstruction](sieve/shallow.md) works for **every prime from 17 onward** at $v_2(1/z)=2$. It uses one global half. For $4\parallel Q$ at $p$ and $2p$ this drops the inertness assumption under full digit rank and also allows a stated range of rank deficiencies. For real roots odd ordinary class number suffices. Establishing the requisite square ratios at failure in full generality remains open.
+
+![The last power detects the obstruction at 3511](sieve/shallow.svg)
+
+A [short recurrence for sign vectors](sieve/short-kernel.md) also permits a deficient digit rank in some deep cases, including the two-prime conductor 299.
+
+![Two consecutive zeros suffice in a space of dimension two at 299](sieve/short-kernel.svg)
+
+A [relative unit index argument](sieve/orbit_index.md) reaches four odd factors at **1155, 1365, 1995 and 2145**, with arbitrary positive exponents on those primes and any power of two. A [second implementation](sieve/audit-orbit_index.md) checks the ranks and all 20 curves. The index lemma permits more factors. The numerical conditions still need proof in general.
+
+![Two triples of branch indices at 1155](sieve/orbit_index.svg)
+
+[Lean verification and limits](sieve/orbit-lean.md) records the compiled symmetry, descent and trace lemmas. These are research drafts for external review. The arithmetic and geometric hypotheses have not been verified end to end. Ian Doxsee used Astra 6.3 extensively. ChatGPT and Codex assisted with mathematics, formalization, testing and writing.
+
 **Lucas sequences · Two odd orbits and four remaining tests**
 
 The [new descent](sieve/orbits.md) gives proof drafts at **163, 397 and 491**, including all powers of each prime times arbitrary powers of two. The prime families now cover **87 of 89 primes from 17 through 499** for both real and nonreal roots. At 277 and 349 the drafts cover odd $P$ and some even $P$. The key change is to compare conjugates and arrange the branches in two odd orbits. This makes the comparison available again after every halving. See the [second implementation and limitations](sieve/orbit-audit.md).

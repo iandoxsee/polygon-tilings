@@ -132,4 +132,39 @@ theorem fixedAfter21 {P C : ℤ} (a : Admissible P C)
 #print axioms universalAfter21
 #print axioms fixedAfter21
 
+/-- The four arithmetic statements are inputs, proved separately in the paper draft. -/
+structure FinalBases : Prop extends Bases8 where
+  g26 : Good 26
+  g169 : Good 169
+  g21 : Good 21
+  g45 : Good 45
+  g75 : Good 75
+  g90 : Good 90
+  g150 : Good 150
+
+theorem extra_complete (h : FinalBases) : ∀ n ∈ extraAfter21, Good n := by
+  have cover : ∀ n ∈ extraAfter21, n = 45 ∨ n = 75 ∨ n = 90 ∨ n = 150 := by decide
+  intro n hn
+  rcases cover n hn with rfl|rfl|rfl|rfl
+  · exact h.g45
+  · exact h.g75
+  · exact h.g90
+  · exact h.g150
+
+theorem universal_squarefree (h : FinalBases) : Theta ↔ SquarefreeGoal := by
+  rw [universalAfter21 h.toBases8 h.g26 h.g169 h.g21]
+  exact ⟨And.left, fun sf => ⟨sf, extra_complete h⟩⟩
+
+theorem fixed_squarefree {P C : ℤ} (a : Admissible P C) (h : FinalBases) :
+    (∀ n, 30 < n → Witness P C n) ↔
+    (∀ n, 30 < n → NoRepeat n → AllSamples P C n) := by
+  rw [fixedAfter21 a h.toBases8 h.g26 h.g169 h.g21]
+  exact ⟨And.left, fun sf => ⟨sf, fun n hn => samples_of_good a (extra_complete h n hn)⟩⟩
+
+#print axioms extra_complete
+#print axioms universal_squarefree
+#print axioms fixed_squarefree
+#print universal_squarefree
+#print fixed_squarefree
+
 end FirstPrimes.IndexReduction

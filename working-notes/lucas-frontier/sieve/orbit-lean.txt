@@ -1,0 +1,53 @@
+Lean (version 4.24.0, x86_64-unknown-linux-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+'FirstPrimes.OddOrbit.labels_moving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.OddOrbit.invariant_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.OddOrbit.fixed_torsion_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.OddOrbit.half_unique' depends on axioms: [propext]
+'FirstPrimes.OddOrbit.weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.OddOrbit.moving_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.OddOrbit.rank_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.OddOrbit.units_onto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.OddOrbit.class_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.OddOrbit.moving_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.OddOrbit.relative_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.OddOrbit.fixed_half_of_digits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.OddOrbit.synchronize' depends on axioms: [propext]
+'FirstPrimes.OddOrbit.exclude_half' depends on axioms: [propext]
+'FirstPrimes.OddOrbit.orbit_descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.OddOrbit.fixed_place' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.OddOrbit.even_cycles_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.OddOrbit.rank_by_dimensions' depends on axioms: [propext, Classical.choice, Quot.sound]
+FirstPrimes.OddOrbit.relative_kernel.{u_1, u_2, u_3, u_4, u_5, u_6, u_7, u_8} {U : Type u_1} {V : Type u_2}
+  {W : Type u_3} {Y : Type u_4} {A : Type u_5} {B : Type u_6} {A₀ : Type u_7} {B₀ : Type u_8} [AddCommGroup U]
+  [AddCommGroup V] [AddCommGroup W] [AddCommGroup Y] [AddCommGroup A] [AddCommGroup B] [AddCommGroup A₀]
+  [AddCommGroup B₀] {r : ℕ} [Finite U] [Fintype A] [Fintype A₀] [Fintype B] [Fintype B₀] (hr : Odd r) (s : V →+ V)
+  (per : ∀ (x : V), (⇑s)^[r] x = x) (two : ∀ (v : V), v + v = 0) (τ : U →+ U) (inc : U →+ V)
+  (equiv : ∀ (x : U), s (inc x) = inc (τ x)) (L : V →+ W) (S : Set U) (sub : S ⊆ Set.range fun u => u - τ u)
+  (rank : Nat.card U ≤ (⇑(L.comp inc) '' S).ncard * Nat.card ↥(AddMonoidHom.id U - τ).ker) (σ : A →+ A) (γ : Y →+ Y)
+  (π : A →+ Y) (πeq : ∀ (x : A), π (σ x) = γ (π x)) (ker : ∀ (x : A), π x = 0 → ∃ z, x = z + z) (red : U →+ Y)
+  (onto : Function.Surjective ⇑red) (redeq : ∀ (y : U), red (τ y) = γ (red y)) (circ : ∀ y ∈ S, red y = 0) (i : A₀ →+ A)
+  (expA : ∃ n, ∀ (x : A), 2 ^ n • x = 0) (normA : ∀ (x : A), ∃ y, (orbit σ r) x = i y)
+  (index : Fintype.card B * Fintype.card A₀ ≤ Fintype.card A * Fintype.card B₀) (j : B₀ →+ B) (N : B →+ B₀)
+  (expB : ∃ n, ∀ (x : B₀), 2 ^ n • x = 0) (normB : ∀ (x : B₀), N (j x) = r • x) (cl : V →+ B)
+  (invariant : ∀ (v : V), N (cl (s v)) = N (cl v)) (unit : ∀ (v : V), cl v = 0 → ∃ u, inc u = v) : DigitCriterion s r L
+FirstPrimes.OddOrbit.KummerInput.mk.{u_1, u_2} {G : Type u_1} {V : Type u_2} [AddCommGroup G] [AddCommGroup V]
+  {τ : G →+ G} {s : V →+ V} {r : ℕ} {a : G → Bool → ℕ → V} (odd : Odd r) (period : ∀ (x : G), (⇑τ)^[r] x = x)
+  (periodScalar : ∀ (x : V), (⇑s)^[r] x = x) (exponent : ∀ (v : V), v + v = 0)
+  (labels : ∀ (x : G), τ x = x → Labels s r (a x))
+  (kernel : ∀ (x : G), τ x = x → (∀ (b : Bool) (i : ℕ), a x b i = a x false 0) → ∃ y, y + y = x) : KummerInput τ s r a
+FirstPrimes.OddOrbit.fixed_half_of_digits.{u_1, u_2, u_3} {G : Type u_1} {V : Type u_2} {W : Type u_3} [AddCommGroup G]
+  [AddCommGroup V] [AddCommGroup W] {r : ℕ} {τ : G →+ G} {s : V →+ V} {a : G → Bool → ℕ → V} (h : KummerInput τ s r a)
+  {L : V →+ W} (recognize : DigitCriterion s r L) {x : G} (fixed : τ x = x)
+  (zero : ∀ (b : Bool) (i : ℕ), L (a x b i - a x false 0) = 0) : ∃ z, τ z = z ∧ z + z = x
+FirstPrimes.OddOrbit.orbit_descent.{u_1, u_2, u_3, u_4, u_5} {G : Type u_1} {V : Type u_2} {W : Type u_3} {D : Type u_4}
+  {M : Type u_5} [AddCommGroup G] [AddCommGroup V] [AddCommGroup W] [AddCommGroup D] [AddCommGroup M] {r : ℕ}
+  {τ : G →+ G} {s : V →+ V} {a : G → Bool → ℕ → V} (h : KummerInput τ s r a) {L : V →+ W}
+  (recognize : DigitCriterion s r L) (localize : G →+ D) (C : D →+ M) (R : ℕ → D → Prop)
+  (digits : ∀ (x : G) (n : ℕ), τ x = x → R n (localize x) → ∀ (b : Bool) (i : ℕ), L (a x b i - a x false 0) = 0)
+  (global : ∀ (y : G), τ y = y → C (localize y) = 0) (detected : ∀ (t : D), t + t = 0 → C t = 0 → t = 0)
+  (deep : ∀ (n : ℕ) (d : D), R (n + 1) d → ∃ t, t + t = d ∧ R n t ∧ C t = 0)
+  (shallow : ∀ (d : D), R 0 d → (¬∃ y, y + y = d) ∨ ∃ y, y + y = d ∧ ∀ (t : D), t + t = 0 → C y ≠ C t) (n : ℕ) (x : G)
+  (fixed : τ x = x) : ¬R n (localize x)
+'FirstPrimes.OddOrbit.off_diagonal_character' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.ShallowTrace.transfer' depends on axioms: [propext]
+'FirstPrimes.ShallowTrace.eliminate' depends on axioms: [propext]

@@ -1,0 +1,52 @@
+projection 1155 7 3 240 144 160 160
+projection 1155 11 5 240 176 192 192
+initial 0 [0, 240]
+initial 1 [160]
+initial -1 [80]
+initial 2 []
+initial 3 [120]
+traces [1, 331, 164, 421, 404, 256]
+twist infinity torsion 16 tangent 464 unit rank 800 deep matrix shallow matrix
+twist 0 torsion 16 tangent 464 unit rank 800 deep matrix shallow inapplicable
+twist 1 torsion 16 tangent 464 unit rank 800 deep matrix shallow matrix
+twist -1 torsion 16 tangent 464 unit rank 800 deep matrix shallow matrix
+twist 3 torsion 16 tangent 464 unit rank 800 deep matrix shallow matrix
+projection 1365 13 3 288 172 192 192
+projection 1365 7 3 288 172 192 192
+initial 0 [0, 288]
+initial 1 [192]
+initial -1 [96]
+initial 2 []
+initial 3 [144]
+traces [1, 211, 524, 584, 374, 256]
+twist infinity torsion 96 tangent 480 unit rank 960 deep local shallow local
+twist 0 torsion 96 tangent 480 unit rank 960 deep local shallow inapplicable
+twist 1 torsion 96 tangent 480 unit rank 960 deep local shallow local
+twist -1 torsion 96 tangent 480 unit rank 960 deep local shallow local
+twist 3 torsion 96 tangent 480 unit rank 960 deep local shallow matrix
+projection 1995 19 3 432 288 288 288
+projection 1995 19 9 432 368 384 384
+initial 0 [0, 432]
+initial 1 [288]
+initial -1 [144]
+initial 2 []
+initial 3 [216]
+traces [1, 106, 734, 631, 944, 314]
+twist infinity torsion 48 tangent 816 unit rank 1440 deep matrix shallow AS
+twist 0 torsion 48 tangent 816 unit rank 1440 deep matrix shallow inapplicable
+twist 1 torsion 48 tangent 816 unit rank 1440 deep matrix shallow AS
+twist -1 torsion 48 tangent 816 unit rank 1440 deep matrix shallow AS
+twist 3 torsion 48 tangent 816 unit rank 1440 deep matrix shallow matrix
+projection 2145 13 3 480 308 320 320
+projection 2145 11 5 480 384 384 384
+initial 0 [0, 480]
+initial 1 [320]
+initial -1 [160]
+initial 2 []
+initial 3 [240]
+traces [1, 991, 329, 196, 959, 134]
+twist infinity torsion 32 tangent 928 unit rank 1600 deep matrix shallow matrix
+twist 0 torsion 32 tangent 928 unit rank 1600 deep matrix shallow inapplicable
+twist 1 torsion 32 tangent 928 unit rank 1600 deep matrix shallow matrix
+twist -1 torsion 32 tangent 928 unit rank 1600 deep matrix shallow matrix
+twist 3 torsion 32 tangent 928 unit rank 1600 deep matrix shallow matrix

@@ -1,0 +1,34 @@
+45 unit rank 12 digit rank 11
+45 twice-odd denominator excluded
+45 code 2 cuts [0, 12] Kummer rank 26 deep local shallow signs/signs
+45 code 0 cuts [0, 12] Kummer rank 26 deep local shallow skip
+45 code 1 cuts [8] Kummer rank 26 deep local shallow signs/signs
+45 code -1 cuts [4] Kummer rank 26 deep local shallow signs/signs
+45 code 3 cuts [6] Kummer rank 26 deep local shallow signs/signs
+75 unit rank 20 digit rank 19
+75 twice-odd denominator excluded
+75 code 2 cuts [0, 20] Kummer rank 40 deep signs shallow signs/signs
+75 code 0 cuts [0, 20] Kummer rank 40 deep local shallow skip
+75 code 1 cuts [13] Kummer rank 40 deep local shallow signs/signs
+75 code -1 cuts [6] Kummer rank 40 deep local shallow signs/signs
+75 code 3 cuts [10] Kummer rank 40 deep local shallow signs/signs
+p=45 L=11 signs=11 combined=12/12
+45 places 1 combined units 12 masks {0: [0, 12], -1: [4], 1: [8], 2: [], 3: [6]}
+45 2 [True, True]
+45 0 [True]
+45 1 [True, True]
+45 -1 [True, True]
+45 3 [True, True]
+p=75 L=19 signs=19 combined=20/20
+75 places 1 combined units 20 masks {0: [0, 20], -1: [6], 1: [13], 2: [], 3: [10]}
+75 2 [True, True]
+75 0 [True]
+75 1 [True, True]
+75 -1 [True, True]
+75 3 [True, True]
+45 (e,f) at 2,3,5 [[1, 12], [6, 2], [4, 3]]
+  v(r,t,r-t), no twist [0, 2, 0; 0, 1, 0]
+  F(-2), F(-1), F(0), F(1), F(2) [1, 1, 1, 1, 1]
+75 (e,f) at 2,3,5 [[1, 20], [2, 10], [20, 1]]
+  v(r,t,r-t), no twist [0, 0, 0; 2, 2, 2]
+  F(-2), F(-1), F(0), F(1), F(2) [1, -5, 1, 1, 1]

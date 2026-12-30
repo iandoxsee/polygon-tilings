@@ -10,3 +10,19 @@ Lean (version 4.24.0, x86_64-unknown-linux-gnu, commit 797c613eb9b6d4ec95db23e3e
 'FirstPrimes.IndexReduction.after21' depends on axioms: [propext, Classical.choice, Quot.sound]
 'FirstPrimes.IndexReduction.universalAfter21' depends on axioms: [propext, Classical.choice, Quot.sound]
 'FirstPrimes.IndexReduction.fixedAfter21' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.IndexReduction.extra_complete' depends on axioms: [propext]
+'FirstPrimes.IndexReduction.universal_squarefree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.IndexReduction.fixed_squarefree' depends on axioms: [propext, Classical.choice, Quot.sound]
+theorem FirstPrimes.IndexReduction.universal_squarefree : FinalBases → (Theta ↔ SquarefreeGoal) :=
+fun h =>
+  Eq.mpr (id (congrArg (fun _a => _a ↔ SquarefreeGoal) (propext (universalAfter21 h.toBases8 h.g26 h.g169 h.g21))))
+    { mp := And.left, mpr := fun sf => ⟨sf, extra_complete h⟩ }
+theorem FirstPrimes.IndexReduction.fixed_squarefree : ∀ {P C : ℤ},
+  Admissible P C →
+    FinalBases → ((∀ (n : ℕ), 30 < n → Witness P C n) ↔ ∀ (n : ℕ), 30 < n → NoRepeat n → AllSamples P C n) :=
+fun {P C} a h =>
+  Eq.mpr
+    (id
+      (congrArg (fun _a => _a ↔ ∀ (n : ℕ), 30 < n → NoRepeat n → AllSamples P C n)
+        (propext (fixedAfter21 a h.toBases8 h.g26 h.g169 h.g21))))
+    { mp := And.left, mpr := fun sf => ⟨sf, fun n hn => samples_of_good a (extra_complete h n hn)⟩ }
