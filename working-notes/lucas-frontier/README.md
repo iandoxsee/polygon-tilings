@@ -267,6 +267,10 @@ For the recurrence $U_{i+2}=PU_{i+1}-QU_i$, a witness is a prime outside the dis
 
 ![Twenty signs for the return from 5 to 205](sieve/period-switch.svg)
 
+* The [short signature test](sieve/period-switch.md#4-three-positions-can-replace-full-rank) also works at some primes with missing signatures. At $q=14281$ a single indicator supported on $1,2,6$ suffices for every return from $H=357$.
+
+![Three binary remainders add to zero](sieve/short-signatures.svg)
+
 * [Translated intervals](sieve/offset-grid.md) remove the angular radius for sufficiently large retained conductors under a simultaneous congruence, including cases without an old prime. The normalization and nonconstant word requirements matter.
 
 ![Two translated intervals have four surviving endpoints](sieve/offset-grid.svg)

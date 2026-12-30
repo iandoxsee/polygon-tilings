@@ -12,7 +12,7 @@ $$ D_j\le \lceil q/r_0\rceil-a,\qquad
 
 If $Q\equiv2\bmod4$ and $2^{\max(c-1,0)}h/a=1$, require $j<b$ in this second test. In particular zero new deficiency always suffices at an eligible layer.
 
-We have no theorem that these sign conditions cover all primes. The [high-layer bound](towerupper.md) gives one way to ensure the second test eventually at each $q$. Neither test addresses indices without a returning prime.
+A [third test](#4-three-positions-can-replace-full-rank) needs only one short odd set in the signature space. We have no theorem that these sign conditions cover all primes. The [high-layer bound](towerupper.md) gives one way to ensure the second test eventually at each $q$. Neither test addresses indices without a returning prime.
 
 **Idea.** Full signatures force a projected binary word to be one everywhere. Its entries come from translates of the coprimality filter, so one whole period has even weight. What if the word changes formula before a whole period fits? The first index only gives $q\ge2a-1$. But the square class of a hypothetical failure forces $q\ge4a-1$ for even $Q$ and $q\ge8a-1$ for odd $Q$. The extra room in the odd case pays for the extra reference interval at two.
 
@@ -59,4 +59,27 @@ For $j\ge2$ choose a nonzero fiber of $Y$ under reduction to $M=m/q$. Take its r
 
 Choose a generator $\tau$ of the reduction kernel acting on this fiber by one step, possible since $m\mid M^2$. Then $(1+\tau^a)Y$ is nonzero since $q\nmid a$, yet has at least $L-a$ consecutive zeros on the fiber. Its translates by $\tau$ span at least $L-a+1$ dimensions by the triangular matrix ending at the next one. All lie in the orthogonal complement of the signatures and sum to zero along every fiber. This space has dimension $D_j$ by [the norm and projection argument](windows.md#4-what-would-have-to-go-wrong-at-every-higher-power), proving the second test.
 
-[Lean](PeriodSwitch.lean) verifies the lengths and parity obstruction. [Axioms](period-switch-lean.txt) and [finite checks](audit_period_switch.py) are separate from the reciprocity proof. The arithmetic and assembly remain paper arguments. Ian Doxsee used Astra 6.3 extensively. ChatGPT and Codex assisted with this research.
+## 4. Three positions can replace full rank
+
+Only a short odd set is needed. Take $I\subseteq\{1,\ldots,(q-1)/2\}$ of odd size, no element divisible by $a$, whose **indicator** belongs to $\mathcal S_q$. Set $r=1$ for even $PQ$ and $r=2$ otherwise. In the setting of the first test, all exponents are covered whenever
+
+$$ (q-1)/2>(a-1)\left(1+r\sum_{i\in I}i\right). $$
+
+This extends the [short-window criterion](windows.md#3-two-short-intervals-at-the-prime) to both references and mixed even and odd multipliers. The sum of the multipliers controls the number of pieces.
+
+Indeed for each $1\le y\le(q-1)/2$, translating the indicator and pairing with $Y+\mathbf1$ gives $\sum_{i\in I} Y(iy)=1$. Keep $iy$ **unreduced** in the formula for $B_k$. As $y$ runs over this half interval the range of allowed $v$ in $|iy+vq|\le k$ changes at most $i$ times. To see it, move $iy$ continuously from just above zero to just below $iq/2$. For $k$ not divisible by $q$, the two boundary classes $\pm k\bmod q$ give one crossing in each open half-block of length $q/2$. A boundary at an integer sample changes membership on just one side of that sample. For $q\mid k$ a simultaneous exit and entry occurs at a multiple of $q$, never a sampled point. Thus the claimed bound still holds. A reference costs at most another $i$ changes.
+
+Some piece contains $a$ consecutive positions. Each summand $u(iy+vq)$ has even sum there. In fact with $g=(i,a)<a$ the count is zero or $g\varphi(a/g)$ by the Chinese remainder theorem. This contradicts the odd weight of the constant one.
+
+| $q$ | Missing dimensions | $I$ | Example $h$ | Left side | Right side for odd $PQ$ |
+|---:|---:|---|---:|---:|---:|
+| 2689 | 2 | 1, 3, 5 | 21 | 1344 | 380 |
+| 7681 | 4 | 1, 3, 6 | 15 | 3840 | 294 |
+| 9601 | 2 | 1, 2, 3 | 75 | 4800 | 182 |
+| 14281 | 3 | 1, 2, 6 | 357 | 7140 | 6764 |
+
+For each row read $H=h$ for example. Either coefficient parity works. Such ranks are realizable by taking $P=1$ and any integer $Q>1$ congruent to $z/(1+z)^2$ modulo $q$ for $z$ of order $H$ in the prime field. Indeed the two roots modulo $q$ are $z/(1+z),1/(1+z)$, and over the complex numbers the ratio has nonintegral rational trace. The [audit](audit_period_switch.py) checks membership by reducing the three monomials modulo the gcd of the sign polynomial and $X^{(q-1)/2}-1$. Their sum must vanish. These tests give no guarantee that a sufficiently short set exists for every $q$.
+
+![Three nonzero binary remainders add to zero at a prime with missing signatures.](short-signatures.svg)
+
+[Lean](PeriodSwitch.lean) verifies the lengths and parity obstruction of §3 at the first layer. [Axioms](period-switch-lean.txt) and [finite checks](audit_period_switch.py) are separate from the reciprocity proof. The arithmetic and assembly remain paper arguments. Ian Doxsee used Astra 6.3 extensively. ChatGPT and Codex assisted with this research.

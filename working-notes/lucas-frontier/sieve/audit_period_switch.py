@@ -118,7 +118,34 @@ def check_twists():
     print("Progression transfers", pairs)
 
 
+def short_certificates():
+    from prime_window import mod
+    for q,h,I,delta in [(113,7,(1,3,4),3), (2689,21,(1,3,5),2),
+                        (7681,15,(1,3,6),4), (9601,75,(1,2,3),2),
+                        (14281,357,(1,2,6),3)]:
+        g,log = data(q)
+        a = 1
+        for p in factorint(h):
+            a *= p
+        assert (q-1)%h == 0 and g.bit_length()-1 == delta
+        r = [mod(1<<log[i],g) for i in I]
+        assert r[0]^r[1]^r[2] == 0 and all(i%a for i in I)
+        assert q//2 > (a-1)*(1+(1 if q==113 else 2)*sum(I))
+        print("Short certificate",q,h,I,r)
+    from itertools import groupby
+    checked = 0
+    for q in primerange(11,80):
+        for i in range(1,q//2+1):
+            for k in range(3*q):
+                lists = [tuple(v for v in range(-i-4,4) if abs(y*i+v*q)<=k)
+                         for y in range(1,q//2+1)]
+                assert sum(1 for _ in groupby(lists)) <= i+1
+                checked += 1
+    print("Half-interval list changes",checked)
+
+
 if __name__ == "__main__":
     check_returns()
     check_windows()
     check_twists()
+    short_certificates()
