@@ -1,0 +1,24 @@
+Unit signature and dyadic ranks 6. Reference norms [1, 1, 1, -1, -1]
+c=-1
+ local dimensions 10 4
+ centers [1, -1, 0, 99, 2, -2, 3, -3] orders [58654, 58654, 58654, 58654, 58654, 58654, 58654, 58654]
+ auxiliary point order 58654
+ dimensions [3, 4, 4, 4, 4, 4, 4, 4]
+c=0
+ local dimensions 10 4
+ centers [99, 2, -2, 0, 1, -1, 3, -3] orders [58654, 58654, 58654, 58654, 58654, 58654, 58654, 58654]
+ dimensions [3, 3, 3, 4, 4, 4, 4, 4]
+c=1
+ local dimensions 10 4
+ centers [-1, 1, 0, 99, 2, -2, 3, -3] orders [58654, 58654, 58654, 58654, 58654, 58654, 58654, 58654]
+ auxiliary point order 58654
+ dimensions [3, 4, 4, 4, 4, 4, 4, 4]
+c=2
+ local dimensions 10 3
+ centers [-3/2, 1, -1, 0, 99, 3, -2, -3] orders [58654, 58654, 58654, 58654, 58654, 58654, 58654, 58654]
+ dimensions [2, 3, 3, 3, 3, 3, 3, 3]
+c=3
+ local dimensions 10 3
+ centers [0, 1, -1, 2, 99, 3, -2, -3] orders [58654, 58654, 58654, 58654, 58654, 58654, 58654, 58654]
+ dimensions [2, 3, 3, 3, 3, 3, 3, 3]
+All five rank and logarithm tests passed.

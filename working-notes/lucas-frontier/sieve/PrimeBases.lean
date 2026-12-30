@@ -72,4 +72,35 @@ theorem next_three (h : Bases8) (g15 : Good 15) (g21 : Good 21) (g26 : Good 26) 
 #print axioms universal8
 #print axioms remaining8
 #print axioms next_three
+
+/-- Conditional on the arithmetic at 26 and 169 in addition to the earlier bases. -/
+def extraAfter13 : List ℕ := [45,63,75,90,147,150]
+
+theorem after13 (g26 : Good 26) (g169 : Good 169) (P : ℕ → Prop)
+    (transfer : ∀ m, Good m → P m) :
+    (∀ n ∈ extra8, P n) ↔ (∀ n ∈ extraAfter13, P n) := by
+  have sub : ∀ n ∈ extraAfter13, n ∈ extra8 := by decide
+  have cover : ∀ n ∈ extra8, n ∈ extraAfter13 ∨ n = 169 ∨ n = 338 := by decide
+  refine ⟨fun g n hn => g n (sub n hn),?_⟩
+  intro g n hn
+  rcases cover n hn with e|rfl|rfl
+  · exact g n e
+  · exact transfer _ g169
+  exact transfer _ (lift_divisor g26 13 (by decide) (by decide) (by decide))
+
+theorem universalAfter13 (h : Bases8) (g26 : Good 26) (g169 : Good 169) :
+    Theta ↔ SquarefreeGoal ∧ (∀ n ∈ extraAfter13, Good n) := by
+  rw [universal8 h,after13 g26 g169 Good (fun _ g => g)]
+
+theorem fixedAfter13 {P C : ℤ} (a : Admissible P C)
+    (h : Bases8) (g26 : Good 26) (g169 : Good 169) :
+    (∀ n, 30 < n → Witness P C n) ↔
+    (∀ n, 30 < n → NoRepeat n → AllSamples P C n) ∧
+    (∀ n ∈ extraAfter13, AllSamples P C n) := by
+  rw [remaining8 a h,after13 g26 g169 (AllSamples P C) (fun _ g => samples_of_good a g)]
+
+#print axioms after13
+#print axioms universalAfter13
+#print axioms fixedAfter13
+
 end FirstPrimes.IndexReduction

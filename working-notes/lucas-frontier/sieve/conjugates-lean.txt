@@ -1,0 +1,76 @@
+Lean (version 4.24.0, x86_64-unknown-linux-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+'FirstPrimes.FourConjugates.trace_classes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.FourConjugates.normalize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.FourConjugates.four_to_cubic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.FourConjugates.conjugate_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.FourConjugates.separate_roots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.FourConjugates.ordinate_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.FourConjugates.linear_center' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.LogSaturation.reduce_fraction_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.LogSaturation.lift_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.LogSaturation.global_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.LogSaturation.exclude_secant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.LogSaturation.exclude_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.DyadicHalf.half_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.DyadicHalf.digit_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.DyadicHalf.digit_complement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.DyadicHalf.digit_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.DyadicHalf.digit_one_sub_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.DyadicHalf.digit_even_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+@digit_even_half : ∀ {R : Type u_1} {k : Type u_2} [inst : CommRing R] [IsDomain R] [inst_2 : Field k] {σ : R →+* R}
+  {ρ : R →+* k} {u v du dv db l : R} {n m : ℕ},
+  2 ≠ 0 →
+    2 = 0 →
+      l = 4 ^ n * u →
+        1 - l = 4 ^ m * v →
+          ρ u ≠ 0 →
+            ρ v ≠ 0 → Digit σ u du → Digit σ v dv → Digit σ (u * v) db → ρ du = ρ (l - l ^ 2) + (1 - ρ l) ^ 2 * ρ db
+@conjugate_cover : ∀ {K : Type u_1} {L : Type u_2} [inst : Field K] [inst_1 : Field L] {P Q s δ : ℤ} {η A : K} {e N : ℕ}
+  {ι : K →+* L} {ζ : L},
+  ζ ≠ 0 →
+    N % 2 = 1 →
+      ζ ^ N = 1 →
+        ι η = ζ + ζ⁻¹ →
+          ↑s * ↑Q ≠ 0 →
+            ↑s ^ 2 = 1 →
+              (∃ w, ↑P ^ 2 - 2 * ↑Q - ↑s * ↑Q * η = ↑δ * A * (2 - η) ^ e * w ^ 2) →
+                ∀ (i j k l : K →+* K),
+                  IsTrace ι ζ (i η) →
+                    IsTrace ι ζ (j η) →
+                      IsTrace ι ζ (k η) →
+                        IsTrace ι ζ (l η) →
+                          parameter P Q s ≠ l η →
+                            have T := parameter P Q s;
+                            have U := i A * j A * k A * l A;
+                            ∃ Z,
+                              Z ^ 2 = U * (T - i η) * (T - j η) * (T - k η) * (T - l η) ∧
+                                Y U (i η) (j η) (k η) (l η) T Z ^ 2 =
+                                  cubic U (i η) (j η) (k η) (l η) (X U (i η) (j η) (k η) (l η) T)
+@exclude_secant : ∀ {R : Type u_1} {k : Type u_2} {M : Type u_3} {N : Type u_4} {ι : Type u_5} [inst : CommRing R]
+  [inst_1 : IsDomain R] [IsDiscreteValuationRing R] [inst_3 : Field k] [inst_4 : AddCommGroup M] [inst_5 : Module R M]
+  [NoZeroSMulDivisors R M] [inst_7 : AddCommGroup N] [inst_8 : Module k N] [inst_9 : Fintype ι] {ρ : R →+* k}
+  {red : M →+ N} {p : R} {v : ι → M} {x : M},
+  Reduction ρ red p →
+    ∀ {F : Type u_6} {W : Type u_7} [inst_10 : Field F] [inst_11 : Algebra R F] [IsFractionRing R F]
+      [inst_13 : AddCommGroup W] [inst_14 : Module R W] [inst_15 : Module F W] [IsScalarTower R F W] (j : M →ₗ[R] W),
+      Function.Injective ⇑j →
+        ∀ {G : Submodule F W} [FiniteDimensional F ↥G],
+          (∀ (i : ι), j (v i) ∈ G) →
+            Module.finrank F ↥G ≤ Fintype.card ι →
+              ∀ {D : N}, LinearIndependent k (extend (⇑red ∘ v) D) → j x ∈ G → red x = D → False
+@exclude_affine : ∀ {R : Type u_1} {k : Type u_2} {M : Type u_3} {N : Type u_4} {ι : Type u_5} [inst : CommRing R]
+  [inst_1 : IsDomain R] [IsDiscreteValuationRing R] [inst_3 : Field k] [inst_4 : AddCommGroup M] [inst_5 : Module R M]
+  [NoZeroSMulDivisors R M] [inst_7 : AddCommGroup N] [inst_8 : Module k N] [inst_9 : Fintype ι] {ρ : R →+* k}
+  {red : M →+ N} {p : R} {v : ι → M} {x : M},
+  Reduction ρ red p →
+    ∀ {F : Type u_6} {W : Type u_7} [inst_10 : Field F] [inst_11 : Algebra R F] [IsFractionRing R F]
+      [inst_13 : AddCommGroup W] [inst_14 : Module R W] [inst_15 : Module F W] [IsScalarTower R F W] (j : M →ₗ[R] W),
+      Function.Injective ⇑j →
+        ∀ {G : Submodule F W} [FiniteDimensional F ↥G],
+          (∀ (i : ι), j (v i) ∈ G) →
+            Module.finrank F ↥G ≤ Fintype.card ι →
+              ∀ {D L : N} {a : k},
+                LinearIndependent k (extend (extend (⇑red ∘ v) D) L) → j x ∈ G → red x = L + a • D → False
+@digit_half : ∀ {R : Type u_1} {k : Type u_2} [inst : CommRing R] {σ : R →+* R} {b l db dl : R} [IsDomain R]
+  [inst_2 : Field k] {ρ : R →+* k},
+  2 ≠ 0 → 2 = 0 → l - l ^ 2 = b → Digit σ b db → Digit σ l dl → ρ l ≠ 0 → ρ dl = ρ b + (1 - ρ l) ^ 2 * ρ db

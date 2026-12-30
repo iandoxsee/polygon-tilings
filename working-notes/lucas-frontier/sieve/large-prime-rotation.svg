@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 325" role="img" aria-labelledby="t d">
+<title id="t">The exceptional rotation becomes a small multiplier</title>
+<desc id="d">For q equal to 4357 and j equal to 66, rotating the argument of Z at step 11 gives Z at multiplier 6. The resulting binary word has four runs of ones instead of a rapidly changing filter.</desc>
+<rect width="960" height="325" rx="14" fill="#f5f8fa"/>
+<g font-family="DejaVu Sans,sans-serif" fill="#10293b">
+<text x="36" y="40" font-size="24" font-weight="bold">When the rotation matches a progression</text>
+<text x="36" y="74" font-size="17">q = 4357 = 66² + 1  ·  j = 66  ·  p = 11  ·  w = 3  ·  k = j/p = 6</text>
+<text x="36" y="114" font-size="18" font-weight="bold">Z(jx/p) = Z(6x)</text>
+<text x="240" y="114" font-size="16">The filter sees 6x + v ≡ v (mod 3), so only list changes remain.</text>
+<text x="36" y="167" font-size="16">1</text><text x="36" y="211" font-size="16">0</text>
+<path d="M65 160H905 M65 206H905" stroke="#b9cad2"/>
+<g fill="#c6e9e9">
+<path d="M176 160h58v46h-58Z M316 160h58v46h-58Z M596 160h58v46h-58Z M736 160h58v46h-58Z"/>
+</g>
+<path d="M65 206H176V160H234V206H316V160H374V206H596V160H654V206H736V160H794V206H905" fill="none" stroke="#00736d" stroke-width="3"/>
+<g text-anchor="middle" font-size="15"><text x="65" y="231">0</text><text x="205" y="231">726</text><text x="345" y="231">1452</text><text x="485" y="231">2178</text><text x="625" y="231">2904</text><text x="765" y="231">3630</text><text x="905" y="231">4356</text></g>
+<text x="36" y="273" font-size="16">With cutoff 10,000 and no reference, the four runs begin at 575, 1301, 2754 and 3480.</text>
+<text x="36" y="300" font-size="15" fill="#405970">Each run has 303 positions. This example illustrates the identity only.</text>
+</g>
+</svg>

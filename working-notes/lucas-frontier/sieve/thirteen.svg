@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 462" role="img" aria-label="One extra parameter survives at residue two on curve two"><rect width="860" height="462" rx="14" fill="#f8fafc"/><g font-family="DejaVu Sans, sans-serif" fill="#13283e" text-anchor="middle">
+<text x="430" y="38" font-size="25" font-weight="700" fill="#13283e">Five curves at 13 • eight neighborhoods at 7</text>
+<text x="430" y="71" font-size="18" font-weight="400" fill="#13283e">Each filled cell gives the sole rational parameter in that neighborhood.</text>
+<text x="85" y="114" font-size="17" font-weight="700" fill="#13283e">Curve c</text>
+<text x="186" y="114" font-size="18" font-weight="700" fill="#13283e">−3</text>
+<text x="271" y="114" font-size="18" font-weight="700" fill="#13283e">−2</text>
+<text x="356" y="114" font-size="18" font-weight="700" fill="#13283e">−1</text>
+<text x="441" y="114" font-size="18" font-weight="700" fill="#13283e">0</text>
+<text x="526" y="114" font-size="18" font-weight="700" fill="#13283e">1</text>
+<text x="611" y="114" font-size="18" font-weight="700" fill="#13283e">2</text>
+<text x="696" y="114" font-size="18" font-weight="700" fill="#13283e">3</text>
+<text x="781" y="114" font-size="18" font-weight="700" fill="#13283e">∞</text>
+<text x="85" y="157" font-size="19" font-weight="700" fill="#13283e">−1</text>
+<rect x="148" y="131" width="76" height="40" rx="6" fill="#e1e8ee"/>
+<text x="186" y="158" font-size="19" font-weight="400" fill="#697989">×</text>
+<rect x="233" y="131" width="76" height="40" rx="6" fill="#e1e8ee"/>
+<text x="271" y="158" font-size="19" font-weight="400" fill="#697989">×</text>
+<rect x="318" y="131" width="76" height="40" rx="6" fill="#e1e8ee"/>
+<text x="356" y="158" font-size="19" font-weight="400" fill="#697989">×</text>
+<rect x="403" y="131" width="76" height="40" rx="6" fill="#e1e8ee"/>
+<text x="441" y="158" font-size="19" font-weight="400" fill="#697989">×</text>
+<rect x="488" y="131" width="76" height="40" rx="6" fill="#176a68"/>
+<text x="526" y="158" font-size="19" font-weight="700" fill="white">1</text>
+<rect x="573" y="131" width="76" height="40" rx="6" fill="#e1e8ee"/>
+<text x="611" y="158" font-size="19" font-weight="400" fill="#697989">×</text>
+<rect x="658" y="131" width="76" height="40" rx="6" fill="#e1e8ee"/>
+<text x="696" y="158" font-size="19" font-weight="400" fill="#697989">×</text>
+<rect x="743" y="131" width="76" height="40" rx="6" fill="#e1e8ee"/>
+<text x="781" y="158" font-size="19" font-weight="400" fill="#697989">×</text>
+<text x="85" y="205" font-size="19" font-weight="700" fill="#13283e">0</text>
+<rect x="148" y="179" width="76" height="40" rx="6" fill="#e1e8ee"/>
+<text x="186" y="206" font-size="19" font-weight="400" fill="#697989">×</text>
+<rect x="233" y="179" width="76" height="40" rx="6" fill="#176a68"/>
+<text x="271" y="206" font-size="19" font-weight="700" fill="white">−2</text>
+<rect x="318" y="179" width="76" height="40" rx="6" fill="#e1e8ee"/>
+<text x="356" y="206" font-size="19" font-weight="400" fill="#697989">×</text>
+<rect x="403" y="179" width="76" height="40" rx="6" fill="#e1e8ee"/>
+<text x="441" y="206" font-size="19" font-weight="400" fill="#697989">×</text>
+<rect x="488" y="179" width="76" height="40" rx="6" fill="#e1e8ee"/>
+<text x="526" y="206" font-size="19" font-weight="400" fill="#697989">×</text>
+<rect x="573" y="179" width="76" height="40" rx="6" fill="#176a68"/>
+<text x="611" y="206" font-size="19" font-weight="700" fill="white">2</text>
+<rect x="658" y="179" width="76" height="40" rx="6" fill="#e1e8ee"/>
+<text x="696" y="206" font-size="19" font-weight="400" fill="#697989">×</text>
+<rect x="743" y="179" width="76" height="40" rx="6" fill="#176a68"/>
+<text x="781" y="206" font-size="19" font-weight="700" fill="white">∞</text>
+<text x="85" y="253" font-size="19" font-weight="700" fill="#13283e">1</text>
+<rect x="148" y="227" width="76" height="40" rx="6" fill="#e1e8ee"/>
+<text x="186" y="254" font-size="19" font-weight="400" fill="#697989">×</text>
+<rect x="233" y="227" width="76" height="40" rx="6" fill="#e1e8ee"/>
+<text x="271" y="254" font-size="19" font-weight="400" fill="#697989">×</text>
+<rect x="318" y="227" width="76" height="40" rx="6" fill="#176a68"/>
+<text x="356" y="254" font-size="19" font-weight="700" fill="white">−1</text>
+<rect x="403" y="227" width="76" height="40" rx="6" fill="#e1e8ee"/>
+<text x="441" y="254" font-size="19" font-weight="400" fill="#697989">×</text>
+<rect x="488" y="227" width="76" height="40" rx="6" fill="#e1e8ee"/>
+<text x="526" y="254" font-size="19" font-weight="400" fill="#697989">×</text>
+<rect x="573" y="227" width="76" height="40" rx="6" fill="#e1e8ee"/>
+<text x="611" y="254" font-size="19" font-weight="400" fill="#697989">×</text>
+<rect x="658" y="227" width="76" height="40" rx="6" fill="#e1e8ee"/>
+<text x="696" y="254" font-size="19" font-weight="400" fill="#697989">×</text>
+<rect x="743" y="227" width="76" height="40" rx="6" fill="#e1e8ee"/>
+<text x="781" y="254" font-size="19" font-weight="400" fill="#697989">×</text>
+<text x="85" y="301" font-size="19" font-weight="700" fill="#13283e">2</text>
+<rect x="148" y="275" width="76" height="40" rx="6" fill="#e1e8ee"/>
+<text x="186" y="302" font-size="19" font-weight="400" fill="#697989">×</text>
+<rect x="233" y="275" width="76" height="40" rx="6" fill="#e1e8ee"/>
+<text x="271" y="302" font-size="19" font-weight="400" fill="#697989">×</text>
+<rect x="318" y="275" width="76" height="40" rx="6" fill="#e1e8ee"/>
+<text x="356" y="302" font-size="19" font-weight="400" fill="#697989">×</text>
+<rect x="403" y="275" width="76" height="40" rx="6" fill="#e1e8ee"/>
+<text x="441" y="302" font-size="19" font-weight="400" fill="#697989">×</text>
+<rect x="488" y="275" width="76" height="40" rx="6" fill="#e1e8ee"/>
+<text x="526" y="302" font-size="19" font-weight="400" fill="#697989">×</text>
+<rect x="573" y="275" width="76" height="40" rx="6" fill="#a34210"/>
+<text x="611" y="302" font-size="19" font-weight="700" fill="white">−3/2</text>
+<rect x="658" y="275" width="76" height="40" rx="6" fill="#e1e8ee"/>
+<text x="696" y="302" font-size="19" font-weight="400" fill="#697989">×</text>
+<rect x="743" y="275" width="76" height="40" rx="6" fill="#e1e8ee"/>
+<text x="781" y="302" font-size="19" font-weight="400" fill="#697989">×</text>
+<text x="85" y="349" font-size="19" font-weight="700" fill="#13283e">3</text>
+<rect x="148" y="323" width="76" height="40" rx="6" fill="#e1e8ee"/>
+<text x="186" y="350" font-size="19" font-weight="400" fill="#697989">×</text>
+<rect x="233" y="323" width="76" height="40" rx="6" fill="#e1e8ee"/>
+<text x="271" y="350" font-size="19" font-weight="400" fill="#697989">×</text>
+<rect x="318" y="323" width="76" height="40" rx="6" fill="#e1e8ee"/>
+<text x="356" y="350" font-size="19" font-weight="400" fill="#697989">×</text>
+<rect x="403" y="323" width="76" height="40" rx="6" fill="#176a68"/>
+<text x="441" y="350" font-size="19" font-weight="700" fill="white">0</text>
+<rect x="488" y="323" width="76" height="40" rx="6" fill="#e1e8ee"/>
+<text x="526" y="350" font-size="19" font-weight="400" fill="#697989">×</text>
+<rect x="573" y="323" width="76" height="40" rx="6" fill="#e1e8ee"/>
+<text x="611" y="350" font-size="19" font-weight="400" fill="#697989">×</text>
+<rect x="658" y="323" width="76" height="40" rx="6" fill="#e1e8ee"/>
+<text x="696" y="350" font-size="19" font-weight="400" fill="#697989">×</text>
+<rect x="743" y="323" width="76" height="40" rx="6" fill="#e1e8ee"/>
+<text x="781" y="350" font-size="19" font-weight="400" fill="#697989">×</text>
+<text x="430" y="397" font-size="19" font-weight="700" fill="#a34210">Only −3/2 can come from a nondegenerate Lucas sequence.</text>
+<text x="430" y="430" font-size="16" font-weight="400" fill="#13283e">At 13 this forces P = ±1 and Q = 2. At 26 it would require a square numerator of 7.</text>
+</g></svg>

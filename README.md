@@ -24,6 +24,26 @@ At every Fibonacci index from 13 onward, some prime appears for the first time w
 
 ![Two example indices lead to one parity contradiction](working-notes/fibonacci/unrestricted.svg)
 
+**Lucas sequences · Four conjugates and descent at two**
+
+The [new draft](working-notes/lucas-frontier/sieve/half.md) uses one binary calculation to treat every admissible recurrence at once. For **84 of the 89 primes from 17 through 499**, it gives a new prime of odd valuation outside the discriminant at every $2^a p^b$ with $a\ge0,b\ge1$. The same first four conjugates suffice throughout these Lucas cases. Two independent [implementations](working-notes/lucas-frontier/sieve/rational_halves.py) [agree](working-notes/lucas-frontier/sieve/audit_rational_halves.py). The five gaps are failures of a class number hypothesis. The general criterion still needs a proof or replacement beyond the tested cases.
+
+![Coverage by prime, including five open cases](working-notes/lucas-frontier/sieve/prime-position.svg)
+
+The [Lean checks](working-notes/lucas-frontier/sieve/conjugates-lean.md) cover the four-conjugate construction and the local digit identity, including nonunits. The global descent and its computational certificates remain paper and code arguments.
+
+![Halving reduces the local depth to one](working-notes/lucas-frontier/sieve/half.svg)
+
+At 13 a [second proof](working-notes/lucas-frontier/sieve/thirteen.md) uses elliptic curves at 7. Both calculations isolate $(P,Q)=(\pm1,2)$ at index 13 as the only exception in the entire $2^a13^b$ family with $b\ge1$. This gives 26, 169 and 338. The [conditional Lean reduction](working-notes/lucas-frontier/sieve/PrimeBases.lean) now leaves all squarefree indices above 30 and just **45, 63, 75, 90, 147, 150**. See [output](working-notes/lucas-frontier/sieve/prime-bases-lean.txt).
+
+![A second calculation at 13 finds the exceptional rational parameter](working-notes/lucas-frontier/sieve/thirteen.svg)
+
+Separately, [one unrestricted prime](working-notes/lucas-frontier/sieve/large-prime-rotation.md) gives a complementary asymptotic criterion for returning primes with complex roots. Under the stated inversion hypothesis the largest prime in the odd part of the first index can be arbitrarily large if the product of the next three is at most $q^{1/12}$.
+
+![The rotation calculation when two progressions align](working-notes/lucas-frontier/sieve/large-prime-rotation.svg)
+
+All these results are drafts for independent review. Ian Doxsee used Astra 6.3 extensively. ChatGPT and Codex assisted with the mathematics, formalization, verification and writing.
+
 **Lucas sequences · The first universal index and eight remaining tests**
 
 [Which positions work for every sequence?](working-notes/lucas-frontier/sieve/through-thirty.md) The new computer-assisted proofs put **11** first. The witness prime may depend on the sequence and index. It must be new, avoid the discriminant and have odd multiplicity. The claims apply to both signs of the discriminant. [Lean verifies counterexamples](working-notes/lucas-frontier/sieve/low-failures.md) at all ten earlier positions and at six more, including 30. Ian Doxsee used Astra 6.3 extensively.
