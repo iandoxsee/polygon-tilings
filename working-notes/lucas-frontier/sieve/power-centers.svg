@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="320" viewBox="0 0 860 320" role="img" aria-labelledby="t">
+<title id="t">Each box has one residue modulo M. The lower row uses the same two numerators and twice the denominator.</title>
+<rect width="860" height="320" rx="13" fill="#f5f8fa"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#173449">
+<text x="24" y="35" font-size="23" font-weight="bold">Four comparisons near zero</text>
+<text x="24" y="64" font-size="17">In each box the integer and fraction agree modulo M. Set a = bs − M.</text>
+<rect x="190" y="83" width="287" height="72" rx="10" fill="#d7f3ed"/>
+<rect x="488" y="83" width="348" height="72" rx="10" fill="#d7f3ed"/>
+<rect x="190" y="164" width="287" height="72" rx="10" fill="#fbe4d7"/>
+<rect x="488" y="164" width="348" height="72" rx="10" fill="#fbe4d7"/>
+<g font-size="18"><text x="24" y="115">Fixed cutoff</text><text x="24" y="138">crossed once</text>
+<text x="24" y="196">Fixed cutoff</text><text x="24" y="219">never crossed</text></g>
+<g text-anchor="middle" font-size="21" font-weight="bold">
+<text x="333" y="126" fill="#075e59">s   ↔   a / b</text>
+<text x="662" y="126" fill="#075e59">s + 12   ↔   (a + 12b) / b</text>
+<text x="333" y="207" fill="#933812">s / 2   ↔   a / (2b)</text>
+<text x="662" y="207" fill="#933812">(s + 12) / 2   ↔   (a + 12b) / (2b)</text></g>
+<text x="24" y="270" font-size="17">Across each row the fixed cutoff gives equal counts for the two fractions.</text>
+<text x="24" y="296" font-size="17">Down each column the short cutoff does the same. Both pairs cancel.</text>
+</g></svg>

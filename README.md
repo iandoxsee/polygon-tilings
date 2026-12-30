@@ -277,6 +277,26 @@ A separate [analysis of sign orbits](working-notes/lucas-frontier/sieve/orbit-ra
 
 ![Two lifts at 29 that become identical after projection.](working-notes/lucas-frontier/sieve/oriented.svg)
 
+**Lucas sequences · Keeping prime powers and testing returning primes**
+
+For coprime nonzero $P,Q$ with nontorsion root ratio, take $U_0=0,U_1=1,U_{j+2}=PU_{j+1}-QU_j$. A witness is a prime outside $P^2-4Q$ arriving for the first time with odd valuation. These are proof drafts for independent review. Ian Doxsee used Astra 6.3 extensively.
+
+* **Two integers settle infinitely many indices.** For $P=1$ and positive $Q$ in [six explicit classes](working-notes/lucas-frontier/sieve/two-multipliers.md), the prime 46489 first appears at 13. Comparing $-12$ and $-38$ then gives a witness at every $13\cdot46489^b$, $b\ge1$. This illustrates a criterion valid for arbitrary coefficient parities.
+
+![Two multipliers with opposite characters give identical interval counts](working-notes/lucas-frontier/sieve/two-multipliers.svg)
+
+* **What small-prime tests can see.** [Shorter neighbor moduli](working-notes/lucas-frontier/sieve/neighbor-compression.md) use repeated factors before testing a candidate old prime. They extend four tests across coefficient parities and both root types, and give three extra tests when the first index is a multiple of 72. For each fixed first index with an odd prime factor, a positive proportion of candidate primes still survive even the extended tests. [Fourteen Lean declarations](working-notes/lucas-frontier/sieve/auxiliary-lean.txt) check [local implications](working-notes/lucas-frontier/sieve/neighbor-compression.md#what-lean-checks).
+
+![Reducing the two neighbor moduli for 19 and 31](working-notes/lucas-frontier/sieve/neighbor-compression.svg)
+
+* **Change the angle by retaining powers.** For nonreal roots [the five-interval proof](working-notes/lucas-frontier/sieve/power-centers.md) allows odd conductors $D=Mq^b$ containing every odd prime of the index. It requires $M\ge5$ and $4\mid Q^t$ for even $Q$ at the chosen stride $t$. With a bounded number of primes and sufficiently large $D$, the exponent in the interval radius rises from $3/4$ to $5/6$ for $b\ge2$ and $7/8$ for $b\ge3$. Exact matches of the two interval words require separate treatment unless a return is known. There is also a finite test for known returns without a support bound.
+
+![Four comparisons cancel the effects of the extra boundary](working-notes/lucas-frontier/sieve/power-centers.svg)
+
+* **Why more centers are difficult.** [An obstruction for short unit signatures](working-notes/lucas-frontier/sieve/farey-obstruction.md) quantifies why one cannot simply isolate an arbitrary rational threshold by the previous method. This leaves open comparisons using several boundaries together.
+
+![A signature that jumps at one fifth also jumps at two fifths](working-notes/lucas-frontier/sieve/farey-obstruction.svg)
+
 **Lucas sequences · Five intervals and a direct residue test**
 
 Take coprime nonzero integers $P,Q$ with $Q\equiv2\bmod4$ and $U_0=0,U_1=1,U_{j+2}=PU_{j+1}-QU_j$. A witness first divides the sequence at the index in question, avoids the discriminant and occurs to odd order. Write $m=Mq$ for the product of the distinct odd primes in the index, with $q$ the largest. These are proof drafts for review, developed with extensive use of Astra 6.3.
