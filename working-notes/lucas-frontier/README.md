@@ -6,6 +6,24 @@ In the Lucas sequence $U_0=0$, $U_1=1$, $U_{n+2}=PU_{n+1}-QU_n$, ask whether a p
 
 An old prime can occur again. A new prime with an odd exponent cannot be cancelled by multiplying by earlier terms. This explains the link to square products. The original [Lean theorem](../lean/proof.md) gives a witness at **every** $n\ge13$ when both coefficients are odd and $P^2>4Q$. Here we investigate what survives when we leave that setting.
 
+**Lucas sequences · Can several index primes work together?** · [Joint signs](sieve/joint-signs.md) · [Two ramified primes](sieve/joint-quartic.md) · [One prime with no bound on the number of other factors](sieve/odd-spectrum.md)
+
+At 91 and 1729 the individual primes give no information in the doubling test. Taken together, their signs do. A different test handles 65 and an infinite family containing powers of 5. For odd coefficients with Q congruent to 5 or 7 modulo 8, the drafts cover both real and complex roots, with arbitrary exponents away from 2 and 3 under the stated index conditions. At 87211, one certificate accepts 1614 out of 1615 classes for **each** further prime. This fraction gives no density estimate for unrestricted indices.
+
+![Three orbits at 91](sieve/joint-signs.svg)
+
+![Joint tests with four positions](sieve/joint-quartic.svg)
+
+![The odd component survives more factors](sieve/odd-spectrum.svg)
+
+**Lucas sequences · Repeating the descent** · [Depth four and a failed shortcut](sieve/depth-four.md) · [A two-coordinate test at every depth](sieve/torsion-signs.md)
+
+Keeping the signs of both coordinates lets us reuse one linear test at every halving. The computer-assisted draft gives all even P and both root types at every positive power of 39 specified primes and at twice those powers. The list includes 643, 691 and 1579. Two computations agree on the rank certificates. Lean checks selected algebraic steps. The arithmetic arguments need review, and the proposed universal range remains 31–606. Ian Doxsee used Astra 6.3 extensively.
+
+![Two ways to handle a local choice](sieve/depth-four.svg)
+
+![Two shared bits at 331](sieve/torsion-signs.svg)
+
 **Lucas sequences · The exact Fibonacci answer** · [Proof and Lean declarations](sieve/fib-exact.md)
 
 For a prime outside the discriminant appearing for the first time with odd exponent, the only positive Fibonacci exceptions are 1, 2, 5, 6 and 12. The Lean corollary specializes the existing theorem and checks every small index. Every squarefree index from 7 onward works.

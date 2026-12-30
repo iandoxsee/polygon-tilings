@@ -23,6 +23,14 @@ lake env lean -DwarningAsError=true ../lucas-frontier/sieve/FibExact.lean
 
 Lean 4.24.0 checked both declarations against the existing compiled imports. Their axiom reports contain only `propext`, `Classical.choice` and `Quot.sound`. This is an explicit specialization and a small-index completion, with no claim of priority.
 
+## How this relates to earlier work
+
+[Granville, §7](https://arxiv.org/abs/1212.6306) explicitly discusses Fibonacci in asking for a threshold for each sequence. His Theorem 3 treats positive discriminant and second coefficient congruent to two modulo four. Fibonacci has second coefficient one in his convention. We work with nondegenerate sequences throughout. In particular we exclude a repeated root, since the recurrence giving $U_n=n$ would otherwise prevent an eventual assertion.
+
+The [primitive divisor theorem of Bilu, Hanrot and Voutier](https://doi.org/10.1515/crll.2001.080) allows even multiplicity. [Riasat](https://arxiv.org/abs/2611.20650) gives multiplicity one for almost all indices assuming the rational abc conjecture and unconditional information in special cases. [Kym](https://arxiv.org/abs/2605.24909) treats products at pairwise coprime indices. Each comparison changes an important hypothesis or quantifier.
+
+The potential research contribution here is the all-index odd-multiplicity theorem in the [earlier manuscript](../../fibonacci/unrestricted.md). The exact small list above is a corollary. A search of arXiv and Crossref and the project's [literature comparisons](../../fibonacci/release/REVIEW.md) did not locate a prior proof of the same all-index Fibonacci assertion. This is not a priority determination.
+
 ## Why use Fibonacci as a check?
 
 A proposed test that predicts a genuine failure above 12 for this sequence is wrong. A sufficient test that stays silent there can still be valid. The distinction matters when checking new methods for complex roots and even coefficients. Also, [sampling](index-reduction.md) every third term gives coefficients $4,-1$, so a proof confined to the original Fibonacci recurrence does not supply the required theorem for arbitrary sampled coefficients.
