@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="816" height="226" viewBox="0 0 816 226">
+<title>A false anchor at 101 gives two errors at 103</title>
+<rect width="816" height="226" rx="14" fill="#f5f8fa"/>
+<g font-family="DejaVu Sans,sans-serif" fill="#17344a">
+<text x="24" y="34" font-size="21" font-weight="bold">The second prime detects the wrong anchor</text>
+<text x="24" y="68" font-size="16">At 101 the cutoff 1666 passes the projection. At 103 it flips positions 18 and 34.</text>
+<rect x="26" y="94" width="240" height="46" rx="7" fill="#cae9e2"/>
+<rect x="277" y="94" width="511" height="46" rx="7" fill="#ffded4"/>
+<g font-size="17" font-weight="bold"><text x="44" y="124">1 through 17</text><text x="301" y="124">18 through 51, except 18 and 34</text></g>
+<text x="26" y="173" font-size="16">At x = 5, the projected bit at 2x = 10 is zero. At 5x = 25 it is one.</text>
+<text x="26" y="201" font-size="16">Orthogonality would require equal bits.</text></g></svg>

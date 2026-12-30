@@ -1,0 +1,6 @@
+'FirstPrimes.FoldedLifts.doubleStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.FoldedLifts.twoThirds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.FoldedLifts.boundary' depends on axioms: [propext, Quot.sound]
+'FirstPrimes.TwinErrors.symmetry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.TwinErrors.separate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.ThreeInversions.midpoint' depends on axioms: [propext, Classical.choice, Quot.sound]

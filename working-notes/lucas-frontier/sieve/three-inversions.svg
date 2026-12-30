@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="830" height="258" viewBox="0 0 830 258">
+<title>Three shifted inversions and two changes of one</title>
+<rect width="830" height="258" rx="14" fill="#f5f8fa"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#153449">
+<text x="24" y="35" font-size="21" font-weight="bold">Three pairings isolate two boundary crossings</text>
+<text x="24" y="63" font-size="16">Linked blue pairs have equal parity. Both orange steps add one.</text>
+<g stroke="#307994" stroke-width="2.5">
+<path d="M107 111 H368 M462 111 H723 M369 186 H461"/>
+</g>
+<g stroke="#bc521b" stroke-width="2.5" fill="#bc521b">
+<path d="M329 167 V132 M324 138 L329 132 L334 138 M501 167 V132 M496 138 L501 132 L506 138"/>
+</g>
+<g fill="#daedf3">
+<rect x="29" y="92" width="124" height="38" rx="8"/><rect x="247" y="92" width="164" height="38" rx="8"/><rect x="419" y="92" width="164" height="38" rx="8"/><rect x="676" y="92" width="124" height="38" rx="8"/>
+<rect x="272" y="167" width="114" height="38" rx="8"/><rect x="444" y="167" width="114" height="38" rx="8"/>
+</g>
+<g text-anchor="middle" font-size="17" font-weight="bold">
+<text x="91" y="117">b + 1</text><text x="329" y="117">1 + 1/b</text><text x="501" y="117">1 − 1/c</text><text x="738" y="117">1 − c</text>
+<text x="329" y="192">1/b</text><text x="501" y="192">−1/c</text>
+<g fill="#ab460e" font-size="15"><text x="303" y="153">+1</text><text x="527" y="153">+1</text></g>
+</g>
+<text x="24" y="237" font-size="16">Use b = c + 1 and pair each multiplier with its image under t ↦ t/(t − 1).</text>
+</g>
+</svg>

@@ -277,6 +277,26 @@ A separate [analysis of sign orbits](working-notes/lucas-frontier/sieve/orbit-ra
 
 ![Two lifts at 29 that become identical after projection.](working-notes/lucas-frontier/sieve/oriented.svg)
 
+**Lucas sequences · What changed at the endpoints**
+
+These four proof drafts concern complex roots. Ian Doxsee used Astra 6.3 extensively. [Six Lean results](working-notes/lucas-frontier/sieve/folded-lifts-lean.txt) check local steps. The analytic estimates and arithmetic reductions still need independent review.
+
+* [Rational cutoffs](working-notes/lucas-frontier/sieve/rational-lifts.md). For two odd index primes in the returning case with $Q\equiv2\bmod4$, the near-half exclusion expands from the single interior center $1/2$ to **every fixed rational** in the normalized lower coordinate. The threshold depends on the rational.
+
+![Two lifted counts and a constant recover the first sixth](working-notes/lucas-frontier/sieve/rational-lifts.svg)
+
+* [Composite moduli](working-notes/lucas-frontier/sieve/filtered-descent.md). With odd radical $m=Mq$ and $q$ the largest prime, the rational approximation and exclusion arguments extend from prime $M$ to composite $M$ whose prime factors are all at least $m^\kappa$ for fixed $\kappa>0$. Fixed small prime factors and growing denominators remain open.
+
+![Odd multipliers with a common divisor repeat the same distance](working-notes/lucas-frontier/sieve/filtered-descent.svg)
+
+* [Three inversions](working-notes/lucas-frontier/sieve/three-inversions.md). When both the directed interval and its complement have at least two positions, the lower bound on the smaller margin improves from $p^{1/6-\varepsilon}$ to $p^{1-\varepsilon}$ for sufficiently large $p$.
+
+![Three inversion pairs isolate two boundary crossings](working-notes/lucas-frontier/sieve/three-inversions.svg)
+
+* [Twin primes](working-notes/lucas-frontier/sieve/twin-anchor.md). The earlier separation test excluded every twin pair. For odd coefficients, a modular inversion and size condition at **either** prime now suffice for witnesses at $pq,2pq$ when $pq>4\pi Q$ and the twins are sufficiently large. Repeated factors require an additional test.
+
+![Two exceptional positions at the other prime reveal the wrong cutoff](working-notes/lucas-frontier/sieve/twin-anchor.svg)
+
 **Lucas sequences near the half endpoint.** Four research drafts, prepared with extensive use of Astra 6.3, exploit symmetries of interval counts. [Five Lean results](working-notes/lucas-frontier/sieve/odd-descent-lean.txt) cover selected steps. The arithmetic and asymptotic proofs still need review.
 
 * [A complementary triangle](working-notes/lucas-frontier/sieve/odd-triangle.md) rules out a cutoff near one half together with a smaller cutoff near one quarter in the stated returning-prime regime.

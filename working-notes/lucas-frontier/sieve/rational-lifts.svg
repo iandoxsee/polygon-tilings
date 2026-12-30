@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="852" height="273" viewBox="0 0 852 273">
+<title>Three pieces with cancelling overlaps reconstruct the first sixth</title>
+<rect width="852" height="273" rx="12" fill="#f6f8fa"/>
+<g font-family="DejaVu Sans,sans-serif" fill="#17344a">
+<text x="23" y="35" font-size="21" font-weight="bold">Two mixed counts recover the first sixth</text>
+<text x="23" y="64" font-size="16">Use the distance of x to the nearest even integer. Add shaded regions modulo two.</text>
+<g font-size="16" text-anchor="middle">
+<text x="270" y="99">0</text><text x="360" y="99">1/6</text><text x="720" y="99">5/6</text><text x="810" y="99">1</text>
+</g>
+<g font-size="16"><text x="23" y="128">One count at b</text><text x="23" y="166">Eight lifts at 8b</text><text x="23" y="204">Constant correction</text>
+<text x="23" y="250" font-weight="bold">Recovered count</text></g>
+<g fill="#e2e8ef">
+<rect x="270" y="108" width="540" height="26"/><rect x="270" y="146" width="540" height="26"/><rect x="270" y="230" width="540" height="26"/>
+</g>
+<g fill="#f9be7a">
+<rect x="720" y="108" width="90" height="26"/><rect x="360" y="146" width="360" height="26"/><rect x="270" y="184" width="540" height="26"/>
+</g>
+<rect x="270" y="230" width="90" height="26" fill="#007e70"/>
+<path d="M360 104V260 M720 104V260" stroke="#41657a" stroke-dasharray="3 3" fill="none"/>
+</g></svg>
