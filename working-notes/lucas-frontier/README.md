@@ -281,6 +281,10 @@ The first three results constrain a possible missing witness in the [returning-p
 
 [Run the ten Lean checks](sieve/verify_rough_lift.sh) or [inspect their axiom report](sieve/rough-lift-lean.txt). They verify selected steps. The full analytic and arithmetic arguments still require review.
 
+**Lean verification of the two-thirds argument.** The [proof guide](sieve/lift-theorem.md) separates the finite fold from the asymptotic estimates. Lean checks every step of the shared-prime descent and proves [periodicity of the strict count](sieve/LiftTheorem.lean) under a finite comparison law and size conditions. The [endpoint deduction](sieve/EndpointGap.lean) uses the project's actual Lucas witness definition and five explicit paper inputs. [Reproduce the checks](sieve/verify_lift_theorem.sh) or [read the axiom report](sieve/lift-theorem-lean.txt).
+
+![Folding a pair whose entries share the prime seventeen](sieve/lift-theorem.svg)
+
 **Lucas sequences · Denominators that grow with the index**
 
 These four proof drafts concern complex roots. Ian Doxsee used Astra 6.3 extensively. [Fourteen Lean checks](sieve/moving-lifts-lean.txt) cover selected steps. Use the [runner](sieve/verify_moving_lifts.sh) to reproduce them. The full arguments still need independent review.
