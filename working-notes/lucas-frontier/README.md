@@ -6,6 +6,33 @@ In the Lucas sequence $U_0=0$, $U_1=1$, $U_{n+2}=PU_{n+1}-QU_n$, ask whether a p
 
 An old prime can occur again. A new prime with an odd exponent cannot be cancelled by multiplying by earlier terms. This explains the link to square products. The original [Lean theorem](../lean/proof.md) gives a witness at **every** $n\ge13$ when both coefficients are odd and $P^2>4Q$. Here we investigate what survives when we leave that setting.
 
+**Lucas sequences · The first universal index and eight remaining tests**
+
+[Which positions work for every sequence?](sieve/through-thirty.md) The new computer-assisted proofs put **11** first. The witness prime may depend on the sequence and index. It must be new, avoid the discriminant and have odd multiplicity. The claims apply to both signs of the discriminant. [Lean verifies counterexamples](sieve/low-failures.md) at all ten earlier positions and at six more, including 30. Ian Doxsee used Astra 6.3 extensively.
+
+![Status of all indices through 30.](sieve/through-thirty.svg)
+![At 30 the Pell sequence acquires a new prime with even valuation.](sieve/low-failures.svg)
+
+[Eleven and twenty-two](sieve/first-eleven.md) use four conjugate factors. That trick also handles [17, 19, 23, 25, 29 and their doubles](sieve/more-covers.md), with [one extra calculation at 23 and 46](sieve/twice23.md).
+
+![At 11 a single residue neighborhood needs one more digit.](sieve/first-eleven.svg)
+![The three elliptic ranks for five conductors.](sieve/more-covers.svg)
+![The extra computation at 23 leaves a parameter ruled out by coprimality.](sieve/twice23.svg)
+
+[27 and 54](sieve/twenty-seven.md) need special care at the prime three. [49 and 98](sieve/forty-nine.md) use a number field of degree 21. Each pair controls infinitely many indices.
+
+![Six neighborhoods at five for conductor 27.](sieve/twenty-seven.svg)
+![Four neighborhoods at three for conductor 49.](sieve/forty-nine.svg)
+
+Together these [reduce twenty additional tests to eight](sieve/through-thirty.md#what-remains-for-the-target-above-30). The infinite squarefree question remains open. [Lean checks the reduction](sieve/PrimeBases.lean) with the arithmetic proofs as hypotheses. These drafts await independent review.
+
+![Eight exceptional test positions remain.](sieve/remaining-eight.svg)
+
+**Returning primes.** [Independent dilates](sieve/many-directions.md) generalize the symmetry test to multiplicative subgroups. The [uniform version](sieve/growing-directions.md) allows the number of directions to grow with the prime, subject to the stated size and arithmetic conditions.
+
+![Three directions depend on only two coordinates.](sieve/many-directions.svg)
+![How intersecting conditions lowers the dimension.](sieve/growing-directions.svg)
+
 **Lucas sequences · Eight universal positions and a symmetry test**
 
 [The theorem draft and audit](sieve/universal.md) give a first prime divisor outside the discriminant with odd valuation at **28, 32, 36, 40, 44, 48, 52 and 60** for every admissible pair of integer coefficients, with either sign of the discriminant. Each base gives an infinite family. The [Lean reduction](sieve/EightIndices.lean) assumes these eight statements and reduces the all-indices goal above 30 to squarefree indices above 30 and twenty further tests. The arithmetic proofs are computer-assisted drafts awaiting independent review. Ian Doxsee used Astra 6.3 extensively.

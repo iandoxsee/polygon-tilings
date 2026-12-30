@@ -1,0 +1,75 @@
+import TwelveIndices
+
+/-! The remaining eight tests. The arithmetic assertions are hypotheses.
+Ian Doxsee used Astra 6.3 extensively. ChatGPT and Codex assisted. -/
+namespace FirstPrimes.IndexReduction
+open FirstPrimes.Lucas
+
+def extra8 : List ℕ := [45,63,75,90,147,150,169,338]
+theorem size8 : extra8.length = 8 ∧ extra8.Nodup ∧
+    (∀ n ∈ extra8, 30 < n) := by decide
+
+structure Bases8 : Prop extends Bases16 where
+  g17 : Good 17
+  g19 : Good 19
+  g23 : Good 23
+  g25 : Good 25
+  g27 : Good 27
+  g29 : Good 29
+  g50 : Good 50
+  g54 : Good 54
+
+theorem sixteen_to_eight (h : Bases8) (P : ℕ → Prop)
+    (transfer : ∀ m, Good m → P m) :
+    (∀ n ∈ extra16, P n) ↔ (∀ n ∈ extra8, P n) := by
+  have sub : ∀ n ∈ extra8, n ∈ extra16 := by decide
+  have cover : ∀ n ∈ extra16, n ∈ extra8 ∨ n = 50 ∨ n = 54 ∨
+      n = 81 ∨ n = 125 ∨ n = 289 ∨ n = 361 ∨ n = 529 ∨ n = 841 := by decide
+  refine ⟨fun g n hn => g n (sub n hn),?_⟩
+  intro g n hn
+  rcases cover n hn with e|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl
+  · exact g n e
+  · exact transfer _ h.g50
+  · exact transfer _ h.g54
+  · exact transfer _ (lift_divisor h.g27 3 (by decide) (by decide) (by decide))
+  · exact transfer _ (lift_divisor h.g25 5 (by decide) (by decide) (by decide))
+  · exact transfer _ (lift_divisor h.g17 17 (by decide) (by decide) (by decide))
+  · exact transfer _ (lift_divisor h.g19 19 (by decide) (by decide) (by decide))
+  · exact transfer _ (lift_divisor h.g23 23 (by decide) (by decide) (by decide))
+  exact transfer _ (lift_divisor h.g29 29 (by decide) (by decide) (by decide))
+
+theorem universal8 (h : Bases8) :
+    Theta ↔ SquarefreeGoal ∧ (∀ n ∈ extra8, Good n) := by
+  rw [universal16 h.toBases16,sixteen_to_eight h Good (fun _ g => g)]
+
+theorem remaining8 {P C : ℤ} (a : Admissible P C) (h : Bases8) :
+    (∀ n, 30 < n → Witness P C n) ↔
+    (∀ n, 30 < n → NoRepeat n → AllSamples P C n) ∧
+    (∀ n ∈ extra8, AllSamples P C n) := by
+  rw [remaining16 a h.toBases16,
+    sixteen_to_eight h (AllSamples P C) (fun _ g => samples_of_good a g)]
+
+theorem next_three (h : Bases8) (g15 : Good 15) (g21 : Good 21) (g26 : Good 26) :
+    Theta ↔ SquarefreeGoal ∧ Good 90 ∧ Good 150 ∧ Good 169 := by
+  rw [universal8 h]
+  refine ⟨fun ⟨sf,g⟩ => ⟨sf,g _ (by decide),g _ (by decide),g _ (by decide)⟩,?_⟩
+  rintro ⟨sf,h90,h150,h169⟩
+  refine ⟨sf,?_⟩
+  have cover : ∀ n ∈ extra8, n=45 ∨ n=63 ∨ n=75 ∨ n=90 ∨ n=147 ∨ n=150 ∨ n=169 ∨ n=338 := by decide
+  intro n hn
+  rcases cover n hn with rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl
+  · exact lift_divisor g15 3 (by decide) (by decide) (by decide)
+  · exact lift_divisor g21 3 (by decide) (by decide) (by decide)
+  · exact lift_divisor g15 5 (by decide) (by decide) (by decide)
+  · exact h90
+  · exact lift_divisor g21 7 (by decide) (by decide) (by decide)
+  · exact h150
+  · exact h169
+  exact lift_divisor g26 13 (by decide) (by decide) (by decide)
+
+#print axioms size8
+#print axioms sixteen_to_eight
+#print axioms universal8
+#print axioms remaining8
+#print axioms next_three
+end FirstPrimes.IndexReduction

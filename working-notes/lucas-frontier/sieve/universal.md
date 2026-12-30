@@ -1,5 +1,7 @@
 # Eight universal positions in Lucas sequences
 
+**Update.** See the [new positions and reductions](through-thirty.md) for the earlier universal indices and the reduction to eight additional tests.
+
 **Computer-assisted theorem draft for independent review.** Take nonzero coprime integers $P,Q$. Assume $X^2-PX+Q$ has distinct roots $\alpha,\beta$ and $\alpha/\beta$ is not a root of unity. Define
 $$ U_0=0,\quad U_1=1,\quad U_{n+2}=PU_{n+1}-QU_n,\quad \Delta=P^2-4Q. $$
 

@@ -1,0 +1,8 @@
+class number 1, signature rank 11, surviving cuts [[5, 0, -1], [5, 1, 1]]
+dimensions 26 -> 15 -> 3, rank <= 1
+reduction group order 176960
+t = -1/2 order 88480 dimension 2
+t = -1 order 88480 dimension 3
+t = 0 order 17696 dimension 3
+t = infinity order 88480 dimension 3
+twice-odd 23 / 46 certificate passed

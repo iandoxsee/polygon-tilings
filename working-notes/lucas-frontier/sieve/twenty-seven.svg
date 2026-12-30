@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="384" viewBox="0 0 920 384" role="img" aria-labelledby="title desc">
+<title id="title">Six residue neighborhoods at five</title>
+<desc id="desc">Each row is an elliptic curve. A dash excludes the whole neighborhood. Five exact centers remain, all incompatible with the Lucas hypotheses. Research by Ian Doxsee with extensive use of Astra 6.3.</desc>
+<rect width="920" height="384" fill="#f6f9fc" rx="11"/>
+<g font-family="system-ui,sans-serif" fill="#17344b">
+<text x="25" y="38" font-size="24" font-weight="bold">Which rational parameters can survive?</text>
+<text x="25" y="70" font-size="16">Columns group the parameter by reduction modulo five. A dash excludes the entire neighborhood.</text>
+<g text-anchor="middle" font-size="17">
+<g font-weight="600">
+<text x="73" y="115">Case</text><text x="179" y="115">Rank</text>
+<text x="291" y="115">0</text><text x="399" y="115">1</text><text x="507" y="115">−1</text>
+<text x="615" y="115">2</text><text x="723" y="115">−2</text><text x="831" y="115">∞</text>
+</g>
+<path d="M25 128H893M25 182H893M25 236H893M25 290H893" stroke="#a8bfd4"/>
+<path d="M351 135h96v40h-96ZM567 189h96v40h-96ZM675 189h96v40h-96ZM783 189h96v40h-96ZM459 243h96v40h-96Z" fill="#dcefe8"/>
+<g fill="#174977">
+<text x="73" y="161">c = −1</text><text x="179" y="161">1</text>
+<text x="73" y="215">c = 0</text><text x="179" y="215">3</text>
+<text x="73" y="269">c = 1</text><text x="179" y="269">1</text>
+</g>
+<g fill="#627a8d" font-size="21">
+<text x="291" y="161">—</text><text x="507" y="161">—</text><text x="615" y="161">—</text><text x="723" y="161">—</text><text x="831" y="161">—</text>
+<text x="291" y="215">—</text><text x="399" y="215">—</text><text x="507" y="215">—</text>
+<text x="291" y="269">—</text><text x="399" y="269">—</text><text x="615" y="269">—</text><text x="723" y="269">—</text><text x="831" y="269">—</text>
+</g>
+<g fill="#005a40" font-weight="600">
+<text x="399" y="161">1 only</text>
+<text x="615" y="215">2 only</text><text x="723" y="215">−2 only</text><text x="831" y="215">∞ only</text>
+<text x="507" y="269">−1 only</text>
+</g>
+</g>
+<text x="25" y="326" font-size="16">The only finite parameters left are ±1 and ±2. Each would force a root of unity.</text>
+<text x="25" y="353" font-size="16">The parameter cannot be infinite because Q is nonzero.</text>
+</g></svg>

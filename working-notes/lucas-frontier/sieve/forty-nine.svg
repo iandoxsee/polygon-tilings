@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="930" height="412" viewBox="0 0 930 412" role="img" aria-labelledby="title desc">
+<title id="title">Four possible reductions at three</title>
+<desc id="desc">Three rows of elliptic covers. Each column records the only possible parameter in a residue neighborhood, or a dash if none remains. All finite candidates give roots of unity. Research by Ian Doxsee with extensive use of Astra 6.3.</desc>
+<rect width="930" height="412" fill="#f6f9fc" rx="12"/>
+<g font-family="system-ui,sans-serif" fill="#142f4b">
+<text x="30" y="41" font-size="23" font-weight="650">Where can the rational parameter lie?</text>
+<text x="30" y="73" font-size="16">Each column groups parameters by their reduction modulo three. A dash rules out the whole group.</text>
+<g text-anchor="middle" font-size="17">
+<g font-weight="600">
+<text x="86" y="120">Case</text><text x="210" y="120">Rank</text>
+<text x="342" y="120">Zero</text><text x="486" y="120">One</text><text x="630" y="120">Minus one</text><text x="801" y="120">Infinity</text>
+</g>
+<path stroke="#acbed1" d="M29 137H902M29 196H902M29 255H902M29 314H902"/>
+<path fill="#deeee8" d="M423 145h126v43H423ZM567 204h126v43H567ZM423 263h126v43H423ZM567 263h126v43H567ZM735 263h132v43H735Z"/>
+<g fill="#1a5278">
+<text x="86" y="172">c = −1</text><text x="210" y="172">1</text>
+<text x="86" y="231">c = 1</text><text x="210" y="231">1</text>
+<text x="86" y="290">c = 0</text><text x="210" y="290">3</text>
+</g>
+<g fill="#607a91" font-size="21">
+<text x="342" y="172">—</text><text x="630" y="172">—</text><text x="801" y="172">—</text>
+<text x="342" y="231">—</text><text x="486" y="231">—</text><text x="801" y="231">—</text>
+<text x="342" y="290">—</text>
+</g>
+<g font-weight="600" fill="#10513c">
+<text x="486" y="172">1</text>
+<text x="630" y="231">−1</text>
+<text x="486" y="290">−2</text><text x="630" y="290">2</text><text x="801" y="290">∞</text>
+</g>
+</g>
+<text x="30" y="353" font-size="17">The remaining finite parameters ±1 and ±2 force the root ratio to be a root of unity.</text>
+<text x="30" y="382" font-size="17">Infinity would require Q = 0. The hypotheses exclude all five possibilities.</text>
+</g></svg>

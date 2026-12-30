@@ -1,0 +1,29 @@
+Unit signature rank 9 dyadic candidates tested 40
+[1, 2, 4, 11] c=-1
+ local dimensions 13 3
+ centers [1, -1, 0, 99, 2, -2] orders [2036, 162880, 488640, 97728, 162880, 488640]
+ center 1 dimension 2
+ center -1 dimension 3
+ center 0 dimension 3
+ center 99 dimension 3
+ center 2 dimension 3
+ center -2 dimension 3
+[1, 2, 4, 8] c=0
+ local dimensions 13 5
+ centers [99, 2, -2, 0, 1, -1] orders [244004, 244004, 122002, 122002, 244004, 122002]
+ center 99 dimension 4
+ center 2 dimension 4
+ center -2 dimension 4
+ center 0 dimension 5
+ center 1 dimension 5
+ center -1 dimension 5
+[1, 2, 4, 8] c=1
+ local dimensions 13 3
+ centers [-1, 1, 0, 99, 2, -2] orders [122002, 244004, 122002, 244004, 244004, 122002]
+ center -1 dimension 2
+ center 1 dimension 3
+ center 0 dimension 3
+ center 99 dimension 3
+ center 2 dimension 3
+ center -2 dimension 3
+All three rank and logarithm tests passed.

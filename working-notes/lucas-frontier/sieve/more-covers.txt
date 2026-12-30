@@ -1,0 +1,116 @@
+conductor 29 degree 14
+ dyadic survivors 4
+[1, 2, 3, 5] c=-1
+ local dimensions 18 3
+ centers [1, -1, 0, 99] orders [2390716, 2390716, 2390716, 2390716]
+ center 1 dimension 2
+ center -1 dimension 3
+ center 0 dimension 3
+ center 99 dimension 3
+[1, 2, 3, 4] c=0
+ local dimensions 18 4
+ centers [99, 2, -2, 0] orders [2390578, 2390578, 2390578, 2390578]
+ center 99 dimension 3
+ center 2 dimension 3
+ center -2 dimension 3
+ center 0 dimension 4
+[1, 2, 3, 7] c=1
+ local dimensions 18 3
+ centers [-1, 1, 0, 99] orders [2390506, 2390506, 2390506, 2390506]
+ center -1 dimension 2
+ center 1 dimension 3
+ center 0 dimension 3
+ center 99 dimension 3
+conductor 17 degree 8
+ dyadic survivors 4
+[1, 2, 3, 5] c=-1
+ local dimensions 14 8 3 3
+ centers [1, -1, 0, 99] orders [3304, 3304, 3304, 3304]
+ center 1 dimension 2
+ center -1 dimension 3
+ center 0 dimension 3
+ center 99 dimension 3
+[1, 2, 3, 5] c=0
+ local dimensions 14 8 5 5
+ centers [99, 2, -2, 0] orders [3304, 3304, 3304, 3304]
+ center 99 dimension 4
+ center 2 dimension 4
+ center -2 dimension 4
+ center 0 dimension 5
+[1, 2, 3, 7] c=1
+ local dimensions 14 8 4 3
+ centers [-1, 1, 0, 99] orders [1652, 413, 59, 413]
+ center -1 dimension 2
+ center 1 dimension 3
+ center 0 dimension 3
+ center 99 dimension 3
+conductor 19 degree 9
+ dyadic survivors 4
+[1, 2, 3, 4] c=-1
+ local dimensions 13 3
+ centers [1, -1, 0, 99] orders [9970, 9970, 9970, 9970]
+ center 1 dimension 2
+ center -1 dimension 3
+ center 0 dimension 3
+ center 99 dimension 3
+[1, 2, 3, 4] c=0
+ local dimensions 13 4
+ centers [99, 2, -2, 0] orders [9970, 9970, 9970, 9970]
+ center 99 dimension 3
+ center 2 dimension 3
+ center -2 dimension 3
+ center 0 dimension 4
+[1, 2, 4, 8] c=1
+ local dimensions 13 3
+ centers [-1, 1, 0, 99] orders [1396, 1396, 9772, 9772]
+ center -1 dimension 2
+ center 1 dimension 3
+ center 0 dimension 3
+ center 99 dimension 3
+conductor 23 degree 11
+ dyadic survivors 5
+[1, 2, 3, 9] c=-1
+ local dimensions 15 3
+ centers [1, -1, 0, 99] orders [88420, 88420, 88420, 17684]
+ center 1 dimension 2
+ center -1 dimension 3
+ center 0 dimension 3
+ center 99 dimension 3
+[1, 2, 3, 9] c=0
+ local dimensions 15 5
+ centers [99, 2, -2, 0] orders [17684, 88420, 88420, 88420]
+ center 99 dimension 4
+ center 2 dimension 4
+ center -2 dimension 4
+ center 0 dimension 5
+[1, 2, 3, 8] c=1
+ local dimensions 15 3
+ centers [-1, 1, 0, 99] orders [29458, 88374, 29458, 29458]
+ center -1 dimension 2
+ center 1 dimension 3
+ center 0 dimension 3
+ center 99 dimension 3
+conductor 25 degree 10
+ dyadic survivors 4
+[1, 2, 6, 9] c=-1
+ local dimensions 14 3 3
+ centers [1, -1, 0, 99] orders [29362, 29362, 29362, 29362]
+ center 1 dimension 2
+ center -1 dimension 3
+ center 0 dimension 3
+ center 99 dimension 3
+[1, 2, 3, 7] c=0
+ local dimensions 14 5 5
+ centers [99, 2, -2, 0] orders [29458, 29458, 29458, 29458]
+ center 99 dimension 4
+ center 2 dimension 4
+ center -2 dimension 4
+ center 0 dimension 5
+[1, 2, 6, 8] c=1
+ local dimensions 14 5 3
+ centers [-1, 1, 0, 99] orders [2462, 1231, 7386, 3693]
+ center -1 dimension 2
+ center 1 dimension 3
+ center 0 dimension 3
+ center 99 dimension 3
+All five conductors checked.

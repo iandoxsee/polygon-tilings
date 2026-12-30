@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="205" viewBox="0 0 850 205" role="img" aria-labelledby="title desc">
+<title id="title">One rational center survives</title>
+<desc id="desc">Of the four residue classes of the projective line at three, only the one centered at minus one half has a global point. It forces a common divisor of P and Q.</desc>
+<rect width="850" height="205" rx="15" fill="#f6f8fa"/>
+<g fill="#16334b" font-family="system-ui,sans-serif" text-anchor="middle">
+<text x="425" y="28" font-size="18" font-weight="bold">Four residue classes at three</text>
+<rect x="20" y="45" width="205" height="139" rx="14" fill="#fff6e1" stroke="#a76308"/>
+<g fill="#e5eff5" stroke="#6c90aa">
+<rect x="240" y="45" width="186" height="139" rx="14"/>
+<rect x="441" y="45" width="186" height="139" rx="14"/>
+<rect x="642" y="45" width="186" height="139" rx="14"/>
+</g>
+<g font-size="16"><text x="122" y="73">t ≡ 1</text><text x="333" y="73">t ≡ −1</text><text x="534" y="73">t ≡ 0</text><text x="735" y="73">1/t ≡ 0</text></g>
+<g font-size="21" font-weight="bold"><text x="122" y="111" fill="#8f4706">Only t = −1/2</text><text x="333" y="111">Empty</text><text x="534" y="111">Empty</text><text x="735" y="111">Empty</text></g>
+<g font-size="15"><text x="122" y="143">3 or 5 divides</text><text x="122" y="163">both P and Q</text><text x="333" y="153">Dimension 3</text><text x="534" y="153">Dimension 3</text><text x="735" y="153">Dimension 3</text></g>
+</g>
+</svg>

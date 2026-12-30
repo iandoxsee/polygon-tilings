@@ -24,6 +24,33 @@ At every Fibonacci index from 13 onward, some prime appears for the first time w
 
 ![Two example indices lead to one parity contradiction](working-notes/fibonacci/unrestricted.svg)
 
+**Lucas sequences · The first universal index and eight remaining tests**
+
+[Which positions work for every sequence?](working-notes/lucas-frontier/sieve/through-thirty.md) The new computer-assisted proofs put **11** first. The witness prime may depend on the sequence and index. It must be new, avoid the discriminant and have odd multiplicity. The claims apply to both signs of the discriminant. [Lean verifies counterexamples](working-notes/lucas-frontier/sieve/low-failures.md) at all ten earlier positions and at six more, including 30. Ian Doxsee used Astra 6.3 extensively.
+
+![Status of all indices through 30.](working-notes/lucas-frontier/sieve/through-thirty.svg)
+![At 30 the Pell sequence acquires a new prime with even valuation.](working-notes/lucas-frontier/sieve/low-failures.svg)
+
+[Eleven and twenty-two](working-notes/lucas-frontier/sieve/first-eleven.md) use four conjugate factors. That trick also handles [17, 19, 23, 25, 29 and their doubles](working-notes/lucas-frontier/sieve/more-covers.md), with [one extra calculation at 23 and 46](working-notes/lucas-frontier/sieve/twice23.md).
+
+![At 11 a single residue neighborhood needs one more digit.](working-notes/lucas-frontier/sieve/first-eleven.svg)
+![The three elliptic ranks for five conductors.](working-notes/lucas-frontier/sieve/more-covers.svg)
+![The extra computation at 23 leaves a parameter ruled out by coprimality.](working-notes/lucas-frontier/sieve/twice23.svg)
+
+[27 and 54](working-notes/lucas-frontier/sieve/twenty-seven.md) need special care at the prime three. [49 and 98](working-notes/lucas-frontier/sieve/forty-nine.md) use a number field of degree 21. Each pair controls infinitely many indices.
+
+![Six neighborhoods at five for conductor 27.](working-notes/lucas-frontier/sieve/twenty-seven.svg)
+![Four neighborhoods at three for conductor 49.](working-notes/lucas-frontier/sieve/forty-nine.svg)
+
+Together these [reduce twenty additional tests to eight](working-notes/lucas-frontier/sieve/through-thirty.md#what-remains-for-the-target-above-30). The infinite squarefree question remains open. [Lean checks the reduction](working-notes/lucas-frontier/sieve/PrimeBases.lean) with the arithmetic proofs as hypotheses. These drafts await independent review.
+
+![Eight exceptional test positions remain.](working-notes/lucas-frontier/sieve/remaining-eight.svg)
+
+**Returning primes.** [Independent dilates](working-notes/lucas-frontier/sieve/many-directions.md) generalize the symmetry test to multiplicative subgroups. The [uniform version](working-notes/lucas-frontier/sieve/growing-directions.md) allows the number of directions to grow with the prime, subject to the stated size and arithmetic conditions.
+
+![Three directions depend on only two coordinates.](working-notes/lucas-frontier/sieve/many-directions.svg)
+![How intersecting conditions lowers the dimension.](working-notes/lucas-frontier/sieve/growing-directions.svg)
+
 **Lucas sequences · Eight universal positions and a symmetry test**
 
 [The theorem draft and audit](working-notes/lucas-frontier/sieve/universal.md) give a first prime divisor outside the discriminant with odd valuation at **28, 32, 36, 40, 44, 48, 52 and 60** for every admissible pair of integer coefficients, with either sign of the discriminant. Each base gives an infinite family. The [Lean reduction](working-notes/lucas-frontier/sieve/EightIndices.lean) assumes these eight statements and reduces the all-indices goal above 30 to squarefree indices above 30 and twenty further tests. The arithmetic proofs are computer-assisted drafts awaiting independent review. Ian Doxsee used Astra 6.3 extensively.

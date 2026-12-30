@@ -1,0 +1,12 @@
+Lean (version 4.24.0, x86_64-unknown-linux-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+'FirstPrimes.IndexReduction.size16' does not depend on any axioms
+'FirstPrimes.IndexReduction.support_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.IndexReduction.lift_supported' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.IndexReduction.bridge44' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.IndexReduction.bridge121' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.IndexReduction.bridge242' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.IndexReduction.remaining16' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.IndexReduction.universal16' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.IndexReduction.ten_and_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.IndexReduction.roadmap_cover' depends on axioms: [propext, Quot.sound]
+'FirstPrimes.IndexReduction.conditional_five' depends on axioms: [propext, Classical.choice, Quot.sound]

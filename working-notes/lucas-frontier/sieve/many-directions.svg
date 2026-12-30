@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 350" width="850" height="350" font-family="system-ui,sans-serif" fill="#16344a">
+<title>Three directions, two free coordinates</title>
+<desc>For a sixth root, the third argument is the second minus the first modulo q. A small box inside the square avoids three sets of changes in the piecewise formulas. Varying any one residue still allows the other two to average out.</desc>
+<rect width="850" height="350" rx="15" fill="#f4f8fb"/>
+<text x="30" y="40" font-size="22" font-weight="bold">Three directions, two free coordinates</text>
+<g transform="translate(68 65)">
+<rect width="240" height="240" fill="white" stroke="#668396"/>
+<path d="M55 0V240M170 0V240" stroke="#207ba1" stroke-width="2"/>
+<path d="M0 115H240M0 180H240" stroke="#ae5c23" stroke-width="2"/>
+<path d="M0 170L170 0M170 240L240 170M0 240L240 0" stroke="#6750a8" stroke-width="2" stroke-dasharray="6 5"/>
+<rect x="72" y="14" width="34" height="34" fill="#8bd7bc" stroke="#0e6751" stroke-width="2"/>
+<text x="117" y="263" font-size="17">x</text>
+<text x="-30" y="117" font-size="17">jx</text>
+<text x="-15" y="258" font-size="14">0</text>
+<text x="240" y="259" font-size="14">q</text>
+</g>
+<g transform="translate(359 85)">
+<text y="9" font-size="18" font-weight="bold">When j has order six, j²x = jx − x mod q.</text>
+<g font-size="16">
+<path d="M0 44H37" stroke="#207ba1" stroke-width="3"/>
+<text x="49" y="49">Vertical lines mark changes in x.</text>
+<path d="M0 78H37" stroke="#ae5c23" stroke-width="3"/>
+<text x="49" y="83">Horizontal lines mark changes in jx.</text>
+<path d="M0 112H37" stroke="#6750a8" stroke-width="3" stroke-dasharray="6 5"/>
+<text x="49" y="117">Diagonals mark changes in j²x.</text>
+<rect x="0" y="142" width="36" height="29" fill="#8bd7bc" stroke="#0e6751" stroke-width="2"/>
+<text x="49" y="154">Inside the green box all three formulas</text>
+<text x="49" y="176">stay fixed while the residues vary.</text>
+<text x="0" y="224" font-size="14" fill="#496477">Illustrative cuts on the continuous square</text>
+</g></g>
+</svg>

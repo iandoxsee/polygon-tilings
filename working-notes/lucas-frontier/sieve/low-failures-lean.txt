@@ -1,0 +1,10 @@
+Lean (version 4.24.0, x86_64-unknown-linux-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+'FirstPrimes.IndexReduction.LowFailures.square_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.IndexReduction.LowFailures.admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.IndexReduction.LowFailures.eval' depends on axioms: [propext]
+'FirstPrimes.IndexReduction.LowFailures.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.IndexReduction.LowFailures.failed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.IndexReduction.LowFailures.pell30' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.IndexReduction.LowFailures.complex30' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.IndexReduction.LowFailures.pell_new' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.IndexReduction.LowFailures.lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
