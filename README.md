@@ -24,6 +24,21 @@ At every Fibonacci index from 13 onward, some prime appears for the first time w
 
 ![Two example indices lead to one parity contradiction](working-notes/fibonacci/unrestricted.svg)
 
+**Lucas sequences · Can an interval sieve leave no room for a square?**
+
+An angle can move through a whole interval without changing any sign. Treat that interval as one cell. For odd $N$ with at least two distinct prime factors, the [spacing theorem and verifier](working-notes/lucas-frontier/sieve/spacing.md) give a growing lower bound on the separation of surviving cells. Through $N=15001$ the exact comparisons distinguish every cell after identifying the two extreme cells. For $Q\equiv2\bmod4$ the target is absent on all 5,700 such conductors from 21 through 15,001. The draft thus gives witnesses at $N,2N$ in that class for both root types, including 1,373 conductors with repeated factors.
+
+![Four tests eliminate every candidate at 35 for Q twice an odd integer.](working-notes/lucas-frontier/sieve/dyadic-target.svg)
+![The spacing bound alone eliminates four neighbors of the reference at 35.](working-notes/lucas-frontier/sieve/spacing.svg)
+
+The [sector calculation](working-notes/lucas-frontier/sieve/ternary.md) bounds candidates across the middle of the interval. [Exact shifts](working-notes/lucas-frontier/sieve/exact-shifts.md) restrict the remaining upper-end cases at two primes. [Local examples](working-notes/lucas-frontier/sieve/local-limits.md) show why global arithmetic is needed even if every sign cell can be distinguished.
+
+![A translated test changes parity when the endpoint moves.](working-notes/lucas-frontier/sieve/ternary.svg)
+![A short shift forces a divisibility condition.](working-notes/lucas-frontier/sieve/exact-shifts.svg)
+![A nonsquare passes every prescribed local test but falls between consecutive squares.](working-notes/lucas-frontier/sieve/local-limits.svg)
+
+These proof drafts and finite computations await independent review. The spacing theorem allows unbounded indices. The 26-row computation has a finite range. The all-coefficient range remains **31 through 500** in the drafts. Ian Doxsee used Astra 6.3 extensively. ChatGPT and Codex assisted with research and verification.
+
 **Lucas sequences · Two ends of the interval and a first square ratio**
 
 At $pq$ and $2pq$ above 30, take odd primes $p<q$ and assume $P$ is even or $4\mid Q$. The [first strip](working-notes/lucas-frontier/sieve/firststrip.md) proves a first prime divisor of odd valuation outside the discriminant when the sign cutoff lies strictly between 0 and $q$ and the prefix is nonempty. It works for every such pair, even when $q$ itself can return. The [opposite strip](working-notes/lucas-frontier/sieve/upperstrip.md) covers the short nonempty suffix for $p\equiv3,5\bmod8$. The notes give precise angle tests. The first also explains sampling at arbitrary exponents and projection from more prime factors.

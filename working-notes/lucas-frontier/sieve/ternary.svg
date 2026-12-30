@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="956" height="288" viewBox="0 0 956 288">
+<rect width="956" height="288" fill="#f3f7fb"/>
+<text x="25" y="38" fill="#112d47" font-size="26" font-family="DejaVu Sans,sans-serif" font-weight="bold" text-anchor="start">One period survives the sieve</text>
+<text x="25" y="68" fill="#112d47" font-size="18" font-family="DejaVu Sans,sans-serif" font-weight="normal" text-anchor="start">p = 5, q = 101. Compare cutoffs 105 and 129 in the same sector.</text>
+<text x="40" y="109" fill="#112d47" font-size="14" font-family="DejaVu Sans,sans-serif" font-weight="normal" text-anchor="middle">106</text>
+<rect x="26" y="121" width="28" height="33" rx="4" fill="#d6e0eb"/>
+<text x="78" y="109" fill="#112d47" font-size="14" font-family="DejaVu Sans,sans-serif" font-weight="normal" text-anchor="middle">107</text>
+<rect x="64" y="121" width="28" height="33" rx="4" fill="#047875"/>
+<text x="116" y="109" fill="#112d47" font-size="14" font-family="DejaVu Sans,sans-serif" font-weight="normal" text-anchor="middle">108</text>
+<rect x="102" y="121" width="28" height="33" rx="4" fill="#d6e0eb"/>
+<text x="154" y="109" fill="#112d47" font-size="14" font-family="DejaVu Sans,sans-serif" font-weight="normal" text-anchor="middle">109</text>
+<rect x="140" y="121" width="28" height="33" rx="4" fill="#d6e0eb"/>
+<line x1="173" y1="88" x2="173" y2="170" stroke="#9caec2" stroke-dasharray="4 4"/>
+<text x="192" y="109" fill="#112d47" font-size="14" font-family="DejaVu Sans,sans-serif" font-weight="normal" text-anchor="middle">110</text>
+<rect x="178" y="121" width="28" height="33" rx="4" fill="#d6e0eb"/>
+<path d="M181 118l22 39M181 157l22 -39" stroke="#bb3725" stroke-width="4"/>
+<text x="230" y="109" fill="#112d47" font-size="14" font-family="DejaVu Sans,sans-serif" font-weight="normal" text-anchor="middle">111</text>
+<rect x="216" y="121" width="28" height="33" rx="4" fill="#047875"/>
+<text x="268" y="109" fill="#112d47" font-size="14" font-family="DejaVu Sans,sans-serif" font-weight="normal" text-anchor="middle">112</text>
+<rect x="254" y="121" width="28" height="33" rx="4" fill="#d6e0eb"/>
+<text x="306" y="109" fill="#112d47" font-size="14" font-family="DejaVu Sans,sans-serif" font-weight="normal" text-anchor="middle">113</text>
+<rect x="292" y="121" width="28" height="33" rx="4" fill="#d6e0eb"/>
+<line x1="325" y1="88" x2="325" y2="170" stroke="#9caec2" stroke-dasharray="4 4"/>
+<text x="344" y="109" fill="#112d47" font-size="14" font-family="DejaVu Sans,sans-serif" font-weight="normal" text-anchor="middle">114</text>
+<rect x="330" y="121" width="28" height="33" rx="4" fill="#d6e0eb"/>
+<text x="382" y="109" fill="#112d47" font-size="14" font-family="DejaVu Sans,sans-serif" font-weight="normal" text-anchor="middle">115</text>
+<rect x="368" y="121" width="28" height="33" rx="4" fill="#047875"/>
+<path d="M371 118l22 39M371 157l22 -39" stroke="#bb3725" stroke-width="4"/>
+<text x="420" y="109" fill="#112d47" font-size="14" font-family="DejaVu Sans,sans-serif" font-weight="normal" text-anchor="middle">116</text>
+<rect x="406" y="121" width="28" height="33" rx="4" fill="#d6e0eb"/>
+<text x="458" y="109" fill="#112d47" font-size="14" font-family="DejaVu Sans,sans-serif" font-weight="normal" text-anchor="middle">117</text>
+<rect x="444" y="121" width="28" height="33" rx="4" fill="#d6e0eb"/>
+<line x1="477" y1="88" x2="477" y2="170" stroke="#9caec2" stroke-dasharray="4 4"/>
+<text x="496" y="109" fill="#112d47" font-size="14" font-family="DejaVu Sans,sans-serif" font-weight="normal" text-anchor="middle">118</text>
+<rect x="482" y="121" width="28" height="33" rx="4" fill="#d6e0eb"/>
+<text x="534" y="109" fill="#112d47" font-size="14" font-family="DejaVu Sans,sans-serif" font-weight="normal" text-anchor="middle">119</text>
+<rect x="520" y="121" width="28" height="33" rx="4" fill="#047875"/>
+<text x="572" y="109" fill="#112d47" font-size="14" font-family="DejaVu Sans,sans-serif" font-weight="normal" text-anchor="middle">120</text>
+<rect x="558" y="121" width="28" height="33" rx="4" fill="#d6e0eb"/>
+<path d="M561 118l22 39M561 157l22 -39" stroke="#bb3725" stroke-width="4"/>
+<text x="610" y="109" fill="#112d47" font-size="14" font-family="DejaVu Sans,sans-serif" font-weight="normal" text-anchor="middle">121</text>
+<rect x="596" y="121" width="28" height="33" rx="4" fill="#d6e0eb"/>
+<line x1="629" y1="88" x2="629" y2="170" stroke="#9caec2" stroke-dasharray="4 4"/>
+<text x="648" y="109" fill="#112d47" font-size="14" font-family="DejaVu Sans,sans-serif" font-weight="normal" text-anchor="middle">122</text>
+<rect x="634" y="121" width="28" height="33" rx="4" fill="#d6e0eb"/>
+<text x="686" y="109" fill="#112d47" font-size="14" font-family="DejaVu Sans,sans-serif" font-weight="normal" text-anchor="middle">123</text>
+<rect x="672" y="121" width="28" height="33" rx="4" fill="#047875"/>
+<text x="724" y="109" fill="#112d47" font-size="14" font-family="DejaVu Sans,sans-serif" font-weight="normal" text-anchor="middle">124</text>
+<rect x="710" y="121" width="28" height="33" rx="4" fill="#d6e0eb"/>
+<text x="762" y="109" fill="#112d47" font-size="14" font-family="DejaVu Sans,sans-serif" font-weight="normal" text-anchor="middle">125</text>
+<rect x="748" y="121" width="28" height="33" rx="4" fill="#d6e0eb"/>
+<path d="M751 118l22 39M751 157l22 -39" stroke="#bb3725" stroke-width="4"/>
+<line x1="781" y1="88" x2="781" y2="170" stroke="#9caec2" stroke-dasharray="4 4"/>
+<text x="800" y="109" fill="#112d47" font-size="14" font-family="DejaVu Sans,sans-serif" font-weight="normal" text-anchor="middle">126</text>
+<rect x="786" y="121" width="28" height="33" rx="4" fill="#d6e0eb"/>
+<text x="838" y="109" fill="#112d47" font-size="14" font-family="DejaVu Sans,sans-serif" font-weight="normal" text-anchor="middle">127</text>
+<rect x="824" y="121" width="28" height="33" rx="4" fill="#047875"/>
+<text x="876" y="109" fill="#112d47" font-size="14" font-family="DejaVu Sans,sans-serif" font-weight="normal" text-anchor="middle">128</text>
+<rect x="862" y="121" width="28" height="33" rx="4" fill="#d6e0eb"/>
+<text x="914" y="109" fill="#112d47" font-size="14" font-family="DejaVu Sans,sans-serif" font-weight="normal" text-anchor="middle">129</text>
+<rect x="900" y="121" width="28" height="33" rx="4" fill="#d6e0eb"/>
+<text x="25" y="201" fill="#047875" font-size="18" font-family="DejaVu Sans,sans-serif" font-weight="bold" text-anchor="start">The test at 1/4 selects six positions, one in every block of four.</text>
+<text x="25" y="232" fill="#aa3322" font-size="18" font-family="DejaVu Sans,sans-serif" font-weight="bold" text-anchor="start">Deleting multiples of five removes exactly one selected position, 115.</text>
+<text x="25" y="262" fill="#112d47" font-size="17" font-family="DejaVu Sans,sans-serif" font-weight="normal" text-anchor="start">The five remaining hits change parity, so these cutoffs cannot both pass for the same E.</text>
+</svg>
