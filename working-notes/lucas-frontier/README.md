@@ -6,13 +6,23 @@ In the Lucas sequence $U_0=0$, $U_1=1$, $U_{n+2}=PU_{n+1}-QU_n$, ask whether a p
 
 An old prime can occur again. A new prime with an odd exponent cannot be cancelled by multiplying by earlier terms. This explains the link to square products. The original [Lean theorem](../lean/proof.md) gives a witness at **every** $n\ge13$ when both coefficients are odd and $P^2>4Q$. Here we investigate what survives when we leave that setting.
 
+**Lucas sequences · How much repetition is enough?** · [Largest-prime bound](sieve/fourth-full.md) · [Complex roots](sieve/one-character.md) · [Quadratic descent](sieve/quadratic-orbits.md) · [Composite moduli](sieve/composite-negative.md)
+
+For each fixed nondegenerate Lucas sequence with nonzero coprime integer coefficients, our new proof draft gives a first prime outside the discriminant with odd valuation at **every sufficiently large index where each prime occurs at least twice and the largest occurs at least four times**. This includes all sufficiently large fourth powers. It allows both real and nonreal roots. The starting index may depend on the sequence.
+
+![Repetition at the largest prime and what remains open](sieve/fourth-full.svg)
+
+For real roots, a quadratic field also lets us test a growing index prime without increasing the field degree. The [precise hypotheses](sieve/quadratic-orbits.md) include a lower bound on repetition. The [Lean descent](sieve/QuadraticLift.lean) and [sign average](sieve/OrbitBias.lean) check parts of the arguments. The arithmetic and height estimates still need independent review.
+
+![The two cosets of squares for the prime 43](sieve/quadratic-orbits.svg)
+
 **Lucas sequences · Which indices could still fail?** · [A factor of three](sieve/three-sign.md) · [Sparse products](sieve/sparse-products.md) · [Missing signatures](sieve/sparse-rank.md) · [Nonreal roots](sieve/original-angle.md) · [Audit](sieve/squareful-audit.md) · [Lean checks](sieve/sparse-lean.txt)
 
 Fix a nondegenerate Lucas sequence with coprime nonzero integer coefficients. We seek a prime outside the discriminant that appears for the first time at the given index with odd exponent. For real roots, our proof drafts now imply that **every sufficiently late failure needs a prime at least five appearing exactly once in the index**. This covers all sufficiently large $3p^2$ and $6p^2$ for prime $p$, and allows any number of repeated primes.
 
 ![Illustration of the proof when three is the only prime occurring once](sieve/three-sign.svg)
 
-The threshold may depend on the coefficients. The [earlier estimates](sieve/escape.md) cover sufficiently large squareful indices for real roots, and for nonreal roots when the coefficient product is even or nine divides the index. The extension to the remaining nonreal squareful case requires a signature bound. General squarefree indices remain open. The Lean checks verify parts of the new arguments. Independent review is pending.
+The threshold may depend on the coefficients. The [earlier estimates](sieve/escape.md) cover sufficiently large squareful indices for real roots, and for nonreal roots when the coefficient product is even or nine divides the index. The unrestricted nonreal squareful case remains open. General squarefree indices remain open. The Lean checks verify parts of the new arguments. Independent review is pending.
 
 ![Using the same sign row twice](sieve/frobenius-signs.svg)
 

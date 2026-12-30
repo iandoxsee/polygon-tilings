@@ -1,0 +1,8 @@
+'FirstPrimes.QuadraticLift.hilbert90' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.QuadraticLift.descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.QuadraticLift.pairing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.QuadraticLift.paired_descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.QuadraticLift.norm_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.QuadraticLift.norm_descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.QuadraticLift.norm_product_descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.QuadraticLift.splitting_field_descent' depends on axioms: [propext, Classical.choice, Quot.sound]
