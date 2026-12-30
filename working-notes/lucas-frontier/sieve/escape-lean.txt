@@ -1,0 +1,21 @@
+Lean (version 4.24.0, x86_64-unknown-linux-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+FirstPrimes/Recurrence
+FirstPrimes/Transfer
+FirstPrimes/FibSampling
+IndexReduction
+'FirstPrimes.IndexReduction.sharp_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+SupportReduction
+Escape
+'FirstPrimes.IndexReduction.singleton_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+NarrowSigns
+'FirstPrimes.NarrowSigns.twice' depends on axioms: [propext, Quot.sound]
+'FirstPrimes.NarrowSigns.cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.IndexReduction.cofactor_escapes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.IndexReduction.escape_sequence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.IndexReduction.power_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.IndexReduction.stripped_escape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.IndexReduction.square_or_escape' depends on axioms: [propext, Classical.choice, Quot.sound]
+FirstPrimes.IndexReduction.square_or_escape {P C : ℤ} (fixed : FixedSupports P C) (moving : MovingPrimes P C)
+  (repeatTail : LargeRepeatTail P C) (h : ¬Tail P C) :
+  (∃ M, 0 < M ∧ ∀ (B : ℕ), ∃ p, B < p ∧ Nat.Prime p ∧ ¬Witness P C (M * p ^ 2)) ∨
+    ∀ (K : ℕ), ∃ x, K < x.p ∧ ∃ M a, K < M ∧ 0 < a ∧ ¬x.p ∣ M ∧ x.n = M * x.p ^ a

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 964 334" width="964" height="334" role="img"><title>How repeating a prime changes the height comparison</title><rect width="964" height="334" rx="14" fill="#f5f7fa"/>
+<text x="28" y="42" text-anchor="start" fill="#162e49" font-family="DejaVu Sans,sans-serif" font-size="25" font-weight="700">Which indices pass the new real-root test?</text>
+<text x="28" y="76" text-anchor="start" fill="#162e49" font-family="DejaVu Sans,sans-serif" font-size="18" font-weight="400">Let p &gt; 3 be prime. The draft applies once the index is sufficiently large.</text>
+<text x="30" y="119" text-anchor="start" fill="#162e49" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="700">Index</text>
+<text x="179" y="119" text-anchor="start" fill="#162e49" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="700">Distinct product m</text>
+<text x="412" y="119" text-anchor="start" fill="#162e49" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="700">Extra copies t</text>
+<text x="610" y="119" text-anchor="start" fill="#162e49" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="700">Target φ(m)</text>
+<text x="803" y="119" text-anchor="start" fill="#162e49" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="700">t ≥ φ(m)</text>
+<rect x="22" y="130" rx="6" width="920" height="40" fill="#dff3ee"/>
+<text x="30" y="157" text-anchor="start" fill="#046b6e" font-family="DejaVu Sans,sans-serif" font-size="20" font-weight="600">p²</text>
+<text x="179" y="157" text-anchor="start" fill="#046b6e" font-family="DejaVu Sans,sans-serif" font-size="20" font-weight="600">p</text>
+<text x="412" y="157" text-anchor="start" fill="#046b6e" font-family="DejaVu Sans,sans-serif" font-size="20" font-weight="600">p</text>
+<text x="610" y="157" text-anchor="start" fill="#046b6e" font-family="DejaVu Sans,sans-serif" font-size="20" font-weight="600">p − 1</text>
+<text x="803" y="157" text-anchor="start" fill="#046b6e" font-family="DejaVu Sans,sans-serif" font-size="20" font-weight="600">Yes</text>
+<rect x="22" y="177" rx="6" width="920" height="40" fill="#dff3ee"/>
+<text x="30" y="204" text-anchor="start" fill="#046b6e" font-family="DejaVu Sans,sans-serif" font-size="20" font-weight="600">2p²</text>
+<text x="179" y="204" text-anchor="start" fill="#046b6e" font-family="DejaVu Sans,sans-serif" font-size="20" font-weight="600">2p</text>
+<text x="412" y="204" text-anchor="start" fill="#046b6e" font-family="DejaVu Sans,sans-serif" font-size="20" font-weight="600">p</text>
+<text x="610" y="204" text-anchor="start" fill="#046b6e" font-family="DejaVu Sans,sans-serif" font-size="20" font-weight="600">p − 1</text>
+<text x="803" y="204" text-anchor="start" fill="#046b6e" font-family="DejaVu Sans,sans-serif" font-size="20" font-weight="600">Yes</text>
+<rect x="22" y="224" rx="6" width="920" height="40" fill="#f9e9dc"/>
+<text x="30" y="251" text-anchor="start" fill="#a0441c" font-family="DejaVu Sans,sans-serif" font-size="20" font-weight="600">3p²</text>
+<text x="179" y="251" text-anchor="start" fill="#a0441c" font-family="DejaVu Sans,sans-serif" font-size="20" font-weight="600">3p</text>
+<text x="412" y="251" text-anchor="start" fill="#a0441c" font-family="DejaVu Sans,sans-serif" font-size="20" font-weight="600">p</text>
+<text x="610" y="251" text-anchor="start" fill="#a0441c" font-family="DejaVu Sans,sans-serif" font-size="20" font-weight="600">2(p − 1)</text>
+<text x="803" y="251" text-anchor="start" fill="#a0441c" font-family="DejaVu Sans,sans-serif" font-size="20" font-weight="600">No</text>
+<rect x="22" y="271" rx="6" width="920" height="40" fill="#dff3ee"/>
+<text x="30" y="298" text-anchor="start" fill="#046b6e" font-family="DejaVu Sans,sans-serif" font-size="20" font-weight="600">3²p²</text>
+<text x="179" y="298" text-anchor="start" fill="#046b6e" font-family="DejaVu Sans,sans-serif" font-size="20" font-weight="600">3p</text>
+<text x="412" y="298" text-anchor="start" fill="#046b6e" font-family="DejaVu Sans,sans-serif" font-size="20" font-weight="600">3p</text>
+<text x="610" y="298" text-anchor="start" fill="#046b6e" font-family="DejaVu Sans,sans-serif" font-size="20" font-weight="600">2(p − 1)</text>
+<text x="803" y="298" text-anchor="start" fill="#046b6e" font-family="DejaVu Sans,sans-serif" font-size="20" font-weight="600">Yes</text>
+</svg>

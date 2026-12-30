@@ -6,6 +6,22 @@ In the Lucas sequence $U_0=0$, $U_1=1$, $U_{n+2}=PU_{n+1}-QU_n$, ask whether a p
 
 An old prime can occur again. A new prime with an odd exponent cannot be cancelled by multiplying by earlier terms. This explains the link to square products. The original [Lean theorem](../lean/proof.md) gives a witness at **every** $n\ge13$ when both coefficients are odd and $P^2>4Q$. Here we investigate what survives when we leave that setting.
 
+**Lucas sequences · What would infinitely many failures look like?** · [Main argument and limits](sieve/escape.md) · [Real roots](sieve/squareful-real.md) · [Nonreal roots](sieve/squareful-complex.md) · [Projected signs](sieve/rigid.md) · [Lean checks](sieve/escape-lean.txt)
+
+Fix a nondegenerate Lucas sequence with nonzero coprime integer coefficients. We seek a prime outside the discriminant appearing for the first time to an odd power. For real roots, the new proof draft gives one at **every sufficiently large index where each prime occurs at least twice**. In fact any sufficiently late failure must have an odd prime occurring exactly once. The same conclusions hold for nonreal roots when the coefficient product is even or the index is divisible by nine.
+
+![How the index changes the test](sieve/singleton.svg)
+
+For real roots at $3p^2$, just [54 normalized coefficient pairs](sieve/singleton-pairs.txt) remain possible candidates for infinitely many failures under these tests. The new prime can depend on the index and the threshold can depend on the sequence. Unrestricted squarefree indices remain open.
+
+![Using the same sign row twice](sieve/frobenius-signs.svg)
+
+A separate argument constrains the unit signs that a squarefree failure would require. Small examples show why its size hypothesis matters.
+
+![Small failure of the rank test after projection](sieve/folded-21.svg)
+
+These are working papers awaiting independent review. Lean checks selected implications with explicit hypotheses. Ian Doxsee used Astra 6.3 extensively. ChatGPT and Codex assisted with mathematics, verification and writing.
+
 **Lucas sequences · Four equal square classes are enough** · [Orbit proof and scope](sieve/square-orbits.md) · [Reflection](sieve/reflection-grid.md) · [Sign separation](sieve/isolated-jump.md) · [Depth three](sieve/edge-support.md)
 
 The latest combined tests cover all **170 composite squarefree supports from 35 through 1200 coprime to six** for two coefficient families. For odd P and Q with Q congruent to 5 or 7 modulo eight, both index parities work and each odd prime can occur to any positive exponent. For Q divisible by four but not eight, the result here is at N and 2N. Both root types are allowed. The unrestricted theorem remains open.

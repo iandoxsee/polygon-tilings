@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 964 362" width="964" height="362" role="img"><title>Four steps on the eleven folded residues modulo 23</title><rect width="964" height="362" rx="14" fill="#f5f7fa"/>
+<text x="28" y="42" text-anchor="start" fill="#162e49" font-family="DejaVu Sans,sans-serif" font-size="26" font-weight="700">How a sign row selects a square product</text>
+<text x="28" y="75" text-anchor="start" fill="#162e49" font-family="DejaVu Sans,sans-serif" font-size="18" font-weight="400">At q = 23 the labels pair j with −j. A colored cell selects that label.</text>
+<text x="362" y="111" text-anchor="middle" fill="#162e49" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="600">1</text>
+<text x="415" y="111" text-anchor="middle" fill="#162e49" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="600">2</text>
+<text x="468" y="111" text-anchor="middle" fill="#162e49" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="600">3</text>
+<text x="521" y="111" text-anchor="middle" fill="#162e49" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="600">4</text>
+<text x="574" y="111" text-anchor="middle" fill="#162e49" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="600">5</text>
+<text x="627" y="111" text-anchor="middle" fill="#162e49" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="600">6</text>
+<text x="680" y="111" text-anchor="middle" fill="#162e49" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="600">7</text>
+<text x="733" y="111" text-anchor="middle" fill="#162e49" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="600">8</text>
+<text x="786" y="111" text-anchor="middle" fill="#162e49" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="600">9</text>
+<text x="839" y="111" text-anchor="middle" fill="#162e49" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="600">10</text>
+<text x="892" y="111" text-anchor="middle" fill="#162e49" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="600">11</text>
+<text x="28" y="148" text-anchor="start" fill="#162e49" font-family="DejaVu Sans,sans-serif" font-size="19" font-weight="500">Negative signs of the unit</text>
+<rect x="339" y="124" rx="6" width="46" height="34" fill="#e0e6ee"/>
+<rect x="392" y="124" rx="6" width="46" height="34" fill="#e0e6ee"/>
+<rect x="445" y="124" rx="6" width="46" height="34" fill="#e0e6ee"/>
+<rect x="498" y="124" rx="6" width="46" height="34" fill="#e0e6ee"/>
+<rect x="551" y="124" rx="6" width="46" height="34" fill="#e0e6ee"/>
+<rect x="604" y="124" rx="6" width="46" height="34" fill="#e0e6ee"/>
+<rect x="657" y="124" rx="6" width="46" height="34" fill="#e0e6ee"/>
+<rect x="710" y="124" rx="6" width="46" height="34" fill="#046b6e"/>
+<text x="733" y="147" text-anchor="middle" fill="white" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="700">1</text>
+<rect x="763" y="124" rx="6" width="46" height="34" fill="#046b6e"/>
+<text x="786" y="147" text-anchor="middle" fill="white" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="700">1</text>
+<rect x="816" y="124" rx="6" width="46" height="34" fill="#046b6e"/>
+<text x="839" y="147" text-anchor="middle" fill="white" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="700">1</text>
+<rect x="869" y="124" rx="6" width="46" height="34" fill="#046b6e"/>
+<text x="892" y="147" text-anchor="middle" fill="white" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="700">1</text>
+<text x="28" y="192" text-anchor="start" fill="#162e49" font-family="DejaVu Sans,sans-serif" font-size="19" font-weight="500">Square the row</text>
+<rect x="339" y="168" rx="6" width="46" height="34" fill="#e0e6ee"/>
+<rect x="392" y="168" rx="6" width="46" height="34" fill="#e0e6ee"/>
+<rect x="445" y="168" rx="6" width="46" height="34" fill="#e0e6ee"/>
+<rect x="498" y="168" rx="6" width="46" height="34" fill="#e0e6ee"/>
+<rect x="551" y="168" rx="6" width="46" height="34" fill="#046b6e"/>
+<text x="574" y="191" text-anchor="middle" fill="white" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="700">1</text>
+<rect x="604" y="168" rx="6" width="46" height="34" fill="#046b6e"/>
+<text x="627" y="191" text-anchor="middle" fill="white" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="700">1</text>
+<rect x="657" y="168" rx="6" width="46" height="34" fill="#e0e6ee"/>
+<rect x="710" y="168" rx="6" width="46" height="34" fill="#046b6e"/>
+<text x="733" y="191" text-anchor="middle" fill="white" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="700">1</text>
+<rect x="763" y="168" rx="6" width="46" height="34" fill="#e0e6ee"/>
+<rect x="816" y="168" rx="6" width="46" height="34" fill="#e0e6ee"/>
+<rect x="869" y="168" rx="6" width="46" height="34" fill="#046b6e"/>
+<text x="892" y="191" text-anchor="middle" fill="white" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="700">1</text>
+<text x="28" y="236" text-anchor="start" fill="#162e49" font-family="DejaVu Sans,sans-serif" font-size="19" font-weight="500">Add its 3-fold shift</text>
+<rect x="339" y="212" rx="6" width="46" height="34" fill="#046b6e"/>
+<text x="362" y="235" text-anchor="middle" fill="white" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="700">1</text>
+<rect x="392" y="212" rx="6" width="46" height="34" fill="#e0e6ee"/>
+<rect x="445" y="212" rx="6" width="46" height="34" fill="#e0e6ee"/>
+<rect x="498" y="212" rx="6" width="46" height="34" fill="#e0e6ee"/>
+<rect x="551" y="212" rx="6" width="46" height="34" fill="#e0e6ee"/>
+<rect x="604" y="212" rx="6" width="46" height="34" fill="#046b6e"/>
+<text x="627" y="235" text-anchor="middle" fill="white" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="700">1</text>
+<rect x="657" y="212" rx="6" width="46" height="34" fill="#e0e6ee"/>
+<rect x="710" y="212" rx="6" width="46" height="34" fill="#e0e6ee"/>
+<rect x="763" y="212" rx="6" width="46" height="34" fill="#e0e6ee"/>
+<rect x="816" y="212" rx="6" width="46" height="34" fill="#046b6e"/>
+<text x="839" y="235" text-anchor="middle" fill="white" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="700">1</text>
+<rect x="869" y="212" rx="6" width="46" height="34" fill="#046b6e"/>
+<text x="892" y="235" text-anchor="middle" fill="white" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="700">1</text>
+<text x="28" y="280" text-anchor="start" fill="#162e49" font-family="DejaVu Sans,sans-serif" font-size="19" font-weight="500">Add the shift by 2⁻²</text>
+<rect x="339" y="256" rx="6" width="46" height="34" fill="#a0441c"/>
+<text x="362" y="279" text-anchor="middle" fill="white" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="700">1</text>
+<rect x="392" y="256" rx="6" width="46" height="34" fill="#e0e6ee"/>
+<rect x="445" y="256" rx="6" width="46" height="34" fill="#a0441c"/>
+<text x="468" y="279" text-anchor="middle" fill="white" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="700">1</text>
+<rect x="498" y="256" rx="6" width="46" height="34" fill="#e0e6ee"/>
+<rect x="551" y="256" rx="6" width="46" height="34" fill="#e0e6ee"/>
+<rect x="604" y="256" rx="6" width="46" height="34" fill="#e0e6ee"/>
+<rect x="657" y="256" rx="6" width="46" height="34" fill="#e0e6ee"/>
+<rect x="710" y="256" rx="6" width="46" height="34" fill="#e0e6ee"/>
+<rect x="763" y="256" rx="6" width="46" height="34" fill="#a0441c"/>
+<text x="786" y="279" text-anchor="middle" fill="white" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="700">1</text>
+<rect x="816" y="256" rx="6" width="46" height="34" fill="#e0e6ee"/>
+<rect x="869" y="256" rx="6" width="46" height="34" fill="#a0441c"/>
+<text x="892" y="279" text-anchor="middle" fill="white" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="700">1</text>
+<text x="28" y="332" text-anchor="start" fill="#046b6e" font-family="DejaVu Sans,sans-serif" font-size="18" font-weight="600">Add modulo two. The final shift pairs local signs at the prime 2.</text>
+</svg>
