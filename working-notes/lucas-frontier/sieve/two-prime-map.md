@@ -8,7 +8,11 @@ $$
 $$
 Both real and complex roots are included. Granville's [Theorem 3](https://arxiv.org/abs/1212.6306) gives the real case. Our claims about complex roots depend on the linked arguments.
 
-Use the following test at a prime $v$. Either some power of two is $-1$ modulo the odd part of $v-1$ (allow modulus one), or $v\ge7$ and $(v-1)/t_v\ge64$ for the [signature period](sparse-steps.md#2-the-period-from-a-single-prime).
+For the test at $v$, let $r$ be the other prime modulo $v$. Any one of the following suffices.
+
+* Some power of two is $-1$ modulo the odd part of $v-1$ (allow modulus one).
+* For $v>65536$ the [signature period](sparse-steps.md#2-the-period-from-a-single-prime) satisfies $(v-1)/t_v\ge6$, or the ratio is four and $r^2\ne-1\bmod v$. See [six symmetries](six-symmetries.md).
+* At the smaller prime only, $p\le104976$ except $p=29$ and $q\equiv\pm12\bmod29$. The [all-directions check](six-symmetries.md#5-removing-the-test-at-small-primes-for-every-direction) applies because the rows using the smaller prime rule out the odd old valuation separately. The larger-prime finite result covers the exception within the explicit size ranges below.
 
 | Sufficient range | Prime needing a test | Argument |
 |---|---|---|
@@ -17,8 +21,9 @@ Use the following test at a prime $v$. Either some power of two is $-1$ modulo t
 | $q<3p$, every residue | $p$ | [Comparable](comparable.md) and [the two neighbours](twice-neighbors.md) |
 | $q\not\equiv\pm1\bmod p$ and either $q<p^2$ or $150(\lfloor q/p^2\rfloor+1)<p$ | $p$ | Explicit proof below |
 | $q\not\equiv\pm1\bmod p$, $q\le p^C$ for fixed $C>1$, $p$ sufficiently large depending on $C$ | $p$ | [Reciprocal phases](power-gap.md) |
+| $q=4p\pm1$ | $p$ | [Twenty-seven multipliers](fourfold.md) |
 
-The first two rows are previous results. These are sufficient conditions. Other proofs can overlap these ranges. The last row has **no numerical starting point** here. Choosing $C$ after seeing a pair does not remove that limitation.
+Consequently **no prime needs a test** if $p\le104976$ in the third, fourth or sixth row. These are sufficient conditions. Other proofs can overlap these ranges. The fifth row has **no numerical starting point** here. Choosing $C$ after seeing a pair does not remove that limitation.
 
 ![Two slopes and the number of positions in each line.](clipped.svg)
 
@@ -47,5 +52,7 @@ lake env lean ../lucas-frontier/sieve/LineOverlap.lean
 lake env lean ../lucas-frontier/sieve/SingleOverlap.lean
 lake env lean ../lucas-frontier/sieve/NoWrap.lean
 ~~~
+
+A [further restriction](full-strip.md) for $q\not\equiv\pm1\bmod p$ shows that every surviving list has $\lfloor q/K\rfloor>p^{2-\epsilon}$ for sufficiently large $p$, with no upper bound on $q$.
 
 The prime signature tests, arithmetic reductions and the new analytic and combinatorial theorems have no end-to-end Lean proof. Some remaining issues are the two residue classes for larger $q$, short lists when $q$ grows faster than every fixed power of $p$, and removing the smaller-prime test when the larger one is unavailable. The [quarter argument](rational-centers.md) addresses some interior cutoffs without either test. Nothing here extends the stated conclusions to arbitrary coefficients. Ian Doxsee used Astra 6.3 extensively. ChatGPT and Codex assisted with the proofs, formalization and verification. No priority claim is made.

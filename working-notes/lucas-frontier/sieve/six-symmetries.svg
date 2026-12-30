@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="394" viewBox="0 0 850 394" role="img" aria-labelledby="title desc"><title id="title">Why four symmetries need a qualification</title><desc id="desc">At v = 29, multiplication by 12 exchanges the first two rows since 12² ≡ −1.</desc>
+<rect width="850" height="394" rx="16" fill="#f6f7f2"/>
+<g font-family="DejaVu Sans,sans-serif" fill="#17354b">
+<text x="28" y="42" text-anchor="start" fill="#17354b" font-size="24" font-weight="bold">Why four symmetries need a qualification</text>
+<text x="28" y="76" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">At v = 29, multiplication by 12 exchanges the first two rows since 12² ≡ −1.</text>
+<text x="178" y="112" text-anchor="middle" fill="#17354b" font-size="15" font-weight="normal">1</text>
+<text x="224" y="112" text-anchor="middle" fill="#17354b" font-size="15" font-weight="normal">2</text>
+<text x="270" y="112" text-anchor="middle" fill="#17354b" font-size="15" font-weight="normal">3</text>
+<text x="316" y="112" text-anchor="middle" fill="#17354b" font-size="15" font-weight="normal">4</text>
+<text x="362" y="112" text-anchor="middle" fill="#17354b" font-size="15" font-weight="normal">5</text>
+<text x="408" y="112" text-anchor="middle" fill="#17354b" font-size="15" font-weight="normal">6</text>
+<text x="454" y="112" text-anchor="middle" fill="#17354b" font-size="15" font-weight="normal">7</text>
+<text x="500" y="112" text-anchor="middle" fill="#17354b" font-size="15" font-weight="normal">8</text>
+<text x="546" y="112" text-anchor="middle" fill="#17354b" font-size="15" font-weight="normal">9</text>
+<text x="592" y="112" text-anchor="middle" fill="#17354b" font-size="15" font-weight="normal">10</text>
+<text x="638" y="112" text-anchor="middle" fill="#17354b" font-size="15" font-weight="normal">11</text>
+<text x="684" y="112" text-anchor="middle" fill="#17354b" font-size="15" font-weight="normal">12</text>
+<text x="730" y="112" text-anchor="middle" fill="#17354b" font-size="15" font-weight="normal">13</text>
+<text x="776" y="112" text-anchor="middle" fill="#17354b" font-size="15" font-weight="normal">14</text>
+<text x="29" y="149" text-anchor="start" fill="#17354b" font-size="16" font-weight="bold">First four</text>
+<rect x="158" y="125" width="40" height="37" rx="8" fill="#d1ebe1"/>
+<text x="178.0" y="149.45" text-anchor="middle" fill="#135750" font-size="17" font-weight="bold">1</text>
+<rect x="204" y="125" width="40" height="37" rx="8" fill="#d1ebe1"/>
+<text x="224.0" y="149.45" text-anchor="middle" fill="#135750" font-size="17" font-weight="bold">1</text>
+<rect x="250" y="125" width="40" height="37" rx="8" fill="#d1ebe1"/>
+<text x="270.0" y="149.45" text-anchor="middle" fill="#135750" font-size="17" font-weight="bold">1</text>
+<rect x="296" y="125" width="40" height="37" rx="8" fill="#d1ebe1"/>
+<text x="316.0" y="149.45" text-anchor="middle" fill="#135750" font-size="17" font-weight="bold">1</text>
+<rect x="342" y="125" width="40" height="37" rx="8" fill="#e5ebef"/>
+<text x="362.0" y="149.45" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">·</text>
+<rect x="388" y="125" width="40" height="37" rx="8" fill="#e5ebef"/>
+<text x="408.0" y="149.45" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">·</text>
+<rect x="434" y="125" width="40" height="37" rx="8" fill="#e5ebef"/>
+<text x="454.0" y="149.45" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">·</text>
+<rect x="480" y="125" width="40" height="37" rx="8" fill="#e5ebef"/>
+<text x="500.0" y="149.45" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">·</text>
+<rect x="526" y="125" width="40" height="37" rx="8" fill="#e5ebef"/>
+<text x="546.0" y="149.45" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">·</text>
+<rect x="572" y="125" width="40" height="37" rx="8" fill="#e5ebef"/>
+<text x="592.0" y="149.45" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">·</text>
+<rect x="618" y="125" width="40" height="37" rx="8" fill="#e5ebef"/>
+<text x="638.0" y="149.45" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">·</text>
+<rect x="664" y="125" width="40" height="37" rx="8" fill="#e5ebef"/>
+<text x="684.0" y="149.45" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">·</text>
+<rect x="710" y="125" width="40" height="37" rx="8" fill="#e5ebef"/>
+<text x="730.0" y="149.45" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">·</text>
+<rect x="756" y="125" width="40" height="37" rx="8" fill="#e5ebef"/>
+<text x="776.0" y="149.45" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">·</text>
+<text x="29" y="202" text-anchor="start" fill="#17354b" font-size="16" font-weight="bold">Times 12</text>
+<rect x="158" y="178" width="40" height="37" rx="8" fill="#e5ebef"/>
+<text x="178.0" y="202.45" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">·</text>
+<rect x="204" y="178" width="40" height="37" rx="8" fill="#e5ebef"/>
+<text x="224.0" y="202.45" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">·</text>
+<rect x="250" y="178" width="40" height="37" rx="8" fill="#e5ebef"/>
+<text x="270.0" y="202.45" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">·</text>
+<rect x="296" y="178" width="40" height="37" rx="8" fill="#e5ebef"/>
+<text x="316.0" y="202.45" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">·</text>
+<rect x="342" y="178" width="40" height="37" rx="8" fill="#f8e0d2"/>
+<text x="362.0" y="202.45" text-anchor="middle" fill="#963c1c" font-size="17" font-weight="bold">1</text>
+<rect x="388" y="178" width="40" height="37" rx="8" fill="#e5ebef"/>
+<text x="408.0" y="202.45" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">·</text>
+<rect x="434" y="178" width="40" height="37" rx="8" fill="#f8e0d2"/>
+<text x="454.0" y="202.45" text-anchor="middle" fill="#963c1c" font-size="17" font-weight="bold">1</text>
+<rect x="480" y="178" width="40" height="37" rx="8" fill="#e5ebef"/>
+<text x="500.0" y="202.45" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">·</text>
+<rect x="526" y="178" width="40" height="37" rx="8" fill="#e5ebef"/>
+<text x="546.0" y="202.45" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">·</text>
+<rect x="572" y="178" width="40" height="37" rx="8" fill="#f8e0d2"/>
+<text x="592.0" y="202.45" text-anchor="middle" fill="#963c1c" font-size="17" font-weight="bold">1</text>
+<rect x="618" y="178" width="40" height="37" rx="8" fill="#e5ebef"/>
+<text x="638.0" y="202.45" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">·</text>
+<rect x="664" y="178" width="40" height="37" rx="8" fill="#f8e0d2"/>
+<text x="684.0" y="202.45" text-anchor="middle" fill="#963c1c" font-size="17" font-weight="bold">1</text>
+<rect x="710" y="178" width="40" height="37" rx="8" fill="#e5ebef"/>
+<text x="730.0" y="202.45" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">·</text>
+<rect x="756" y="178" width="40" height="37" rx="8" fill="#e5ebef"/>
+<text x="776.0" y="202.45" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">·</text>
+<text x="29" y="255" text-anchor="start" fill="#17354b" font-size="16" font-weight="bold">Sum mod 2</text>
+<rect x="158" y="231" width="40" height="37" rx="8" fill="#d1ebe1"/>
+<text x="178.0" y="255.45" text-anchor="middle" fill="#135750" font-size="17" font-weight="bold">1</text>
+<rect x="204" y="231" width="40" height="37" rx="8" fill="#d1ebe1"/>
+<text x="224.0" y="255.45" text-anchor="middle" fill="#135750" font-size="17" font-weight="bold">1</text>
+<rect x="250" y="231" width="40" height="37" rx="8" fill="#d1ebe1"/>
+<text x="270.0" y="255.45" text-anchor="middle" fill="#135750" font-size="17" font-weight="bold">1</text>
+<rect x="296" y="231" width="40" height="37" rx="8" fill="#d1ebe1"/>
+<text x="316.0" y="255.45" text-anchor="middle" fill="#135750" font-size="17" font-weight="bold">1</text>
+<rect x="342" y="231" width="40" height="37" rx="8" fill="#d1ebe1"/>
+<text x="362.0" y="255.45" text-anchor="middle" fill="#135750" font-size="17" font-weight="bold">1</text>
+<rect x="388" y="231" width="40" height="37" rx="8" fill="#e5ebef"/>
+<text x="408.0" y="255.45" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">·</text>
+<rect x="434" y="231" width="40" height="37" rx="8" fill="#d1ebe1"/>
+<text x="454.0" y="255.45" text-anchor="middle" fill="#135750" font-size="17" font-weight="bold">1</text>
+<rect x="480" y="231" width="40" height="37" rx="8" fill="#e5ebef"/>
+<text x="500.0" y="255.45" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">·</text>
+<rect x="526" y="231" width="40" height="37" rx="8" fill="#e5ebef"/>
+<text x="546.0" y="255.45" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">·</text>
+<rect x="572" y="231" width="40" height="37" rx="8" fill="#d1ebe1"/>
+<text x="592.0" y="255.45" text-anchor="middle" fill="#135750" font-size="17" font-weight="bold">1</text>
+<rect x="618" y="231" width="40" height="37" rx="8" fill="#e5ebef"/>
+<text x="638.0" y="255.45" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">·</text>
+<rect x="664" y="231" width="40" height="37" rx="8" fill="#d1ebe1"/>
+<text x="684.0" y="255.45" text-anchor="middle" fill="#135750" font-size="17" font-weight="bold">1</text>
+<rect x="710" y="231" width="40" height="37" rx="8" fill="#e5ebef"/>
+<text x="730.0" y="255.45" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">·</text>
+<rect x="756" y="231" width="40" height="37" rx="8" fill="#e5ebef"/>
+<text x="776.0" y="255.45" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">·</text>
+<text x="29" y="306" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">The sum is unchanged by 1, −1, 12 and −12. It passes every sine test here.</text>
+<text x="29" y="338" text-anchor="start" fill="#17354b" font-size="17" font-weight="bold">This is a counterexample to the stronger sign test alone.</text>
+<text x="29" y="367" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">It does not give a missing prime in a Lucas sequence.</text>
+</g></svg>

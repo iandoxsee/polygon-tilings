@@ -19,7 +19,7 @@ $$
  \quad\Longrightarrow\quad
  \{1\le j\le K:(j,m)=1\}=\{1\le j<m/d:(j,m)=1\}.
 $$
-The latter statement leaves the exact sign pattern at those two cutoffs unresolved. These restrictions on the location of a possible failure require no order-of-two condition on the index primes.
+The [subsequent argument](third-cutoff.md) rules out both exact patterns and also covers multiples of three. These restrictions on the location of a possible failure require no order-of-two condition on the index primes.
 
 ![A short change at a quarter becomes one arithmetic progression near zero.](rational-centers.svg)
 

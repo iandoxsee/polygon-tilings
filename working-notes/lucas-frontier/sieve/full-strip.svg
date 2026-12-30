@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="338" viewBox="0 0 850 338" role="img" aria-labelledby="title desc"><title id="title">One extra solution changes the overlap</title><desc id="desc">p = 11,  q = 1,663.  On the line 14x − y = 1,663 select x ≡ 9 modulo 11.</desc>
+<rect width="850" height="338" rx="16" fill="#f6f7f2"/>
+<g font-family="DejaVu Sans,sans-serif" fill="#17354b">
+<text x="28" y="42" text-anchor="start" fill="#17354b" font-size="24" font-weight="bold">One extra solution changes the overlap</text>
+<text x="28" y="76" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">p = 11,  q = 1,663.  On the line 14x − y = 1,663 select x ≡ 9 modulo 11.</text>
+<text x="110" y="114" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">Range</text>
+<text x="315" y="114" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">First hit</text>
+<text x="520" y="114" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">Second hit</text>
+<text x="725" y="114" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">New hit</text>
+<rect x="23" y="130" width="174" height="44" rx="8" fill="#e5ebef"/>
+<text x="110.0" y="157.95" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">|y| &lt; 154</text>
+<rect x="222" y="130" width="186" height="44" rx="8" fill="#e5ebef"/>
+<text x="315.0" y="157.95" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">(108, -151)</text>
+<rect x="427" y="130" width="186" height="44" rx="8" fill="#e5ebef"/>
+<text x="520.0" y="157.95" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">(119, 3)</text>
+<rect x="632" y="130" width="186" height="44" rx="8" fill="#e5ebef"/>
+<text x="725.0" y="157.95" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">—</text>
+<rect x="23" y="188" width="174" height="44" rx="8" fill="#e5ebef"/>
+<text x="110.0" y="215.95" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">|y| &lt; 165</text>
+<rect x="222" y="188" width="186" height="44" rx="8" fill="#e5ebef"/>
+<text x="315.0" y="215.95" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">(108, -151)</text>
+<rect x="427" y="188" width="186" height="44" rx="8" fill="#e5ebef"/>
+<text x="520.0" y="215.95" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">(119, 3)</text>
+<rect x="632" y="188" width="186" height="44" rx="8" fill="#d1ebe1"/>
+<text x="725.0" y="215.95" text-anchor="middle" fill="#135750" font-size="17" font-weight="bold">(130, 157)</text>
+<text x="28" y="276" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">Each increase of 11 in x shifts y by 154. The third hit makes the count odd.</text>
+<text x="28" y="308" text-anchor="start" fill="#17354b" font-size="17" font-weight="bold">The overlap uses multiplication by 9,992 modulo 18,293.</text>
+</g></svg>

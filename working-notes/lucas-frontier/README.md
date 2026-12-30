@@ -259,6 +259,22 @@ A separate [analysis of sign orbits](sieve/orbit-rank.md) shows how few square r
 
 ![Two lifts at 29 that become identical after projection.](sieve/oriented.svg)
 
+**Larger ranges for two index primes.** For $Q\equiv2\bmod4$, the [updated table](sieve/two-prime-map.md) includes an explicit range needing no sign test at either prime. The [six-symmetry argument and all-directions check](sieve/six-symmetries.md) explain the improvement. The example at 29 shows why four symmetries alone can mislead.
+
+![A sign pattern at 29 that survives the sine tests](sieve/six-symmetries.svg)
+
+The [neighbours of four times a prime](sieve/fourfold.md) cover $q=4p\pm1$ under the smaller-prime condition. A finite residue calculation reduces all sizes to two cases.
+
+![Two clusters survive the first 27 tests](sieve/fourfold.svg)
+
+A [complete strip of lattice points](sieve/full-strip.md) detects intervals that would have too many or too few hits in one residue class. This narrows the possible lengths for arbitrarily large $q$.
+
+![One extra solution makes a count odd](sieve/full-strip.svg)
+
+**Other odd prime factors allowed.** The [third and sixth argument](sieve/third-cutoff.md) excludes two more regions of possible cutoffs, including for moduli divisible by three. The number of distinct primes is bounded and the old valuation must be even. Lean checks the exact split and sign obstruction. These results are proof drafts.
+
+![Doubling splits the upper sixth into two regions](sieve/third-cutoff.svg)
+
 **A test at either index prime.** The [comparison table and proofs](sieve/two-prime-map.md) concern $Q\equiv2\bmod4$ and $n=2^c p^a q^b$, $5\le p<q$, $a,b\ge1$, $c\ge0$. With the sign test at $p$, the [two neighbours](sieve/twice-neighbors.md) finish every $q<3p$. For $q\not\equiv\pm1\bmod p$, the [single-line count](sieve/single-block.md) and [two-slope argument](sieve/clipped.md) work whenever $q<p^2$ or $150(\lfloor q/p^2\rfloor+1)<p$. All these are proof drafts for review.
 
 ![The two intervals at a neighbour of twice a prime.](sieve/twice-neighbors.svg)
