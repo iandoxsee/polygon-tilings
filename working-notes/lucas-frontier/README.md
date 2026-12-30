@@ -6,6 +6,20 @@ In the Lucas sequence $U_0=0$, $U_1=1$, $U_{n+2}=PU_{n+1}-QU_n$, ask whether a p
 
 An old prime can occur again. A new prime with an odd exponent cannot be cancelled by multiplying by earlier terms. This explains the link to square products. The original [Lean theorem](../lean/proof.md) gives a witness at **every** $n\ge13$ when both coefficients are odd and $P^2>4Q$. Here we investigate what survives when we leave that setting.
 
+**Lucas sequences · One global test for all index shapes**
+
+The [block argument](sieve/block-dichotomy.md) gives equivalent formulations of the witness question for real and complex roots. At a first prime each conjugate factor has its own place of odd valuation. Grouping factors keeps those places distinct. This lets us work with a quartic over a larger field, or group all the way down to the field of the largest prime. The remaining task is to exclude the rational parameters that would yield a failure. [Lean checks](sieve/BlockDichotomy.lean) cover the grouping and parity deductions under explicit arithmetic hypotheses.
+
+![An odd valuation survives grouping conjugate factors.](sieve/block-dichotomy.svg)
+
+The [integer test](sieve/block-scan.md) uses one variable. A negative Jacobi symbol certifies a witness, and a witness guarantees some negative test. No fixed finite list of parameters works uniformly for every recurrence. The proof drafts give a common question to attack across coefficient classes. The proposed universal range remains 31–606.
+
+![The two possible outcomes over a complete period.](sieve/block-scan.svg)
+
+A [simultaneous congruence](sieve/block-neighbors.md) explains why tests at primes dividing both sets of neighboring Lucas terms can miss a nonsquare for every choice of coefficients. Ian Doxsee used Astra 6.3 extensively.
+
+![At 667 four neighboring Lucas terms see only square residues.](sieve/block-neighbors.svg)
+
 **Lucas sequences · A reflection that works across prime powers**
 
 The [adaptive comparison](sieve/adaptive-layer.md) changes the size of the shift when a fixed test loses information. At $N=Mq^e$ with $M>1$ odd and $q$ a prime larger than all prime factors of $M$, it excludes every prefix matching the inverse target for all sufficiently large $e$ depending on $M,q$. This gives the desired first prime of odd valuation at $N,2N$ for $Q\equiv2\bmod4$ and either root type under the usual coprimality and nondegeneracy assumptions. A separate separation argument can use a large power of any prime. The rank estimates and arithmetic application are proof drafts.
