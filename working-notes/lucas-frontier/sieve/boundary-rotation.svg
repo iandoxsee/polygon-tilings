@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="330" viewBox="0 0 850 330" role="img" aria-labelledby="title desc"><title id="title">A short prefix cannot hide its largest point</title><desc id="desc">For step 2, compare the first four positions with their doubles.</desc>
+<rect width="850" height="330" rx="16" fill="#f6f7f2"/>
+<g font-family="DejaVu Sans,sans-serif" fill="#17354b">
+<text x="28" y="42" text-anchor="start" fill="#17354b" font-size="24" font-weight="bold">A short prefix cannot hide its largest point</text>
+<text x="28" y="76" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">For step 2, compare the first four positions with their doubles.</text>
+<text x="28" y="133" text-anchor="start" fill="#17354b" font-size="17" font-weight="bold">Original</text>
+<rect x="163" y="106" width="59" height="40" rx="8" fill="#d1ebe1"/>
+<text x="192.5" y="132.3" text-anchor="middle" fill="#135750" font-size="18" font-weight="bold">1</text>
+<rect x="228" y="106" width="59" height="40" rx="8" fill="#d1ebe1"/>
+<text x="257.5" y="132.3" text-anchor="middle" fill="#135750" font-size="18" font-weight="bold">2</text>
+<rect x="293" y="106" width="59" height="40" rx="8" fill="#d1ebe1"/>
+<text x="322.5" y="132.3" text-anchor="middle" fill="#135750" font-size="18" font-weight="bold">3</text>
+<rect x="358" y="106" width="59" height="40" rx="8" fill="#d1ebe1"/>
+<text x="387.5" y="132.3" text-anchor="middle" fill="#135750" font-size="18" font-weight="bold">4</text>
+<rect x="423" y="106" width="59" height="40" rx="8" fill="#e5ebef"/>
+<text x="452.5" y="132.3" text-anchor="middle" fill="#17354b" font-size="18" font-weight="bold">·</text>
+<rect x="488" y="106" width="59" height="40" rx="8" fill="#e5ebef"/>
+<text x="517.5" y="132.3" text-anchor="middle" fill="#17354b" font-size="18" font-weight="bold">·</text>
+<rect x="553" y="106" width="59" height="40" rx="8" fill="#e5ebef"/>
+<text x="582.5" y="132.3" text-anchor="middle" fill="#17354b" font-size="18" font-weight="bold">·</text>
+<rect x="618" y="106" width="59" height="40" rx="8" fill="#e5ebef"/>
+<text x="647.5" y="132.3" text-anchor="middle" fill="#17354b" font-size="18" font-weight="bold">·</text>
+<rect x="683" y="106" width="59" height="40" rx="8" fill="#e5ebef"/>
+<text x="712.5" y="132.3" text-anchor="middle" fill="#17354b" font-size="18" font-weight="bold">·</text>
+<rect x="748" y="106" width="59" height="40" rx="8" fill="#e5ebef"/>
+<text x="777.5" y="132.3" text-anchor="middle" fill="#17354b" font-size="18" font-weight="bold">·</text>
+<text x="28" y="187" text-anchor="start" fill="#17354b" font-size="17" font-weight="bold">Doubled</text>
+<rect x="163" y="160" width="59" height="40" rx="8" fill="#e5ebef"/>
+<text x="192.5" y="186.3" text-anchor="middle" fill="#17354b" font-size="18" font-weight="bold">·</text>
+<rect x="228" y="160" width="59" height="40" rx="8" fill="#d1ebe1"/>
+<text x="257.5" y="186.3" text-anchor="middle" fill="#135750" font-size="18" font-weight="bold">2</text>
+<rect x="293" y="160" width="59" height="40" rx="8" fill="#e5ebef"/>
+<text x="322.5" y="186.3" text-anchor="middle" fill="#17354b" font-size="18" font-weight="bold">·</text>
+<rect x="358" y="160" width="59" height="40" rx="8" fill="#d1ebe1"/>
+<text x="387.5" y="186.3" text-anchor="middle" fill="#135750" font-size="18" font-weight="bold">4</text>
+<rect x="423" y="160" width="59" height="40" rx="8" fill="#e5ebef"/>
+<text x="452.5" y="186.3" text-anchor="middle" fill="#17354b" font-size="18" font-weight="bold">·</text>
+<rect x="488" y="160" width="59" height="40" rx="8" fill="#d1ebe1"/>
+<text x="517.5" y="186.3" text-anchor="middle" fill="#135750" font-size="18" font-weight="bold">6</text>
+<rect x="553" y="160" width="59" height="40" rx="8" fill="#e5ebef"/>
+<text x="582.5" y="186.3" text-anchor="middle" fill="#17354b" font-size="18" font-weight="bold">·</text>
+<rect x="618" y="160" width="59" height="40" rx="8" fill="#d1ebe1"/>
+<text x="647.5" y="186.3" text-anchor="middle" fill="#135750" font-size="18" font-weight="bold">8</text>
+<rect x="683" y="160" width="59" height="40" rx="8" fill="#e5ebef"/>
+<text x="712.5" y="186.3" text-anchor="middle" fill="#17354b" font-size="18" font-weight="bold">·</text>
+<rect x="748" y="160" width="59" height="40" rx="8" fill="#e5ebef"/>
+<text x="777.5" y="186.3" text-anchor="middle" fill="#17354b" font-size="18" font-weight="bold">·</text>
+<text x="28" y="241" text-anchor="start" fill="#17354b" font-size="17" font-weight="bold">Odd count</text>
+<rect x="163" y="214" width="59" height="40" rx="8" fill="#d1ebe1"/>
+<text x="192.5" y="240.3" text-anchor="middle" fill="#135750" font-size="18" font-weight="bold">1</text>
+<rect x="228" y="214" width="59" height="40" rx="8" fill="#e5ebef"/>
+<text x="257.5" y="240.3" text-anchor="middle" fill="#17354b" font-size="18" font-weight="bold">·</text>
+<rect x="293" y="214" width="59" height="40" rx="8" fill="#d1ebe1"/>
+<text x="322.5" y="240.3" text-anchor="middle" fill="#135750" font-size="18" font-weight="bold">3</text>
+<rect x="358" y="214" width="59" height="40" rx="8" fill="#e5ebef"/>
+<text x="387.5" y="240.3" text-anchor="middle" fill="#17354b" font-size="18" font-weight="bold">·</text>
+<rect x="423" y="214" width="59" height="40" rx="8" fill="#e5ebef"/>
+<text x="452.5" y="240.3" text-anchor="middle" fill="#17354b" font-size="18" font-weight="bold">·</text>
+<rect x="488" y="214" width="59" height="40" rx="8" fill="#d1ebe1"/>
+<text x="517.5" y="240.3" text-anchor="middle" fill="#135750" font-size="18" font-weight="bold">6</text>
+<rect x="553" y="214" width="59" height="40" rx="8" fill="#e5ebef"/>
+<text x="582.5" y="240.3" text-anchor="middle" fill="#17354b" font-size="18" font-weight="bold">·</text>
+<rect x="618" y="214" width="59" height="40" rx="8" fill="#f8e0d2"/>
+<text x="647.5" y="240.3" text-anchor="middle" fill="#963c1c" font-size="18" font-weight="bold">8</text>
+<rect x="683" y="214" width="59" height="40" rx="8" fill="#e5ebef"/>
+<text x="712.5" y="240.3" text-anchor="middle" fill="#17354b" font-size="18" font-weight="bold">·</text>
+<rect x="748" y="214" width="59" height="40" rx="8" fill="#e5ebef"/>
+<text x="777.5" y="240.3" text-anchor="middle" fill="#17354b" font-size="18" font-weight="bold">·</text>
+<text x="28" y="294" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">The overlaps at 2 and 4 cancel. The largest position, 8, occurs only once.</text>
+</g></svg>

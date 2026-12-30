@@ -259,6 +259,26 @@ A separate [analysis of sign orbits](sieve/orbit-rank.md) shows how few square r
 
 ![Two lifts at 29 that become identical after projection.](sieve/oriented.svg)
 
+**A two-prime criterion with six residue classes left.** For $Q\equiv2\bmod4$ and each of the 7,760 primes $20000<p\le104976$, the [combined draft](sieve/two-prime-map.md#six-residue-classes-left-by-the-combined-test) gives a first prime divisor outside the discriminant to odd valuation at every $2^c p^a q^b$ with $a,b\ge1$, $c\ge0$, for larger primes $q$ outside $\pm1$ modulo **both** $8p$ and $12p$. Exactly six invertible classes modulo $24p$ lie outside this criterion. The proof uses [three crossings](sieve/aligned-neighbors.md) and [four and eight crossings](sieve/quarter-neighbors.md). A [finite residue calculation](sieve/quarter-sieve.md) handles six offsets near the quarter point. The larger prime has no upper bound.
+
+![A three-step sum becomes a middle-third count.](sieve/aligned-neighbors.svg)
+
+![Pairing odd positions at eight crossings.](sieve/quarter-neighbors.svg)
+
+Both proofs use [a common boundary argument](sieve/boundary-rotation.md). Lean checks the [two reflections](sieve/TwoCenters.lean) used to separate the sign corrections.
+
+![A largest point survives cancellation.](sieve/boundary-rotation.svg)
+
+**When no signature bound is available.** The [endpoint grids](sieve/one-step.md) restrict the location of a hypothetical failure. The [divisor test](sieve/divisors.md) also settles the smaller-prime projection exception at 29. Lean checks its [final order argument](sieve/JumpExtreme.lean).
+
+![Endpoint grids on the circle.](sieve/one-step.svg)
+
+![A jump with no partner.](sieve/divisors.svg)
+
+**Other complex-root sequences.** For even $P$ or $4\mid Q$, a [separate proof draft](sieve/zero-lifts.md) lifts the cutoff through repeated factors under explicit signature and size conditions. No signature test at $q$ is required when it occurs just once. None of these drafts has end-to-end Lean verification. Ian Doxsee used Astra 6.3 extensively.
+
+![One crossing rules out the wrong lift.](sieve/zero-lifts.svg)
+
 **An explicit lower threshold and no upper comparison.** For $Q\equiv2\bmod4$, $20000\le p<q$ prime and $q\not\equiv\pm1\bmod p$, the [common remainder draft](sieve/unbounded.md) treats every $2^c p^a q^b$ with $c\ge0$ and $a,b\ge1$. Only $p$ needs a [sign test](sieve/two-prime-map.md), waived for the 7,760 primes in $20000\le p\le104976$. Two Lean files check parts of the proof. The argument uses the fact that two small remainders must agree if their difference is divisible by a sufficiently large common factor.
 
 ![A chain of four denominators with large shared factors](sieve/unbounded.svg)

@@ -12,7 +12,7 @@ For the test at $v$, let $r$ be the other prime modulo $v$. Any one of the follo
 
 * Some power of two is $-1$ modulo the odd part of $v-1$ (allow modulus one).
 * For $v>65536$ the [signature period](sparse-steps.md#2-the-period-from-a-single-prime) satisfies $(v-1)/t_v\ge6$, or the ratio is four and $r^2\ne-1\bmod v$. See [six symmetries](six-symmetries.md).
-* At the smaller prime only, $p\le104976$ except $p=29$ and $q\equiv\pm12\bmod29$. The [all-directions check](six-symmetries.md#5-removing-the-test-at-small-primes-for-every-direction) applies because the rows using the smaller prime rule out the odd old valuation separately. The larger-prime finite result covers the exception within the explicit size ranges below.
+* At the smaller prime only, $p\le104976$ in the absence of an odd old valuation. The [all-directions check](six-symmetries.md#5-removing-the-test-at-small-primes-for-every-direction) leaves $p=29$, $q\equiv\pm12\bmod29$ in the projection. The [one-step calculation](divisors.md#3-the-exceptional-smaller-prime-29) removes this exception.
 
 | Sufficient range | Prime needing a test | Argument |
 |---|---|---|
@@ -27,6 +27,27 @@ For the test at $v$, let $r$ be the other prime modulo $v$. Any one of the follo
 Consequently **no prime needs a test** if $p\le104976$ in the third, fourth, sixth or seventh row. These are sufficient conditions. Other proofs can overlap these ranges. The fifth row and its [strengthening to a growing exponent](smooth.md) have **no numerical starting point** here. Choosing $C$ after seeing a pair does not remove that limitation.
 
 ![Two slopes and the number of positions in each line.](clipped.svg)
+
+### Six residue classes left by the combined test
+
+For **each** of the 7,760 primes $20000<p\le104976$ the witness conclusion above now follows for every larger prime $q$ satisfying
+$$
+         q\not\equiv\pm1\pmod{8p},\qquad q\not\equiv\pm1\pmod{12p}.
+$$
+There is no upper bound on $q$ and no signature test at either prime. For $p>104976$ the same combined statement holds if $(p-1)/t_p\ge6$, or if the ratio is four and $q^2\not\equiv-1\bmod p$.
+
+Indeed if $q\not\equiv\pm1\bmod p$, use the last row above. Otherwise write $q=kp+e$, with $k$ even and $e=\pm1$. The restrictions give $8\nmid k$ and $12\nmid k$.
+
+* For $3\nmid k$ use [three crossings](aligned-neighbors.md).
+* For $3\mid k$ we have $k\equiv2\bmod4$. Use [four and eight crossings](quarter-neighbors.md) with the [six-offset calculation](quarter-sieve.md).
+
+The new cases share a [boundary argument](boundary-rotation.md) and require just $(p-1)/t_p\ge4$ beyond the finite range. For example $p=20011$, $q=120067=6p+1$ passes the second test. By contrast $240131=12p-1$ is outside the combined criterion at this $p$.
+
+![How the odd positions pair at eight crossings.](quarter-neighbors.svg)
+
+Among $8(p-1)$ invertible residue classes modulo $24p$, the criterion omits exactly six. For each sign, the possibilities $k=0,8,16\bmod24$ give two classes after excluding the multiple of three, and $k=12\bmod24$ gives one more. These are limitations of this criterion. Other arguments may still apply at those primes.
+
+Without the test at either prime, the [endpoint grid argument](one-step.md) also bounds both ends of the possible cutoff range for $q\not\equiv\pm1\bmod p$. For complex roots with even $P$ or $4\mid Q$, see the separate [lifting theorem](zero-lifts.md) with a size condition and different signature hypotheses.
 
 ### Two further criteria
 

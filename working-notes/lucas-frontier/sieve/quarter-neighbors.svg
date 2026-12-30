@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="920" height="380" viewBox="0 0 920 380" role="img" aria-labelledby="t desc">
+<title id="t">A quarter sign left by pairing odd positions</title>
+<desc id="desc">At p equal to 13 and q equal to 79, pairing a with 26 minus a leaves the positions 3, 7 and 11. Rewriting by a equal to four x minus thirteen gives the quarter positions 4, 5 and 6.</desc>
+<rect width="920" height="380" rx="16" fill="#faf9f5"/>
+<g fill="#183249" font-family="system-ui,sans-serif">
+<text x="35" y="42" font-size="24" font-weight="650">How a quarter sign reappears</text>
+<text x="35" y="77" font-size="17">At p = 13 and q = 79, only a = 3 mod 4 contributes a changing bit.</text>
+<g font-size="17">
+<text x="35" y="137">Odd a below p</text><text x="35" y="200">Partner 26 − a</text>
+<text x="35" y="261">Pair contribution</text><text x="35" y="325">x = (a + 13) / 4</text>
+</g>
+<defs><g id="block"><rect x="0" y="103" width="110" height="119" rx="10"/></g></defs>
+<g fill="#e5e9eb"><use xlink:href="#block" x="200"/><use xlink:href="#block" x="430"/><use xlink:href="#block" x="660"/></g>
+<g fill="#d7eee9"><use xlink:href="#block" x="315"/><use xlink:href="#block" x="545"/><use xlink:href="#block" x="775"/></g>
+<g text-anchor="middle" font-size="20">
+<g fill="#526370">
+<text x="255" y="138">1</text><text x="255" y="201">25</text>
+<text x="485" y="138">5</text><text x="485" y="201">21</text>
+<text x="715" y="138">9</text><text x="715" y="201">17</text>
+</g>
+<g fill="#075c50" font-weight="bold">
+<text x="370" y="138">3</text><text x="370" y="201">23</text>
+<text x="600" y="138">7</text><text x="600" y="201">19</text>
+<text x="830" y="138">11</text><text x="830" y="201">15</text>
+</g>
+<g font-size="16" fill="#536370"><text x="255" y="261">constant</text><text x="485" y="261">constant</text><text x="715" y="261">constant</text></g>
+<g fill="#075c50" font-size="16"><text x="370" y="261">varies</text><text x="600" y="261">varies</text><text x="830" y="261">varies</text></g>
+<g fill="#075c50"><circle cx="370" cy="318" r="22"/><circle cx="600" cy="318" r="22"/><circle cx="830" cy="318" r="22"/></g>
+<g fill="white"><text x="370" y="325">4</text><text x="600" y="325">5</text><text x="830" y="325">6</text></g>
+</g></g></svg>

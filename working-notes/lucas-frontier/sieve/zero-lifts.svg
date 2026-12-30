@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="314" viewBox="0 0 820 314" role="img"><title>Tail counts at 11 and 17</title><rect width="820" height="314" rx="16" fill="#f7fafb"/><g fill="#143951" font-family="DejaVu Sans,sans-serif" font-size="17">
+<text x="25" y="38" font-size="23" font-weight="bold">One crossing reveals an impossible tail</text><text x="25" y="73">For W = 11 × 17 = 187, count the units in each residue class modulo 11.</text>
+<text x="25" y="117">Residue</text>
+<text x="206" y="117" text-anchor="middle" font-weight="bold">1</text>
+<text x="267" y="117" text-anchor="middle" font-weight="bold">2</text>
+<text x="328" y="117" text-anchor="middle" font-weight="bold">3</text>
+<text x="389" y="117" text-anchor="middle" font-weight="bold">4</text>
+<text x="450" y="117" text-anchor="middle" font-weight="bold">5</text>
+<text x="511" y="117" text-anchor="middle" font-weight="bold">6</text>
+<text x="572" y="117" text-anchor="middle" font-weight="bold">7</text>
+<text x="633" y="117" text-anchor="middle" font-weight="bold">8</text>
+<text x="694" y="117" text-anchor="middle" font-weight="bold">9</text>
+<text x="755" y="117" text-anchor="middle" font-weight="bold">10</text>
+<text x="25" y="166">63 to 93</text>
+<rect x="180" y="138" width="52" height="42" rx="7" fill="#ffdbbf"/>
+<text x="206" y="166" text-anchor="middle" font-weight="bold">3</text>
+<rect x="241" y="138" width="52" height="42" rx="7" fill="#ccebe6"/>
+<text x="267" y="166" text-anchor="middle" font-weight="bold">2</text>
+<rect x="302" y="138" width="52" height="42" rx="7" fill="#ffdbbf"/>
+<text x="328" y="166" text-anchor="middle" font-weight="bold">3</text>
+<rect x="363" y="138" width="52" height="42" rx="7" fill="#ffdbbf"/>
+<text x="389" y="166" text-anchor="middle" font-weight="bold">3</text>
+<rect x="424" y="138" width="52" height="42" rx="7" fill="#ffdbbf"/>
+<text x="450" y="166" text-anchor="middle" font-weight="bold">3</text>
+<rect x="485" y="138" width="52" height="42" rx="7" fill="#ccebe6"/>
+<text x="511" y="166" text-anchor="middle" font-weight="bold">2</text>
+<rect x="546" y="138" width="52" height="42" rx="7" fill="#ccebe6"/>
+<text x="572" y="166" text-anchor="middle" font-weight="bold">2</text>
+<rect x="607" y="138" width="52" height="42" rx="7" fill="#ccebe6"/>
+<text x="633" y="166" text-anchor="middle" font-weight="bold">2</text>
+<rect x="668" y="138" width="52" height="42" rx="7" fill="#ffdbbf"/>
+<text x="694" y="166" text-anchor="middle" font-weight="bold">3</text>
+<rect x="729" y="138" width="52" height="42" rx="7" fill="#ffdbbf"/>
+<text x="755" y="166" text-anchor="middle" font-weight="bold">3</text>
+<text x="25" y="222">Odd, 95 to 185</text>
+<rect x="180" y="194" width="52" height="42" rx="7" fill="#ccebe6"/>
+<text x="206" y="222" text-anchor="middle" font-weight="bold">4</text>
+<rect x="241" y="194" width="52" height="42" rx="7" fill="#ccebe6"/>
+<text x="267" y="222" text-anchor="middle" font-weight="bold">4</text>
+<rect x="302" y="194" width="52" height="42" rx="7" fill="#ccebe6"/>
+<text x="328" y="222" text-anchor="middle" font-weight="bold">4</text>
+<rect x="363" y="194" width="52" height="42" rx="7" fill="#ccebe6"/>
+<text x="389" y="222" text-anchor="middle" font-weight="bold">4</text>
+<rect x="424" y="194" width="52" height="42" rx="7" fill="#ccebe6"/>
+<text x="450" y="222" text-anchor="middle" font-weight="bold">4</text>
+<rect x="485" y="194" width="52" height="42" rx="7" fill="#ccebe6"/>
+<text x="511" y="222" text-anchor="middle" font-weight="bold">4</text>
+<rect x="546" y="194" width="52" height="42" rx="7" fill="#ffdbbf"/>
+<text x="572" y="222" text-anchor="middle" font-weight="bold">5</text>
+<rect x="607" y="194" width="52" height="42" rx="7" fill="#ccebe6"/>
+<text x="633" y="222" text-anchor="middle" font-weight="bold">4</text>
+<rect x="668" y="194" width="52" height="42" rx="7" fill="#ccebe6"/>
+<text x="694" y="222" text-anchor="middle" font-weight="bold">4</text>
+<rect x="729" y="194" width="52" height="42" rx="7" fill="#ffdbbf"/>
+<text x="755" y="222" text-anchor="middle" font-weight="bold">3</text>
+<text x="25" y="279">Each row would need a single parity. Both contain even and odd counts.</text></g></svg>
