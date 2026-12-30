@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="810" height="267" viewBox="0 0 810 267">
+<title>Complementary mixed counts at vertices 4, 5 and 9</title>
+<rect width="810" height="267" rx="14" fill="#f4f8fb"/>
+<g font-family="DejaVu Sans,sans-serif" fill="#17344a">
+<text x="25" y="33" font-size="21" font-weight="bold">Exactly one distance lies below the midpoint</text>
+<text x="25" y="62" font-size="16">Take M = 101 and y = 1. The vertices are 4, 5 and 9.</text>
+<g stroke="#89a3b6" stroke-width="2"><path d="M202 111h420 M202 162h420 M202 213h420"/><path d="M412 84v147" stroke-dasharray="5,5"/></g>
+<g font-size="17"><text x="28" y="117">b = 4</text><text x="28" y="168">b = 5</text><text x="28" y="219">b = 9</text></g>
+<g fill="#00786a"><circle cx="307" cy="111" r="16"/><circle cx="286" cy="162" r="16"/><circle cx="295.33" cy="213" r="16"/></g>
+<g fill="#aa500d"><circle cx="517" cy="111" r="16"/><circle cx="538" cy="162" r="16"/><circle cx="528.67" cy="213" r="16"/></g>
+<g text-anchor="middle" font-size="16" font-weight="bold" fill="white"><text x="307" y="117">1</text><text x="517" y="117">3</text><text x="286" y="168">1</text><text x="538" y="168">4</text><text x="295.33" y="219">2</text><text x="528.67" y="219">7</text></g>
+<g font-size="16"><text x="665" y="117">1 + 3 = 4</text><text x="665" y="168">1 + 4 = 5</text><text x="665" y="219">2 + 7 = 9</text><text x="196" y="250">0</text><text x="390" y="250">b / 2</text><text x="616" y="250">b</text></g>
+</g></svg>

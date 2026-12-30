@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="222" viewBox="0 0 840 222">
+<title>Descent by swapping two numbers or subtracting twice the second and taking the absolute value</title>
+<rect width="840" height="222" fill="#f4f7fb" rx="12"/>
+<g font-family="DejaVu Sans,sans-serif" fill="#1b364e">
+<text x="25" y="34" font-size="21" font-weight="bold">Opposite parity keeps the two entries from tying</text>
+<text x="25" y="65" font-size="16">A fold replaces a by |a − 2b|. Swap first if a is smaller than b.</text>
+<g text-anchor="middle">
+<g fill="#d9edef"><rect x="19" y="105" width="106" height="47" rx="10"/><rect x="187" y="105" width="106" height="47" rx="10"/><rect x="362" y="105" width="106" height="47" rx="10"/><rect x="535" y="105" width="106" height="47" rx="10"/><rect x="709" y="105" width="106" height="47" rx="10" fill="#bae7d4"/></g>
+<g font-size="18" font-weight="bold"><text x="72" y="135">(10, 3)</text><text x="240" y="135">(4, 3)</text><text x="415" y="135">(2, 3)</text><text x="588" y="135">(3, 2)</text><text x="762" y="135">(0, 1)</text></g>
+<g font-size="15"><text x="156" y="108">Fold</text><text x="327" y="108">Fold</text><text x="501" y="108">Swap</text><text x="675" y="108">Repeat</text></g>
+<g font-size="24"><text x="156" y="137">→</text><text x="327" y="137">→</text><text x="501" y="137">→</text><text x="675" y="137">→</text></g>
+</g><text x="25" y="194" font-size="16">Away from a boundary, the count keeps its parity. The final count is zero.</text></g></svg>

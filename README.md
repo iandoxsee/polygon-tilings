@@ -277,6 +277,24 @@ A separate [analysis of sign orbits](working-notes/lucas-frontier/sieve/orbit-ra
 
 ![Two lifts at 29 that become identical after projection.](working-notes/lucas-frontier/sieve/oriented.svg)
 
+**Lucas sequences near the half endpoint.** Four research drafts, prepared with extensive use of Astra 6.3, exploit symmetries of interval counts. [Five Lean results](working-notes/lucas-frontier/sieve/odd-descent-lean.txt) cover selected steps. The arithmetic and asymptotic proofs still need review.
+
+* [A complementary triangle](working-notes/lucas-frontier/sieve/odd-triangle.md) rules out a cutoff near one half together with a smaller cutoff near one quarter in the stated returning-prime regime.
+
+![The paired distances straddle the midpoint at all three vertices](working-notes/lucas-frontier/sieve/odd-triangle.svg)
+
+* [A Euclidean algorithm for overlaps](working-notes/lucas-frontier/sieve/odd-descent.md) forces any remaining failure near one half with two odd index primes into small neighborhoods of rationals with odd numerator.
+
+![Swap the entries and fold by twice the denominator until one entry is zero](working-notes/lucas-frontier/sieve/odd-descent.svg)
+
+* [Projection at one index prime](working-notes/lucas-frontier/sieve/smaller-anchor.md) avoids signature calculations for qualifying odd-coefficient sequences. A modular condition at the chosen prime, separation and size restrictions remain. The argument extends to growing numbers of primes under extra hypotheses.
+
+![Locating a block and then determining the exact cutoff](working-notes/lucas-frontier/sieve/smaller-anchor.svg)
+
+* [An inversion symmetry](working-notes/lucas-frontier/sieve/directed-inverse.md) constrains both ends of an interval of directed ratios. In particular it excludes a zero margin whenever the interval and its complement both have at least two positions.
+
+![Two multipliers linked by inversion give different count parities](working-notes/lucas-frontier/sieve/directed-inverse.svg)
+
 **Lucas sequences with two index primes and beyond.** These proof drafts, developed with extensive use of Astra 6.3, seek a prime outside the discriminant that divides a term to odd valuation at its first appearance. [Seven Lean checks](working-notes/lucas-frontier/sieve/directed-gap-lean.txt) verify specific implications. The full proofs remain open to review.
 
 * [Three overlaps](working-notes/lucas-frontier/sieve/cross-gaps.md) cancel the smaller-modulus terms at a returning prime. The resulting lower bound for the cutoff allows arbitrarily many index primes. The bound is stronger when their number is bounded.

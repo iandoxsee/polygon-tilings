@@ -1,0 +1,5 @@
+'FirstPrimes.OddDescent.descend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.OddDescent.complement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.OddDescent.nohit' depends on axioms: [propext, Quot.sound]
+'FirstPrimes.PairedOrder.half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.DirectedInverse.splitResidue' depends on axioms: [propext, Classical.choice, Quot.sound]

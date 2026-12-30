@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="228" viewBox="0 0 780 228">
+<title>Two arguments linked by shifted inversion have different parities</title>
+<rect width="780" height="228" rx="14" fill="#f5f8fb"/>
+<g font-family="DejaVu Sans,sans-serif" fill="#17344a">
+<text x="25" y="35" font-weight="bold" font-size="21">Shifted inversion exposes a parity change</text>
+<text x="25" y="64" font-size="16">Modulo 101, (16 − 1)(28 − 1) = 1. Count products in the interval 4 to 61.</text>
+<rect x="170" y="80" width="335" height="47" rx="7" fill="#ceeee5"/>
+<rect x="170" y="134" width="217" height="47" rx="7" fill="#ceeee5"/>
+<rect x="394" y="134" width="111" height="47" rx="7" fill="#ffdfc9"/>
+<g font-size="18" font-weight="bold">
+<text x="25" y="110">16 × (1, 2, 3)</text><text x="202" y="110">16</text><text x="319" y="110">32</text><text x="436" y="110">48</text><text x="551" y="110">3 hits, odd</text>
+<text x="25" y="164">28 × (1, 2, 3)</text><text x="202" y="164">28</text><text x="319" y="164">56</text><text x="436" y="164">84</text><text x="551" y="164">2 hits, even</text></g>
+<text x="25" y="208" font-size="16">The directed-ratio condition would require these two parities to agree.</text>
+</g></svg>
