@@ -277,6 +277,12 @@ A separate [analysis of sign orbits](working-notes/lucas-frontier/sieve/orbit-ra
 
 ![Two lifts at 29 that become identical after projection.](working-notes/lucas-frontier/sieve/oriented.svg)
 
+**Lucas sequences · A small exceptional set for varying coefficients**
+
+Suppose $q$ first divides a nondegenerate coprime Lucas sequence at $H$, outside the discriminant. The [multiplier sieve](working-notes/lucas-frontier/sieve/multiplier-sieve.md) combines the angular test below with Heath-Brown’s quadratic large sieve. Take nonreal roots, odd part of $H$ at least five, $H\le B=o(\log X/\log\log X)$ and $|P|\le q^{(1-\eta)/\varphi(H)}$ for fixed $0<\eta<1$. Apart from at most $X^{o(1)}$ primes $q$ between $X$ and $2X$, **every** such sequence has a witness at every $Hq^b$, $b\ge1$. The exceptional set is shared across the allowed coefficients. This is a proof draft about varying sequences and gives no eventual bound for a fixed sequence. Ian Doxsee used Astra 6.3 extensively.
+
+![Four equal characters force all six pair products to be squares](working-notes/lucas-frontier/sieve/multiplier-sieve.svg)
+
 **Lucas sequences · Keeping prime powers and testing returning primes**
 
 For coprime nonzero $P,Q$ with nontorsion root ratio, take $U_0=0,U_1=1,U_{j+2}=PU_{j+1}-QU_j$. A witness is a prime outside $P^2-4Q$ arriving for the first time with odd valuation. These are proof drafts for independent review. Ian Doxsee used Astra 6.3 extensively.

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="856" height="285" viewBox="0 0 856 285" role="img" aria-labelledby="t">
+<title id="t">Products of two distinct primes in the same class have the same character if the original primes do.</title>
+<rect width="856" height="285" rx="14" fill="#f5f8fa"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#173449">
+<text x="22" y="34" font-size="22" font-weight="bold">A missing witness would force all six products to be squares</text>
+<text x="22" y="65" font-size="17">At first index 5, each prime below is 3 modulo 5. Doubling gives 1 modulo 5.</text>
+<rect x="22" y="90" width="325" height="110" rx="12" fill="#d7f3ed"/>
+<rect x="439" y="90" width="395" height="110" rx="12" fill="#fbe4d7"/>
+<g text-anchor="middle">
+<text x="184" y="124" font-size="17" font-weight="bold">Equal quadratic characters</text>
+<text x="184" y="169" font-size="23">3   ·   13   ·   23   ·   43</text>
+<path d="M360 145H425l-10 -10m10 10l-10 10" stroke="#173449" stroke-width="3" fill="none"/>
+<text x="636" y="124" font-size="17" font-weight="bold">Products of distinct pairs</text>
+<text x="636" y="169" font-size="21">39, 69, 129, 299, 559, 989</text>
+</g>
+<g font-size="17"><text x="22" y="235">This example assumes all four multipliers meet the angle and size tests.</text><text x="22" y="261">The proof uses longer products to bound the number of possible returning primes.</text></g>
+</g></svg>
