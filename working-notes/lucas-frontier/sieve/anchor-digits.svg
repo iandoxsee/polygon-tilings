@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 916 286" role="img" aria-labelledby="title desc">
+<title id="title">Rounding resolves a reflection at the one-third cutoff</title>
+<desc id="desc">For a lift by nineteen, a known remainder leaves two possibilities within block six. Both round down to six. Only the correct one also rounds to nearest six.</desc>
+<rect width="916" height="286" rx="16" fill="#f3f7fa"/>
+<g font-family="DejaVu Sans,sans-serif" fill="#19344e">
+<text font-size="22" font-weight="bold" x="28" y="39">One ambiguity left by rounding down</text>
+<text font-size="16" x="28" y="70">Lift by 19 at the one-third cutoff. Measure positions in blocks of length W = 3,097.</text>
+<path d="M86 149H830" stroke="#55728a" stroke-width="3"/>
+<path d="M86 140V159 M830 140V159 M458 112V176" stroke="#55728a" stroke-width="2"/>
+<g font-size="16" text-anchor="middle">
+<text x="86" y="183">6</text><text x="458" y="199">6.5</text><text x="830" y="183">7</text>
+<g fill="#006d68">
+<text x="334" y="123" font-weight="bold">Correct remainder</text><circle cx="334" cy="149" r="8"/>
+<text x="334" y="178">1,032</text>
+<text x="267" y="246">Nearest integer 6</text>
+</g>
+<g fill="#a3450e">
+<text x="582" y="123" font-weight="bold">Reflected remainder</text><circle cx="582" cy="149" r="8"/>
+<text x="582" y="178">2,064</text>
+<text x="645" y="246">Nearest integer 7</text>
+</g>
+</g></g>
+<path d="M332 210H87l10 -6m-10 6l10 6" fill="none" stroke="#006d68" stroke-width="2"/>
+<path d="M584 210H829l-10 -6m10 6l-10 6" fill="none" stroke="#a3450e" stroke-width="2"/>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 195" width="780" height="195">
+<rect width="780" height="195" fill="#f3f8ff"/>
+<g fill="#12364d" text-anchor="middle" font-family="sans-serif" font-size="16">
+<text x="390" y="29" font-size="19">Upper pair of slopes at H = 40 and i = 12</text>
+<rect x="48" y="57" width="684" height="22" fill="#168574"/>
+<rect x="82" y="57" width="222" height="22" fill="#ca7321"/>
+<rect x="441" y="57" width="188" height="22" fill="#cad8e6"/>
+<text x="48" y="100">0</text><text x="82" y="100">4</text><text x="304" y="100">30</text><text x="441" y="100">46</text><text x="629" y="100">68</text><text x="732" y="100">80</text>
+<text x="390" y="134">Green intervals count units. The orange interval has constant prefix parity.</text>
+<text x="390" y="163">No remainder from 4 through 30 can meet the required parity.</text>
+</g></svg>

@@ -259,6 +259,22 @@ A separate [analysis of sign orbits](sieve/orbit-rank.md) shows how few square r
 
 ![Two lifts at 29 that become identical after projection.](sieve/oriented.svg)
 
+**Lucas sequences with unbounded exponents.** These are proof drafts for review, prepared with extensive use of Astra 6.3. Take nonzero coprime coefficients in $U_{j+2}=PU_{j+1}-QU_j$, starting at $0,1$. A witness is a prime outside $P^2-4Q$ first dividing the sequence to odd order at the indicated index, with no earlier occurrence.
+
+For $Q\equiv2\bmod4$, the [determinant argument](sieve/rotation-determinant.md) gives a witness at every $2^c N$, $c\ge0$, with odd radical $\operatorname{rad}N=Mq$, $M>1$ and $q$ prime, when $(q-1)/t_q\ge 2r$ and $q>\max(200rM,(3M)^{r/(r-1)})$ for some integer $r\ge2$. The period $t_q$ is computed at $q$ alone. There is no cap on the number of primes in $M$. A [large minor](sieve/rotation-determinant.md#a-stronger-bound-from-a-large-minor) gives a further tradeoff.
+
+![A rotated sequence of changes must fit in two short windows.](sieve/rotation-determinant.svg)
+
+A [new overlap law](sieve/inertia-overlap.md) keeps track of a returning prime even without a signature test. It excludes ranges of possible cutoffs with arbitrarily many prime factors. [Lean](sieve/InertiaOverlap.lean) checks two counting steps. For $n=8Mq$ with $M$ odd squarefree, [two further slopes](sieve/half-slopes.md) exclude more than half the possible remainders in the returning case when $3\nmid M$.
+
+![Multipliers agreeing modulo five would need the same parity.](sieve/inertia-overlap.svg)
+
+![The first interval excluded by two slopes, before reflection.](sieve/half-slopes.svg)
+
+For **odd coefficients and complex roots** of nontorsion ratio, the [digit argument](sieve/anchor-digits.md) gives tests independent of exponent in the stated range. For example, the drafts give a witness at every $2^c29^a199^b>24\pi Q$ with $c\ge0$ and $a,b\ge1$.
+
+![Two roundings determine how the next digit lifts.](sieve/anchor-digits.svg)
+
 **Sampling at stride four.** These are proof drafts for independent review, developed with extensive use of Astra 6.3. Suppose $P,Q$ are coprime nonzero integers with $Q\equiv2\bmod4$. A witness first divides $U_n$ at this index, avoids $P^2-4Q$ and occurs to odd order. Both real and complex roots are allowed.
 
 At $n=8m$, with $m=Mq$ odd squarefree and composite and $q$ its largest prime, the [two floors](sieve/aligned-slopes.md) and [level 24 argument](sieve/twenty-four.md) exclude both signs of a square. A [returning prime](sieve/returning-eight.md) could still obstruct a witness only if $q\equiv\pm1\bmod\operatorname{lcm}(16M,3)$. There is no limit on the number of primes in this test.
