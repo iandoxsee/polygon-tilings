@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="810" height="286" viewBox="0 0 810 286" font-family="DejaVu Sans,sans-serif" fill="#14324b">
+<rect width="810" height="286" rx="16" fill="#f4f8fb"/>
+<g text-anchor="middle">
+<text x="405" y="34" font-weight="bold" font-size="21">Take s = t + 2, with t odd</text>
+<path d="M145 208 L405 79 L665 208 Z" fill="none" stroke="#157e72" stroke-width="3"/>
+<g fill="#d8efe9" stroke="#157e72" stroke-width="2">
+<circle cx="405" cy="79" r="24"/><circle cx="145" cy="208" r="24"/><circle cx="665" cy="208" r="24"/>
+</g>
+<g font-size="20" font-weight="bold"><text x="405" y="86">s</text><text x="145" y="215">2</text><text x="665" y="215">t</text></g>
+<g font-size="17"><text x="180" y="130">Count to K / s</text><text x="630" y="130">Count to K / s</text>
+<text x="405" y="194" fill="#97430e" font-weight="bold">Count to K / t</text>
+<text x="405" y="263">The two sloping edges cancel. The bottom edge must have even parity.</text></g>
+</g></svg>

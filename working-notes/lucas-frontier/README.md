@@ -259,6 +259,24 @@ A separate [analysis of sign orbits](sieve/orbit-rank.md) shows how few square r
 
 ![Two lifts at 29 that become identical after projection.](sieve/oriented.svg)
 
+**Lucas sequences with two index primes and beyond.** These proof drafts, developed with extensive use of Astra 6.3, seek a prime outside the discriminant that divides a term to odd valuation at its first appearance. [Seven Lean checks](sieve/directed-gap-lean.txt) verify specific implications. The full proofs remain open to review.
+
+* [Three overlaps](sieve/cross-gaps.md) cancel the smaller-modulus terms at a returning prime. The resulting lower bound for the cutoff allows arbitrarily many index primes. The bound is stronger when their number is bounded.
+
+![Two equal counts cancel and force the third count to be even](sieve/cross-gaps.svg)
+
+* [Directed ratios](sieve/directed-gap.md) preserve the orientation of the two smaller endpoints. For two index primes their separation must be at most one or large in terms of the smaller prime.
+
+![An interval with one directed hit under multiplication by 27 modulo 43](sieve/directed-gap.svg)
+
+* [A single copy of the larger prime](sieve/short-anchor.md) extends the odd-coefficient proof to products of two distinct primes under the stated hypotheses. Repeating only the smaller prime needs an additional condition.
+
+![Seven products land in the reference progression](sieve/short-anchor.svg)
+
+* [Rotating the reference intervals](sieve/anchor-rotations.md) replaces the larger-prime signature test in some cases with modular arithmetic on a smaller divisor. One nonidentity symmetry also suffices for sufficiently large primes under the stated exclusions.
+
+![Two possible first exponents for each of the two reference intervals](sieve/anchor-rotations.svg)
+
 **Lucas sequences and repeated primes.** Four proof drafts for review, developed with extensive use of Astra 6.3. A witness is a prime outside the discriminant dividing the term to odd valuation at its first appearance. [Eight Lean checks](sieve/overlap-descent-lean.txt) cover selected steps. The arithmetic arguments still require review.
 
 * [Measuring both exponents at the larger prime](sieve/larger-digit.md) treats odd coefficients with complex roots, subject to the stated tests and size conditions. It handles every positive exponent at the smaller prime once the larger one occurs at least twice.

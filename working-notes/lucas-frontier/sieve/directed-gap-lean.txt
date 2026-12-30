@@ -1,0 +1,7 @@
+'FirstPrimes.DirectedGap.cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.DirectedGap.nowrap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.TriangleLock.mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.TriangleLock.stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.TriangleLock.triangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.AnchorArithmetic.cubic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.AnchorArithmetic.cutoff' depends on axioms: [propext, Quot.sound]

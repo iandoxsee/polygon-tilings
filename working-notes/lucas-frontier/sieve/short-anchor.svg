@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 810 244" width="810" height="244" font-family="DejaVu Sans,sans-serif" fill="#193751">
+<rect width="810" height="244" rx="12" fill="#f7f9fb"/>
+<text x="24" y="36" font-size="21" font-weight="bold">Seven hits before the first miss</text>
+<text x="24" y="67" font-size="16">A sample progression with step 6 and endpoint 265. Multiply each term by 7.</text>
+<rect x="182" y="85" width="508" height="92" rx="10" fill="#d7eee7"/>
+<rect x="696" y="85" width="86" height="92" rx="10" fill="#fce8d4"/>
+<g font-size="18">
+<text x="24" y="118">Position</text>
+<text x="24" y="157">Product</text>
+<g text-anchor="middle" fill="#0c604f">
+<text y="118" x="220">1</text><text y="118" x="292">7</text>
+<text y="118" x="364">13</text><text y="118" x="436">19</text><text y="118" x="508">25</text><text y="118" x="580">31</text><text y="118" x="652">37</text>
+<text y="157" x="220">7</text><text y="157" x="292">49</text><text y="157" x="364">91</text><text y="157" x="436">133</text><text y="157" x="508">175</text><text y="157" x="580">217</text><text y="157" x="652">259</text>
+<text y="118" x="739" fill="#974614">43</text><text y="157" x="739" fill="#974614">301</text>
+</g></g>
+<text x="24" y="214" font-size="16">With no wrap or missing factors among these hits, the overlap is odd.</text>
+</svg>

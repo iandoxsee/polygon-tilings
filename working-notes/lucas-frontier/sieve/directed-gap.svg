@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="232" viewBox="0 0 800 232">
+<title>The multiplier 6/5 modulo 43 gives one directed edge inside 10 through 14</title>
+<rect width="800" height="232" rx="14" fill="#f5f7fa"/>
+<g font-family="DejaVu Sans,sans-serif" fill="#17344a">
+<text x="26" y="35" font-size="21" font-weight="bold">Only 10 maps forward inside the interval</text>
+<text x="26" y="65" font-size="16">Multiply by 6/5 modulo 43. This is the same as multiplying by 27.</text>
+<g font-size="17"><text x="26" y="109">Start</text><text x="26" y="155">Image</text></g>
+<rect x="159" y="81" width="94" height="91" rx="9" fill="#cbefe5"/>
+<g font-size="19" text-anchor="middle" font-weight="bold">
+<text x="206" y="110" fill="#006151">10</text><text x="330" y="110">11</text><text x="454" y="110">12</text><text x="578" y="110">13</text><text x="702" y="110">14</text>
+<text x="206" y="156" fill="#006151">12</text><text x="330" y="156">39</text><text x="454" y="156">23</text><text x="578" y="156">7</text><text x="702" y="156">34</text></g>
+<text x="26" y="207" font-size="16">The edge 10 → 12 has difference 2. Its endpoints are 5 × 2 and 6 × 2.</text></g></svg>
