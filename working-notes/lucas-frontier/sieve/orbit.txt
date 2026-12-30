@@ -1,0 +1,50 @@
+163 degree 81 places 1
+projection 27 78 78
+projection 3 54 54
+twice odd []
+[1, 58, 59, 8, 25, 17]
+0 False tors 4 move 0 span 158 signs skip
+0 True tors 4 move 0 span 158 signs signs
+1 False tors 4 move 0 span 158 signs signs
+-1 False tors 4 move 0 span 158 signs signs
+3 False tors 4 move 0 span 158 signs signs
+277 degree 138 places 3
+projection 23 132 132
+projection 23 132 132
+twice odd []
+[1, 113, 27, 4, 102, 108, 16, 131, 122, 64, 30, 66, 21, 120, 13, 84, 74, 52, 59, 19, 69, 41, 76, 5, 11, 135, 20, 44, 14, 80, 101, 56, 43, 127, 53, 105, 46, 65, 134, 93, 17, 18, 95, 68, 72, 103]
+0 False tors 132 move 2 span 2904 inconclusive skip
+0 True tors 132 move 2 span 2904 signs no root
+1 False tors 132 move 2 span 2904 signs signs
+-1 False tors 132 move 2 span 2904 signs signs
+3 False tors 132 move 2 span 2904 inconclusive signs
+349 degree 174 places 1
+projection 29 168 168
+projection 29 168 168
+twice odd []
+[1, 64, 92, 45, 88, 48, 69, 121, 66, 36, 139, 171, 125, 27, 17, 41, 168, 67, 100, 118, 126, 37, 75, 86, 80, 115, 31, 110, 60, 2, 128, 165, 90, 173, 96, 138, 107, 132, 72, 71, 7, 99, 54, 34, 82, 13, 134, 149, 113, 97, 74, 150, 172, 160, 119, 62, 129, 120]
+0 False tors 56 move 0 span 4816 inconclusive skip
+0 True tors 56 move 0 span 4816 signs signs
+1 False tors 56 move 0 span 4816 signs signs
+-1 False tors 56 move 0 span 4816 signs signs
+3 False tors 56 move 0 span 4816 inconclusive signs
+397 degree 198 places 9
+projection 33 192 192
+projection 3 132 132
+twice odd []
+[1, 34, 35, 27, 124, 151]
+0 False tors 36 move 8 span 360 local skip
+0 True tors 36 move 8 span 360 local local
+1 False tors 36 move 8 span 360 local local
+-1 False tors 36 move 8 span 360 local local
+3 False tors 36 move 8 span 360 local signs
+491 degree 245 places 1
+projection 35 238 238
+projection 5 196 196
+twice odd []
+[1, 101, 110, 183, 175, 128, 162, 159, 144, 186]
+0 False tors 8 move 0 span 972 signs skip
+0 True tors 8 move 0 span 972 signs signs
+1 False tors 8 move 0 span 972 signs signs
+-1 False tors 8 move 0 span 972 signs signs
+3 False tors 8 move 0 span 972 signs signs

@@ -1,0 +1,50 @@
+prime 163 degree 81 places 1
+projection 27 78
+twice-odd sign patterns excluded
+projection 3 54
+traces [1, 58, 59, 8, 25, 17]
+twist infinity torsion 4 tangent 158 unit rank 270 deep matrix shallow matrix
+twist 0 torsion 4 tangent 158 unit rank 270 deep matrix shallow inapplicable
+twist 1 torsion 4 tangent 158 unit rank 270 deep matrix shallow matrix
+twist -1 torsion 4 tangent 158 unit rank 270 deep matrix shallow matrix
+twist 3 torsion 4 tangent 158 unit rank 270 deep matrix shallow matrix
+prime 397 degree 198 places 9
+projection 33 192
+twice-odd sign patterns excluded
+projection 3 132
+traces [1, 34, 35, 27, 124, 151]
+twist infinity torsion 36 tangent 360 unit rank 660 deep local shallow local
+twist 0 torsion 36 tangent 360 unit rank 660 deep local shallow inapplicable
+twist 1 torsion 36 tangent 360 unit rank 660 deep local shallow local
+twist -1 torsion 36 tangent 360 unit rank 660 deep local shallow local
+twist 3 torsion 36 tangent 360 unit rank 660 deep local shallow matrix
+prime 491 degree 245 places 1
+projection 35 238
+twice-odd sign patterns excluded
+projection 5 196
+traces [1, 101, 110, 183, 175, 128, 162, 159, 144, 186]
+twist infinity torsion 8 tangent 972 unit rank 1764 deep matrix shallow matrix
+twist 0 torsion 8 tangent 972 unit rank 1764 deep matrix shallow inapplicable
+twist 1 torsion 8 tangent 972 unit rank 1764 deep matrix shallow matrix
+twist -1 torsion 8 tangent 972 unit rank 1764 deep matrix shallow matrix
+twist 3 torsion 8 tangent 972 unit rank 1764 deep matrix shallow matrix
+prime 277 degree 138 places 3
+projection 23 132
+twice-odd sign patterns excluded
+projection 23 132
+traces [1, 113, 27, 4, 102, 108, 16, 131, 122, 64, 30, 66, 21, 120, 13, 84, 74, 52, 59, 19, 69, 41, 76, 5, 11, 135, 20, 44, 14, 80, 101, 56, 43, 127, 53, 105, 46, 65, 134, 93, 17, 18, 95, 68, 72, 103]
+twist infinity torsion 132 tangent 2904 unit rank 5940 deep matrix shallow AS
+twist 0 torsion 132 tangent 2904 unit rank 5940 deep inconclusive shallow inapplicable
+twist 1 torsion 132 tangent 2904 unit rank 5940 deep matrix shallow matrix
+twist -1 torsion 132 tangent 2904 unit rank 5940 deep matrix shallow matrix
+twist 3 torsion 132 tangent 2904 unit rank 5940 deep inconclusive shallow matrix
+prime 349 degree 174 places 1
+projection 29 168
+twice-odd sign patterns excluded
+projection 29 168
+traces [1, 64, 92, 45, 88, 48, 69, 121, 66, 36, 139, 171, 125, 27, 17, 41, 168, 67, 100, 118, 126, 37, 75, 86, 80, 115, 31, 110, 60, 2, 128, 165, 90, 173, 96, 138, 107, 132, 72, 71, 7, 99, 54, 34, 82, 13, 134, 149, 113, 97, 74, 150, 172, 160, 119, 62, 129, 120]
+twist infinity torsion 56 tangent 4816 unit rank 9576 deep matrix shallow matrix
+twist 0 torsion 56 tangent 4816 unit rank 9576 deep inconclusive shallow inapplicable
+twist 1 torsion 56 tangent 4816 unit rank 9576 deep matrix shallow matrix
+twist -1 torsion 56 tangent 4816 unit rank 9576 deep matrix shallow matrix
+twist 3 torsion 56 tangent 4816 unit rank 9576 deep inconclusive shallow matrix

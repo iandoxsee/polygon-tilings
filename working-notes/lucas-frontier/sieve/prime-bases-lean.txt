@@ -7,3 +7,6 @@ Lean (version 4.24.0, x86_64-unknown-linux-gnu, commit 797c613eb9b6d4ec95db23e3e
 'FirstPrimes.IndexReduction.after13' depends on axioms: [propext, Classical.choice, Quot.sound]
 'FirstPrimes.IndexReduction.universalAfter13' depends on axioms: [propext, Classical.choice, Quot.sound]
 'FirstPrimes.IndexReduction.fixedAfter13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.IndexReduction.after21' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.IndexReduction.universalAfter21' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.IndexReduction.fixedAfter21' depends on axioms: [propext, Classical.choice, Quot.sound]

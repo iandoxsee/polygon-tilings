@@ -24,6 +24,26 @@ At every Fibonacci index from 13 onward, some prime appears for the first time w
 
 ![Two example indices lead to one parity contradiction](working-notes/fibonacci/unrestricted.svg)
 
+**Lucas sequences · Two odd orbits and four remaining tests**
+
+The [new descent](working-notes/lucas-frontier/sieve/orbits.md) gives proof drafts at **163, 397 and 491**, including all powers of each prime times arbitrary powers of two. The prime families now cover **87 of 89 primes from 17 through 499** for both real and nonreal roots. At 277 and 349 the drafts cover odd $P$ and some even $P$. The key change is to compare conjugates and arrange the branches in two odd orbits. This makes the comparison available again after every halving. See the [second implementation and limitations](working-notes/lucas-frontier/sieve/orbit-audit.md).
+
+![The two cycles of length three at 163](working-notes/lucas-frontier/sieve/orbits.svg)
+
+A [symbolic calculation](working-notes/lucas-frontier/sieve/one-unit.md) replaces one final binary test with a single trace identity for every prime $p\ge17$. The full application still requires the stated unit, splitting and coefficient conditions. The same method works in 120 residue classes modulo 385 at the even centers.
+
+![Real signs and the trace give incompatible parities](working-notes/lucas-frontier/sieve/one-unit.svg)
+
+The [composite proof draft](working-notes/lucas-frontier/sieve/composite-halves.md) covers **96 of the 108 odd squarefree composite conductors from 21 through 499**, including 81 pairs and 15 triples. Each allows arbitrary positive exponents on those odd primes and any power of two.
+
+![At 55 a returning prime cancels from the ratios](working-notes/lucas-frontier/sieve/composite-halves.svg)
+
+In particular 21 gives 63 and 147. The [Lean reduction](working-notes/lucas-frontier/sieve/PrimeBases.lean) now leaves all squarefree indices above 30 together with 45, 75, 90 and 150, conditional on the earlier bases and 21. [Integral halving in Lean](working-notes/lucas-frontier/sieve/halving-lean.md) checks the elliptic iteration and synchronization from explicit hypotheses. The global arithmetic and higher-genus arguments still need external review and formalization.
+
+![Two of the six tests follow from 21](working-notes/lucas-frontier/sieve/after21.svg)
+
+Ian Doxsee used Astra 6.3 extensively. ChatGPT and Codex assisted with the mathematics, programming, formalization and writing.
+
 **Lucas sequences · Four conjugates and descent at two**
 
 The [new draft](working-notes/lucas-frontier/sieve/half.md) uses one binary calculation to treat every admissible recurrence at once. For **84 of the 89 primes from 17 through 499**, it gives a new prime of odd valuation outside the discriminant at every $2^a p^b$ with $a\ge0,b\ge1$. The same first four conjugates suffice throughout these Lucas cases. Two independent [implementations](working-notes/lucas-frontier/sieve/rational_halves.py) [agree](working-notes/lucas-frontier/sieve/audit_rational_halves.py). The five gaps are failures of a class number hypothesis. The general criterion still needs a proof or replacement beyond the tested cases.

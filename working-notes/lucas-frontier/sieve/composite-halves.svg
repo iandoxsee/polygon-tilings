@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 488" role="img" aria-label="At 55, the prime 11 returns from 5 and contributes equally to four chosen conjugates. The ratios remove it.">
+<rect x="0" y="0" width="920" height="488" rx="14" fill="#f4f7fa"/>
+<text text-anchor="middle" font-family="DejaVu Sans, sans-serif" x="460" y="39" font-size="28" font-weight="700" fill="#102b43">At index 55, the prime 11 returns</text>
+<text text-anchor="middle" font-family="DejaVu Sans, sans-serif" x="460" y="73" font-size="18" font-weight="400" fill="#102b43">For P = 1 and Q = −2 we have U₅ = 11. It divides the cyclotomic factor at 55 too.</text>
+<text text-anchor="middle" font-family="DejaVu Sans, sans-serif" x="460" y="113" font-size="23" font-weight="700" fill="#8b3e19">Φ₅₅(2, −1)  =  11  ×  2,971  ×  48,912,491</text>
+<text text-anchor="middle" font-family="DejaVu Sans, sans-serif" x="460" y="158" font-size="19" font-weight="700" fill="#102b43">Choose four indices congruent to ±1 modulo 5.</text>
+<rect x="39" y="180" width="194" height="120" rx="10" fill="#deecef"/>
+<text text-anchor="middle" font-family="DejaVu Sans, sans-serif" x="136" y="209" font-size="20" font-weight="700" fill="#102b43">i = 1</text>
+<text text-anchor="middle" font-family="DejaVu Sans, sans-serif" x="136" y="236" font-size="16" font-weight="400" fill="#102b43">+1 modulo 5</text>
+<rect x="51" y="252" width="170" height="36" rx="6" fill="#195b61"/>
+<text text-anchor="middle" font-family="DejaVu Sans, sans-serif" x="136" y="276" font-size="17" font-weight="700" fill="white">valuation 1</text>
+<rect x="255" y="180" width="194" height="120" rx="10" fill="#deecef"/>
+<text text-anchor="middle" font-family="DejaVu Sans, sans-serif" x="352" y="209" font-size="20" font-weight="700" fill="#102b43">i = 4</text>
+<text text-anchor="middle" font-family="DejaVu Sans, sans-serif" x="352" y="236" font-size="16" font-weight="400" fill="#102b43">−1 modulo 5</text>
+<rect x="267" y="252" width="170" height="36" rx="6" fill="#195b61"/>
+<text text-anchor="middle" font-family="DejaVu Sans, sans-serif" x="352" y="276" font-size="17" font-weight="700" fill="white">valuation 1</text>
+<rect x="471" y="180" width="194" height="120" rx="10" fill="#deecef"/>
+<text text-anchor="middle" font-family="DejaVu Sans, sans-serif" x="568" y="209" font-size="20" font-weight="700" fill="#102b43">i = 6</text>
+<text text-anchor="middle" font-family="DejaVu Sans, sans-serif" x="568" y="236" font-size="16" font-weight="400" fill="#102b43">+1 modulo 5</text>
+<rect x="483" y="252" width="170" height="36" rx="6" fill="#195b61"/>
+<text text-anchor="middle" font-family="DejaVu Sans, sans-serif" x="568" y="276" font-size="17" font-weight="700" fill="white">valuation 1</text>
+<rect x="687" y="180" width="194" height="120" rx="10" fill="#deecef"/>
+<text text-anchor="middle" font-family="DejaVu Sans, sans-serif" x="784" y="209" font-size="20" font-weight="700" fill="#102b43">i = 9</text>
+<text text-anchor="middle" font-family="DejaVu Sans, sans-serif" x="784" y="236" font-size="16" font-weight="400" fill="#102b43">−1 modulo 5</text>
+<rect x="699" y="252" width="170" height="36" rx="6" fill="#195b61"/>
+<text text-anchor="middle" font-family="DejaVu Sans, sans-serif" x="784" y="276" font-size="17" font-weight="700" fill="white">valuation 1</text>
+<text text-anchor="middle" font-family="DejaVu Sans, sans-serif" x="460" y="333" font-size="19" font-weight="400" fill="#102b43">Each conjugate Dᵢ has the same valuation at the chosen place over 11.</text>
+<rect x="45" y="358" width="830" height="74" rx="10" fill="#17384f"/>
+<text text-anchor="middle" font-family="DejaVu Sans, sans-serif" x="460" y="388" font-size="21" font-weight="700" fill="#ffffff">At that place, every ratio Dᵢ / D₁ has valuation 1 − 1 = 0.</text>
+<text text-anchor="middle" font-family="DejaVu Sans, sans-serif" x="460" y="416" font-size="17" font-weight="400" fill="#d5eaec">The same cancellation works for any common valuation.</text>
+<text text-anchor="middle" font-family="DejaVu Sans, sans-serif" x="460" y="465" font-size="17" font-weight="400" fill="#102b43">The other two primes are new at index 55. Their exponents are both odd.</text>
+</svg>

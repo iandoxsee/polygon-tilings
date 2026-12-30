@@ -1,0 +1,16 @@
+277 degree 138 places 3
+projection 23 132 132
+projection 23 132 132
+twice odd []
+0 False 66 1452 signs
+0 True 66 1452 inconclusive
+1 False 66 1452 inconclusive
+1 True 66 1452 signs
+349 degree 174 places 1
+projection 29 168 168
+projection 29 168 168
+twice odd []
+0 False 28 2408 signs
+0 True 28 2408 inconclusive
+1 False 28 2408 inconclusive
+1 True 28 2408 signs

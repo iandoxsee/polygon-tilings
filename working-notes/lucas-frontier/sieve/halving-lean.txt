@@ -1,0 +1,55 @@
+Lean (version 4.24.0, x86_64-unknown-linux-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+'FirstPrimes.BinarySync.half_line' depends on axioms: [propext, Quot.sound]
+'FirstPrimes.BinarySync.half_coordinates' depends on axioms: [propext, Quot.sound]
+'FirstPrimes.BinarySync.digitMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.BinarySync.synchronize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.BinarySync.shallow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.BinarySync.shallow_scale' depends on axioms: [propext, Quot.sound]
+'FirstPrimes.BinarySync.rigid_of_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.BinarySync.ratio_equation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.BinarySync.integral_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.BinarySync.squares_mod_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.BinarySync.to_depth_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.BinarySync.uniform_of_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+@synchronize : ∀ {B : Type u_1} {W : Type u_2} [inst : CommRing B] [inst_1 : AddCommGroup W],
+  2 = 0 →
+    ∀ {i j I J e : B} {O : B × B →+ W},
+      Rigid O I J →
+        AS e = 0 →
+          AS i = AS I * e → AS j = AS J * e → O (i, j) = 0 → Constant e ∧ Constant (i - I * e) ∧ Constant (j - J * e)
+@shallow : ∀ {B : Type u_1} {W : Type u_2} [inst : CommRing B] [inst_1 : AddCommGroup W],
+  2 = 0 → ∀ {I J b S : B} {O : B × B →+ W}, ShallowReject O I J S → AS b = S → ¬Possible O (AS I * b ^ 2) (AS J * b ^ 2)
+@uniform_of_rank : ∀ {R : Type u_1} {B : Type u_2} {W : Type u_3} [inst : CommRing R] [IsDomain R] [inst_2 : CommRing B]
+  [IsReduced B] [inst_4 : AddCommGroup W] {ρ : R →+* B} {r t X : R} {L I J r₀ t₀ : B} {O : B × B →+ W} [Finite B]
+  [Finite W] [Nontrivial B] (H : Dyadic ρ),
+  Function.Surjective ⇑ρ →
+    Arithmetic ρ r t O →
+      O (I, J) = 0 →
+        O (1, 0) = 0 →
+          O (0, 1) = 0 →
+            Nat.card ↥(columns ⋯ O I J).range * 8 = Nat.card ↥(bits ⋯) ^ 3 →
+              IsUnit L → r₀ * L = ρ r → t₀ * L = ρ t → Reject O 0 0 r₀ t₀ → ∀ (n : ℕ), ρ X = L → ¬Scaled r t n X
+structure FirstPrimes.BinarySync.Arithmetic.{u_1, u_2, u_3} {R : Type u_1} {B : Type u_2} {W : Type u_3} [CommRing R]
+  [CommRing B] [AddCommGroup W] (ρ : R →+* B) (r t : R) (O : B × B →+ W) : Prop
+number of parameters: 10
+fields:
+  FirstPrimes.BinarySync.Arithmetic.lift : ∀ (n : ℕ) (X : R),
+      IsUnit (ρ X) →
+        Scaled r t n X →
+          SquareModFour X →
+            SquareModFour (X - 4 * (4 ^ n * r)) → SquareModFour (X - 4 * (4 ^ n * t)) → ∃ U V Z, Roots r t n X U V Z
+  FirstPrimes.BinarySync.Arithmetic.obstruction : ∀ (n : ℕ) (X U V Z : R) (i j : B),
+      IsUnit (ρ X) → Roots r t n X U V Z → Ratio ρ U V i → Ratio ρ U Z j → O (i, j) = 0
+constructor:
+  FirstPrimes.BinarySync.Arithmetic.mk.{u_1, u_2, u_3} {R : Type u_1} {B : Type u_2} {W : Type u_3} [CommRing R]
+    [CommRing B] [AddCommGroup W] {ρ : R →+* B} {r t : R} {O : B × B →+ W}
+    (lift :
+      ∀ (n : ℕ) (X : R),
+        IsUnit (ρ X) →
+          Scaled r t n X →
+            SquareModFour X →
+              SquareModFour (X - 4 * (4 ^ n * r)) → SquareModFour (X - 4 * (4 ^ n * t)) → ∃ U V Z, Roots r t n X U V Z)
+    (obstruction :
+      ∀ (n : ℕ) (X U V Z : R) (i j : B),
+        IsUnit (ρ X) → Roots r t n X U V Z → Ratio ρ U V i → Ratio ρ U Z j → O (i, j) = 0) :
+    Arithmetic ρ r t O

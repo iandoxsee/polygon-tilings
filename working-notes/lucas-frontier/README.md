@@ -6,6 +6,26 @@ In the Lucas sequence $U_0=0$, $U_1=1$, $U_{n+2}=PU_{n+1}-QU_n$, ask whether a p
 
 An old prime can occur again. A new prime with an odd exponent cannot be cancelled by multiplying by earlier terms. This explains the link to square products. The original [Lean theorem](../lean/proof.md) gives a witness at **every** $n\ge13$ when both coefficients are odd and $P^2>4Q$. Here we investigate what survives when we leave that setting.
 
+**Lucas sequences · Two odd orbits and four remaining tests**
+
+The [new descent](sieve/orbits.md) gives proof drafts at **163, 397 and 491**, including all powers of each prime times arbitrary powers of two. The prime families now cover **87 of 89 primes from 17 through 499** for both real and nonreal roots. At 277 and 349 the drafts cover odd $P$ and some even $P$. The key change is to compare conjugates and arrange the branches in two odd orbits. This makes the comparison available again after every halving. See the [second implementation and limitations](sieve/orbit-audit.md).
+
+![The two cycles of length three at 163](sieve/orbits.svg)
+
+A [symbolic calculation](sieve/one-unit.md) replaces one final binary test with a single trace identity for every prime $p\ge17$. The full application still requires the stated unit, splitting and coefficient conditions. The same method works in 120 residue classes modulo 385 at the even centers.
+
+![Real signs and the trace give incompatible parities](sieve/one-unit.svg)
+
+The [composite proof draft](sieve/composite-halves.md) covers **96 of the 108 odd squarefree composite conductors from 21 through 499**, including 81 pairs and 15 triples. Each allows arbitrary positive exponents on those odd primes and any power of two.
+
+![At 55 a returning prime cancels from the ratios](sieve/composite-halves.svg)
+
+In particular 21 gives 63 and 147. The [Lean reduction](sieve/PrimeBases.lean) now leaves all squarefree indices above 30 together with 45, 75, 90 and 150, conditional on the earlier bases and 21. [Integral halving in Lean](sieve/halving-lean.md) checks the elliptic iteration and synchronization from explicit hypotheses. The global arithmetic and higher-genus arguments still need external review and formalization.
+
+![Two of the six tests follow from 21](sieve/after21.svg)
+
+Ian Doxsee used Astra 6.3 extensively. ChatGPT and Codex assisted with the mathematics, programming, formalization and writing.
+
 **Lucas sequences · Four conjugates and descent at two**
 
 The [new draft](sieve/half.md) uses one binary calculation to treat every admissible recurrence at once. For **84 of the 89 primes from 17 through 499**, it gives a new prime of odd valuation outside the discriminant at every $2^a p^b$ with $a\ge0,b\ge1$. The same first four conjugates suffice throughout these Lucas cases. Two independent [implementations](sieve/rational_halves.py) [agree](sieve/audit_rational_halves.py). The five gaps are failures of a class number hypothesis. The general criterion still needs a proof or replacement beyond the tested cases.

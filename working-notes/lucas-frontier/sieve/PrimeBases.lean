@@ -103,4 +103,33 @@ theorem fixedAfter13 {P C : ℤ} (a : Admissible P C)
 #print axioms universalAfter13
 #print axioms fixedAfter13
 
+def extraAfter21 : List ℕ := [45, 75, 90, 150]
+
+theorem after21 (g21 : Good 21) (P : ℕ → Prop)
+    (transfer : ∀ m, Good m → P m) :
+    (∀ n ∈ extraAfter13, P n) ↔ (∀ n ∈ extraAfter21, P n) := by
+  have sub : ∀ n ∈ extraAfter21, n ∈ extraAfter13 := by decide
+  have cover : ∀ n ∈ extraAfter13, n ∈ extraAfter21 ∨ n = 63 ∨ n = 147 := by decide
+  refine ⟨fun g n hn => g n (sub n hn),?_⟩
+  intro g n hn
+  rcases cover n hn with e|rfl|rfl
+  · exact g n e
+  · exact transfer _ (lift_divisor g21 3 (by decide) (by decide) (by decide))
+  exact transfer _ (lift_divisor g21 7 (by decide) (by decide) (by decide))
+
+theorem universalAfter21 (h : Bases8) (g26 : Good 26) (g169 : Good 169) (g21 : Good 21) :
+    Theta ↔ SquarefreeGoal ∧ (∀ n ∈ extraAfter21, Good n) := by
+  rw [universalAfter13 h g26 g169,after21 g21 Good (fun _ g => g)]
+
+theorem fixedAfter21 {P C : ℤ} (a : Admissible P C)
+    (h : Bases8) (g26 : Good 26) (g169 : Good 169) (g21 : Good 21) :
+    (∀ n, 30 < n → Witness P C n) ↔
+    (∀ n, 30 < n → NoRepeat n → AllSamples P C n) ∧
+    (∀ n ∈ extraAfter21, AllSamples P C n) := by
+  rw [fixedAfter13 a h g26 g169,after21 g21 (AllSamples P C) (fun _ g => samples_of_good a g)]
+
+#print axioms after21
+#print axioms universalAfter21
+#print axioms fixedAfter21
+
 end FirstPrimes.IndexReduction
