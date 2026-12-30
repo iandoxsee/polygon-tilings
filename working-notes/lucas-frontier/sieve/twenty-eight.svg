@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="395" viewBox="0 0 900 395" role="img" aria-labelledby="ttl descr">
+<title id="ttl">Eleven local candidates reduce to the three known centers</title>
+<desc id="descr">Numbers of possible triples of center, correction and last digit as each finite field is tested. At 127 one candidate remains in each row. Lifting then leaves just the center. Ian Doxsee used Astra 6.3 extensively.</desc>
+<defs>
+  <g id="four"><circle cx="-30" r="7"/><circle cx="-10" r="7"/><circle cx="10" r="7"/><circle cx="30" r="7"/></g>
+  <g id="three"><circle cx="-20" r="7"/><circle cx="0" r="7"/><circle cx="20" r="7"/></g>
+  <g id="two"><circle cx="-10" r="7"/><circle cx="10" r="7"/></g>
+  <circle id="one" r="7"/>
+</defs>
+<rect width="900" height="395" fill="#f6f9fc" rx="12"/>
+<g font-family="system-ui, sans-serif" fill="#19324a">
+<text x="30" y="42" font-weight="700" font-size="25">From eleven possibilities to three exact centers</text>
+<text x="30" y="74" font-size="17">Each dot represents a choice of center, local correction and digit modulo five.</text>
+<rect x="692" y="96" width="162" height="223" rx="10" fill="#d9efe8"/>
+<g text-anchor="middle" font-weight="600" font-size="16">
+<text x="89" y="122">Center</text>
+<text x="209" y="122">Heights</text>
+<text x="350" y="122">mod 3</text>
+<text x="491" y="122">mod 11</text>
+<text x="632" y="122">mod 71</text>
+<text x="773" y="122">mod 127</text>
+<text x="89" y="164">1</text>
+<text x="89" y="208">2</text>
+<text x="89" y="254" font-size="22">∞</text>
+<text x="89" y="302">Total</text>
+<text x="209" y="302">11</text>
+<text x="350" y="302">5</text>
+<text x="491" y="302">4</text>
+<text x="632" y="302">4</text>
+<text x="773" y="302" fill="#006053">3</text>
+</g>
+<path d="M30 134H854M30 271H854" stroke="#98b1c5"/>
+<g fill="#2363a2">
+<use href="#four" x="209" y="158"/><use href="#four" x="209" y="202"/><use href="#three" x="209" y="246"/>
+<use href="#two" x="350" y="158"/><use href="#two" x="350" y="202"/><use href="#one" x="350" y="246"/>
+<use href="#two" x="491" y="158"/><use href="#one" x="491" y="202"/><use href="#one" x="491" y="246"/>
+<use href="#two" x="632" y="158"/><use href="#one" x="632" y="202"/><use href="#one" x="632" y="246"/>
+</g>
+<g fill="#006053">
+<use href="#one" x="773" y="158"/><use href="#one" x="773" y="202"/><use href="#one" x="773" y="246"/>
+</g>
+<text x="30" y="353" font-size="17">All three survivors have digit zero. The local uniqueness argument then leaves</text>
+<text x="30" y="377" font-size="17">only the known points, whose finite coordinates give roots of unity.</text>
+</g></svg>

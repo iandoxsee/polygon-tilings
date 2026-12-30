@@ -277,6 +277,26 @@ A separate [analysis of sign orbits](working-notes/lucas-frontier/sieve/orbit-ra
 
 ![Two lifts at 29 that become identical after projection.](working-notes/lucas-frontier/sieve/oriented.svg)
 
+**Lucas sequences · Six indices and a uniform restriction on returns**
+
+A witness first divides $U_n$ at that index, avoids the discriminant, and occurs to odd order. These are proof drafts for coprime nonzero integer coefficients with distinct roots and nontorsion root ratio. Ian Doxsee used Astra 6.3 extensively. The arithmetic proofs await independent review.
+
+* The [index-28 argument](working-notes/lucas-frontier/sieve/twenty-eight.md) and [second rank calculation](working-notes/lucas-frontier/sieve/descent28.md) would cover $2^u7^v$ for every $u\ge2,v\ge1$ with either sign of the discriminant. This includes 56. [Lean](working-notes/lucas-frontier/sieve/SixIndices.lean) checks that assuming this and the five previous universal index claims leaves the [sampled squarefree problem and 22 extra tests](working-notes/lucas-frontier/sieve/sample-coverage.md#update-with-a-sixth-proposed-universal-index).
+
+![Eleven possibilities on the genus-two curve shrink to the three centers](working-notes/lucas-frontier/sieve/twenty-eight.svg)
+
+* For complex roots suppose $q$ first appears at $H$ whose odd part is at least five, with $q$ outside the discriminant. [Splitting a period](working-notes/lucas-frontier/sieve/split-period.md) shows that a failure at any $Hq^b$, $b\ge1$, would require the codimension of the sine signature space to grow at least on the scale of $(\log q)^{1/7}$. For bounded deficiency this gives an eventual result uniform in the first index and the coefficients.
+
+![The shift between shorter periods cannot align with the grid](working-notes/lucas-frontier/sieve/split-period.svg)
+
+* [Comparing the first changes](working-notes/lucas-frontier/sieve/short-jump.md) allows even sets of signature positions. At $q=8831$ no triple works, yet the pair $2,3$ suffices for a return from $H=69$.
+
+![The faster copy reaches its first change ahead of the other copy](working-notes/lucas-frontier/sieve/short-jump.svg)
+
+* [FullReturn.lean](working-notes/lucas-frontier/sieve/FullReturn.lean) checks how the [full-rank argument](working-notes/lucas-frontier/sieve/period-switch.md#what-lean-now-covers) works given the order, rank and arithmetic inputs. The projection by Hilbert reciprocity remains to be formalized.
+
+![Arithmetic inputs to the Lean proof](working-notes/lucas-frontier/sieve/full-return.svg)
+
 **Lucas sequences · When the angle drops out**
 
 For the recurrence $U_{i+2}=PU_{i+1}-QU_i$, a witness is a prime outside the discriminant that first appears at the specified index to odd order. The following are research drafts for coprime nonzero integer coefficients with complex roots and nontorsion root ratio. Ian Doxsee used Astra 6.3 extensively. Independent mathematical review is pending.

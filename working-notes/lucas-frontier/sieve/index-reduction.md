@@ -16,7 +16,7 @@ The following two statements are equivalent.
 
 Both statements are conjectural. Each listed index concerns infinitely many coefficient pairs. See the [fixed-sequence reduction](sample-boundary.md) and the [proposed proof at 36](thirty-six.md). The [finite screen](../threshold/README.md) motivates 30. The example at 30 with $P=1,Q=2$ prevents a smaller universal cutoff.
 
-**Update.** See [the eight-support reduction and the five universal proof drafts](sample-coverage.md). The compiled reduction there keeps the five arithmetic statements explicit as hypotheses.
+**Update.** See [the eight-support reduction and the five universal proof drafts](sample-coverage.md). The [sixth proposed case](sample-coverage.md#update-with-a-sixth-proposed-universal-index) gives a conditional reduction to 22 extra tests. The compiled reductions keep the arithmetic statements explicit as hypotheses.
 
 ## What changes under sampling
 

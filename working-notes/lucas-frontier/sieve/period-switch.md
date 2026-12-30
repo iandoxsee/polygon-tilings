@@ -83,3 +83,17 @@ For each row read $H=h$ for example. Either coefficient parity works. Such ranks
 ![Three nonzero binary remainders add to zero at a prime with missing signatures.](short-signatures.svg)
 
 [Lean](PeriodSwitch.lean) verifies the lengths and parity obstruction of §3 at the first layer. [Axioms](period-switch-lean.txt) and [finite checks](audit_period_switch.py) are separate from the reciprocity proof. The arithmetic and assembly remain paper arguments. Ian Doxsee used Astra 6.3 extensively. ChatGPT and Codex assisted with this research.
+
+## What Lean now covers
+
+[FullReturn.lean](FullReturn.lean) builds on the parity proof and verifies the cutoff decomposition, signature span argument and the quadratic reciprocity step giving room. With two nontrivial cutoffs the formal parity argument needs only $q\ge6a-3$. With a single cutoff $4a-1$ suffices. These are lengths for the combinatorial step. The arithmetic bound of §1 is unchanged.
+
+![Three inputs and the formal argument](full-return.svg)
+
+The Lean theorem **all_powers** assumes the Frobenius order divisibility, full signature rank and **FailureData**. The last hypothesis includes the signed square class, congruences, local square conditions and orthogonality to each sine signature. In particular this file does not derive the Hilbert reciprocity comparison. [Axiom report](full-return-lean.txt) and verification command follow.
+
+~~~sh
+bash verify_full_return.sh | diff - full-return-lean.txt
+~~~
+
+See [short jumps](short-jump.md) for even certificates and [splitting the period](split-period.md) for the bound uniform in $H$ at bounded deficiency. Those arguments are outside Lean.

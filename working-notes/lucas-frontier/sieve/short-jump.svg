@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="810" height="280" viewBox="0 0 810 280" font-family="system-ui,sans-serif" fill="#17324d">
+<title>One scaled jump occurs first</title>
+<desc>The base change at one third appears at one fifteenth for the multiplier five and at one twelfth for four. Before and after windows catch only the first jump.</desc>
+<rect width="810" height="280" rx="15" fill="#f2f7fa"/>
+<text x="32" y="39" font-size="23" font-weight="bold">The faster copy changes first</text>
+<text x="32" y="67" font-size="16">A change of residue word at 1/3, viewed at two speeds</text>
+<rect x="356" y="87" width="66" height="130" fill="#f4dbb4"/>
+<rect x="476" y="87" width="66" height="130" fill="#b3e7dc"/>
+<g fill="none" stroke-width="4">
+<path d="M150 132H450V105H756" stroke="#106750"/>
+<path d="M150 196H600V169H756" stroke="#345989"/>
+</g>
+<g font-size="18"><text x="40" y="128">5x</text><text x="40" y="192">4x</text>
+<text x="450" y="245" text-anchor="middle">1/15</text>
+<text x="600" y="245" text-anchor="middle">1/12</text>
+<text x="766" y="245">x</text></g>
+<g stroke="#778b99" stroke-dasharray="3 4"><path d="M450 85V224"/><path d="M600 85V224"/></g>
+<g font-size="14" text-anchor="middle"><text x="389" y="159">Before</text><text x="509" y="159">After</text></g>
+</svg>

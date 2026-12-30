@@ -42,6 +42,14 @@ Conditional on the five universal statements, the remaining additional tests, al
 
 An entry on this list is a proof obligation. It does not assert the existence of an exceptional sequence.
 
+## Update with a sixth proposed universal index
+
+The [new draft at 28](twenty-eight.md) would give every $2^a7^b$ with $a\ge2$, $b\ge1$. Thus the test it clears in the list above is **56**. The base index 28 itself lies below the conjectured cutoff. The [independent descent](descent28.md) checks the rank inputs. In [SixIndices.lean](SixIndices.lean), the theorem **remaining22** explicitly assumes the six arithmetic statements at $28,32,36,40,48,60$. It proves the remaining list has 22 distinct entries and that these tests together with the sampled squarefree question suffice and are necessary. Each test still ranges over all allowed samples. [Compilation output](six-indices-lean.txt) is reproducible with the following command in this directory.
+
+~~~sh
+bash verify_six_indices.sh | diff - six-indices-lean.txt
+~~~
+
 ## 3. Lean
 
 [SampleCoverage.lean](SampleCoverage.lean) proves **eight_iff** without assumptions on the coefficients. **remaining23** takes the five universal statements as hypotheses. **lift32**, **lift40**, **lift48** and **lift60** each take just the corresponding statement, as does **lift36** in [SampleBoundary.lean](SampleBoundary.lean).
