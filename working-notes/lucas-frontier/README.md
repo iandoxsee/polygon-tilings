@@ -259,6 +259,10 @@ A separate [analysis of sign orbits](sieve/orbit-rank.md) shows how few square r
 
 ![Two lifts at 29 that become identical after projection.](sieve/oriented.svg)
 
+**Comparable primes without a sign test at the larger prime.** For $Q\equiv2\bmod4$ and primes $5\le p<q<3p$ with $q\ne2p\pm1$, the [single-overlap proof draft](sieve/comparable.md) needs a sign test at $p$ alone. It allows all positive exponents on both primes and any power of two. The last step counts one overlap where reciprocity would require even parity.
+
+![One of two candidates survives at 11 and 29.](sieve/comparable.svg)
+
 **Sampling when the largest prime need not dominate.** For $Q\equiv2\bmod4$ the [uniform proof draft](sieve/separated-signs.md) handles both root types and every exponent pattern on sufficiently large odd radicals with a fixed number of primes, under a shared power-of-two congruence after removing bounded factors. The [interval proof](sieve/separated-grid.md) moves just the largest prime coordinate. [Lean](sieve/GridParity.lean) checks simultaneous approximation and the last counting step. The example uses three primes of 71, 153 and 188 digits.
 
 ![Choosing a residue to prevent cancellation at the other boundary.](sieve/separated-grid.svg)

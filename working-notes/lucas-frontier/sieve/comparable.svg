@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="870" height="364" viewBox="0 0 870 364" role="img" aria-labelledby="title"><title id="title">One overlap at p=11 and q=29</title><rect width="870" height="364" rx="16" fill="#f6f7f2"/><g font-family="DejaVu Sans,sans-serif" fill="#17354b">
+<text x="28" y="42" font-size="25" text-anchor="start" font-weight="bold" fill="#17354b">Exactly one overlap at p = 11 and q = 29</text>
+<text x="28" y="77" font-size="17" text-anchor="start" font-weight="normal" fill="#17354b">Keep 1 through 21 up to sign, skipping 11. Multiply by 1 − q = −28 modulo 319.</text>
+<text x="28" y="111" font-size="17" text-anchor="start" font-weight="bold" fill="#17354b">A hit requires x ≡ 1 modulo 11. Two candidates remain.</text>
+<rect x="27" y="131" width="34" height="41" rx="5" fill="#fbd9bf"/>
+<text x="44" y="158" font-size="17" text-anchor="middle" font-weight="bold" fill="#9f441a">1</text>
+<rect x="66" y="131" width="34" height="41" rx="5" fill="#e1ebf0"/>
+<text x="83" y="158" font-size="17" text-anchor="middle" font-weight="bold" fill="#375770">2</text>
+<rect x="105" y="131" width="34" height="41" rx="5" fill="#e1ebf0"/>
+<text x="122" y="158" font-size="17" text-anchor="middle" font-weight="bold" fill="#375770">3</text>
+<rect x="144" y="131" width="34" height="41" rx="5" fill="#e1ebf0"/>
+<text x="161" y="158" font-size="17" text-anchor="middle" font-weight="bold" fill="#375770">4</text>
+<rect x="183" y="131" width="34" height="41" rx="5" fill="#e1ebf0"/>
+<text x="200" y="158" font-size="17" text-anchor="middle" font-weight="bold" fill="#375770">5</text>
+<rect x="222" y="131" width="34" height="41" rx="5" fill="#e1ebf0"/>
+<text x="239" y="158" font-size="17" text-anchor="middle" font-weight="bold" fill="#375770">6</text>
+<rect x="261" y="131" width="34" height="41" rx="5" fill="#e1ebf0"/>
+<text x="278" y="158" font-size="17" text-anchor="middle" font-weight="bold" fill="#375770">7</text>
+<rect x="300" y="131" width="34" height="41" rx="5" fill="#e1ebf0"/>
+<text x="317" y="158" font-size="17" text-anchor="middle" font-weight="bold" fill="#375770">8</text>
+<rect x="339" y="131" width="34" height="41" rx="5" fill="#e1ebf0"/>
+<text x="356" y="158" font-size="17" text-anchor="middle" font-weight="bold" fill="#375770">9</text>
+<rect x="378" y="131" width="34" height="41" rx="5" fill="#e1ebf0"/>
+<text x="395" y="158" font-size="17" text-anchor="middle" font-weight="bold" fill="#375770">10</text>
+<rect x="417" y="131" width="34" height="41" rx="5" fill="#f6f7f2"/>
+<text x="434" y="158" font-size="17" text-anchor="middle" font-weight="bold" fill="#9ba7ad">×</text>
+<rect x="456" y="131" width="34" height="41" rx="5" fill="#b4e3d6"/>
+<text x="473" y="158" font-size="17" text-anchor="middle" font-weight="bold" fill="#10594e">12</text>
+<rect x="495" y="131" width="34" height="41" rx="5" fill="#e1ebf0"/>
+<text x="512" y="158" font-size="17" text-anchor="middle" font-weight="bold" fill="#375770">13</text>
+<rect x="534" y="131" width="34" height="41" rx="5" fill="#e1ebf0"/>
+<text x="551" y="158" font-size="17" text-anchor="middle" font-weight="bold" fill="#375770">14</text>
+<rect x="573" y="131" width="34" height="41" rx="5" fill="#e1ebf0"/>
+<text x="590" y="158" font-size="17" text-anchor="middle" font-weight="bold" fill="#375770">15</text>
+<rect x="612" y="131" width="34" height="41" rx="5" fill="#e1ebf0"/>
+<text x="629" y="158" font-size="17" text-anchor="middle" font-weight="bold" fill="#375770">16</text>
+<rect x="651" y="131" width="34" height="41" rx="5" fill="#e1ebf0"/>
+<text x="668" y="158" font-size="17" text-anchor="middle" font-weight="bold" fill="#375770">17</text>
+<rect x="690" y="131" width="34" height="41" rx="5" fill="#e1ebf0"/>
+<text x="707" y="158" font-size="17" text-anchor="middle" font-weight="bold" fill="#375770">18</text>
+<rect x="729" y="131" width="34" height="41" rx="5" fill="#e1ebf0"/>
+<text x="746" y="158" font-size="17" text-anchor="middle" font-weight="bold" fill="#375770">19</text>
+<rect x="768" y="131" width="34" height="41" rx="5" fill="#e1ebf0"/>
+<text x="785" y="158" font-size="17" text-anchor="middle" font-weight="bold" fill="#375770">20</text>
+<rect x="807" y="131" width="34" height="41" rx="5" fill="#e1ebf0"/>
+<text x="824" y="158" font-size="17" text-anchor="middle" font-weight="bold" fill="#375770">21</text>
+<text x="29" y="219" font-size="20" text-anchor="start" font-weight="bold" fill="#9f441a">x = 1</text>
+<text x="167" y="219" font-size="20" text-anchor="start" font-weight="normal" fill="#9f441a">−28 × 1 = −28</text>
+<text x="436" y="219" font-size="19" text-anchor="start" font-weight="bold" fill="#9f441a">Outside the interval</text>
+<text x="29" y="266" font-size="20" text-anchor="start" font-weight="bold" fill="#10594e">x = 12</text>
+<text x="167" y="266" font-size="20" text-anchor="start" font-weight="normal" fill="#10594e">−28 × 12 ≡ −17</text>
+<text x="436" y="266" font-size="19" text-anchor="start" font-weight="bold" fill="#10594e">Inside the interval up to sign</text>
+<text x="28" y="326" font-size="17" text-anchor="start" font-weight="normal" fill="#17354b">Reciprocity requires an even count for every multiplier. This prefix cannot occur.</text>
+</g></svg>
