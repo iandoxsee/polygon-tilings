@@ -24,6 +24,24 @@ At every Fibonacci index from 13 onward, some prime appears for the first time w
 
 ![Two example indices lead to one parity contradiction](working-notes/fibonacci/unrestricted.svg)
 
+**Lucas sequences · A reflection that works across prime powers**
+
+The [adaptive comparison](working-notes/lucas-frontier/sieve/adaptive-layer.md) changes the size of the shift when a fixed test loses information. At $N=Mq^e$ with $M>1$ odd and $q$ a prime larger than all prime factors of $M$, it excludes every prefix matching the inverse target for all sufficiently large $e$ depending on $M,q$. This gives the desired first prime of odd valuation at $N,2N$ for $Q\equiv2\bmod4$ and either root type under the usual coprimality and nondegeneracy assumptions. A separate separation argument can use a large power of any prime. The rank estimates and arithmetic application are proof drafts.
+
+![Each reflected pair contributes zero to the parity count.](working-notes/lucas-frontier/sieve/adaptive-layer.svg)
+
+For distinct odd primes $p<q$ with $pq>15$, [one system per larger prime](working-notes/lucas-frontier/sieve/inverse-projection.md) excludes the inverse target through **$q\le15001$**, covering 1,535,627 pairs. This extends the reach of the linear test. The two-prime Lucas conclusion already had a different argument.
+
+![A single projected solution cannot serve two smaller primes.](working-notes/lucas-frontier/sieve/inverse-projection.svg)
+
+The [character construction](working-notes/lucas-frontier/sieve/free-support.md) starts from any finite set of odd primes. Add two carefully chosen compulsory primes and impose a coefficient congruence. For real roots with even $P$ or $4\mid Q$, the resulting family allows every positive exponent on those odd primes and any power of two. The chosen primes and congruence depend on the set.
+
+![Differences turn the chosen character into a constant.](working-notes/lucas-frontier/sieve/free-support.svg)
+
+Lean checks the [nonzero correction](working-notes/lucas-frontier/sieve/correction-lean.md), the [period calculations](working-notes/lucas-frontier/sieve/period-lean.md) under their stated hypotheses and the [last reflection step](working-notes/lucas-frontier/sieve/AdaptiveReflection.lean). The entire Lucas implication remains outside these checks. Ian Doxsee used Astra 6.3 extensively.
+
+![The change in a correction bit at 225 rules out both extremes.](working-notes/lucas-frontier/sieve/sieve-checks.svg)
+
 **Lucas sequences · When three tests all go silent**
 
 For one [explicit prime set](working-notes/lucas-frontier/sieve/cancellation.md) the first three starting multipliers keep every one of 147,456 interior grid candidates at every exponent of the repeated prime. Twenty comparisons starting at 5 reject all of them. With twelve more comparisons starting at 4, the grid positions have pairwise distinct vectors. This is a counterexample to a proposed shortcut. It supplies no counterexample to the Lucas witness conjecture.

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="942" height="320" viewBox="0 0 942 320">
+<rect width="942" height="320" fill="#f1f7fb"/>
+<text x="26" y="38" fill="#112d47" font-size="25" font-family="DejaVu Sans,sans-serif" font-weight="bold" text-anchor="start">What doubling does to an interval</text>
+<text x="26" y="69" fill="#112d47" font-size="18" font-family="DejaVu Sans,sans-serif" font-weight="normal" text-anchor="start">q = 317. Each row shows the 158 opposite pairs, numbered 1 through 158.</text>
+<text x="26" y="126" fill="#112d47" font-size="17" font-family="DejaVu Sans,sans-serif" font-weight="bold" text-anchor="start">First 79</text>
+<rect x="211" y="107" width="711" height="27" fill="#d7e3ed"/>
+<rect x="211.0" y="107" width="355.5" height="27" fill="#067966"/>
+<text x="388.75" y="127" fill="#ffffff" font-size="16" font-family="DejaVu Sans,sans-serif" font-weight="bold" text-anchor="middle">79</text>
+<text x="26" y="177" fill="#112d47" font-size="17" font-family="DejaVu Sans,sans-serif" font-weight="bold" text-anchor="start">Double, test ≤ 108</text>
+<rect x="211" y="158" width="711" height="27" fill="#d7e3ed"/>
+<rect x="211.0" y="158" width="243.0" height="27" fill="#2261a5"/>
+<text x="332.5" y="178" fill="#ffffff" font-size="16" font-family="DejaVu Sans,sans-serif" font-weight="bold" text-anchor="middle">54</text>
+<rect x="679.0" y="158" width="243.0" height="27" fill="#2261a5"/>
+<text x="800.5" y="178" fill="#ffffff" font-size="16" font-family="DejaVu Sans,sans-serif" font-weight="bold" text-anchor="middle">54</text>
+<text x="26" y="228" fill="#112d47" font-size="17" font-family="DejaVu Sans,sans-serif" font-weight="bold" text-anchor="start">Exactly one test</text>
+<rect x="211" y="209" width="711" height="27" fill="#d7e3ed"/>
+<rect x="454.0" y="209" width="112.5" height="27" fill="#a54629"/>
+<text x="510.25" y="229" fill="#ffffff" font-size="16" font-family="DejaVu Sans,sans-serif" font-weight="bold" text-anchor="middle">25</text>
+<rect x="679.0" y="209" width="243.0" height="27" fill="#a54629"/>
+<text x="800.5" y="229" fill="#ffffff" font-size="16" font-family="DejaVu Sans,sans-serif" font-weight="bold" text-anchor="middle">54</text>
+<path d="M454.0 94v151" stroke="#102c45" stroke-width="1.5" stroke-dasharray="3,3"/>
+<path d="M566.5 94v151" stroke="#102c45" stroke-width="1.5" stroke-dasharray="3,3"/>
+<path d="M679.0 94v151" stroke="#102c45" stroke-width="1.5" stroke-dasharray="3,3"/>
+<text x="26" y="273" fill="#112d47" font-size="18" font-family="DejaVu Sans,sans-serif" font-weight="normal" text-anchor="start">The doubled test treats the two ends alike. The first test treats them oppositely.</text>
+<text x="26" y="300" fill="#112d47" font-size="18" font-family="DejaVu Sans,sans-serif" font-weight="normal" text-anchor="start">Their sum modulo two must still occupy a large fraction of the circle.</text>
+</svg>

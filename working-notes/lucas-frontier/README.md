@@ -6,6 +6,24 @@ In the Lucas sequence $U_0=0$, $U_1=1$, $U_{n+2}=PU_{n+1}-QU_n$, ask whether a p
 
 An old prime can occur again. A new prime with an odd exponent cannot be cancelled by multiplying by earlier terms. This explains the link to square products. The original [Lean theorem](../lean/proof.md) gives a witness at **every** $n\ge13$ when both coefficients are odd and $P^2>4Q$. Here we investigate what survives when we leave that setting.
 
+**Lucas sequences · A reflection that works across prime powers**
+
+The [adaptive comparison](sieve/adaptive-layer.md) changes the size of the shift when a fixed test loses information. At $N=Mq^e$ with $M>1$ odd and $q$ a prime larger than all prime factors of $M$, it excludes every prefix matching the inverse target for all sufficiently large $e$ depending on $M,q$. This gives the desired first prime of odd valuation at $N,2N$ for $Q\equiv2\bmod4$ and either root type under the usual coprimality and nondegeneracy assumptions. A separate separation argument can use a large power of any prime. The rank estimates and arithmetic application are proof drafts.
+
+![Each reflected pair contributes zero to the parity count.](sieve/adaptive-layer.svg)
+
+For distinct odd primes $p<q$ with $pq>15$, [one system per larger prime](sieve/inverse-projection.md) excludes the inverse target through **$q\le15001$**, covering 1,535,627 pairs. This extends the reach of the linear test. The two-prime Lucas conclusion already had a different argument.
+
+![A single projected solution cannot serve two smaller primes.](sieve/inverse-projection.svg)
+
+The [character construction](sieve/free-support.md) starts from any finite set of odd primes. Add two carefully chosen compulsory primes and impose a coefficient congruence. For real roots with even $P$ or $4\mid Q$, the resulting family allows every positive exponent on those odd primes and any power of two. The chosen primes and congruence depend on the set.
+
+![Differences turn the chosen character into a constant.](sieve/free-support.svg)
+
+Lean checks the [nonzero correction](sieve/correction-lean.md), the [period calculations](sieve/period-lean.md) under their stated hypotheses and the [last reflection step](sieve/AdaptiveReflection.lean). The entire Lucas implication remains outside these checks. Ian Doxsee used Astra 6.3 extensively.
+
+![The change in a correction bit at 225 rules out both extremes.](sieve/sieve-checks.svg)
+
 **Lucas sequences · When three tests all go silent**
 
 For one [explicit prime set](sieve/cancellation.md) the first three starting multipliers keep every one of 147,456 interior grid candidates at every exponent of the repeated prime. Twenty comparisons starting at 5 reject all of them. With twelve more comparisons starting at 4, the grid positions have pairwise distinct vectors. This is a counterexample to a proposed shortcut. It supplies no counterexample to the Lucas witness conjecture.
