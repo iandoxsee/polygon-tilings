@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="852" height="332" viewBox="0 0 852 332" role="img" aria-labelledby="title desc"><title id="title">One odd hit modulo 23</title><desc id="desc">For primes 11 and 23 at cutoff 52, the doubled complement consists of pairs 2, 4, 5, 7, 9. Only pair 9 is in the middle third.</desc>
+<rect width="852" height="332" rx="15" fill="#f8fafc"/><g font-family="DejaVu Sans,sans-serif" fill="#123755">
+<text x="26" y="37" font-size="24" font-weight="700" fill="#123755" text-anchor="start">One middle-third hit modulo 23</text>
+<text x="26" y="67" font-size="17" font-weight="400" fill="#123755" text-anchor="start">p = 11     q = 23     K = 52     J = 2     D = 6     L = 4</text>
+<rect x="623" y="83" width="212" height="191" rx="10" fill="#ffe5cb"/>
+<text x="729" y="104" font-size="13" font-weight="700" fill="#954712" text-anchor="middle">MIDDLE THIRD</text>
+<text x="26" y="129" font-size="15" font-weight="700" fill="#123755" text-anchor="start">Pair up to sign</text>
+<text x="320" y="129" font-size="15" font-weight="700" fill="#123755" text-anchor="middle">1</text>
+<text x="367" y="129" font-size="15" font-weight="700" fill="#123755" text-anchor="middle">2</text>
+<text x="414" y="129" font-size="15" font-weight="700" fill="#123755" text-anchor="middle">3</text>
+<text x="461" y="129" font-size="15" font-weight="700" fill="#123755" text-anchor="middle">4</text>
+<text x="508" y="129" font-size="15" font-weight="700" fill="#123755" text-anchor="middle">5</text>
+<text x="555" y="129" font-size="15" font-weight="700" fill="#123755" text-anchor="middle">6</text>
+<text x="602" y="129" font-size="15" font-weight="700" fill="#123755" text-anchor="middle">7</text>
+<text x="649" y="129" font-size="15" font-weight="700" fill="#123755" text-anchor="middle">8</text>
+<text x="696" y="129" font-size="15" font-weight="700" fill="#123755" text-anchor="middle">9</text>
+<text x="743" y="129" font-size="15" font-weight="700" fill="#123755" text-anchor="middle">10</text>
+<text x="790" y="129" font-size="15" font-weight="700" fill="#123755" text-anchor="middle">11</text>
+<text x="26" y="163" font-size="17" font-weight="400" fill="#123755" text-anchor="start">Doubled upper tail</text>
+<circle cx="320" cy="157" r="10" fill="#106a79" stroke="#106a79" stroke-width="1.4"/>
+<circle cx="367" cy="157" r="10" fill="#fff" stroke="#aebccb" stroke-width="1.4"/>
+<circle cx="414" cy="157" r="10" fill="#106a79" stroke="#106a79" stroke-width="1.4"/>
+<circle cx="461" cy="157" r="10" fill="#fff" stroke="#aebccb" stroke-width="1.4"/>
+<circle cx="508" cy="157" r="10" fill="#106a79" stroke="#106a79" stroke-width="1.4"/>
+<circle cx="555" cy="157" r="10" fill="#fff" stroke="#aebccb" stroke-width="1.4"/>
+<circle cx="602" cy="157" r="10" fill="#106a79" stroke="#106a79" stroke-width="1.4"/>
+<circle cx="649" cy="157" r="10" fill="#fff" stroke="#aebccb" stroke-width="1.4"/>
+<circle cx="696" cy="157" r="10" fill="#106a79" stroke="#106a79" stroke-width="1.4"/>
+<circle cx="743" cy="157" r="10" fill="#fff" stroke="#aebccb" stroke-width="1.4"/>
+<circle cx="790" cy="157" r="10" fill="#fff" stroke="#aebccb" stroke-width="1.4"/>
+<text x="26" y="204" font-size="17" font-weight="400" fill="#123755" text-anchor="start">Prefix through 4</text>
+<circle cx="320" cy="198" r="10" fill="#106a79" stroke="#106a79" stroke-width="1.4"/>
+<circle cx="367" cy="198" r="10" fill="#106a79" stroke="#106a79" stroke-width="1.4"/>
+<circle cx="414" cy="198" r="10" fill="#106a79" stroke="#106a79" stroke-width="1.4"/>
+<circle cx="461" cy="198" r="10" fill="#106a79" stroke="#106a79" stroke-width="1.4"/>
+<circle cx="508" cy="198" r="10" fill="#fff" stroke="#aebccb" stroke-width="1.4"/>
+<circle cx="555" cy="198" r="10" fill="#fff" stroke="#aebccb" stroke-width="1.4"/>
+<circle cx="602" cy="198" r="10" fill="#fff" stroke="#aebccb" stroke-width="1.4"/>
+<circle cx="649" cy="198" r="10" fill="#fff" stroke="#aebccb" stroke-width="1.4"/>
+<circle cx="696" cy="198" r="10" fill="#fff" stroke="#aebccb" stroke-width="1.4"/>
+<circle cx="743" cy="198" r="10" fill="#fff" stroke="#aebccb" stroke-width="1.4"/>
+<circle cx="790" cy="198" r="10" fill="#fff" stroke="#aebccb" stroke-width="1.4"/>
+<text x="26" y="257" font-size="17" font-weight="700" fill="#123755" text-anchor="start">Uncancelled pairs</text>
+<circle cx="320" cy="251" r="10" fill="#fff" stroke="#aebccb" stroke-width="1.4"/>
+<circle cx="367" cy="251" r="10" fill="#106a79" stroke="#106a79" stroke-width="1.4"/>
+<circle cx="414" cy="251" r="10" fill="#fff" stroke="#aebccb" stroke-width="1.4"/>
+<circle cx="461" cy="251" r="10" fill="#106a79" stroke="#106a79" stroke-width="1.4"/>
+<circle cx="508" cy="251" r="10" fill="#106a79" stroke="#106a79" stroke-width="1.4"/>
+<circle cx="555" cy="251" r="10" fill="#fff" stroke="#aebccb" stroke-width="1.4"/>
+<circle cx="602" cy="251" r="10" fill="#106a79" stroke="#106a79" stroke-width="1.4"/>
+<circle cx="649" cy="251" r="10" fill="#fff" stroke="#aebccb" stroke-width="1.4"/>
+<circle cx="696" cy="251" r="10" fill="#aa4407" stroke="#aa4407" stroke-width="1.4"/>
+<circle cx="743" cy="251" r="10" fill="#fff" stroke="#aebccb" stroke-width="1.4"/>
+<circle cx="790" cy="251" r="10" fill="#fff" stroke="#aebccb" stroke-width="1.4"/>
+<path d="M26 222 H824" stroke="#92a1ae" stroke-width="1.5"/>
+<text x="26" y="309" font-size="16" font-weight="700" fill="#123755" text-anchor="start">Pairs 1 and 3 cancel. Only pair 9 remains in the shaded region, violating even parity.</text>
+</g></svg>

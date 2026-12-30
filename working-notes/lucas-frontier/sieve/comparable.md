@@ -58,4 +58,13 @@ If $J=(p-1)/2$, then $t=(p-1)/2$. Consequently $H-K$ is a multiple of $p$ at mos
 
 Each case contradicts (1). Thus $K=0$ or $H$. With no odd old valuation these are exactly the endpoints needed by [the two-prime argument](mixed_rigidity.md#4-testing-a-repeated-prime) for $c\le1$ and [the transposed quarter and inverse-slope argument](sampled-quarter.md#4-returning-to-the-sampled-sequence) for $c\ge2$. In the latter case an odd multiple of $m$ is excluded at conductor four, and an even multiple gives the midpoint symmetry. If just $p=5$ occurs once, the repeated part has totient $q-1>5$ by $q\ge7$, contradicting [the repeated-part bound](reflection-bound.md). This proves the claim subject to the linked drafts.
 
+## 3. What Lean checks
+
+In [SingleOverlap.lean](SingleOverlap.lean), **criterion** identifies all $x$ with $0<x<R$, $e\nmid x$, admitting a signed target $|y|<R$ under $1-d$ modulo $de$, for $R\le d$. The theorems **narrow** and **wide** give the exact singleton inputs in the three cases above. Use $(d,e,R)=(p,q,p),(q,p,2p),(2p,q,2p)$, respectively. In the last case both sides are odd, so the original congruence modulo $pq$ lifts to one modulo $2pq$. Lean uses a relaxed target, with no unit condition on $y$. In each case the surviving input and its actual target are eligible by the displayed calculations. The links to unit pairs, parity and Lucas sequences are on paper. From the [Lean project](../../lean/) run
+
+~~~sh
+lake build FirstPrimes.QuarterObstruction
+lake env lean ../lucas-frontier/sieve/SingleOverlap.lean
+~~~
+
 The [direct checks](audit_comparable.py) count the actual overlaps, independently of the modular case splits. The full argument has no end-to-end Lean verification. No priority claim is made. Ian Doxsee used Astra 6.3 extensively. ChatGPT and Codex assisted with the reasoning and checks.

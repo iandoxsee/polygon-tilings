@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="395" viewBox="0 0 850 395" role="img" aria-labelledby="title desc">
+<title id="title">A change of parity near a quarter</title>
+<desc id="desc">At m equal to 10403 the seven terms above a quarter through 2607 rescale to the numbers 1 through 25 in steps of four. Multiplying them by 120 gives six hits. Multiplying by 130 gives five.</desc>
+<rect width="850" height="395" rx="14" fill="#f6f7f2"/>
+<g font-family="DejaVu Sans" fill="#17354b">
+<text x="28" y="41" font-size="25" font-weight="bold" text-anchor="start" fill="#17354b">A change of parity near a quarter</text>
+<text x="28" y="76" font-size="17" font-weight="normal" text-anchor="start" fill="#17354b">Take m = 101 × 103 = 10403. The seven positions just above m/4 end at K = 2607.</text>
+<text x="28" y="122" font-size="18" font-weight="bold" text-anchor="start" fill="#17354b">Position j</text>
+<text x="193" y="122" font-size="17" font-weight="normal" text-anchor="middle" fill="#17354b">2601</text>
+<text x="278" y="122" font-size="17" font-weight="normal" text-anchor="middle" fill="#17354b">2602</text>
+<text x="363" y="122" font-size="17" font-weight="normal" text-anchor="middle" fill="#17354b">2603</text>
+<text x="448" y="122" font-size="17" font-weight="normal" text-anchor="middle" fill="#17354b">2604</text>
+<text x="533" y="122" font-size="17" font-weight="normal" text-anchor="middle" fill="#17354b">2605</text>
+<text x="618" y="122" font-size="17" font-weight="normal" text-anchor="middle" fill="#17354b">2606</text>
+<text x="703" y="122" font-size="17" font-weight="normal" text-anchor="middle" fill="#17354b">2607</text>
+<text x="28" y="177" font-size="18" font-weight="bold" text-anchor="start" fill="#17354b">4j − m</text>
+<text x="193" y="177" font-size="17" font-weight="normal" text-anchor="middle" fill="#17354b">1</text>
+<text x="278" y="177" font-size="17" font-weight="normal" text-anchor="middle" fill="#17354b">5</text>
+<text x="363" y="177" font-size="17" font-weight="normal" text-anchor="middle" fill="#17354b">9</text>
+<text x="448" y="177" font-size="17" font-weight="normal" text-anchor="middle" fill="#17354b">13</text>
+<text x="533" y="177" font-size="17" font-weight="normal" text-anchor="middle" fill="#17354b">17</text>
+<text x="618" y="177" font-size="17" font-weight="normal" text-anchor="middle" fill="#17354b">21</text>
+<text x="703" y="177" font-size="17" font-weight="normal" text-anchor="middle" fill="#17354b">25</text>
+<text x="28" y="232" font-size="18" font-weight="bold" text-anchor="start" fill="#17354b">× 120</text>
+<rect x="156" y="204" width="74" height="40" rx="7" fill="#c8ede5"/>
+<text x="193" y="232" font-size="17" font-weight="bold" text-anchor="middle" fill="#125c51">120</text>
+<rect x="241" y="204" width="74" height="40" rx="7" fill="#c8ede5"/>
+<text x="278" y="232" font-size="17" font-weight="bold" text-anchor="middle" fill="#125c51">600</text>
+<rect x="326" y="204" width="74" height="40" rx="7" fill="#c8ede5"/>
+<text x="363" y="232" font-size="17" font-weight="bold" text-anchor="middle" fill="#125c51">1080</text>
+<rect x="411" y="204" width="74" height="40" rx="7" fill="#c8ede5"/>
+<text x="448" y="232" font-size="17" font-weight="bold" text-anchor="middle" fill="#125c51">1560</text>
+<rect x="496" y="204" width="74" height="40" rx="7" fill="#c8ede5"/>
+<text x="533" y="232" font-size="17" font-weight="bold" text-anchor="middle" fill="#125c51">2040</text>
+<rect x="581" y="204" width="74" height="40" rx="7" fill="#c8ede5"/>
+<text x="618" y="232" font-size="17" font-weight="bold" text-anchor="middle" fill="#125c51">2520</text>
+<rect x="666" y="204" width="74" height="40" rx="7" fill="#ffd9c7"/>
+<text x="703" y="232" font-size="17" font-weight="bold" text-anchor="middle" fill="#87340a">3000</text>
+<text x="790" y="232" font-size="18" font-weight="bold" text-anchor="middle" fill="#17354b">6 hits</text>
+<text x="28" y="287" font-size="18" font-weight="bold" text-anchor="start" fill="#17354b">× 130</text>
+<rect x="156" y="259" width="74" height="40" rx="7" fill="#c8ede5"/>
+<text x="193" y="287" font-size="17" font-weight="bold" text-anchor="middle" fill="#125c51">130</text>
+<rect x="241" y="259" width="74" height="40" rx="7" fill="#c8ede5"/>
+<text x="278" y="287" font-size="17" font-weight="bold" text-anchor="middle" fill="#125c51">650</text>
+<rect x="326" y="259" width="74" height="40" rx="7" fill="#c8ede5"/>
+<text x="363" y="287" font-size="17" font-weight="bold" text-anchor="middle" fill="#125c51">1170</text>
+<rect x="411" y="259" width="74" height="40" rx="7" fill="#c8ede5"/>
+<text x="448" y="287" font-size="17" font-weight="bold" text-anchor="middle" fill="#125c51">1690</text>
+<rect x="496" y="259" width="74" height="40" rx="7" fill="#c8ede5"/>
+<text x="533" y="287" font-size="17" font-weight="bold" text-anchor="middle" fill="#125c51">2210</text>
+<rect x="581" y="259" width="74" height="40" rx="7" fill="#ffd9c7"/>
+<text x="618" y="287" font-size="17" font-weight="bold" text-anchor="middle" fill="#87340a">2730</text>
+<rect x="666" y="259" width="74" height="40" rx="7" fill="#ffd9c7"/>
+<text x="703" y="287" font-size="17" font-weight="bold" text-anchor="middle" fill="#87340a">3250</text>
+<text x="790" y="287" font-size="18" font-weight="bold" text-anchor="middle" fill="#17354b">5 hits</text>
+<text x="28" y="342" font-size="17" font-weight="normal" text-anchor="start" fill="#17354b">Green entries are at most 2607. None of the products reaches m − K, so no</text>
+<text x="28" y="370" font-size="17" font-weight="normal" text-anchor="start" fill="#17354b">product returns to the interval from the other side of the circle.</text>
+</g></svg>

@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="340" viewBox="0 0 860 340" role="img"><title>Counting hits before wraparound</title><rect width="860" height="340" rx="16" fill="#f5f7f4"/><g font-family="DejaVu Sans,sans-serif" fill="#17354b">
+<text x="27" y="40" font-size="25" text-anchor="start" font-weight="bold" fill="#17354b">A small multiplier turns an overlap into a count</text>
+<text x="27" y="76" font-size="17" text-anchor="start" font-weight="normal" fill="#17354b">Take the first 55 positions modulo 319 = 11 × 29. Count units up to 55 / s.</text>
+<text x="143" y="119" font-size="14" text-anchor="middle" font-weight="bold" fill="#426174">1</text>
+<text x="223" y="119" font-size="14" text-anchor="middle" font-weight="bold" fill="#426174">5</text>
+<text x="343" y="119" font-size="14" text-anchor="middle" font-weight="bold" fill="#a74a1d">11</text>
+<text x="423" y="119" font-size="14" text-anchor="middle" font-weight="bold" fill="#426174">15</text>
+<text x="523" y="119" font-size="14" text-anchor="middle" font-weight="bold" fill="#426174">20</text>
+<text x="563" y="119" font-size="14" text-anchor="middle" font-weight="bold" fill="#a74a1d">22</text>
+<text x="623" y="119" font-size="14" text-anchor="middle" font-weight="bold" fill="#426174">25</text>
+<text x="663" y="119" font-size="14" text-anchor="middle" font-weight="bold" fill="#426174">27</text>
+<text x="27" y="156" font-size="18" text-anchor="start" font-weight="bold" fill="#17354b">s = 2</text>
+<rect x="135" y="136" width="16" height="28" rx="3" fill="#168873"/>
+<rect x="155" y="136" width="16" height="28" rx="3" fill="#168873"/>
+<rect x="175" y="136" width="16" height="28" rx="3" fill="#168873"/>
+<rect x="195" y="136" width="16" height="28" rx="3" fill="#168873"/>
+<rect x="215" y="136" width="16" height="28" rx="3" fill="#168873"/>
+<rect x="235" y="136" width="16" height="28" rx="3" fill="#168873"/>
+<rect x="255" y="136" width="16" height="28" rx="3" fill="#168873"/>
+<rect x="275" y="136" width="16" height="28" rx="3" fill="#168873"/>
+<rect x="295" y="136" width="16" height="28" rx="3" fill="#168873"/>
+<rect x="315" y="136" width="16" height="28" rx="3" fill="#168873"/>
+<rect x="335" y="136" width="16" height="28" rx="3" fill="#ce662a"/>
+<rect x="355" y="136" width="16" height="28" rx="3" fill="#168873"/>
+<rect x="375" y="136" width="16" height="28" rx="3" fill="#168873"/>
+<rect x="395" y="136" width="16" height="28" rx="3" fill="#168873"/>
+<rect x="415" y="136" width="16" height="28" rx="3" fill="#168873"/>
+<rect x="435" y="136" width="16" height="28" rx="3" fill="#168873"/>
+<rect x="455" y="136" width="16" height="28" rx="3" fill="#168873"/>
+<rect x="475" y="136" width="16" height="28" rx="3" fill="#168873"/>
+<rect x="495" y="136" width="16" height="28" rx="3" fill="#168873"/>
+<rect x="515" y="136" width="16" height="28" rx="3" fill="#168873"/>
+<rect x="535" y="136" width="16" height="28" rx="3" fill="#168873"/>
+<rect x="555" y="136" width="16" height="28" rx="3" fill="#ce662a"/>
+<rect x="575" y="136" width="16" height="28" rx="3" fill="#168873"/>
+<rect x="595" y="136" width="16" height="28" rx="3" fill="#168873"/>
+<rect x="615" y="136" width="16" height="28" rx="3" fill="#168873"/>
+<rect x="635" y="136" width="16" height="28" rx="3" fill="#168873"/>
+<rect x="655" y="136" width="16" height="28" rx="3" fill="#168873"/>
+<text x="695" y="156" font-size="18" text-anchor="start" font-weight="bold" fill="#17354b">25 hits · odd</text>
+<text x="27" y="212" font-size="18" text-anchor="start" font-weight="bold" fill="#17354b">s = 3</text>
+<rect x="135" y="192" width="16" height="28" rx="3" fill="#168873"/>
+<rect x="155" y="192" width="16" height="28" rx="3" fill="#168873"/>
+<rect x="175" y="192" width="16" height="28" rx="3" fill="#168873"/>
+<rect x="195" y="192" width="16" height="28" rx="3" fill="#168873"/>
+<rect x="215" y="192" width="16" height="28" rx="3" fill="#168873"/>
+<rect x="235" y="192" width="16" height="28" rx="3" fill="#168873"/>
+<rect x="255" y="192" width="16" height="28" rx="3" fill="#168873"/>
+<rect x="275" y="192" width="16" height="28" rx="3" fill="#168873"/>
+<rect x="295" y="192" width="16" height="28" rx="3" fill="#168873"/>
+<rect x="315" y="192" width="16" height="28" rx="3" fill="#168873"/>
+<rect x="335" y="192" width="16" height="28" rx="3" fill="#ce662a"/>
+<rect x="355" y="192" width="16" height="28" rx="3" fill="#168873"/>
+<rect x="375" y="192" width="16" height="28" rx="3" fill="#168873"/>
+<rect x="395" y="192" width="16" height="28" rx="3" fill="#168873"/>
+<rect x="415" y="192" width="16" height="28" rx="3" fill="#168873"/>
+<rect x="435" y="192" width="16" height="28" rx="3" fill="#168873"/>
+<rect x="455" y="192" width="16" height="28" rx="3" fill="#168873"/>
+<rect x="475" y="192" width="16" height="28" rx="3" fill="#168873"/>
+<rect x="495" y="192" width="16" height="28" rx="3" fill="#e1e9ed"/>
+<rect x="515" y="192" width="16" height="28" rx="3" fill="#e1e9ed"/>
+<rect x="535" y="192" width="16" height="28" rx="3" fill="#e1e9ed"/>
+<rect x="555" y="192" width="16" height="28" rx="3" fill="#e1e9ed"/>
+<rect x="575" y="192" width="16" height="28" rx="3" fill="#e1e9ed"/>
+<rect x="595" y="192" width="16" height="28" rx="3" fill="#e1e9ed"/>
+<rect x="615" y="192" width="16" height="28" rx="3" fill="#e1e9ed"/>
+<rect x="635" y="192" width="16" height="28" rx="3" fill="#e1e9ed"/>
+<rect x="655" y="192" width="16" height="28" rx="3" fill="#e1e9ed"/>
+<text x="695" y="212" font-size="18" text-anchor="start" font-weight="bold" fill="#17354b">17 hits · odd</text>
+<text x="27" y="268" font-size="18" text-anchor="start" font-weight="bold" fill="#17354b">s = 4</text>
+<rect x="135" y="248" width="16" height="28" rx="3" fill="#168873"/>
+<rect x="155" y="248" width="16" height="28" rx="3" fill="#168873"/>
+<rect x="175" y="248" width="16" height="28" rx="3" fill="#168873"/>
+<rect x="195" y="248" width="16" height="28" rx="3" fill="#168873"/>
+<rect x="215" y="248" width="16" height="28" rx="3" fill="#168873"/>
+<rect x="235" y="248" width="16" height="28" rx="3" fill="#168873"/>
+<rect x="255" y="248" width="16" height="28" rx="3" fill="#168873"/>
+<rect x="275" y="248" width="16" height="28" rx="3" fill="#168873"/>
+<rect x="295" y="248" width="16" height="28" rx="3" fill="#168873"/>
+<rect x="315" y="248" width="16" height="28" rx="3" fill="#168873"/>
+<rect x="335" y="248" width="16" height="28" rx="3" fill="#ce662a"/>
+<rect x="355" y="248" width="16" height="28" rx="3" fill="#168873"/>
+<rect x="375" y="248" width="16" height="28" rx="3" fill="#168873"/>
+<rect x="395" y="248" width="16" height="28" rx="3" fill="#e1e9ed"/>
+<rect x="415" y="248" width="16" height="28" rx="3" fill="#e1e9ed"/>
+<rect x="435" y="248" width="16" height="28" rx="3" fill="#e1e9ed"/>
+<rect x="455" y="248" width="16" height="28" rx="3" fill="#e1e9ed"/>
+<rect x="475" y="248" width="16" height="28" rx="3" fill="#e1e9ed"/>
+<rect x="495" y="248" width="16" height="28" rx="3" fill="#e1e9ed"/>
+<rect x="515" y="248" width="16" height="28" rx="3" fill="#e1e9ed"/>
+<rect x="535" y="248" width="16" height="28" rx="3" fill="#e1e9ed"/>
+<rect x="555" y="248" width="16" height="28" rx="3" fill="#e1e9ed"/>
+<rect x="575" y="248" width="16" height="28" rx="3" fill="#e1e9ed"/>
+<rect x="595" y="248" width="16" height="28" rx="3" fill="#e1e9ed"/>
+<rect x="615" y="248" width="16" height="28" rx="3" fill="#e1e9ed"/>
+<rect x="635" y="248" width="16" height="28" rx="3" fill="#e1e9ed"/>
+<rect x="655" y="248" width="16" height="28" rx="3" fill="#e1e9ed"/>
+<text x="695" y="268" font-size="18" text-anchor="start" font-weight="bold" fill="#17354b">12 hits · even</text>
+<text x="27" y="314" font-size="17" text-anchor="start" font-weight="normal" fill="#17354b">Green positions contribute. Orange positions are multiples of 11 and drop out.</text>
+</g></svg>

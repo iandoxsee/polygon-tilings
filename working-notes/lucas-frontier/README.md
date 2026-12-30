@@ -259,6 +259,20 @@ A separate [analysis of sign orbits](sieve/orbit-rank.md) shows how few square r
 
 ![Two lifts at 29 that become identical after projection.](sieve/oriented.svg)
 
+**A test at either index prime.** The [comparison table and proofs](sieve/two-prime-map.md) concern $Q\equiv2\bmod4$ and $n=2^c p^a q^b$, $5\le p<q$, $a,b\ge1$, $c\ge0$. With the sign test at $p$, the [two neighbours](sieve/twice-neighbors.md) finish every $q<3p$. For $q\not\equiv\pm1\bmod p$, the [single-line count](sieve/single-block.md) and [two-slope argument](sieve/clipped.md) work whenever $q<p^2$ or $150(\lfloor q/p^2\rfloor+1)<p$. All these are proof drafts for review.
+
+![The two intervals at a neighbour of twice a prime.](sieve/twice-neighbors.svg)
+
+![Five hits on one line.](sieve/single-block.svg)
+
+![A second slope exposes an odd count.](sieve/clipped.svg)
+
+**Any fixed power of the smaller prime.** Under the same smaller-prime test and residue exclusion, [counting with reciprocal phases](sieve/power-gap.md) allows $q\le p^C$ for any fixed $C>1$ once $p$ is sufficiently large depending on $C$. The [quarter cutoff](sieve/rational-centers.md) uses the counting argument with more than two primes, assuming even valuation at the possible returning prime. The table lists precisely which parts Lean checks.
+
+![Two small multipliers with different overlap parity.](sieve/power-gap.svg)
+
+![An interval at one quarter becomes a short progression.](sieve/rational-centers.svg)
+
 **Comparable primes without a sign test at the larger prime.** For $Q\equiv2\bmod4$ and primes $5\le p<q<3p$ with $q\ne2p\pm1$, the [single-overlap proof draft](sieve/comparable.md) needs a sign test at $p$ alone. It allows all positive exponents on both primes and any power of two. The last step counts one overlap where reciprocity would require even parity.
 
 ![One of two candidates survives at 11 and 29.](sieve/comparable.svg)
