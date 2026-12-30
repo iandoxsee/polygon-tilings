@@ -92,7 +92,7 @@ def graph(H):
                 h, other = lift(H,x), lift(H,x//ell)
                 common = gcd(h,other)
                 assert common*8*ell>H
-                assert common*100000>14*H
+                assert common*20000>14*H
                 edges += 1
     return edges
 
@@ -116,7 +116,7 @@ def chain(H):
     if H<768:
         for g in (500,520):
             valid_g(H,g)
-        assert 7*1032*H<1000*100000
+        assert 61*1032*H<10*1000*20000
         return 0
     Gstar=dyadic_multiple(1,H//96)
     assert Gstar>=8
@@ -126,26 +126,35 @@ def chain(H):
     valid_g(H,gstar)
     valid_g(H,5*gstar//4)
     v=1
-    prev=gstar
+    previous=gstar
     first=None
-    while 64*v<=H:
-        G=dyadic_multiple(v,H//32)
+    while 180*v<=H:
+        G=dyadic_multiple(v,H//45)
+        assert G%4==0 and G*90>H
+        choices=[k for k in range(29,79) if gcd(k,30)==1 and
+                 63*H<100*k*G<87*H]
+        i,j=choices[:2]
+        assert gcd(i,j)==1 and i*j>=29*31
+        g=i*G
+        alt=j*G
+        valid_g(H,g)
+        valid_g(H,alt)
+        assert g+alt<310*gcd(g,alt)
         if first is None:
-            first=G
+            first=(g,alt)
             assert G%Gstar==0
+            assert gstar+g<310*gcd(gstar,g)
         else:
             assert 5*last in (4*G,8*G)
-        assert G%2==0 and G*64>H
-        k=next(k for k in range(21,56) if gcd(k,30)==1 and
-               63*H<100*k*G<87*H)
-        g=k*G
-        valid_g(H,g)
-        assert prev+g<1400*gcd(prev,g)
-        prev,last=g,G
+            bridge=next(5*last*k for k in range(1,17) if k%3 and
+                        63*H<100*5*last*k<87*H)
+            valid_g(H,bridge)
+            for endpoint in (previous,g):
+                assert endpoint+bridge<310*gcd(endpoint,bridge)
+        previous,last=g,G
         v*=5
-    assert v//5*320>H
-    assert lcm(kstar,first,v//5)==kstar*first*(v//5)
-    assert 1000*lcm(gstar,first,prev)>H*H
+    assert v//5*900>H
+    assert 200*lcm(*first,previous)>H*H
     return 1
 
 
@@ -153,7 +162,7 @@ if __name__ == "__main__":
     for e in (1,2):
         print("e =",e,"sine lifts, slopes, p|b, uniform patches:",*sine_examples(e))
     sizes=set(range(666,20001))
-    for base,scale in ((2,96),(2,32),(5,64)):
+    for base,scale in ((2,96),(2,45),(5,180)):
         for j in (8,12,17,31,60,120,256,512):
             sizes.update(scale*base**j+delta for delta in (-1,0,1))
     sizes.update((10**30+31,10**90-1,10**201+19))

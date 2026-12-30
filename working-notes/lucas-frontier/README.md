@@ -259,7 +259,7 @@ A separate [analysis of sign orbits](sieve/orbit-rank.md) shows how few square r
 
 ![Two lifts at 29 that become identical after projection.](sieve/oriented.svg)
 
-**An explicit lower threshold and no upper comparison.** For $Q\equiv2\bmod4$, $100000\le p<q$ prime and $q\not\equiv\pm1\bmod p$, the [common remainder draft](sieve/unbounded.md) treats every $2^c p^a q^b$ with $c\ge0$ and $a,b\ge1$. Only $p$ needs a [sign test](sieve/two-prime-map.md), waived for $p\le104976$. Two Lean files check parts of the proof. The argument uses the fact that two small remainders must agree if their difference is divisible by a sufficiently large common factor.
+**An explicit lower threshold and no upper comparison.** For $Q\equiv2\bmod4$, $20000\le p<q$ prime and $q\not\equiv\pm1\bmod p$, the [common remainder draft](sieve/unbounded.md) treats every $2^c p^a q^b$ with $c\ge0$ and $a,b\ge1$. Only $p$ needs a [sign test](sieve/two-prime-map.md), waived for the 7,760 primes in $20000\le p\le104976$. Two Lean files check parts of the proof. The argument uses the fact that two small remainders must agree if their difference is divisible by a sufficiently large common factor.
 
 ![A chain of four denominators with large shared factors](sieve/unbounded.svg)
 

@@ -22,7 +22,7 @@ For the test at $v$, let $r$ be the other prime modulo $v$. Any one of the follo
 | $q\not\equiv\pm1\bmod p$ and either $q<p^2$ or $150(\lfloor q/p^2\rfloor+1)<p$ | $p$ | Explicit proof below |
 | $q\not\equiv\pm1\bmod p$, $q\le p^C$ for fixed $C>1$, $p$ sufficiently large depending on $C$ | $p$ | [Reciprocal phases](power-gap.md) |
 | $q=4p\pm1$ | $p$ | [Twenty-seven multipliers](fourfold.md) |
-| $p\ge100000$ and $q\not\equiv\pm1\bmod p$, arbitrary $q>p$ | $p$ | [Common remainders](unbounded.md) |
+| $p\ge20000$ and $q\not\equiv\pm1\bmod p$, arbitrary $q>p$ | $p$ | [Common remainders](unbounded.md) |
 
 Consequently **no prime needs a test** if $p\le104976$ in the third, fourth, sixth or seventh row. These are sufficient conditions. Other proofs can overlap these ranges. The fifth row and its [strengthening to a growing exponent](smooth.md) have **no numerical starting point** here. Choosing $C$ after seeing a pair does not remove that limitation.
 

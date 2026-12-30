@@ -2,14 +2,14 @@
 
 **Proof draft for independent review.** Let $P,Q$ be coprime nonzero integers with $Q\equiv2\bmod4$. Put $U_0=0$, $U_1=1$, $U_{n+2}=P U_{n+1}-Q U_n$. Take odd index primes
 $$
- 100000\le p<q,\qquad q\not\equiv\pm1\bmod p.
+ 20000\le p<q,\qquad q\not\equiv\pm1\bmod p.
 $$
 For $p\le104976$ use the [all-directions result](six-symmetries.md#5-removing-the-test-at-small-primes-for-every-direction). For larger $p$ assume one of the following [sign tests](two-prime-map.md).
 
 * A power of two is $-1$ modulo the odd part of $p-1$, allowing modulus one.
 * For the [signature period](sparse-steps.md#2-the-period-from-a-single-prime), $(p-1)/t_p\ge6$, or this ratio is four and $q^2\not\equiv-1\bmod p$.
 
-**Claim.** For every $a,b\ge1$, $c\ge0$, a prime $\ell\nmid P^2-4Q$ first divides the sequence at $n=2^c p^a q^b$ and occurs there to odd order. Both signs of the discriminant are allowed. There is **no size bound or signature test at $q$**. The starting point here is explicit.
+**Claim.** For every $a,b\ge1$, $c\ge0$, a prime $\ell\nmid P^2-4Q$ first divides the sequence at $n=2^c p^a q^b$ and occurs there to odd order. Both signs of the discriminant are allowed. There is **no size bound or signature test at $q$**. In particular, for each of the 7,760 primes from 20,000 to 104,976 the conclusion holds for **every** larger prime outside the two excluded residue classes. For example, fix $p=20011$. Whatever the size of $q>20011$, it suffices to check $q\bmod20011\notin\{1,20010\}$.
 
 The [earlier proof](smooth.md) estimated how often a modular inverse lies in a short interval. This became difficult when $q$ grew very fast. Instead we ask for approximate congruences at several moduli that share a large factor. Their errors are then identical. We use this twice, first to produce a divisor of a small remainder, then to show that it would have to divide $q$ itself.
 
@@ -32,11 +32,11 @@ $$
 
 For the second use [the sine-unit argument](third-cutoff.md#1-the-exact-obstruction) with $x=1$ in its notation. Each signature has even weight at this composite conductor. Its multiplicative translates have the same weight, and are differences of two sine signatures by the floor identity for odd lifts. Thus the orthogonality is preserved on complementing or rescaling, including the change to the odd list. There are no omitted multiples of $q$ in $S$.
 
-Write $H=\lfloor q/K\rfloor$. By [the two-slope result](clipped.md), $150(H+1)\ge p$, hence $H\ge666$ for $p\ge100000$. All decimal constants below denote exact rationals.
+Write $H=\lfloor q/K\rfloor$. By [the two-slope result](clipped.md), $150(H+1)\ge p$, hence $H\ge133$ for $p\ge20000$. All decimal constants below denote exact rationals.
 
 ## 2. The sine tests locate the prime
 
-Take any integer $H<b<2H$. We show
+Take any integer $H<b\le2H$. We show
 $$
        q=pA_b+\delta_b,\quad eb\mid A_b,\quad |\delta_b|<2eb.             \tag{2}
 $$
@@ -54,6 +54,8 @@ When $p\mid b$ only zero is excluded, so any requirement below that $q/b$ equal 
 * For $e=2$ the list is $K-(2i-1)$ for $1\le i\le\lfloor(T+1)/2\rfloor$. It starts with $-1,-3$ and ends each cycle with $3,1$. Thus the residual length is $0,1$ or $p-1$. The length 1 requires $q/b=-1\bmod p$ and $p-1$ requires $q/b=1\bmod p$.
 
 In either case write $T=epB+\eta$ by rounding the number of cycles to the nearer integer. Then $|\eta|<2e$. For $\eta>1$ only residual length 1 is possible, and $\eta<-1$ requires the indicated positive exceptional class. Taking $A_b=eb(L-B)$ and $\delta_b=-b\eta$ proves (2) and the additional assertion.
+
+**Small ratios.** If $H<666$, the $\delta_b$ agree for all $H<b\le2H$. Indeed any two differ by a multiple of $p$, of magnitude below $16H<p$. Let $\delta$ be this value and $A=(q-\delta)/p$. Taking $b=H+1,H+2$ gives $|\delta|\le H+2$, since these two consecutive values cannot both satisfy the exceptional same-sign congruence. The residue assumption gives $|\delta|>1$. A prime divisor of $\delta$ divides some integer $b$ in $(H,2H]$ (take the first multiple above $H$), hence divides $A$ by (2). This is impossible since it would divide $q$. Thus $H\ge666$.
 
 ## 3. A common remainder
 
@@ -102,13 +104,13 @@ for some integer $B_g$.
 Divide by $dg$ and use $h=rd$. We obtain integers
 $$
       x_g\equiv c_0-\frac{A}{dg}\pmod r,\qquad
-      |x_g|\le 7r/p,\qquad c_0=eL/d.                                  \tag{5}
+      |x_g|\le 6.1r/p,\qquad c_0=eL/d.                                  \tag{5}
 $$
-Indeed $|\delta|\le1.032H<hg$. We will force $r\mid A$ by varying $g$.
+Indeed $|\delta|\le1.032H<0.1hg$. We will force $r\mid A$ by varying $g$.
 
 ## 5. A chain of denominators
 
-If $666\le H<768$ simply take $g=500,520$. They lie in the required range, are coprime to $ph$, and their prime powers are at most 125, with no factor 3. Thus $dg$ divides both $A$ and $L$. Since $7r/p<1$, both $x_g$ vanish. Multiplying (5) by $g$ and subtracting gives $20c_0\equiv0\bmod r$, hence $r\mid A$, impossible since $r\mid q$ would follow.
+If $666\le H<768$ simply take $g=500,520$. They lie in the required range, are coprime to $ph$, and their prime powers are at most 125, with no factor 3. Thus $dg$ divides both $A$ and $L$. Since $6.1r/p<1$, both $x_g$ vanish. Multiplying (5) by $g$ and subtracting gives $20c_0\equiv0\bmod r$, hence $r\mid A$, impossible since $r\mid q$ would follow.
 
 Now take $H\ge768$. Let $G_{\ast}$ be the largest power of two at most $H/96$. It is at least eight. Choose $k_{\ast}$ prime to 30 with
 $$
@@ -117,27 +119,34 @@ $$
 The interval for $k_{\ast}$ has length at least $6.336$ and consecutive integers prime to 30 have gaps at most six. We have $60<k_{\ast}<134$. Both $g_{\ast}$ and $g'=5g_{\ast}/4$ meet §4. Indeed they are even and prime to $3rp$. Each prime power in either is at most $H/4$ and smooth, so §3 gives the required divisibilities, using coprimality with $d$. By (5),
 $$
               c_{\ast}:=5x_{g'}-4x_{g_{\ast}}\equiv c_0\bmod r,\qquad
-              |c_{\ast}|\le 63r/p .
+              |c_{\ast}|\le 54.9r/p .
 $$
 For every available $g$ write $y_g=c_{\ast}-x_g$. Thus
 $$
-            |y_g|\le70r/p,\qquad g y_g\equiv A/d\bmod r .
+            |y_g|\le61r/p,\qquad g y_g\equiv A/d\bmod r .
 $$
-If consecutive choices $g,\tilde g$ share a divisor $D$ with $(g+\tilde g)/D<1400$, then $g y_g=\tilde g y_{\tilde g}$ as integers. Indeed after division by $D$ their difference is a multiple of $r$ of magnitude below $98000r/p<r$.
+If consecutive choices $g,\tilde g$ share a divisor $D$ with $(g+\tilde g)/D<310$, then $g y_g=\tilde g y_{\tilde g}$ as integers. Indeed after division by $D$ their difference is a multiple of $r$ since $r\nmid D$. Its magnitude is below $18910r/p<r$.
 
-For $j=0,\ldots,J$, with $5^J\le H/64<5^{J+1}$, take $G_j$ the largest power-of-two multiple of $5^j$ at most $H/32$. It is even and $G_j>H/64$. Choose $k_j$ prime to 30 with
+For $j=0,\ldots,J$, with $5^J\le H/180<5^{J+1}$, take $G_j$ the largest power-of-two multiple of $5^j$ at most $H/45$. It is divisible by four and $G_j>H/90$. Use the first two integers $k$ prime to 30 in
 $$
-             0.63H<g_j=k_jG_j<0.87H .
+            0.63H/G_j<k<0.87H/G_j .
 $$
-The interval for $k_j$ has length at least $7.68$, with $20<k_j<56$. Again every prime power in $g_j$ is smooth and at most $H/4$, so all choices are valid.
 
-Join $g_{\ast}$ to $g_0$ using the common divisor $G_{\ast}>H/192$. Consecutive $G_j$ change by $5/4$ or $5/8$, so $g_j,g_{j+1}$ share a divisor greater than $H/512$. Each link satisfies the preceding bound. All products $g y_g$ along this chain thus equal one integer $Z$ with
+The interval has length at least $10.8$. In the reduced residues modulo 30, two successive gaps sum to at most ten. Thus both choices exist, are between 28 and 79, and are coprime to one another since they differ by 2, 4 or 6. For either choice the number $g=kG_j$ meets §4, by the same prime-power check as before.
+
+Join $g_{\ast}$ to the first pair using the common divisor $G_{\ast}>H/192$. Here the ratio sum is below $(0.696+0.87)192<310$. At each level the two choices share $G_j$. To connect adjacent levels use one extra denominator
 $$
-             |Z|\le0.87H\cdot70r/p < H^2/1000 .
+            g=5G_j t,\qquad 0.63H<g<0.87H,\qquad 3\nmid t .
 $$
-But $Z$ is divisible by $k_{\ast}, G_0, 5^J$, pairwise coprime and with product above
+The interval for $t$ has length at least $2.16$, so this is possible with $t<16$. This denominator is divisible by both $G_j$ and $G_{j+1}$, since successive ratios are $5/4$ or $5/8$. It meets §4 too. In particular its powers of two and five are bounded respectively by $g/5$ and $g/4$ since $4\mid G_j$. Other prime factors come only from $t$. On every such link the ratio sum is below $1.74\cdot90<310$.
+
+All products $g y_g$ in this connected set thus equal one integer $Z$ with
 $$
-               60(H/64)(H/320)>H^2/1000.
+             |Z|\le0.87H\cdot61r/p < H^2/200 .
+$$
+But $Z$ is divisible by $G_0$, $5^J$ and both choices of $k$ at level zero. These are pairwise coprime and their product is above
+$$
+               (H/90)(H/900)\cdot29\cdot31>H^2/200.
 $$
 Hence $Z=0$ and $r\mid A$. Since $r\mid\delta$, it divides $q$, impossible for $1<r\le|\delta|<q$. This proves the claim.
 

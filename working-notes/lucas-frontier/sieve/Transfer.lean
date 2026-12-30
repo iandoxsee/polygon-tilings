@@ -11,11 +11,11 @@ theorem anchor {x y c v r : ℤ}
   ring
 
 theorem link {r p g h a b D x y C : ℤ}
-    (hr : 0 < r) (hp : 100000 ≤ p)
-    (ha : 0 ≤ a) (hb : 0 ≤ b) (small : a+b ≤ 1400)
+    (hr : 0 < r) (hp : 20000 ≤ p)
+    (ha : 0 ≤ a) (hb : 0 ≤ b) (small : a+b ≤ 310)
     (ag : g = D*a) (bh : h = D*b)
     (prime : IsCoprime r D)
-    (hx : p*|x| ≤ 70*r) (hy : p*|y| ≤ 70*r)
+    (hx : p*|x| ≤ 61*r) (hy : p*|y| ≤ 61*r)
     (cg : r ∣ g*x-C) (ch : r ∣ h*y-C) :
     g*x = h*y := by
   have sub : r ∣ D*(a*x-b*y) := by
@@ -30,8 +30,8 @@ theorem link {r p g h a b D x y C : ℤ}
       _ = a*(p*|x|) + b*(p*|y|) := by
         rw [abs_mul, abs_mul, abs_of_nonneg ha, abs_of_nonneg hb]
         ring
-      _ ≤ a*(70*r) + b*(70*r) := by gcongr
-      _ = (70*(a+b))*r := by ring
+      _ ≤ a*(61*r) + b*(61*r) := by gcongr
+      _ = (61*(a+b))*r := by ring
       _ < p*r := mul_lt_mul_of_pos_right (by omega) hr
   have z : a*x-b*y = 0 := Int.eq_zero_of_dvd_of_natAbs_lt_natAbs div (by
     rw [abs_lt] at bnd
