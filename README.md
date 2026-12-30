@@ -24,6 +24,30 @@ At every Fibonacci index from 13 onward, some prime appears for the first time w
 
 ![Two example indices lead to one parity contradiction](working-notes/fibonacci/unrestricted.svg)
 
+**Lucas sequences · Eight universal positions and a symmetry test**
+
+[The theorem draft and audit](working-notes/lucas-frontier/sieve/universal.md) give a first prime divisor outside the discriminant with odd valuation at **28, 32, 36, 40, 44, 48, 52 and 60** for every admissible pair of integer coefficients, with either sign of the discriminant. Each base gives an infinite family. The [Lean reduction](working-notes/lucas-frontier/sieve/EightIndices.lean) assumes these eight statements and reduces the all-indices goal above 30 to squarefree indices above 30 and twenty further tests. The arithmetic proofs are computer-assisted drafts awaiting independent review. Ian Doxsee used Astra 6.3 extensively.
+
+![Eight bases and a sample lifting 44 to 968.](working-notes/lucas-frontier/sieve/universal.svg)
+
+[The two new positions](working-notes/lucas-frontier/sieve/two-primes.md) use four elliptic curves over two real cyclotomic fields. At 52 the first base-three digit alone leaves one case.
+
+![Eleven tangent tests succeed immediately. One needs a second digit.](working-notes/lucas-frontier/sieve/two-primes.svg)
+
+The [second descent at 36](working-notes/lucas-frontier/sieve/descent36.md) and the [height and numerator audit](working-notes/lucas-frontier/sieve/height-audit.md) give alternative checks at 28, 36 and 48.
+
+![Two possible sign patterns in the descent at 36.](working-notes/lucas-frontier/sieve/descent36.svg)
+
+[Two of seven twists](working-notes/lucas-frontier/sieve/fewer-twists.md) at 40 and 60 can be dropped. [One obstruction at every 12p](working-notes/lucas-frontier/sieve/quarter-12p.md) extends the sign calculation under explicit parity and valuation conditions.
+
+![One unit rules out a split sign pattern at 60.](working-notes/lucas-frontier/sieve/fewer-twists.svg)
+![The parity test at 12 times five.](working-notes/lucas-frontier/sieve/quarter-12p.svg)
+
+For a prime $q$ first dividing at $H=2^c h$ with $h\ge5$ odd and nonreal characteristic roots, the [mixed difference argument](working-notes/lucas-frontier/sieve/symmetry.md) shows that a failure at any $Hq^b$, $b\ge1$, requires at least $\log_2((q+1)/2)$ missing sine-signature dimensions for sufficiently large $q$. It gives a separate criterion requiring no signature computation. [An alternative using progressions](working-notes/lucas-frontier/sieve/agreement.md) gives stronger bounds outside a small exceptional set. Neither result resolves unrestricted eventuality.
+
+![Two ways of pairing the corners of a mixed difference.](working-notes/lucas-frontier/sieve/symmetry.svg)
+![Assigning four primes to four boundary terms.](working-notes/lucas-frontier/sieve/agreement.svg)
+
 **Lucas sequences · When the primes in the index can change**
 
 A witness is a prime outside the discriminant that first appears at index $n$ and divides the term an odd number of times. Take coprime nonzero integer coefficients $P,Q$ in $U_{k+2}=PU_{k+1}-QU_k$, with $U_0=0,U_1=1$ and nontorsion root ratio. These are **proof drafts for independent review**. Ian Doxsee used Astra 6.3 extensively.

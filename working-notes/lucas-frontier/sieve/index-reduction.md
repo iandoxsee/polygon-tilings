@@ -1,5 +1,7 @@
 # Squarefree indices and 28 further tests
 
+**Update.** See the [eight universal positions](universal.md) for the proposed reduction from 28 extra tests to 20, conditional in Lean on the eight arithmetic statements.
+
 **Lean-checked reduction.** Consider all coprime nonzero integers $P,Q$ with $\Delta=P^2-4Q\ne0$ and nontorsion ratio of the roots $\alpha,\beta$ of $X^2-PX+Q$. Use $U_0=0,U_1=1,U_{i+2}=PU_{i+1}-QU_i$. A witness is a prime outside $\Delta$ that divides $U_n$ to odd order and divides no earlier positive term. Say an index works if **every such sequence** has a witness there.
 
 The following two statements are equivalent.

@@ -6,6 +6,30 @@ In the Lucas sequence $U_0=0$, $U_1=1$, $U_{n+2}=PU_{n+1}-QU_n$, ask whether a p
 
 An old prime can occur again. A new prime with an odd exponent cannot be cancelled by multiplying by earlier terms. This explains the link to square products. The original [Lean theorem](../lean/proof.md) gives a witness at **every** $n\ge13$ when both coefficients are odd and $P^2>4Q$. Here we investigate what survives when we leave that setting.
 
+**Lucas sequences · Eight universal positions and a symmetry test**
+
+[The theorem draft and audit](sieve/universal.md) give a first prime divisor outside the discriminant with odd valuation at **28, 32, 36, 40, 44, 48, 52 and 60** for every admissible pair of integer coefficients, with either sign of the discriminant. Each base gives an infinite family. The [Lean reduction](sieve/EightIndices.lean) assumes these eight statements and reduces the all-indices goal above 30 to squarefree indices above 30 and twenty further tests. The arithmetic proofs are computer-assisted drafts awaiting independent review. Ian Doxsee used Astra 6.3 extensively.
+
+![Eight bases and a sample lifting 44 to 968.](sieve/universal.svg)
+
+[The two new positions](sieve/two-primes.md) use four elliptic curves over two real cyclotomic fields. At 52 the first base-three digit alone leaves one case.
+
+![Eleven tangent tests succeed immediately. One needs a second digit.](sieve/two-primes.svg)
+
+The [second descent at 36](sieve/descent36.md) and the [height and numerator audit](sieve/height-audit.md) give alternative checks at 28, 36 and 48.
+
+![Two possible sign patterns in the descent at 36.](sieve/descent36.svg)
+
+[Two of seven twists](sieve/fewer-twists.md) at 40 and 60 can be dropped. [One obstruction at every 12p](sieve/quarter-12p.md) extends the sign calculation under explicit parity and valuation conditions.
+
+![One unit rules out a split sign pattern at 60.](sieve/fewer-twists.svg)
+![The parity test at 12 times five.](sieve/quarter-12p.svg)
+
+For a prime $q$ first dividing at $H=2^c h$ with $h\ge5$ odd and nonreal characteristic roots, the [mixed difference argument](sieve/symmetry.md) shows that a failure at any $Hq^b$, $b\ge1$, requires at least $\log_2((q+1)/2)$ missing sine-signature dimensions for sufficiently large $q$. It gives a separate criterion requiring no signature computation. [An alternative using progressions](sieve/agreement.md) gives stronger bounds outside a small exceptional set. Neither result resolves unrestricted eventuality.
+
+![Two ways of pairing the corners of a mixed difference.](sieve/symmetry.svg)
+![Assigning four primes to four boundary terms.](sieve/agreement.svg)
+
 **Lucas sequences · When the primes in the index can change**
 
 A witness is a prime outside the discriminant that first appears at index $n$ and divides the term an odd number of times. Take coprime nonzero integer coefficients $P,Q$ in $U_{k+2}=PU_{k+1}-QU_k$, with $U_0=0,U_1=1$ and nontorsion root ratio. These are **proof drafts for independent review**. Ian Doxsee used Astra 6.3 extensively.

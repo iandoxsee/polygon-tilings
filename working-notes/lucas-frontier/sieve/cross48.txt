@@ -1,0 +1,2 @@
+a=4, rank bounds [1, 1], torsion [2, [2], [[-4, 0]]], x=7777/36, 40 multiples and 13 normalized pairs passed
+a=-4, rank bounds [1, 1], torsion [2, [2], [[4, 0]]], x=91528321/11696400, 40 multiples and 13 normalized pairs passed

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 277" width="820" height="277" role="img" aria-labelledby="title body">
+<title id="title">Where can the twist coordinate lie?</title>
+<desc id="body">The cubic has three real roots. A rational point has positive norm. The interval between the first two roots has signs plus minus minus and is ruled out modulo four. The interval after the largest root represents the trivial class.</desc>
+<rect x="1" y="1" width="818" height="275" rx="10" fill="#f9fbfd" stroke="#cfd9e2"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#183047">
+<text x="28" y="38" font-size="21" font-weight="bold">The twist at 36 has two candidate sign patterns</text>
+<text x="28" y="69" font-size="15">Order the three real roots of the twist cubic. The product of the three differences is a square.</text>
+<rect x="125" y="94" width="255" height="66" fill="#fbe7d8"/>
+<rect x="553" y="94" width="232" height="66" fill="#d4eee9"/>
+<path d="M32 160 H787 M779 154 L787 160 L779 166 M125 150 V170 M380 150 V170 M553 150 V170" stroke="#183047" stroke-width="2" fill="none"/>
+<g text-anchor="middle" font-size="18">
+<text x="125" y="191">r₁</text><text x="380" y="191">r₂</text><text x="553" y="191">r₃</text><text x="794" y="157">x</text>
+<text x="77" y="133" fill="#6b7785">− − −</text><text x="252" y="133" fill="#8b3c17" font-weight="bold">+ − −</text>
+<text x="464" y="133" fill="#6b7785">+ + −</text><text x="667" y="133" fill="#106055" font-weight="bold">+ + +</text>
+<text x="252" y="219" fill="#8b3c17" font-weight="bold">Class of η</text>
+<text x="667" y="219" fill="#106055" font-weight="bold">Trivial class</text>
+<g font-size="15"><text x="252" y="246">Impossible modulo four</text><text x="667" y="246">Gives no extra rank</text></g>
+</g></g></svg>

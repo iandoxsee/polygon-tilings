@@ -1,0 +1,7 @@
+'Numerator48.advance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Numerator48.chain_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Numerator48.exponent_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Numerator48.meet_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Numerator48.no_shared' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Numerator48.split_three' depends on axioms: [propext, Quot.sound]
+'Numerator48.no_shared_fraction' depends on axioms: [propext, Classical.choice, Quot.sound]

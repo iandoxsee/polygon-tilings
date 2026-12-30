@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="412" viewBox="0 0 900 412" role="img" aria-labelledby="title desc">
+<title id="title">Which neighborhoods allow motion away from the center?</title>
+<desc id="desc">The first digit excludes motion for eleven of the twelve cases. The last case near infinity for index 52 is excluded by the second digit. Research by Ian Doxsee with extensive use of Astra 6.3.</desc>
+<rect width="900" height="412" rx="12" fill="#f5f9fb"/>
+<g font-family="system-ui,sans-serif" fill="#123048">
+<text x="24" y="39" font-size="23" font-weight="700">Can the rational parameter move away from a center?</text>
+<text x="24" y="71" font-size="16">Each cell shows how many base-three digits exclude every other point in that neighborhood.</text>
+<g text-anchor="middle" font-size="17">
+<g font-weight="600">
+<text x="74" y="117">Index</text><text x="182" y="117">Case</text><text x="308" y="117">Rank</text>
+<text x="455" y="117">Zero</text><text x="622" y="117">Unit</text><text x="789" y="117">Infinity</text>
+</g>
+<path stroke="#abc3d3" d="M25 129H875M25 229H875M25 330H875"/>
+<g fill="#125067">
+<text x="74" y="161">44</text><text x="182" y="161">c = 0</text><text x="308" y="161">1</text>
+<text x="74" y="211">44</text><text x="182" y="211">c = 1</text><text x="308" y="211">1</text>
+<text x="74" y="261">52</text><text x="182" y="261">c = 0</text><text x="308" y="261">1</text>
+<text x="74" y="311">52</text><text x="182" y="311">c = 1</text><text x="308" y="311">2</text>
+</g>
+<path fill="#d8eeec" d="M377 137h156v35H377ZM544 137h156v35H544ZM711 137h156v35H711ZM377 187h156v35H377ZM544 187h156v35H544ZM711 187h156v35H711ZM377 237h156v35H377ZM544 237h156v35H544ZM711 237h156v35H711ZM377 287h156v35H377ZM544 287h156v35H544Z"/>
+<rect x="711" y="287" width="156" height="35" fill="#ffddaa"/>
+<g fill="#00594d" font-weight="600">
+<text x="455" y="161">1 digit</text><text x="622" y="161">1 digit</text><text x="789" y="161">1 digit</text>
+<text x="455" y="211">1 digit</text><text x="622" y="211">1 digit</text><text x="789" y="211">1 digit</text>
+<text x="455" y="261">1 digit</text><text x="622" y="261">1 digit</text><text x="789" y="261">1 digit</text>
+<text x="455" y="311">1 digit</text><text x="622" y="311">1 digit</text><text x="789" y="311" fill="#753707">2 digits</text>
+</g>
+</g>
+<text x="25" y="363" font-size="16">The unit center is ±2 for c = 0 and ±1 for c = 1. The zero and unit centers force a root</text>
+<text x="25" y="388" font-size="16">of unity. The center at infinity cannot represent a finite ratio.</text>
+</g></svg>

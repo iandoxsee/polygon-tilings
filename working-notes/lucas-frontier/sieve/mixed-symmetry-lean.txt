@@ -1,0 +1,6 @@
+'MixedSymmetry.rotate_step' depends on axioms: [propext]
+'MixedSymmetry.mixed_identity' depends on axioms: [propext, Quot.sound]
+'MixedSymmetry.one_interval' depends on axioms: [propext, Quot.sound]
+'MixedSymmetry.endpoints' depends on axioms: [propext, Quot.sound]
+'MixedSymmetry.zero_constant' depends on axioms: [propext, Quot.sound]
+'MixedSymmetry.matched_interval' depends on axioms: [propext, Quot.sound]

@@ -1,5 +1,7 @@
 # What remains after sampling
 
+**Update.** The [eight universal positions](universal.md) now leave 20 of the original 28 additional tests under the arithmetic proof drafts. The reductions below record the earlier stages.
+
 Fix $P,Q$ as in the [sampling note](sample-boundary.md). A witness at $n$ is a first prime divisor of $U_n$ outside $P^2-4Q$ with odd valuation. Call an index covered if it works for every sample with positive stride supported on its prime factors. We want witnesses at **all** $n>30$ on the original sequence.
 
 ![The 28 additional tests land in just eight families.](sample-coverage.svg)
