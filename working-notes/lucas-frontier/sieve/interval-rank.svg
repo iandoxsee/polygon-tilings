@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="441" viewBox="0 0 850 441" role="img" aria-labelledby="title desc"><title id="title">Which positions identify a row?</title><desc id="desc">Modulo 1009, take steps 1, 47 and radii 115, 277. Apply both differences.</desc>
+<rect width="850" height="441" rx="16" fill="#f6f7f2"/>
+<g font-family="DejaVu Sans,sans-serif" fill="#17354b">
+<text x="28" y="42" text-anchor="start" fill="#17354b" font-size="24" font-weight="bold">Which positions identify a row?</text>
+<text x="28" y="76" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">Modulo 1009, take steps 1, 47 and radii 115, 277. Apply both differences.</text>
+<text x="290" y="119" text-anchor="middle" fill="#135750" font-size="18" font-weight="bold">Unique to one row</text>
+<text x="623" y="119" text-anchor="middle" fill="#963c1c" font-size="18" font-weight="bold">Shared positions</text>
+<text x="29" y="159" text-anchor="start" fill="#17354b" font-size="16" font-weight="bold">Multiplier</text>
+<text x="180" y="159" text-anchor="middle" fill="#17354b" font-size="15" font-weight="normal">x = 8</text>
+<rect x="150" y="175" width="60" height="42" rx="8" fill="#d1ebe1"/>
+<text x="180.0" y="202.65" text-anchor="middle" fill="#135750" font-size="19" font-weight="bold">1</text>
+<text x="67" y="203" text-anchor="middle" fill="#17354b" font-size="19" font-weight="bold">13</text>
+<rect x="150" y="223" width="60" height="42" rx="8" fill="#e5ebef"/>
+<text x="180.0" y="250.65" text-anchor="middle" fill="#17354b" font-size="19" font-weight="bold">0</text>
+<text x="67" y="251" text-anchor="middle" fill="#17354b" font-size="19" font-weight="bold">17</text>
+<rect x="150" y="271" width="60" height="42" rx="8" fill="#e5ebef"/>
+<text x="180.0" y="298.65" text-anchor="middle" fill="#17354b" font-size="19" font-weight="bold">0</text>
+<text x="67" y="299" text-anchor="middle" fill="#17354b" font-size="19" font-weight="bold">19</text>
+<rect x="150" y="319" width="60" height="42" rx="8" fill="#e5ebef"/>
+<text x="180.0" y="346.65" text-anchor="middle" fill="#17354b" font-size="19" font-weight="bold">0</text>
+<text x="67" y="347" text-anchor="middle" fill="#17354b" font-size="19" font-weight="bold">23</text>
+<text x="252" y="159" text-anchor="middle" fill="#17354b" font-size="15" font-weight="normal">x = 2</text>
+<rect x="222" y="175" width="60" height="42" rx="8" fill="#e5ebef"/>
+<text x="252.0" y="202.65" text-anchor="middle" fill="#17354b" font-size="19" font-weight="bold">0</text>
+<rect x="222" y="223" width="60" height="42" rx="8" fill="#d1ebe1"/>
+<text x="252.0" y="250.65" text-anchor="middle" fill="#135750" font-size="19" font-weight="bold">1</text>
+<rect x="222" y="271" width="60" height="42" rx="8" fill="#e5ebef"/>
+<text x="252.0" y="298.65" text-anchor="middle" fill="#17354b" font-size="19" font-weight="bold">0</text>
+<rect x="222" y="319" width="60" height="42" rx="8" fill="#e5ebef"/>
+<text x="252.0" y="346.65" text-anchor="middle" fill="#17354b" font-size="19" font-weight="bold">0</text>
+<text x="324" y="159" text-anchor="middle" fill="#17354b" font-size="15" font-weight="normal">x = 0</text>
+<rect x="294" y="175" width="60" height="42" rx="8" fill="#e5ebef"/>
+<text x="324.0" y="202.65" text-anchor="middle" fill="#17354b" font-size="19" font-weight="bold">0</text>
+<rect x="294" y="223" width="60" height="42" rx="8" fill="#e5ebef"/>
+<text x="324.0" y="250.65" text-anchor="middle" fill="#17354b" font-size="19" font-weight="bold">0</text>
+<rect x="294" y="271" width="60" height="42" rx="8" fill="#d1ebe1"/>
+<text x="324.0" y="298.65" text-anchor="middle" fill="#135750" font-size="19" font-weight="bold">1</text>
+<rect x="294" y="319" width="60" height="42" rx="8" fill="#e5ebef"/>
+<text x="324.0" y="346.65" text-anchor="middle" fill="#17354b" font-size="19" font-weight="bold">0</text>
+<text x="396" y="159" text-anchor="middle" fill="#17354b" font-size="15" font-weight="normal">x = 1</text>
+<rect x="366" y="175" width="60" height="42" rx="8" fill="#e5ebef"/>
+<text x="396.0" y="202.65" text-anchor="middle" fill="#17354b" font-size="19" font-weight="bold">0</text>
+<rect x="366" y="223" width="60" height="42" rx="8" fill="#e5ebef"/>
+<text x="396.0" y="250.65" text-anchor="middle" fill="#17354b" font-size="19" font-weight="bold">0</text>
+<rect x="366" y="271" width="60" height="42" rx="8" fill="#e5ebef"/>
+<text x="396.0" y="298.65" text-anchor="middle" fill="#17354b" font-size="19" font-weight="bold">0</text>
+<rect x="366" y="319" width="60" height="42" rx="8" fill="#d1ebe1"/>
+<text x="396.0" y="346.65" text-anchor="middle" fill="#135750" font-size="19" font-weight="bold">1</text>
+<text x="512" y="159" text-anchor="middle" fill="#17354b" font-size="15" font-weight="normal">x = 5</text>
+<rect x="482" y="175" width="60" height="42" rx="8" fill="#e5ebef"/>
+<text x="512.0" y="202.65" text-anchor="middle" fill="#17354b" font-size="19" font-weight="bold">0</text>
+<rect x="482" y="223" width="60" height="42" rx="8" fill="#f8e0d2"/>
+<text x="512.0" y="250.65" text-anchor="middle" fill="#963c1c" font-size="19" font-weight="bold">1</text>
+<rect x="482" y="271" width="60" height="42" rx="8" fill="#e5ebef"/>
+<text x="512.0" y="298.65" text-anchor="middle" fill="#17354b" font-size="19" font-weight="bold">0</text>
+<rect x="482" y="319" width="60" height="42" rx="8" fill="#f8e0d2"/>
+<text x="512.0" y="346.65" text-anchor="middle" fill="#963c1c" font-size="19" font-weight="bold">1</text>
+<text x="584" y="159" text-anchor="middle" fill="#17354b" font-size="15" font-weight="normal">x = 6</text>
+<rect x="554" y="175" width="60" height="42" rx="8" fill="#e5ebef"/>
+<text x="584.0" y="202.65" text-anchor="middle" fill="#17354b" font-size="19" font-weight="bold">0</text>
+<rect x="554" y="223" width="60" height="42" rx="8" fill="#f8e0d2"/>
+<text x="584.0" y="250.65" text-anchor="middle" fill="#963c1c" font-size="19" font-weight="bold">1</text>
+<rect x="554" y="271" width="60" height="42" rx="8" fill="#f8e0d2"/>
+<text x="584.0" y="298.65" text-anchor="middle" fill="#963c1c" font-size="19" font-weight="bold">1</text>
+<rect x="554" y="319" width="60" height="42" rx="8" fill="#e5ebef"/>
+<text x="584.0" y="346.65" text-anchor="middle" fill="#17354b" font-size="19" font-weight="bold">0</text>
+<text x="656" y="159" text-anchor="middle" fill="#17354b" font-size="15" font-weight="normal">x = 35</text>
+<rect x="626" y="175" width="60" height="42" rx="8" fill="#e5ebef"/>
+<text x="656.0" y="202.65" text-anchor="middle" fill="#17354b" font-size="19" font-weight="bold">0</text>
+<rect x="626" y="223" width="60" height="42" rx="8" fill="#e5ebef"/>
+<text x="656.0" y="250.65" text-anchor="middle" fill="#17354b" font-size="19" font-weight="bold">0</text>
+<rect x="626" y="271" width="60" height="42" rx="8" fill="#f8e0d2"/>
+<text x="656.0" y="298.65" text-anchor="middle" fill="#963c1c" font-size="19" font-weight="bold">1</text>
+<rect x="626" y="319" width="60" height="42" rx="8" fill="#f8e0d2"/>
+<text x="656.0" y="346.65" text-anchor="middle" fill="#963c1c" font-size="19" font-weight="bold">1</text>
+<text x="728" y="159" text-anchor="middle" fill="#17354b" font-size="15" font-weight="normal">x = 36</text>
+<rect x="698" y="175" width="60" height="42" rx="8" fill="#e5ebef"/>
+<text x="728.0" y="202.65" text-anchor="middle" fill="#17354b" font-size="19" font-weight="bold">0</text>
+<rect x="698" y="223" width="60" height="42" rx="8" fill="#f8e0d2"/>
+<text x="728.0" y="250.65" text-anchor="middle" fill="#963c1c" font-size="19" font-weight="bold">1</text>
+<rect x="698" y="271" width="60" height="42" rx="8" fill="#f8e0d2"/>
+<text x="728.0" y="298.65" text-anchor="middle" fill="#963c1c" font-size="19" font-weight="bold">1</text>
+<rect x="698" y="319" width="60" height="42" rx="8" fill="#e5ebef"/>
+<text x="728.0" y="346.65" text-anchor="middle" fill="#17354b" font-size="19" font-weight="bold">0</text>
+<text x="28" y="394" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">The first four columns form an identity matrix. No row is a sum of the others.</text>
+<text x="28" y="421" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">Only eight positions are shown. The count includes the coordinate zero.</text>
+</g></svg>

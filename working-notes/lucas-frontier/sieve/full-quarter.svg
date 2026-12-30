@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="348" viewBox="0 0 850 348" role="img" aria-labelledby="title desc"><title id="title">Two multipliers give different quarter counts</title><desc id="desc">Modulo 1,000,589, the eight divisors give these eight steps up to sign.</desc>
+<rect width="850" height="348" rx="16" fill="#f6f7f2"/>
+<g font-family="DejaVu Sans,sans-serif" fill="#17354b">
+<text x="28" y="42" text-anchor="start" fill="#17354b" font-size="24" font-weight="bold">Two multipliers give different quarter counts</text>
+<text x="28" y="76" text-anchor="start" fill="#17354b" font-size="17" font-weight="normal">Modulo 1,000,589, the eight divisors give these eight steps up to sign.</text>
+<text x="26" y="125" text-anchor="start" fill="#17354b" font-size="16" font-weight="bold">Step</text>
+<text x="124" y="125" text-anchor="middle" fill="#17354b" font-size="16" font-weight="normal">1</text>
+<rect x="90" y="145" width="68" height="48" rx="8" fill="#e5ebef"/>
+<text x="124.0" y="176.35" text-anchor="middle" fill="#17354b" font-size="21" font-weight="bold">0</text>
+<text x="27" y="176" text-anchor="start" fill="#17354b" font-size="18" font-weight="bold">× 1</text>
+<text x="790" y="176" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">Odd</text>
+<rect x="90" y="205" width="68" height="48" rx="8" fill="#e5ebef"/>
+<text x="124.0" y="236.35" text-anchor="middle" fill="#17354b" font-size="21" font-weight="bold">0</text>
+<text x="27" y="236" text-anchor="start" fill="#17354b" font-size="18" font-weight="bold">× 3</text>
+<text x="790" y="236" text-anchor="middle" fill="#17354b" font-size="17" font-weight="bold">Even</text>
+<text x="206" y="125" text-anchor="middle" fill="#17354b" font-size="16" font-weight="normal">1229</text>
+<rect x="172" y="145" width="68" height="48" rx="8" fill="#e5ebef"/>
+<text x="206.0" y="176.35" text-anchor="middle" fill="#17354b" font-size="21" font-weight="bold">0</text>
+<rect x="172" y="205" width="68" height="48" rx="8" fill="#e5ebef"/>
+<text x="206.0" y="236.35" text-anchor="middle" fill="#17354b" font-size="21" font-weight="bold">0</text>
+<text x="288" y="125" text-anchor="middle" fill="#17354b" font-size="16" font-weight="normal">1997</text>
+<rect x="254" y="145" width="68" height="48" rx="8" fill="#e5ebef"/>
+<text x="288.0" y="176.35" text-anchor="middle" fill="#17354b" font-size="21" font-weight="bold">0</text>
+<rect x="254" y="205" width="68" height="48" rx="8" fill="#e5ebef"/>
+<text x="288.0" y="236.35" text-anchor="middle" fill="#17354b" font-size="21" font-weight="bold">0</text>
+<text x="370" y="125" text-anchor="middle" fill="#17354b" font-size="16" font-weight="normal">2477</text>
+<rect x="336" y="145" width="68" height="48" rx="8" fill="#e5ebef"/>
+<text x="370.0" y="176.35" text-anchor="middle" fill="#17354b" font-size="21" font-weight="bold">0</text>
+<rect x="336" y="205" width="68" height="48" rx="8" fill="#e5ebef"/>
+<text x="370.0" y="236.35" text-anchor="middle" fill="#17354b" font-size="21" font-weight="bold">0</text>
+<text x="452" y="125" text-anchor="middle" fill="#17354b" font-size="16" font-weight="normal">42466</text>
+<rect x="418" y="145" width="68" height="48" rx="8" fill="#e5ebef"/>
+<text x="452.0" y="176.35" text-anchor="middle" fill="#17354b" font-size="21" font-weight="bold">0</text>
+<rect x="418" y="205" width="68" height="48" rx="8" fill="#e5ebef"/>
+<text x="452.0" y="236.35" text-anchor="middle" fill="#17354b" font-size="21" font-weight="bold">0</text>
+<text x="534" y="125" text-anchor="middle" fill="#17354b" font-size="16" font-weight="normal">56376</text>
+<rect x="500" y="145" width="68" height="48" rx="8" fill="#e5ebef"/>
+<text x="534.0" y="176.35" text-anchor="middle" fill="#17354b" font-size="21" font-weight="bold">0</text>
+<rect x="500" y="205" width="68" height="48" rx="8" fill="#e5ebef"/>
+<text x="534.0" y="236.35" text-anchor="middle" fill="#17354b" font-size="21" font-weight="bold">0</text>
+<text x="616" y="125" text-anchor="middle" fill="#17354b" font-size="16" font-weight="normal">245463</text>
+<rect x="582" y="145" width="68" height="48" rx="8" fill="#e5ebef"/>
+<text x="616.0" y="176.35" text-anchor="middle" fill="#17354b" font-size="21" font-weight="bold">0</text>
+<rect x="582" y="205" width="68" height="48" rx="8" fill="#d1ebe1"/>
+<text x="616.0" y="236.35" text-anchor="middle" fill="#135750" font-size="21" font-weight="bold">1</text>
+<text x="698" y="125" text-anchor="middle" fill="#17354b" font-size="16" font-weight="normal">453135</text>
+<rect x="664" y="145" width="68" height="48" rx="8" fill="#d1ebe1"/>
+<text x="698.0" y="176.35" text-anchor="middle" fill="#135750" font-size="21" font-weight="bold">1</text>
+<rect x="664" y="205" width="68" height="48" rx="8" fill="#d1ebe1"/>
+<text x="698.0" y="236.35" text-anchor="middle" fill="#135750" font-size="21" font-weight="bold">1</text>
+<text x="26" y="287" text-anchor="start" fill="#17354b" font-size="16" font-weight="normal">A 1 marks a multiple in the middle half of the circle. Negation leaves the test unchanged.</text>
+<text x="26" y="317" text-anchor="start" fill="#17354b" font-size="16" font-weight="normal">The inverse-slope symmetry would make the parity the same in both rows.</text>
+</g></svg>

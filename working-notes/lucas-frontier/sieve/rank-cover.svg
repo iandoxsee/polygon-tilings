@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="354" viewBox="0 0 860 354" role="img" aria-labelledby="t d">
+<title id="t">A basis must cover the union</title>
+<desc id="d">The three binary difference rows for multipliers 4, 5 and 6 at the prime 1009 have weights 8, 10 and 12, with a union of 24 positions.</desc>
+<rect width="860" height="354" rx="14" fill="#f4f7f9"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#17354b">
+<text x="28" y="43" font-size="23" font-weight="bold">A basis must cover the same positions</text>
+<text x="28" y="76" font-size="16">q = 1009, B = 3 and f marks 0 through 503. Empty columns are omitted.</text>
+<text x="28" y="123" font-size="17" font-weight="bold">i = 4</text><text x="755" y="123" font-size="16">8 hits</text>
+<rect x="105" y="101" width="22" height="31" rx="4" fill="#dce5eb"/>
+<rect x="131" y="101" width="22" height="31" rx="4" fill="#dce5eb"/>
+<rect x="157" y="101" width="22" height="31" rx="4" fill="#197268"/>
+<rect x="183" y="101" width="22" height="31" rx="4" fill="#dce5eb"/>
+<rect x="209" y="101" width="22" height="31" rx="4" fill="#dce5eb"/>
+<rect x="235" y="101" width="22" height="31" rx="4" fill="#197268"/>
+<rect x="261" y="101" width="22" height="31" rx="4" fill="#dce5eb"/>
+<rect x="287" y="101" width="22" height="31" rx="4" fill="#dce5eb"/>
+<rect x="313" y="101" width="22" height="31" rx="4" fill="#197268"/>
+<rect x="339" y="101" width="22" height="31" rx="4" fill="#dce5eb"/>
+<rect x="365" y="101" width="22" height="31" rx="4" fill="#dce5eb"/>
+<rect x="391" y="101" width="22" height="31" rx="4" fill="#197268"/>
+<rect x="417" y="101" width="22" height="31" rx="4" fill="#dce5eb"/>
+<rect x="443" y="101" width="22" height="31" rx="4" fill="#dce5eb"/>
+<rect x="469" y="101" width="22" height="31" rx="4" fill="#197268"/>
+<rect x="495" y="101" width="22" height="31" rx="4" fill="#dce5eb"/>
+<rect x="521" y="101" width="22" height="31" rx="4" fill="#dce5eb"/>
+<rect x="547" y="101" width="22" height="31" rx="4" fill="#197268"/>
+<rect x="573" y="101" width="22" height="31" rx="4" fill="#dce5eb"/>
+<rect x="599" y="101" width="22" height="31" rx="4" fill="#dce5eb"/>
+<rect x="625" y="101" width="22" height="31" rx="4" fill="#197268"/>
+<rect x="651" y="101" width="22" height="31" rx="4" fill="#dce5eb"/>
+<rect x="677" y="101" width="22" height="31" rx="4" fill="#dce5eb"/>
+<rect x="703" y="101" width="22" height="31" rx="4" fill="#197268"/>
+<text x="28" y="168" font-size="17" font-weight="bold">i = 5</text><text x="755" y="168" font-size="16">10 hits</text>
+<rect x="105" y="146" width="22" height="31" rx="4" fill="#dce5eb"/>
+<rect x="131" y="146" width="22" height="31" rx="4" fill="#197268"/>
+<rect x="157" y="146" width="22" height="31" rx="4" fill="#dce5eb"/>
+<rect x="183" y="146" width="22" height="31" rx="4" fill="#dce5eb"/>
+<rect x="209" y="146" width="22" height="31" rx="4" fill="#197268"/>
+<rect x="235" y="146" width="22" height="31" rx="4" fill="#dce5eb"/>
+<rect x="261" y="146" width="22" height="31" rx="4" fill="#197268"/>
+<rect x="287" y="146" width="22" height="31" rx="4" fill="#dce5eb"/>
+<rect x="313" y="146" width="22" height="31" rx="4" fill="#dce5eb"/>
+<rect x="339" y="146" width="22" height="31" rx="4" fill="#197268"/>
+<rect x="365" y="146" width="22" height="31" rx="4" fill="#dce5eb"/>
+<rect x="391" y="146" width="22" height="31" rx="4" fill="#197268"/>
+<rect x="417" y="146" width="22" height="31" rx="4" fill="#dce5eb"/>
+<rect x="443" y="146" width="22" height="31" rx="4" fill="#197268"/>
+<rect x="469" y="146" width="22" height="31" rx="4" fill="#dce5eb"/>
+<rect x="495" y="146" width="22" height="31" rx="4" fill="#dce5eb"/>
+<rect x="521" y="146" width="22" height="31" rx="4" fill="#197268"/>
+<rect x="547" y="146" width="22" height="31" rx="4" fill="#dce5eb"/>
+<rect x="573" y="146" width="22" height="31" rx="4" fill="#197268"/>
+<rect x="599" y="146" width="22" height="31" rx="4" fill="#dce5eb"/>
+<rect x="625" y="146" width="22" height="31" rx="4" fill="#dce5eb"/>
+<rect x="651" y="146" width="22" height="31" rx="4" fill="#197268"/>
+<rect x="677" y="146" width="22" height="31" rx="4" fill="#dce5eb"/>
+<rect x="703" y="146" width="22" height="31" rx="4" fill="#197268"/>
+<text x="28" y="213" font-size="17" font-weight="bold">i = 6</text><text x="755" y="213" font-size="16">12 hits</text>
+<rect x="105" y="191" width="22" height="31" rx="4" fill="#197268"/>
+<rect x="131" y="191" width="22" height="31" rx="4" fill="#dce5eb"/>
+<rect x="157" y="191" width="22" height="31" rx="4" fill="#dce5eb"/>
+<rect x="183" y="191" width="22" height="31" rx="4" fill="#197268"/>
+<rect x="209" y="191" width="22" height="31" rx="4" fill="#dce5eb"/>
+<rect x="235" y="191" width="22" height="31" rx="4" fill="#197268"/>
+<rect x="261" y="191" width="22" height="31" rx="4" fill="#dce5eb"/>
+<rect x="287" y="191" width="22" height="31" rx="4" fill="#197268"/>
+<rect x="313" y="191" width="22" height="31" rx="4" fill="#dce5eb"/>
+<rect x="339" y="191" width="22" height="31" rx="4" fill="#dce5eb"/>
+<rect x="365" y="191" width="22" height="31" rx="4" fill="#197268"/>
+<rect x="391" y="191" width="22" height="31" rx="4" fill="#197268"/>
+<rect x="417" y="191" width="22" height="31" rx="4" fill="#197268"/>
+<rect x="443" y="191" width="22" height="31" rx="4" fill="#dce5eb"/>
+<rect x="469" y="191" width="22" height="31" rx="4" fill="#dce5eb"/>
+<rect x="495" y="191" width="22" height="31" rx="4" fill="#197268"/>
+<rect x="521" y="191" width="22" height="31" rx="4" fill="#dce5eb"/>
+<rect x="547" y="191" width="22" height="31" rx="4" fill="#197268"/>
+<rect x="573" y="191" width="22" height="31" rx="4" fill="#dce5eb"/>
+<rect x="599" y="191" width="22" height="31" rx="4" fill="#197268"/>
+<rect x="625" y="191" width="22" height="31" rx="4" fill="#dce5eb"/>
+<rect x="651" y="191" width="22" height="31" rx="4" fill="#dce5eb"/>
+<rect x="677" y="191" width="22" height="31" rx="4" fill="#197268"/>
+<rect x="703" y="191" width="22" height="31" rx="4" fill="#197268"/>
+<text x="28" y="268" font-size="17" font-weight="bold">Union</text><text x="755" y="268" font-size="16">24 hits</text>
+<rect x="105" y="246" width="22" height="31" rx="4" fill="#ce7936"/>
+<rect x="131" y="246" width="22" height="31" rx="4" fill="#ce7936"/>
+<rect x="157" y="246" width="22" height="31" rx="4" fill="#ce7936"/>
+<rect x="183" y="246" width="22" height="31" rx="4" fill="#ce7936"/>
+<rect x="209" y="246" width="22" height="31" rx="4" fill="#ce7936"/>
+<rect x="235" y="246" width="22" height="31" rx="4" fill="#ce7936"/>
+<rect x="261" y="246" width="22" height="31" rx="4" fill="#ce7936"/>
+<rect x="287" y="246" width="22" height="31" rx="4" fill="#ce7936"/>
+<rect x="313" y="246" width="22" height="31" rx="4" fill="#ce7936"/>
+<rect x="339" y="246" width="22" height="31" rx="4" fill="#ce7936"/>
+<rect x="365" y="246" width="22" height="31" rx="4" fill="#ce7936"/>
+<rect x="391" y="246" width="22" height="31" rx="4" fill="#ce7936"/>
+<rect x="417" y="246" width="22" height="31" rx="4" fill="#ce7936"/>
+<rect x="443" y="246" width="22" height="31" rx="4" fill="#ce7936"/>
+<rect x="469" y="246" width="22" height="31" rx="4" fill="#ce7936"/>
+<rect x="495" y="246" width="22" height="31" rx="4" fill="#ce7936"/>
+<rect x="521" y="246" width="22" height="31" rx="4" fill="#ce7936"/>
+<rect x="547" y="246" width="22" height="31" rx="4" fill="#ce7936"/>
+<rect x="573" y="246" width="22" height="31" rx="4" fill="#ce7936"/>
+<rect x="599" y="246" width="22" height="31" rx="4" fill="#ce7936"/>
+<rect x="625" y="246" width="22" height="31" rx="4" fill="#ce7936"/>
+<rect x="651" y="246" width="22" height="31" rx="4" fill="#ce7936"/>
+<rect x="677" y="246" width="22" height="31" rx="4" fill="#ce7936"/>
+<rect x="703" y="246" width="22" height="31" rx="4" fill="#ce7936"/>
+<text x="28" y="323" font-size="16">The union has 24 positions. No row covers more than 12, so the rank is at least two.</text></g></svg>

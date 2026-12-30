@@ -273,6 +273,18 @@ A separate [analysis of sign orbits](sieve/orbit-rank.md) shows how few square r
 
 ![The signs of 677 miss all four rows.](sieve/trace-transfer.svg)
 
+**Keeping both signs under sampling.** For $Q\equiv2\bmod4$, [the full sign calculation](sieve/full-quarter.md) extends several unbounded families to every exponent on two, including some products of three and four odd primes with unrestricted positive exponents. Its [single-prime test](sieve/singleton-spectrum.md) can lose information, as the example at 17 shows.
+
+![Two parity counts disagree.](sieve/full-quarter.svg)
+
+![The two weight thresholds at 17.](sieve/singleton-spectrum.svg)
+
+**Toward removing the bound on the larger prime.** The [interval argument](sieve/interval-rank.md) and [sharper covering proof](sieve/rank-cover.md) show that a nonconstant sum of a fixed number of binary intervals modulo $q$ needs rank at least a constant times $\sqrt q$ under multiplicative shifts. The missing step for the Lucas application is a sufficiently small upper bound on the dimension allowed by the sign equations.
+
+![Four rows with unique coordinates.](sieve/interval-rank.svg)
+
+![A basis must cover the union.](sieve/rank-cover.svg)
+
 **Two odd primes, every positive exponent.** For $Q\equiv2\bmod4$, the [sparse difference draft](sieve/sparse-steps.md) covers $p^a q^b$ and $2p^a q^b$ above 30 for every odd prime pair $p<q\le104976$. It also gives a period criterion with no size cap. The finite check concerns the signs shared by all exponents.
 
 ![Counting partners on different lines.](sieve/sparse-steps.svg)
