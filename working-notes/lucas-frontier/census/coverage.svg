@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="284" viewBox="0 0 900 284" role="img" aria-labelledby="t desc">
+<title id="t">Eventual proof coverage among eligible Lucas pairs</title>
+<desc id="desc">61.63 percent covered including drafts. Of the remaining 933,750 pairs, 84.37 percent have real roots with P even and Q odd.</desc>
+<rect width="900" height="284" rx="10" fill="#f6f8fa"/>
+<g font-family="DejaVu Sans, sans-serif" font-size="16" fill="#172b40">
+<text x="28" y="37" font-weight="bold" font-size="20">Every sufficiently large index · 2,433,528 eligible pairs</text>
+<path fill="#08776d" d="M28 54h380.25v32H28z"/>
+<path fill="#3067a0" d="M408.25 54h137.66v32H408.25z"/>
+<path fill="#b85d09" d="M545.91 54h2.24v32H545.91z"/>
+<path fill="#cbd5e1" d="M548.15 54H872v32H548.15z"/>
+<text x="28" y="114" fill="#075e57">Lean 45.05%</text><text x="212" y="114" fill="#244f82">Granville adds 16.31%</text><text x="455" y="114" fill="#994500">Drafts add 0.27%</text><text x="710" y="114">Open 38.37%</text>
+<text x="28" y="170" font-weight="bold" font-size="20">What remains · 933,750 pairs</text>
+<path fill="#53677d" d="M28 188h712.12v32H28z"/>
+<path fill="#8d9db2" d="M740.12 188h85.53v32h-85.53z"/>
+<path fill="#cbd5e1" d="M825.65 188H872v32h-46.35z"/>
+<text x="28" y="250">Real, even P and odd Q 84.37%</text><text x="363" y="250">Real, 16 divides Q 10.13%</text><text x="692" y="250">Nonreal 5.49%</text>
+</g></svg>

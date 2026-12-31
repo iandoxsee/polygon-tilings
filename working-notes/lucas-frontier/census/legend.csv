@@ -1,0 +1,22 @@
+code,description,eventual,from_31,ordered_pairs
+Z,P or Q zero,out,out,4001
+G,nonzero and not coprime,out,out,1566468
+D,repeated roots or torsion ratio,out,out,4
+C,"nonreal roots, partial results only",partial,open,51276
+X,"real roots, even P and odd Q, partial only",partial,open,787848
+Y,"real roots, 16 divides Q, partial only",partial,open,94626
+A,odd P and Q,lean,lean,793534
+B,"4 divides Q, 16 does not, small cutoff",lean,lean,15806
+E,"4 divides Q, 16 does not, extended cutoff",lean,table+checks,15836
+F,"4 divides Q, 16 does not, eventual",lean,open,266230
+H,"positive higher square, small cutoff",lean,lean,118
+I,"positive higher square, extended cutoff",lean,table+checks,146
+J,"positive higher square, eventual",lean,open,4570
+W,"Lean eventual, Granville sample from 31",lean,published-transfer,14
+K,Granville Theorem 3,published,published,396934
+L,4 divides P and Q is a positive odd square,draft,draft,6384
+N,Pell conic and nine families,draft,draft,44
+S,sample of a Lean family,lean-transfer,lean-transfer,76
+T,"sample of a Lean family, eventual",lean-transfer,open,36
+U,sample of Granville Theorem 3,published-transfer,published-transfer,10
+V,sample of a research draft,draft-transfer,draft-transfer,40
