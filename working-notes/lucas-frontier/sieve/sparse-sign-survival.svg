@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="306" viewBox="0 0 940 306" role="img" aria-labelledby="title desc">
+<title id="title">A genuine exception to independent signs</title><desc id="desc">At modulus 27 the labels 1, 8 and 10 reduce to the same opposite pair modulo 9.</desc>
+<rect width="940" height="306" fill="#f1f6fa" rx="16"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#16324a">
+<text x="28" y="42" font-size="25" text-anchor="start" font-weight="bold">A genuine exception to independent signs</text>
+<text x="28" y="76" font-size="18" text-anchor="start" font-weight="normal">At modulus 27 the labels 1, 8 and 10 reduce to the same opposite pair modulo 9.</text>
+<text x="250" y="108" font-size="16" text-anchor="middle" font-weight="normal">1</text>
+<rect x="216" y="118" width="68" height="29" rx="6" fill="#a2e1ce"/>
+<text x="250" y="140" font-size="21" text-anchor="middle" font-weight="normal">+</text>
+<rect x="216" y="151" width="68" height="29" rx="6" fill="#a2e1ce"/>
+<text x="250" y="173" font-size="21" text-anchor="middle" font-weight="normal">+</text>
+<rect x="216" y="184" width="68" height="29" rx="6" fill="#f8d8ac"/>
+<text x="250" y="206" font-size="21" text-anchor="middle" font-weight="normal">−</text>
+<rect x="216" y="217" width="68" height="29" rx="6" fill="#efb979"/>
+<text x="250" y="239" font-size="21" text-anchor="middle" font-weight="normal">−</text>
+<text x="326" y="108" font-size="16" text-anchor="middle" font-weight="normal">2</text>
+<rect x="292" y="118" width="68" height="29" rx="6" fill="#a2e1ce"/>
+<text x="326" y="140" font-size="21" text-anchor="middle" font-weight="normal">+</text>
+<rect x="292" y="151" width="68" height="29" rx="6" fill="#f8d8ac"/>
+<text x="326" y="173" font-size="21" text-anchor="middle" font-weight="normal">−</text>
+<rect x="292" y="184" width="68" height="29" rx="6" fill="#a2e1ce"/>
+<text x="326" y="206" font-size="21" text-anchor="middle" font-weight="normal">+</text>
+<rect x="292" y="217" width="68" height="29" rx="6" fill="#efb979"/>
+<text x="326" y="239" font-size="21" text-anchor="middle" font-weight="normal">−</text>
+<text x="402" y="108" font-size="16" text-anchor="middle" font-weight="normal">4</text>
+<rect x="368" y="118" width="68" height="29" rx="6" fill="#a2e1ce"/>
+<text x="402" y="140" font-size="21" text-anchor="middle" font-weight="normal">+</text>
+<rect x="368" y="151" width="68" height="29" rx="6" fill="#a2e1ce"/>
+<text x="402" y="173" font-size="21" text-anchor="middle" font-weight="normal">+</text>
+<rect x="368" y="184" width="68" height="29" rx="6" fill="#f8d8ac"/>
+<text x="402" y="206" font-size="21" text-anchor="middle" font-weight="normal">−</text>
+<rect x="368" y="217" width="68" height="29" rx="6" fill="#efb979"/>
+<text x="402" y="239" font-size="21" text-anchor="middle" font-weight="normal">−</text>
+<text x="478" y="108" font-size="16" text-anchor="middle" font-weight="normal">5</text>
+<rect x="444" y="118" width="68" height="29" rx="6" fill="#a2e1ce"/>
+<text x="478" y="140" font-size="21" text-anchor="middle" font-weight="normal">+</text>
+<rect x="444" y="151" width="68" height="29" rx="6" fill="#f8d8ac"/>
+<text x="478" y="173" font-size="21" text-anchor="middle" font-weight="normal">−</text>
+<rect x="444" y="184" width="68" height="29" rx="6" fill="#a2e1ce"/>
+<text x="478" y="206" font-size="21" text-anchor="middle" font-weight="normal">+</text>
+<rect x="444" y="217" width="68" height="29" rx="6" fill="#efb979"/>
+<text x="478" y="239" font-size="21" text-anchor="middle" font-weight="normal">−</text>
+<text x="554" y="108" font-size="16" text-anchor="middle" font-weight="normal">7</text>
+<rect x="520" y="118" width="68" height="29" rx="6" fill="#a2e1ce"/>
+<text x="554" y="140" font-size="21" text-anchor="middle" font-weight="normal">+</text>
+<rect x="520" y="151" width="68" height="29" rx="6" fill="#a2e1ce"/>
+<text x="554" y="173" font-size="21" text-anchor="middle" font-weight="normal">+</text>
+<rect x="520" y="184" width="68" height="29" rx="6" fill="#f8d8ac"/>
+<text x="554" y="206" font-size="21" text-anchor="middle" font-weight="normal">−</text>
+<rect x="520" y="217" width="68" height="29" rx="6" fill="#efb979"/>
+<text x="554" y="239" font-size="21" text-anchor="middle" font-weight="normal">−</text>
+<text x="630" y="108" font-size="16" text-anchor="middle" font-weight="normal">8</text>
+<rect x="596" y="118" width="68" height="29" rx="6" fill="#a2e1ce"/>
+<text x="630" y="140" font-size="21" text-anchor="middle" font-weight="normal">+</text>
+<rect x="596" y="151" width="68" height="29" rx="6" fill="#f8d8ac"/>
+<text x="630" y="173" font-size="21" text-anchor="middle" font-weight="normal">−</text>
+<rect x="596" y="184" width="68" height="29" rx="6" fill="#a2e1ce"/>
+<text x="630" y="206" font-size="21" text-anchor="middle" font-weight="normal">+</text>
+<rect x="596" y="217" width="68" height="29" rx="6" fill="#efb979"/>
+<text x="630" y="239" font-size="21" text-anchor="middle" font-weight="normal">−</text>
+<text x="706" y="108" font-size="16" text-anchor="middle" font-weight="normal">10</text>
+<rect x="672" y="118" width="68" height="29" rx="6" fill="#f8d8ac"/>
+<text x="706" y="140" font-size="21" text-anchor="middle" font-weight="normal">−</text>
+<rect x="672" y="151" width="68" height="29" rx="6" fill="#a2e1ce"/>
+<text x="706" y="173" font-size="21" text-anchor="middle" font-weight="normal">+</text>
+<rect x="672" y="184" width="68" height="29" rx="6" fill="#a2e1ce"/>
+<text x="706" y="206" font-size="21" text-anchor="middle" font-weight="normal">+</text>
+<rect x="672" y="217" width="68" height="29" rx="6" fill="#efb979"/>
+<text x="706" y="239" font-size="21" text-anchor="middle" font-weight="normal">−</text>
+<text x="782" y="108" font-size="16" text-anchor="middle" font-weight="normal">11</text>
+<rect x="748" y="118" width="68" height="29" rx="6" fill="#f8d8ac"/>
+<text x="782" y="140" font-size="21" text-anchor="middle" font-weight="normal">−</text>
+<rect x="748" y="151" width="68" height="29" rx="6" fill="#a2e1ce"/>
+<text x="782" y="173" font-size="21" text-anchor="middle" font-weight="normal">+</text>
+<rect x="748" y="184" width="68" height="29" rx="6" fill="#a2e1ce"/>
+<text x="782" y="206" font-size="21" text-anchor="middle" font-weight="normal">+</text>
+<rect x="748" y="217" width="68" height="29" rx="6" fill="#efb979"/>
+<text x="782" y="239" font-size="21" text-anchor="middle" font-weight="normal">−</text>
+<text x="858" y="108" font-size="16" text-anchor="middle" font-weight="normal">13</text>
+<rect x="824" y="118" width="68" height="29" rx="6" fill="#f8d8ac"/>
+<text x="858" y="140" font-size="21" text-anchor="middle" font-weight="normal">−</text>
+<rect x="824" y="151" width="68" height="29" rx="6" fill="#a2e1ce"/>
+<text x="858" y="173" font-size="21" text-anchor="middle" font-weight="normal">+</text>
+<rect x="824" y="184" width="68" height="29" rx="6" fill="#a2e1ce"/>
+<text x="858" y="206" font-size="21" text-anchor="middle" font-weight="normal">+</text>
+<rect x="824" y="217" width="68" height="29" rx="6" fill="#efb979"/>
+<text x="858" y="239" font-size="21" text-anchor="middle" font-weight="normal">−</text>
+<text x="29" y="140" font-size="17" text-anchor="start" font-weight="normal">Label 1</text>
+<text x="29" y="173" font-size="17" text-anchor="start" font-weight="normal">Label 8</text>
+<text x="29" y="206" font-size="17" text-anchor="start" font-weight="normal">Label 10</text>
+<text x="29" y="239" font-size="17" text-anchor="start" font-weight="bold">Product</text>
+<text x="28" y="281" font-size="17" text-anchor="start" font-weight="normal">The three signs vary, but every product is negative. The proof classifies such short relations.</text>
+</g></svg>

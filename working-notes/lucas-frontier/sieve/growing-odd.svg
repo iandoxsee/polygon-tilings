@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="306" viewBox="0 0 940 306" role="img" aria-labelledby="title desc">
+<title id="title">How a single divisor isolates an odd count</title><desc id="desc">Take M = 15 and q = 61. For a cutoff at 4, the first divisor above it is 5.</desc>
+<rect width="940" height="306" fill="#f1f6fa" rx="16"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#16324a">
+<text x="28" y="42" font-size="25" text-anchor="start" font-weight="bold">How a single divisor isolates an odd count</text>
+<text x="28" y="76" font-size="18" text-anchor="start" font-weight="normal">Take M = 15 and q = 61. For a cutoff at 4, the first divisor above it is 5.</text>
+<text x="118" y="115" font-size="17" text-anchor="middle" font-weight="bold">Divisor d</text>
+<text x="295" y="115" font-size="17" text-anchor="middle" font-weight="bold">1</text>
+<rect x="223" y="131" width="144" height="96" rx="6" fill="#dbe5f2"/>
+<text x="295" y="170" font-size="24" text-anchor="middle" font-weight="bold">20</text>
+<text x="295" y="206" font-size="17" text-anchor="middle" font-weight="normal">Outside</text>
+<text x="472" y="115" font-size="17" text-anchor="middle" font-weight="bold">3</text>
+<rect x="400" y="131" width="144" height="96" rx="6" fill="#a9e3d0"/>
+<text x="472" y="170" font-size="24" text-anchor="middle" font-weight="bold">1</text>
+<text x="472" y="206" font-size="17" text-anchor="middle" font-weight="normal">Inside</text>
+<text x="649" y="115" font-size="17" text-anchor="middle" font-weight="bold">5</text>
+<rect x="577" y="131" width="144" height="96" rx="6" fill="#dbe5f2"/>
+<text x="649" y="170" font-size="24" text-anchor="middle" font-weight="bold">22</text>
+<text x="649" y="206" font-size="17" text-anchor="middle" font-weight="normal">Outside</text>
+<text x="826" y="115" font-size="17" text-anchor="middle" font-weight="bold">15</text>
+<rect x="754" y="131" width="144" height="96" rx="6" fill="#dbe5f2"/>
+<text x="826" y="170" font-size="24" text-anchor="middle" font-weight="bold">5</text>
+<text x="826" y="206" font-size="17" text-anchor="middle" font-weight="normal">Outside</text>
+<text x="118" y="167" font-size="17" text-anchor="middle" font-weight="normal">Distance of d/3</text>
+<text x="118" y="193" font-size="17" text-anchor="middle" font-weight="normal">modulo 61</text>
+<text x="28" y="281" font-size="17" text-anchor="start" font-weight="normal">Only 3/3 lands in the interval. That single hit makes the sum odd.</text>
+</g></svg>

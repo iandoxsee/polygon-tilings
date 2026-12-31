@@ -6,6 +6,32 @@ In the Lucas sequence $U_0=0$, $U_1=1$, $U_{n+2}=PU_{n+1}-QU_n$, ask whether a p
 
 An old prime can occur again. A new prime with an odd exponent cannot be cancelled by multiplying by earlier terms. This explains the link to square products. The original [Lean theorem](../lean/proof.md) gives a witness at **every** $n\ge13$ when both coefficients are odd and $P^2>4Q$. Here we investigate what survives when we leave that setting.
 
+**One test for every exponent of the largest prime** · [Proof draft](sieve/growing-odd.md) · [Lean divisor lemma](sieve/DivisorWindow.lean) · [Checks](sieve/audit_growing_odd.py)
+
+At $n=2^a M q^e$ with odd squarefree $M>1$, the test uses only the sign rank at the prime $q$. Full rank and $q>4M$ suffice. For example one calculation covers all positive powers of 5003 alongside $3\cdot5\cdot7\cdot11$, with any power of two. The witness statement here assumes nonreal roots, $P$ even or $4\mid Q$, and the size condition in the draft.
+
+![A single divisor gives an odd count](sieve/growing-odd.svg)
+
+**Independent prime powers** · [Proof and coefficient bounds](sieve/odd-rays.md) · [Lean endpoint](sieve/OddDescent.lean) · [Lean telescoping](sieve/OddTelescope.lean) · [Certificate](sieve/audit_odd_rays.py)
+
+A smallest missed odd modulus on a fixed support needs at most one repeated prime. Periodic calculations now handle all exponent combinations on the 57 supports containing at least two of the six odd primes through 17 and no other odd primes. The proof extends the earlier doubling argument to odd indices and even first coefficients.
+
+![Two lower tests force a common endpoint](sieve/odd-rays.svg)
+
+**Equal columns are enough** · [Proof](sieve/column-derivative.md) · [Lean weighted sum](sieve/ColumnDerivative.lean) · [Checks](sieve/audit_column_derivative.py)
+
+A second comparison lets two nonzero sign contributions cancel. At the nonsquarefree levels 1421 and 2107, the same short calculation tests arbitrarily many outside primes, subject to one residue condition per prime. It covers both real and nonreal roots for the stated coefficients.
+
+![The sign contribution cancels at 1421](sieve/column-derivative.svg)
+
+**Which short products can have constant sign?** · [Proof and Lucas application](sieve/sparse-sign-survival.md) · [Small exceptions](sieve/check_sign_torus.py)
+
+For a fixed sine multiplier that is an odd prime, a new argument classifies the bounded products that can keep one sign at sufficiently large moduli. It also gives [eventual separation on fixed odd supports](sieve/odd-rays.md#6-why-only-finitely-many-odd-moduli-can-fail-on-any-fixed-support). The argument has no explicit cutoff.
+
+![At 27, three signs vary while their product stays negative](sieve/sparse-sign-survival.svg)
+
+These four research drafts were developed with extensive use of Astra 6.3. The linked Lean files verify specific implications. The broader arguments still require independent review.
+
 **When the coefficient brings in an extra prime** · [Two sign columns](sieve/outside-pair.md) · [Lean linear step](sieve/OutsidePair.lean) · [Seven certificates](sieve/audit_outside.py)
 
 For example, at $Q=92$ the earlier argument needed twice an odd multiple of 23. Two columns now give index 29 for every eligible $P$ and many odd multiples of 29 without 23. The proof still needs a passing test and must allow for the largest prime of the index returning. These are research drafts awaiting review, developed with extensive use of Astra 6.3.

@@ -1,73 +1,58 @@
-import Mathlib.Tactic.Ring
+import Mathlib.Data.Nat.GCD.Basic
+import Mathlib.Data.Nat.ModEq
+/-! The lower cutoffs must agree on one branch. Ian Doxsee used Astra 6.3 extensively. -/
 namespace FirstPrimes.OddDescent
 
-theorem descend (F : ℕ → ℕ → Prop) (N : ℕ)
-    (swap : ∀ a b, 0 < a → a ≤ N → 0 < b → b ≤ N → a%2 ≠ b%2 →
-      (F a b ↔ F b a))
-    (fold : ∀ a b c, a ≤ N → 0 < b → b ≤ N → c ≤ N →
-      a%2 ≠ b%2 → (c = a - 2*b ∧ 2*b ≤ a ∨ c = 2*b-a ∧ a ≤ 2*b) →
-      (F a b ↔ F c b))
-    (start : ∀ b, 0 < b → b ≤ N → b%2 = 1 → F 0 b)
-    (a b : ℕ) (ha : a ≤ N) (hb : 0 < b) (hbn : b ≤ N)
-    (opp : a%2 ≠ b%2) : F a b := by
-  by_cases z : a = 0
-  · subst a
-    exact start b hb hbn (by omega)
-  by_cases h : a < b
-  · apply (swap _ _ (by omega) ha hb hbn opp).mpr
-    exact descend F N swap fold start b a hbn (by omega) ha (Ne.symm opp)
-  let c := if 2*b ≤ a then a-2*b else 2*b-a
-  have hc : c < a := by unfold c; split <;> omega
-  have cp : c%2 = a%2 := by unfold c; split <;> omega
-  apply (fold a b c ha hb hbn (by omega) opp (by unfold c; split <;> omega)).mpr
-  exact descend F N swap fold start c b (by omega) hb hbn (by omega)
-termination_by (a+b,b)
-decreasing_by all_goals omega
+def edge (d k : ℕ) : Prop := d ∣ k ∨ d ∣ k+1 ∨ d ∣ 2*k+1
 
-#print axioms descend
-end FirstPrimes.OddDescent
+private theorem forbid {a b t x y : ℕ} (ta : t ∣ a) (tb : t ∣ b)
+    (ht : 1 < t) (ax : a ∣ x) (by' : b ∣ y)
+    (diff : y = x+1 ∨ x = y+1 ∨ y = 2*x+1 ∨ 2*x = y+1) : False := by
+  have u := ta.trans ax
+  have v := tb.trans by'
+  have w := dvd_mul_of_dvd_right u 2
+  have ne : ¬ t ∣ 1 := by simpa using (show t ≠ 1 by omega)
+  rcases diff with e|e|e|e
+  · exact ne ((Nat.dvd_add_right u).mp (e ▸ v : t ∣ x+1))
+  · exact ne ((Nat.dvd_add_right v).mp (e ▸ u : t ∣ y+1))
+  · exact ne ((Nat.dvd_add_right w).mp (e ▸ v : t ∣ 2*x+1))
+  · exact ne ((Nat.dvd_add_right v).mp (e ▸ w : t ∣ y+1))
 
-namespace FirstPrimes.OddDescent
+theorem combine {a b t k : ℕ} (ht : 1 < t) (cop : a.Coprime b)
+    (u : edge (a*t) k) (v : edge (b*t) k) : edge (a*b*t) k := by
+  have join : ∀ x : ℕ, a*t ∣ x → b*t ∣ x → a*b*t ∣ x := by
+    intro x h1 h2
+    obtain ⟨w,rfl⟩ := (dvd_mul_left t a).trans h1
+    rw [Nat.mul_comm a t] at h1
+    rw [Nat.mul_comm b t] at h2
+    rw [Nat.mul_comm (a*b) t]
+    have h : 0 < t := by omega
+    exact mul_dvd_mul_left _ (cop.mul_dvd_of_dvd_of_dvd
+      (Nat.dvd_of_mul_dvd_mul_left h h1) (Nat.dvd_of_mul_dvd_mul_left h h2))
+  unfold edge at *
+  rcases u with u|u|u <;> rcases v with v|v|v
+  · exact Or.inl (join _ u v)
+  · exact (forbid (dvd_mul_left t a) (dvd_mul_left t b) ht u v (by omega)).elim
+  · exact (forbid (dvd_mul_left t a) (dvd_mul_left t b) ht u v (by omega)).elim
+  · exact (forbid (dvd_mul_left t a) (dvd_mul_left t b) ht u v (by omega)).elim
+  · exact Or.inr (Or.inl (join _ u v))
+  · exact (forbid (dvd_mul_left t a) (dvd_mul_left t b) ht u v (by omega)).elim
+  · exact (forbid (dvd_mul_left t b) (dvd_mul_left t a) ht v u (by omega)).elim
+  · exact (forbid (dvd_mul_left t b) (dvd_mul_left t a) ht v u (by omega)).elim
+  · exact Or.inr (Or.inr (join _ u v))
 
--- Distances at a complementary pair of edges on the odd triangle.
-theorem complement (a c b A C R H : ℤ) (sum : a+c = b)
-    (tie : 2*a ≠ b) (hp : 0 < H)
-    (hA : -H < 2*(A-R) - (2*a-b)*H ∧ 2*(A-R) - (2*a-b)*H < H)
-    (hC : -H < 2*(C-R) - (2*c-b)*H ∧ 2*(C-R) - (2*c-b)*H < H) :
-    (A ≤ R ↔ R < C) := by
-  have he : (2*c-b)*H = -((2*a-b)*H) := by rw [show 2*c-b = -(2*a-b) by omega, neg_mul]
-  rcases lt_or_gt_of_ne tie with h | h
-  · have := Int.mul_le_mul_of_nonneg_right (show 2*a-b ≤ -1 by omega) (show 0 ≤ H by omega)
-    rw [neg_one_mul] at this
+theorem endpoint {a b t k : ℕ} (ht : 1 < t) (cop : a.Coprime b)
+    (u : edge (a*t) k) (v : edge (b*t) k) (bound : 2*k < a*b*t) :
+    k = 0 ∨ 2*k+1 = a*b*t := by
+  rcases combine ht cop u v with h|h|h
+  · by_cases z : k = 0
+    · exact Or.inl z
+    have := Nat.le_of_dvd (by omega) h
     omega
-  · have := Int.mul_le_mul_of_nonneg_right (show 1 ≤ 2*a-b by omega) (show 0 ≤ H by omega)
-    rw [one_mul] at this
+  · have := Nat.le_of_dvd (by omega) h
+    omega
+  · have := Nat.le_of_dvd (by omega) h
     omega
 
-#print axioms complement
-end FirstPrimes.OddDescent
-
-namespace FirstPrimes.OddDescent
-
--- No hit between odd representatives with multipliers of opposite parity.
-theorem nohit (a b x y m X N : ℕ) (ha : a ≤ N) (hb : b ≤ N)
-    (hx : x ≤ X) (hy : y ≤ X) (hxo : x%2 = 1) (hyo : y%2 = 1)
-    (par : a%2 ≠ b%2) (size : 2*N*X < m) :
-    ¬ ((a*x)%m = (b*y)%m ∨ (a*x+b*y)%m = 0) := by
-  have h := Nat.mul_le_mul ha hx
-  have g := Nat.mul_le_mul hb hy
-  rw [Nat.mul_assoc] at size
-  have hne : a*x ≠ b*y := by
-    intro e
-    apply par
-    have f : (a*x)%2 = (b*y)%2 := congrArg (fun i => i%2) e
-    rw [Nat.mul_mod a, Nat.mul_mod b, hxo, hyo, Nat.mul_one, Nat.mul_one,
-        Nat.mod_mod, Nat.mod_mod] at f
-    exact f
-  rw [Nat.mod_eq_of_lt (show a*x < m by omega),
-      Nat.mod_eq_of_lt (show b*y < m by omega),
-      Nat.mod_eq_of_lt (show a*x+b*y < m by omega)]
-  omega
-
-#print axioms nohit
+#print axioms endpoint
 end FirstPrimes.OddDescent

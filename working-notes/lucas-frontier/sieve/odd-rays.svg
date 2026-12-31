@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="306" viewBox="0 0 940 306" role="img" aria-labelledby="title desc">
+<title id="title">One cutoff, two shorter tests</title><desc id="desc">At 225 = 3² × 5², reducing by either repeated prime preserves the same prime support.</desc>
+<rect width="940" height="306" fill="#f1f6fa" rx="16"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#16324a">
+<text x="28" y="42" font-size="25" text-anchor="start" font-weight="bold">One cutoff, two shorter tests</text>
+<text x="28" y="76" font-size="18" text-anchor="start" font-weight="normal">At 225 = 3² × 5², reducing by either repeated prime preserves the same prime support.</text>
+<rect x="28" y="116" width="250" height="96" rx="6" fill="#dbe5f2"/>
+<text x="153" y="154" font-size="20" text-anchor="middle" font-weight="bold">Test at 75</text>
+<text x="153" y="188" font-size="17" text-anchor="middle" font-weight="normal">Remove one 3</text>
+<rect x="345" y="116" width="250" height="96" rx="6" fill="#ace1cd"/>
+<text x="470" y="154" font-size="20" text-anchor="middle" font-weight="bold">Agreement at 15</text>
+<text x="470" y="188" font-size="17" text-anchor="middle" font-weight="normal">Same endpoint choice</text>
+<rect x="662" y="116" width="250" height="96" rx="6" fill="#dbe5f2"/>
+<text x="787" y="154" font-size="20" text-anchor="middle" font-weight="bold">Test at 45</text>
+<text x="787" y="188" font-size="17" text-anchor="middle" font-weight="normal">Remove one 5</text>
+<text x="311" y="174" font-size="29" text-anchor="middle" font-weight="normal">→</text>
+<text x="629" y="174" font-size="29" text-anchor="middle" font-weight="normal">←</text>
+<text x="28" y="281" font-size="17" text-anchor="start" font-weight="normal">The two lower tests must choose the same branch. Together they force an endpoint at 225.</text>
+</g></svg>
