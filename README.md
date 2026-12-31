@@ -24,6 +24,12 @@ At every Fibonacci index from 13 onward, some prime appears for the first time w
 
 ![Two example indices lead to one parity contradiction](working-notes/fibonacci/unrestricted.svg)
 
+**Lucas sequences · Exact square criterion** · [Proof and example](working-notes/lucas-frontier/sieve/square-criterion.md) · [Lean equivalence](working-notes/lucas-frontier/sieve/SquareRelations.lean) · [Lattice argument](working-notes/lucas-frontier/sieve/lattice-digit.md) · [Rebuild 38 modules](working-notes/lucas-frontier/sieve/verify_lattice.sh)
+
+For coprime coefficients with $P^2>4Q$ and $4\mid Q$, Lean proves that a witness is missing at any given $n>3$ exactly when $|U_n|$ can be multiplied by a set of distinct earlier absolute terms at proper divisors of $n$ to make a square. This test covers every index factorization. The separate lattice proof of the eventual cutoffs still needs an arithmetic construction in Lean.
+
+![A missing witness produces a square product at index four.](working-notes/lucas-frontier/sieve/square-criterion.svg)
+
 **Lucas sequences · Consecutive cutoffs and Lean verification** · [Proof draft](working-notes/lucas-frontier/sieve/split-four.md) · [Additional families and proof map](working-notes/lucas-frontier/sieve/cutoff-lean.md) · [Lean statement](working-notes/lucas-frontier/sieve/SplitFamilies.lean) · [Rebuild](working-notes/lucas-frontier/sieve/verify_cutoff_proof.sh) · [Nonreal roots](working-notes/lucas-frontier/sieve/full-columns.md)
 
 For coprime coefficients with positive discriminant and exactly two or three factors of 2 in $Q$, the draft gives a calculable threshold beyond which every term has a new prime outside the discriminant to odd order. For odd $u$, the split-factor argument gives every index from 13 for $Q=4u^2$ or $12u^2$, from 25 for $Q=8u^2$ or $24u^2$, and from 31 for $Q=28u^2$. A [separate Lehmer argument](working-notes/lucas-frontier/sieve/lehmer-even.md) gives 5 for $Q=4u^2$. The first four families have Lean proofs of the trace contradictions. **The arithmetic implication from a Lucas failure to the trace equations remains open in Lean.**
