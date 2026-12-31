@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 338" role="img" aria-labelledby="title desc">
+<title id="title">Two sign patterns and one common binary reading</title>
+<desc id="desc">For P equal to 1, Q equal to 4, and N equal to 9, the two factors have opposite signs at the first and last embeddings only. Both have the same binary reading. The three answers differ.</desc>
+<rect width="960" height="338" rx="18" fill="#f3f7fc"/>
+<g font-family="system-ui,sans-serif" fill="#163147">
+<text x="36" y="43" font-size="25" font-weight="700">One index, two factors</text>
+<text x="36" y="76" font-size="18">P = 1, Q = 4, n = 9. The factors are 1 ± 4 cos(2πj/9).</text>
+<g text-anchor="middle">
+<g font-size="17" fill="#405c71">
+<text x="133" y="119">Factor</text><text x="295" y="119">j = 1</text><text x="418" y="119">j = 2</text><text x="541" y="119">j = 4</text><text x="771" y="119">Binary reading</text>
+</g>
+<g fill="#d9eee8"><rect x="238" y="133" width="114" height="46" rx="8"/><rect x="361" y="133" width="114" height="46" rx="8"/><rect x="361" y="186" width="114" height="46" rx="8"/><rect x="484" y="186" width="114" height="46" rx="8"/></g>
+<g fill="#f9dfce"><rect x="484" y="133" width="114" height="46" rx="8"/><rect x="238" y="186" width="114" height="46" rx="8"/></g>
+<g fill="#e2e6f8"><rect x="646" y="133" width="250" height="46" rx="8"/><rect x="646" y="186" width="250" height="46" rx="8"/></g>
+<g font-size="22" font-weight="600"><text x="133" y="164">A₊</text><text x="133" y="217">A₋</text><text x="295" y="164">+</text><text x="418" y="164">+</text><text x="541" y="164">−</text><text x="295" y="217">−</text><text x="418" y="217">+</text><text x="541" y="217">+</text><text x="771" y="164">η₁</text><text x="771" y="217">η₁</text></g>
+<path stroke="#a8b8ca" d="M36 246H920"/>
+<g font-size="19" font-weight="600"><text x="133" y="276">Different signs?</text><text x="295" y="276">Yes</text><text x="418" y="276">No</text><text x="541" y="276">Yes</text><text x="771" y="276">Same digit cancels</text></g>
+</g>
+<text x="36" y="316" font-size="17">A missing witness would force all three answers to agree. Here 19 first appears at index 9.</text>
+</g></svg>

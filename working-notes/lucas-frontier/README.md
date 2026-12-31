@@ -6,6 +6,12 @@ In the Lucas sequence $U_0=0$, $U_1=1$, $U_{n+2}=PU_{n+1}-QU_n$, ask whether a p
 
 An old prime can occur again. A new prime with an odd exponent cannot be cancelled by multiplying by earlier terms. This explains the link to square products. The original [Lean theorem](../lean/proof.md) gives a witness at **every** $n\ge13$ when both coefficients are odd and $P^2>4Q$. Here we investigate what survives when we leave that setting.
 
+**When a single index gives two comparisons** · [Proof draft](sieve/internal-pair.md) · [Three Lean implications](sieve/InternalPair.lean) · [Exact finite cases and recurrence checks](sieve/audit_internal.py)
+
+For $Q=4u^2$ with $u$ odd, the new argument gives a witness at **every odd index from 9**, including for nonreal roots. The general rule in the draft also covers nonsquare coefficients at specified indices. It uses the equal binary readings of two factors to recover an interval of real signs, then tests the two constant possibilities separately. The new proof awaits independent review and is only partially formalized. Ian Doxsee used Astra 6.3 extensively.
+
+![Two sign comparisons at index nine for P equal to one and Q equal to four](sieve/internal-pair.svg)
+
 **Even first coefficients · Real and nonreal roots** · [Real-root progression](twisted-quarter.md) · [Two witnesses for nonreal roots](sieve/norm-cells.md) · [Trace calculation for both](sieve/trace-depth.md) · [Lean implications](sieve/TwinReturn.lean)
 
 For $P\equiv2\pmod4$ and negative $Q\equiv1\pmod4$, a change of sign in the root of unity gives a progression with step $8D$. Here $D$ is the odd squarefree part of $(-Q)(P^2/4-Q)$. The step may depend on the sequence. The argument permits arbitrary extra prime factors and exponents.
