@@ -1,0 +1,7 @@
+Lean (version 4.24.0, x86_64-unknown-linux-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+'FirstPrimes.DyadicComparison.eliminate' depends on axioms: [propext, Quot.sound]
+'FirstPrimes.DyadicComparison.compare_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.DyadicComparison.opposite_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.DyadicComparison.paired' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.DyadicComparison.inverse_sum_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.DyadicComparison.one_multiplier_vanishes' depends on axioms: [propext, Classical.choice, Quot.sound]

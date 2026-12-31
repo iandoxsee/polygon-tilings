@@ -6,6 +6,32 @@ In the Lucas sequence $U_0=0$, $U_1=1$, $U_{n+2}=PU_{n+1}-QU_n$, ask whether a p
 
 An old prime can occur again. A new prime with an odd exponent cannot be cancelled by multiplying by earlier terms. This explains the link to square products. The original [Lean theorem](../lean/proof.md) gives a witness at **every** $n\ge13$ when both coefficients are odd and $P^2>4Q$. Here we investigate what survives when we leave that setting.
 
+**Lucas sequences · How one failure constrains every other sequence** · [Comparison proof](sieve/common-failure.md) · [Lean algebra](sieve/DyadicComparison.lean)
+
+Take any fixed finite list of distinct normalized nonreal Lucas sequences with $Q\equiv2\pmod4$. Look at every sequence at both $N$ and $2N$. Our draft says that for every sufficiently large odd $N$, **at most one** of all those terms can lack a new prime outside the discriminant to odd order. Even a growing list is possible. A single isolated failure remains possible.
+
+![Four changes in the signs around a circle](sieve/common-failure.svg)
+
+**Testing all repeated primes together** · [Proof](sieve/every-repeat.md) · [Arbitrary moving angles](sieve/all-strides.md)
+
+At a nonconstant sign pattern forced by a failure, a large space of missing unit signs must remain even after supplying all patterns from dropping a repeated odd prime. This estimate allows arbitrarily many primes and arbitrary exponents at odd conductors. The more general choice of local tests has a size restriction.
+
+![Two differences remove both lower levels](sieve/every-repeat.svg)
+
+![Reflected boundary changes factor into two pairs](sieve/all-strides.svg)
+
+**What remains for the eventual question** · [Sampling and common multiples](sieve/stride-window.md) · [Lean checks](sieve/polynomial-window-lean.txt)
+
+A paper height estimate reduces the problem for fixed coefficients to a finite range of samples for each large squarefree index. Lean checks the conditional reduction. The uniform witness theorem in that range is open.
+
+![Two matched levels give one common multiple](sieve/stride-window.svg)
+
+**Where divisor tests lose information** · [Simultaneous Jacobi tests](sieve/tower-barrier.md)
+
+Even with fixed coefficients, all the indicated tests can pass at once when the term has a new prime to odd order. The argument includes both real and nonreal roots. These drafts used Astra 6.3 extensively and await independent review.
+
+![What the three groups of tests can see](sieve/tower-barrier.svg)
+
 **Lucas sequences · All large squares for a coefficient family** · [Proof draft](sieve/three-weight.md)
 
 If $Q$ is a power of three from 9 onward, our draft gives a first prime divisor outside the discriminant with odd exponent at **every sufficiently large squareful index**. This includes all large perfect squares. The result assumes fixed coprime nonzero integer coefficients and a nontorsion root ratio. It also covers some mixed values of $Q$. The proof still needs independent review.
