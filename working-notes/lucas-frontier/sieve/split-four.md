@@ -15,6 +15,8 @@ This is the conclusion of [Granville, §7](https://arxiv.org/abs/1212.6306) for 
 
 **Uniform corollary.** If $Q=4u^2$ or $8u^2$ with $u$ odd, under the same real-root and coprimality assumptions, **every $n\ge25$** has a witness. Section 7 gives a slightly broader condition. There is no restriction on the factorization of $n$.
 
+The [consecutive-index follow-up](runs.md) improves the size bound, sharpens the threshold to 13 for $Q=4u^2$ and gives thresholds for two more families.
+
 **Example.** For $P=5,Q=4$ we have $U_n=(4^n-1)/3$. At $n=35$ a failure would force every entry in the picture to agree. The first and third entries already disagree. In fact $C_{35}=71\cdot281\cdot86171\cdot122921$.
 
 **Why split the factor?** At a primitive $n$th root $Z^2$, the Lucas factor is

@@ -26,7 +26,7 @@ At every Fibonacci index from 13 onward, some prime appears for the first time w
 
 **Lucas sequences · A calculable cutoff for two real-root families** · [Proof draft](working-notes/lucas-frontier/sieve/split-four.md) · [Finite checks](working-notes/lucas-frontier/sieve/audit_split_four.py) · [Nonreal roots and lower levels](working-notes/lucas-frontier/sieve/full-columns.md) · [Lean Fourier argument](working-notes/lucas-frontier/sieve/FourierFilter.lean) · [Rebuild](working-notes/lucas-frontier/sieve/verify_split.sh)
 
-For coprime coefficients with positive discriminant and exactly two or three factors of 2 in $Q$, the draft gives a sequence-dependent threshold beyond which every term has a new prime outside the discriminant to odd order. For $Q=4u^2$ or $8u^2$ with $u$ odd it gives **every index from 25 onward**. Parts of the proof are checked in Lean. Independent review is pending.
+For coprime coefficients with positive discriminant and exactly two or three factors of 2 in $Q$, the draft gives a sequence-dependent threshold beyond which every term has a new prime outside the discriminant to odd order. The [consecutive-index calculation](working-notes/lucas-frontier/sieve/runs.md) gives **every index from 13** for $Q=4u^2$ or $12u^2$ and **from 25** for $Q=8u^2$ or $24u^2$, with $u$ odd. Parts of the proof are checked in Lean. Independent review is pending.
 
 ![At index 35 the parity test takes two different values.](working-notes/lucas-frontier/sieve/split-four.svg)
 
