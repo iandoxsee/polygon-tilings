@@ -6,6 +6,25 @@ In the Lucas sequence $U_0=0$, $U_1=1$, $U_{n+2}=PU_{n+1}-QU_n$, ask whether a p
 
 An old prime can occur again. A new prime with an odd exponent cannot be cancelled by multiplying by earlier terms. This explains the link to square products. The original [Lean theorem](../lean/proof.md) gives a witness at **every** $n\ge13$ when both coefficients are odd and $P^2>4Q$. Here we investigate what survives when we leave that setting.
 
+**When the coefficient brings in an extra prime** · [Two sign columns](sieve/outside-pair.md) · [Lean linear step](sieve/OutsidePair.lean) · [Seven certificates](sieve/audit_outside.py)
+
+For example, at $Q=92$ the earlier argument needed twice an odd multiple of 23. Two columns now give index 29 for every eligible $P$ and many odd multiples of 29 without 23. The proof still needs a passing test and must allow for the largest prime of the index returning. These are research drafts awaiting review, developed with extensive use of Astra 6.3.
+
+![Two columns cancel at 29 while a binary reading survives](sieve/outside-pair.svg)
+
+**Doubling with nonreal roots** · [The argument](sieve/quarter-bridge.md) · [Checks](sieve/audit_quarter_bridge.py)
+
+When $4\mid Q$, one successful test at an odd part $m>3$ handles every $2^a m$ with $a\ge1$ above an explicit bound of order $\sqrt Q$. We have no proof that every odd part passes.
+
+![The quarter pattern between the two constant sign choices](sieve/quarter-bridge.svg)
+
+**What a general proof must overcome** · [Small-prime tests](sieve/local-screen.md) · [Checks](sieve/audit_local_screen.py) · [Simultaneous class-group constraint](sieve/orbit-weight.md)
+
+The final cyclotomic factor can look square at every small prime at once. Working with its separate algebraic factors instead forces several symmetries to coexist at any sufficiently late failure in the coefficient classes specified in the note. No general contradiction is known here.
+
+![Two small primes miss the nonsquare at 73](sieve/local-screen.svg)
+![An example where three conjugate components each contribute at least thirteen dimensions](sieve/orbit-weight.svg)
+
 **When a single index gives two comparisons** · [Proof draft](sieve/internal-pair.md) · [Three Lean implications](sieve/InternalPair.lean) · [Exact finite cases and recurrence checks](sieve/audit_internal.py)
 
 For $Q=4u^2$ with $u$ odd, the new argument gives a witness at **every odd index from 9**, including for nonreal roots. The general rule in the draft also covers nonsquare coefficients at specified indices. It uses the equal binary readings of two factors to recover an interval of real signs, then tests the two constant possibilities separately. The new proof awaits independent review and is only partially formalized. Ian Doxsee used Astra 6.3 extensively.

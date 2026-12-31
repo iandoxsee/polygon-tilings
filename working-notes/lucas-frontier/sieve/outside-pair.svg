@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="306" viewBox="0 0 940 306" role="img" aria-labelledby="title desc">
+<title id="title">Two sign columns at index 29</title><desc id="desc">For Q = 92, count negative signs by exponent of Z. Odd counts are highlighted.</desc>
+<rect width="940" height="306" fill="#f1f6fa" rx="16"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#16324a">
+<text x="28" y="42" font-size="25" text-anchor="start" font-weight="bold">Two sign columns at index 29</text>
+<text x="28" y="76" font-size="18" text-anchor="start" font-weight="normal">For Q = 92, count negative signs by exponent of Z. Odd counts are highlighted.</text>
+<text x="241" y="119" font-size="18" text-anchor="middle" font-weight="normal">0</text>
+<text x="318" y="119" font-size="18" text-anchor="middle" font-weight="normal">1</text>
+<text x="395" y="119" font-size="18" text-anchor="middle" font-weight="normal">2</text>
+<text x="472" y="119" font-size="18" text-anchor="middle" font-weight="normal">3</text>
+<text x="549" y="119" font-size="18" text-anchor="middle" font-weight="normal">4</text>
+<text x="626" y="119" font-size="18" text-anchor="middle" font-weight="normal">5</text>
+<text x="703" y="119" font-size="18" text-anchor="middle" font-weight="normal">6</text>
+<text x="830" y="119" font-size="16" text-anchor="middle" font-weight="normal">Weighted sum</text>
+<text x="30" y="162" font-size="18" text-anchor="start" font-weight="normal">Column +</text>
+<rect x="208" y="134" width="66" height="41" rx="6" fill="#dbe5f2"/>
+<text x="241" y="162" font-size="20" text-anchor="middle" font-weight="normal">22</text>
+<rect x="285" y="134" width="66" height="41" rx="6" fill="#a3d9cc"/>
+<text x="318" y="162" font-size="20" text-anchor="middle" font-weight="normal">23</text>
+<rect x="362" y="134" width="66" height="41" rx="6" fill="#dbe5f2"/>
+<text x="395" y="162" font-size="20" text-anchor="middle" font-weight="normal">20</text>
+<rect x="439" y="134" width="66" height="41" rx="6" fill="#a3d9cc"/>
+<text x="472" y="162" font-size="20" text-anchor="middle" font-weight="normal">19</text>
+<rect x="516" y="134" width="66" height="41" rx="6" fill="#a3d9cc"/>
+<text x="549" y="162" font-size="20" text-anchor="middle" font-weight="normal">19</text>
+<rect x="593" y="134" width="66" height="41" rx="6" fill="#a3d9cc"/>
+<text x="626" y="162" font-size="20" text-anchor="middle" font-weight="normal">27</text>
+<rect x="670" y="134" width="66" height="41" rx="6" fill="#dbe5f2"/>
+<text x="703" y="162" font-size="20" text-anchor="middle" font-weight="normal">24</text>
+<text x="830" y="162" font-size="21" text-anchor="middle" font-weight="bold">0</text>
+<text x="30" y="217" font-size="18" text-anchor="start" font-weight="normal">Column −</text>
+<rect x="208" y="189" width="66" height="41" rx="6" fill="#dbe5f2"/>
+<text x="241" y="217" font-size="20" text-anchor="middle" font-weight="normal">26</text>
+<rect x="285" y="189" width="66" height="41" rx="6" fill="#a3d9cc"/>
+<text x="318" y="217" font-size="20" text-anchor="middle" font-weight="normal">21</text>
+<rect x="362" y="189" width="66" height="41" rx="6" fill="#a3d9cc"/>
+<text x="395" y="217" font-size="20" text-anchor="middle" font-weight="normal">21</text>
+<rect x="439" y="189" width="66" height="41" rx="6" fill="#a3d9cc"/>
+<text x="472" y="217" font-size="20" text-anchor="middle" font-weight="normal">25</text>
+<rect x="516" y="189" width="66" height="41" rx="6" fill="#dbe5f2"/>
+<text x="549" y="217" font-size="20" text-anchor="middle" font-weight="normal">24</text>
+<rect x="593" y="189" width="66" height="41" rx="6" fill="#dbe5f2"/>
+<text x="626" y="217" font-size="20" text-anchor="middle" font-weight="normal">22</text>
+<rect x="670" y="189" width="66" height="41" rx="6" fill="#a3d9cc"/>
+<text x="703" y="217" font-size="20" text-anchor="middle" font-weight="normal">17</text>
+<text x="830" y="217" font-size="21" text-anchor="middle" font-weight="bold">0</text>
+<text x="28" y="281" font-size="17" text-anchor="start" font-weight="normal">Both sums vanish in the field of eight elements. The weighted reading at 2 equals Z ≠ 0.</text>
+</g></svg>
