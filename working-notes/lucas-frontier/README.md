@@ -6,6 +6,12 @@ In the Lucas sequence $U_0=0$, $U_1=1$, $U_{n+2}=PU_{n+1}-QU_n$, ask whether a p
 
 An old prime can occur again. A new prime with an odd exponent cannot be cancelled by multiplying by earlier terms. This explains the link to square products. The original [Lean theorem](../lean/proof.md) gives a witness at **every** $n\ge13$ when both coefficients are odd and $P^2>4Q$. Here we investigate what survives when we leave that setting.
 
+**Two ways to use many index primes together** · [Two infinite sets](sieve/block-reflection.md) · [A graph and a rank bound](sieve/tree_extension.md) · [The boundary case](sieve/reflection-boundary.md) · [Lean output](sieve/graph-lean.txt)
+
+Take $Q=3$ and even $P$ with $3\nmid P$ and $P^2>12$. Pick 17 and any nonempty collection of primes congruent to 3 modulo 4. At every index made from those primes with arbitrary positive exponents and any power of two, the draft gives a witness. A second proof uses the pattern of squares among the index primes. Both allow arbitrarily large primes. The graph proof excludes the required rank loss on a quotient under explicit conditions. The general half-rank question and Granville’s unrestricted conjecture remain open. Lean checks selected implications. These written arguments need independent review. Ian Doxsee used Astra 6.3 extensively in the work.
+
+![Examples of a two-set construction and a chain of primes](sieve/block-reflection.svg)
+
 **When several tests fail together** · [Bounds and worked example](sieve/peeling.md) · [Repeated primes](sieve/mixed-digit.md) · [Sign ranks](sieve/all-levels.md) · [Another real coefficient class](sieve/critical-quarter.md) · [Lean output](sieve/half-signature-lean.txt)
 
 With $Q=3$ and even $P$ coprime to 3 satisfying $P^2>12$, the new draft gives a witness at every index from 13 with all prime factors at most 10,000. The index itself and its exponents are unbounded. For broader real families, [one outside prime](sieve/peeling.md#4-a-single-prime-has-to-account-for-every-repetition) must satisfy simultaneous order constraints if the sign test fails. The arithmetic needs independent review. Lean checks selected steps. Ian Doxsee used Astra 6.3 extensively in this research.

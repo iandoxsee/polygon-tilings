@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 474" role="img" aria-labelledby="title desc">
+<title id="title">Two ways to combine primes when Q equals three</title>
+<desc id="desc">Take at least one prime from each of the two sets in the upper panel. Alternatively, take a prefix of the path of quadratic nonresidues below. Powers of all selected primes are arbitrary.</desc>
+<rect width="980" height="474" rx="16" fill="#f4f7fa"/>
+<g fill="#17324a" font-family="DejaVu Sans,sans-serif" font-size="18">
+<text x="34" y="42" font-size="24" font-weight="bold">Two sufficient tests for Q = 3 and eligible even P</text>
+<text x="34" y="83" font-weight="bold">1. Choose at least one prime from each set</text>
+<rect x="33" y="102" width="417" height="100" rx="10" fill="#174761"/>
+<rect x="530" y="102" width="417" height="100" rx="10" fill="#15655a"/>
+<g text-anchor="middle" fill="white">
+<text x="241" y="136">Set A  ·  Eighth-power test</text>
+<text x="241" y="176" font-size="23" font-weight="bold">17, 1361, 2417, 4337, …</text>
+<text x="739" y="136">Set B  ·  Primes 3 modulo 4</text>
+<text x="739" y="176" font-size="23" font-weight="bold">3, 7, 11, 19, 23, …</text></g>
+<text x="490" y="164" text-anchor="middle" font-size="38">×</text>
+<text x="490" y="237" text-anchor="middle">Example   17 × 1361 × 7 = 161,959</text>
+<path stroke="#ccd9e4" d="M34 261 H946"/>
+<text x="34" y="296" font-weight="bold">2. Take the first two or more primes of this chain</text>
+<path d="M81 353 H927" stroke="#56778f" stroke-width="4"/><circle cx="80" cy="353" r="37" fill="#15655a"/><text x="80" y="360" font-size="18" font-weight="bold" fill="white" text-anchor="middle">17</text><circle cx="183" cy="353" r="37" fill="#174761"/><text x="183" y="360" font-size="18" font-weight="bold" fill="white" text-anchor="middle">41</text><circle cx="286" cy="353" r="37" fill="#174761"/><text x="286" y="360" font-size="18" font-weight="bold" fill="white" text-anchor="middle">89</text><circle cx="389" cy="353" r="37" fill="#174761"/><text x="389" y="360" font-size="18" font-weight="bold" fill="white" text-anchor="middle">569</text><circle cx="492" cy="353" r="37" fill="#174761"/><text x="492" y="360" font-size="18" font-weight="bold" fill="white" text-anchor="middle">761</text><circle cx="595" cy="353" r="37" fill="#174761"/><text x="595" y="360" font-size="18" font-weight="bold" fill="white" text-anchor="middle">5449</text><circle cx="698" cy="353" r="37" fill="#174761"/><text x="698" y="360" font-size="18" font-weight="bold" fill="white" text-anchor="middle">5657</text><circle cx="801" cy="353" r="37" fill="#174761"/><text x="801" y="360" font-size="18" font-weight="bold" fill="white" text-anchor="middle">14153</text><circle cx="904" cy="353" r="37" fill="#174761"/><text x="904" y="360" font-size="18" font-weight="bold" fill="white" text-anchor="middle">…</text><text x="490" y="418" text-anchor="middle">An edge means that neither prime is a square modulo the other.</text>
+<text x="490" y="450" text-anchor="middle" font-weight="bold">In either test, repeat any selected prime freely and include any power of 2.</text></g></svg>
