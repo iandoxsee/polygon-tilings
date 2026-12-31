@@ -24,6 +24,12 @@ At every Fibonacci index from 13 onward, some prime appears for the first time w
 
 ![Two example indices lead to one parity contradiction](working-notes/fibonacci/unrestricted.svg)
 
+**Lucas sequences · A calculable cutoff for two real-root families** · [Proof draft](working-notes/lucas-frontier/sieve/split-four.md) · [Finite checks](working-notes/lucas-frontier/sieve/audit_split_four.py) · [Nonreal roots and lower levels](working-notes/lucas-frontier/sieve/full-columns.md) · [Lean Fourier argument](working-notes/lucas-frontier/sieve/FourierFilter.lean) · [Rebuild](working-notes/lucas-frontier/sieve/verify_split.sh)
+
+For coprime coefficients with positive discriminant and exactly two or three factors of 2 in $Q$, the draft gives a sequence-dependent threshold beyond which every term has a new prime outside the discriminant to odd order. For $Q=4u^2$ or $8u^2$ with $u$ odd it gives **every index from 25 onward**. Parts of the proof are checked in Lean. Independent review is pending.
+
+![At index 35 the parity test takes two different values.](working-notes/lucas-frontier/sieve/split-four.svg)
+
 **Lucas sequences · Can smaller fields explain a late failure?** · [Removing many lower levels at once](working-notes/lucas-frontier/sieve/deep-lucas.md) · [Stronger test for nonreal roots](working-notes/lucas-frontier/sieve/short-signatures.md) · [Lean counting proof](working-notes/lucas-frontier/sieve/ShortRank.lean) · [Rebuild](working-notes/lucas-frontier/sieve/verify_cutoffs.sh)
 
 **Lucas sequences · What survives when we remove inherited square classes?** · [New rank bound and its limits](working-notes/lucas-frontier/sieve/sparse-frobenius.md) · [Lean integer test](working-notes/lucas-frontier/sieve/ExactWitness.lean) · [Lean multiplicity bound](working-notes/lucas-frontier/sieve/SparseMultiplicity.lean) · [Rebuild](working-notes/lucas-frontier/sieve/verify_sparse.sh)

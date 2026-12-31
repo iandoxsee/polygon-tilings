@@ -1,0 +1,8 @@
+'FirstPrimes.FourierFilter.orthogonality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.FourierFilter.inversion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.FourierFilter.filter_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.FourierFilter.prime_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.FourierFilter.corner_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.FourierFilter.repeated_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.FourierFilter.rational_filter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.FourierFilter.constant_filter' depends on axioms: [propext, Classical.choice, Quot.sound]

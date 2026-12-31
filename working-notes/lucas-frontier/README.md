@@ -6,6 +6,12 @@ In the Lucas sequence $U_0=0$, $U_1=1$, $U_{n+2}=PU_{n+1}-QU_n$, ask whether a p
 
 An old prime can occur again. A new prime with an odd exponent cannot be cancelled by multiplying by earlier terms. This explains the link to square products. The original [Lean theorem](../lean/proof.md) gives a witness at **every** $n\ge13$ when both coefficients are odd and $P^2>4Q$. Here we investigate what survives when we leave that setting.
 
+**Lucas sequences · A calculable cutoff for two real-root families** · [Proof draft](sieve/split-four.md) · [Finite checks](sieve/audit_split_four.py) · [Nonreal roots and lower levels](sieve/full-columns.md) · [Lean Fourier argument](sieve/FourierFilter.lean) · [Rebuild](sieve/verify_split.sh)
+
+For coprime coefficients with positive discriminant and exactly two or three factors of 2 in $Q$, the draft gives a sequence-dependent threshold beyond which every term has a new prime outside the discriminant to odd order. For $Q=4u^2$ or $8u^2$ with $u$ odd it gives **every index from 25 onward**. Parts of the proof are checked in Lean. Independent review is pending.
+
+![At index 35 the parity test takes two different values.](sieve/split-four.svg)
+
 **Lucas sequences · Can smaller fields explain a late failure?** · [Removing many lower levels at once](sieve/deep-lucas.md) · [Stronger test for nonreal roots](sieve/short-signatures.md) · [Lean counting proof](sieve/ShortRank.lean) · [Rebuild](sieve/verify_cutoffs.sh)
 
 **Lucas sequences · What survives when we remove inherited square classes?** · [New rank bound and its limits](sieve/sparse-frobenius.md) · [Lean integer test](sieve/ExactWitness.lean) · [Lean multiplicity bound](sieve/SparseMultiplicity.lean) · [Rebuild](sieve/verify_sparse.sh)
