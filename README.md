@@ -24,6 +24,8 @@ At every Fibonacci index from 13 onward, some prime appears for the first time w
 
 ![Two example indices lead to one parity contradiction](working-notes/fibonacci/unrestricted.svg)
 
+**Lucas sequences · What survives when we remove inherited square classes?** · [New rank bound and its limits](working-notes/lucas-frontier/sieve/sparse-frobenius.md) · [Lean integer test](working-notes/lucas-frontier/sieve/ExactWitness.lean) · [Lean multiplicity bound](working-notes/lucas-frontier/sieve/SparseMultiplicity.lean) · [Rebuild](working-notes/lucas-frontier/sieve/verify_sparse.sh)
+
 **Lucas sequences · Can earlier terms hide every new prime?** · [Integer test](working-notes/lucas-frontier/sieve/escape-filter.md) · [Lean proof of the square-class restriction](working-notes/lucas-frontier/sieve/FilteredMass.lean) · [Rebuild](working-notes/lucas-frontier/sieve/verify_filtered_mass.sh)
 
 If a term lacks a new prime of odd exponent outside the discriminant, remove the contributions from earlier terms by filtering on the small primes of the index. Our draft shows that the remaining integer must be a square times a factor of comparatively small logarithm. The missing step is to rule this out for all sufficiently large indices of one fixed sequence.

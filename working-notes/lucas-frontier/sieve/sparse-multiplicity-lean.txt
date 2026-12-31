@@ -1,0 +1,11 @@
+Lean (version 4.24.0, x86_64-unknown-linux-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+'FirstPrimes.SparseMultiplicity.double_residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.SparseMultiplicity.odd_residue_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.SparseMultiplicity.drop_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.SparseMultiplicity.drop_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.SparseMultiplicity.residue_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.SparseMultiplicity.sparse_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.SparseMultiplicity.single_residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.SparseMultiplicity.product_residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.SparseMultiplicity.simple_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.SparseMultiplicity.half_power' depends on axioms: [propext, Classical.choice, Quot.sound]
