@@ -1,5 +1,8 @@
 # Consecutive indices and explicit Lucas cutoffs
 
+**Update.** The [Lean proof map and extended table](cutoff-lean.md) give a 48-fold improvement to the explicit threshold, more coefficient families and the precise remaining formalization gap. The original bounds below remain valid.
+
+
 **Proof draft.** For $U_0=0,\ U_1=1,\ U_{n+2}=PU_{n+1}-QU_n$, assume coprime nonzero integers and a nontorsion characteristic-root ratio. A witness is a prime outside $P^2-4Q$ first dividing the sequence at the given index, to odd order. Each index has its own witness. Results below depend on the cited drafts.
 
 ## Long runs for both root types

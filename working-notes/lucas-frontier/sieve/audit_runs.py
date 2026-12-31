@@ -100,17 +100,19 @@ def test(n, d0, q):
     return False
 
 
-def screen(q):
-    """q = Q/4, for Q positive in the scope of split-four.md."""
-    assert q > 0 and q%4
-    d0 = prod(p for p,a in prime_exponents(q) if p!=2 and a%2)
+def screen(q, degree=16):
+    """Use Q/4 for Q>0 or Q*discriminant/4 for Q<0, up to an odd square.
+    Degree 16 reproduces runs.md. Degree 8 uses SplitDegree.degree_eight.
+    """
+    assert q and q%4 and degree in (8,16)
+    d0 = prod(p for p,a in prime_exponents(abs(q)) if p!=2 and a%2)
     sigma = lambda m: prod(1+p for p,_ in prime_exponents(m))
     total, top, residual = 0, 0, []
-    for N in range(1, (16*sigma(d0))**2 + 1, 2):
+    for N in range(1, (degree*sigma(d0))**2 + 1, 2):
         D = d0//gcd(d0,N)
         phi = prod((p-1)*p**(a-1) for p,a in prime_exponents(N))
         J = sum(a>=2 for _,a in prime_exponents(N))
-        if phi > 16*(2**J)*sigma(D):
+        if phi > degree*(2**J)*sigma(D):
             continue
         bound = (2*N*D if N>1 else 6*lcm(3,d0)) * (1 if q%2 else 2)
         two = 1
@@ -144,3 +146,17 @@ if __name__ == '__main__':
         assert result == expected
         print("Q =", 4*q, "times an odd square:", result)
     print("Distinct trace tables:", traces.cache_info().misses)
+
+    if '--extended' in sys.argv:
+        # Columns are the first indices after all remaining exceptions
+        # in the test, for q equal to d, -d or ±2d up to odd squares.
+        for d, expected in [(1,[13,13,25]), (3,[13,13,25]), (5,[25,25,49]),
+                            (7,[31,25,49]), (11,[61,61,121]),
+                            (13,[25,35,49]), (15,[25,25,49])]:
+            starts = []
+            for q in [d, -d, 2*d, -2*d]:
+                count, top, remaining = screen(q, degree=8)
+                print("class",q,"candidates",count,"largest",top,"remaining",remaining)
+                starts.append(max(remaining, default=12)+1)
+            assert starts == expected + [expected[-1]]
+        print("Distinct trace tables including earlier checks:", traces.cache_info().misses)

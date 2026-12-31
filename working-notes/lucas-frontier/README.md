@@ -6,9 +6,11 @@ In the Lucas sequence $U_0=0$, $U_1=1$, $U_{n+2}=PU_{n+1}-QU_n$, ask whether a p
 
 An old prime can occur again. A new prime with an odd exponent cannot be cancelled by multiplying by earlier terms. This explains the link to square products. The original [Lean theorem](../lean/proof.md) gives a witness at **every** $n\ge13$ when both coefficients are odd and $P^2>4Q$. Here we investigate what survives when we leave that setting.
 
-**Lucas sequences · A calculable cutoff for two real-root families** · [Proof draft](sieve/split-four.md) · [Finite checks](sieve/audit_split_four.py) · [Nonreal roots and lower levels](sieve/full-columns.md) · [Lean Fourier argument](sieve/FourierFilter.lean) · [Rebuild](sieve/verify_split.sh)
+**Lucas sequences · Consecutive cutoffs and Lean verification** · [Proof draft](sieve/split-four.md) · [Additional families and proof map](sieve/cutoff-lean.md) · [Lean statement](sieve/SplitFamilies.lean) · [Rebuild](sieve/verify_cutoff_proof.sh) · [Nonreal roots](sieve/full-columns.md)
 
-For coprime coefficients with positive discriminant and exactly two or three factors of 2 in $Q$, the draft gives a sequence-dependent threshold beyond which every term has a new prime outside the discriminant to odd order. The [consecutive-index calculation](sieve/runs.md) gives **every index from 13** for $Q=4u^2$ or $12u^2$ and **from 25** for $Q=8u^2$ or $24u^2$, with $u$ odd. Parts of the proof are checked in Lean. Independent review is pending.
+For coprime coefficients with positive discriminant and exactly two or three factors of 2 in $Q$, the draft gives a calculable threshold beyond which every term has a new prime outside the discriminant to odd order. For odd $u$, the split-factor argument gives every index from 13 for $Q=4u^2$ or $12u^2$, from 25 for $Q=8u^2$ or $24u^2$, and from 31 for $Q=28u^2$. A [separate Lehmer argument](sieve/lehmer-even.md) gives 5 for $Q=4u^2$. The first four families have Lean proofs of the trace contradictions. **The arithmetic implication from a Lucas failure to the trace equations remains open in Lean.**
+
+![The Lean proof is missing the arithmetic transfer.](sieve/cutoff-lean.svg)
 
 ![At index 35 the parity test takes two different values.](sieve/split-four.svg)
 

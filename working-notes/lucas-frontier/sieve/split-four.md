@@ -1,5 +1,8 @@
 # An eventual Lucas witness when the exponent of two in Q is two or three
 
+**Update.** The [Lean proof map and extended table](cutoff-lean.md) give a 48-fold improvement to the explicit threshold, more coefficient families and the precise remaining formalization gap. The original bounds below remain valid.
+
+
 **Proof draft for independent review.** For coprime nonzero integers $P,Q$ write
 $$
  U_0=0,\qquad U_1=1,\qquad U_{n+2}=P U_{n+1}-Q U_n,\qquad
