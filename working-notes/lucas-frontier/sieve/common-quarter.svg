@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 930 278" width="930" height="278" role="img" aria-labelledby="t d">
+<title id="t">The step falls from 56 to 7 at P = 2 and Q = −7</title>
+<desc id="d">Of the multiples of seven from fourteen through one hundred twelve, the earlier progression covered fifty-six and one hundred twelve. The new progression covers all fifteen.</desc>
+<rect width="930" height="278" fill="#f5f8fa" rx="14"/>
+<g font-family="DejaVu Sans,sans-serif" fill="#183554">
+<text font-size="23" font-weight="bold" x="28" y="40">A witness at every multiple of 7 from 14 onward</text>
+<text font-size="16" x="28" y="70">P = 2, Q = −7  ·  Each column stands for one index in the sequence.</text>
+<g font-size="15" text-anchor="middle">
+<text y="111" x="180">14</text>
+<text x="230" y="111">21</text><text x="280" y="111">28</text><text x="330" y="111">35</text><text x="380" y="111">42</text><text x="430" y="111">49</text><text x="480" y="111">56</text><text x="530" y="111">63</text><text x="580" y="111">70</text><text x="630" y="111">77</text><text x="680" y="111">84</text><text x="730" y="111">91</text><text x="780" y="111">98</text><text x="830" y="111">105</text><text x="880" y="111">112</text></g>
+<g font-size="17" font-weight="bold"><text x="28" y="153">Step 56</text><text x="28" y="207">Step 7</text></g>
+<g stroke-width="22" stroke-linecap="round" stroke-dasharray="0 50"><path d="M180 147H889" stroke="#c7d3e1"/><path d="M180 201H889" stroke="#09766d"/></g>
+<g fill="#2b5b92"><circle cx="480" cy="147" r="11"/><circle cx="880" cy="147" r="11"/></g>
+<text font-size="15" x="28" y="251">Colored dots mark indices covered by the indicated argument. Gray dots make no claim about failure.</text>
+</g></svg>

@@ -6,6 +6,12 @@ In the Lucas sequence $U_0=0$, $U_1=1$, $U_{n+2}=PU_{n+1}-QU_n$, ask whether a p
 
 An old prime can occur again. A new prime with an odd exponent cannot be cancelled by multiplying by earlier terms. This explains the link to square products. The original [Lean theorem](../lean/proof.md) gives a witness at **every** $n\ge13$ when both coefficients are odd and $P^2>4Q$. Here we investigate what survives when we leave that setting.
 
+**One quarter test across all powers of two** · [Proof draft](sieve/common-quarter.md) · [When the test cancels](sieve/dyadic-budget.md) · [Lean checks](sieve/quarter-turns-lean.txt) · [Coefficient census](census/)
+
+For example, at $(P,Q)=(2,-7)$ the proposed progression changes from multiples of 56 to every multiple of 7 from 14 onward. An iterated quarter turn reduces the sign calculation at every higher power of two to a single odd level. A second argument can compensate for missing primes when a sufficiently high power of two divides the index. Both drafts require independent review. The Lean files verify parts of the argument. The counts of entire tails in the census are unchanged. Ian Doxsee used Astra 6.3 extensively in this work.
+
+![Progressions with steps 56 and 7](sieve/common-quarter.svg)
+
 **One test for every exponent of the largest prime** · [Proof draft](sieve/growing-odd.md) · [Lean divisor lemma](sieve/DivisorWindow.lean) · [Checks](sieve/audit_growing_odd.py)
 
 At $n=2^a M q^e$ with odd squarefree $M>1$, the test uses only the sign rank at the prime $q$. Full rank and $q>4M$ suffice. For example one calculation covers all positive powers of 5003 alongside $3\cdot5\cdot7\cdot11$, with any power of two. The witness statement here assumes nonreal roots, $P$ even or $4\mid Q$, and the size condition in the draft.

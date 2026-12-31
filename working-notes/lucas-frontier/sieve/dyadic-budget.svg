@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 910 253" width="910" height="253" role="img" aria-labelledby="t d">
+<title id="t">The compensating power of two at odd part five</title><desc id="d">For P equals 4, Q equals 3, the required value is six. At 320 the available bound reaches eight.</desc>
+<rect width="910" height="253" fill="#f5f8fa" rx="14"/>
+<g font-family="DejaVu Sans,sans-serif" fill="#183554"><text x="28" y="38" font-size="22" font-weight="bold">When the odd test cancels at 5</text>
+<text x="28" y="68" font-size="16">P = 4, Q = 3  ·  The missing prime 3 raises the required value from 2 to 6.</text>
+<g font-size="16"><text x="28" y="114">n = 80</text><text x="28" y="161">n = 160</text><text x="28" y="208">n = 320</text>
+<rect x="140" y="93" width="150" height="29" fill="#b3c8dc"/><rect x="140" y="140" width="300" height="29" fill="#b3c8dc"/><rect x="140" y="187" width="600" height="29" fill="#09766d"/>
+<path d="M590 85V225" stroke="#b25115" stroke-dasharray="6 4" stroke-width="3"/>
+<text x="304" y="114">2</text><text x="454" y="161">4</text><text x="752" y="208" font-weight="bold">8 passes</text><text x="604" y="112" fill="#93410d">6 required</text></g></g></svg>
