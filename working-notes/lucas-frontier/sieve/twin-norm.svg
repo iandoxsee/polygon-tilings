@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="352" viewBox="0 0 920 352" font-family="DejaVu Sans,sans-serif" fill="#173d38">
+<title>At least one of the two factors survives</title>
+<rect width="920" height="352" rx="18" fill="#f6f8f4"/>
+<text x="30" y="44" font-size="27" font-weight="bold">Two chances to find a new prime</text>
+<text x="30" y="80" font-size="19">Take Q = 16 and n = 5. Both sequences have nonreal roots.</text>
+<g font-size="17" fill="#405f58"><text x="30" y="125">Sequence</text><text x="197" y="125">Final factor</text><text x="396" y="125">First norm</text><text x="570" y="125">Second norm</text><text x="762" y="125">Witnesses</text></g>
+<g fill="#d7eee6"><rect x="364" y="140" width="153" height="58" rx="8"/><rect x="548" y="140" width="153" height="58" rx="8"/><rect x="548" y="209" width="153" height="58" rx="8"/></g>
+<rect x="364" y="209" width="153" height="58" rx="8" fill="#f9dfd2"/>
+<g font-size="23"><text x="30" y="178">P = 1</text><text x="30" y="247">P = 3</text><text x="204" y="178">209</text><text x="204" y="247">−95</text>
+<g text-anchor="middle"><text x="440" y="178">−11</text><text x="624" y="178">−19</text><text x="440" y="247" fill="#962f0a">5</text><text x="624" y="247">−19</text><text x="806" y="178" font-weight="bold">11, 19</text><text x="806" y="247" font-weight="bold">19</text></g></g>
+<text x="30" y="313" font-size="18">For P = 3, the prime 5 divides the discriminant −55. The other prime still qualifies.</text>
+</svg>

@@ -6,6 +6,12 @@ In the Lucas sequence $U_0=0$, $U_1=1$, $U_{n+2}=PU_{n+1}-QU_n$, ask whether a p
 
 An old prime can occur again. A new prime with an odd exponent cannot be cancelled by multiplying by earlier terms. This explains the link to square products. The original [Lean theorem](../lean/proof.md) gives a witness at **every** $n\ge13$ when both coefficients are odd and $P^2>4Q$. Here we investigate what survives when we leave that setting.
 
+**Two coprime norms for both signs of the discriminant** · [Proof draft](sieve/twin-norm.md) · [Lean implication](sieve/TwinNorm.lean) · [Tests](sieve/audit_twin_norm.py)
+
+Two coprime nonsquare factors of an odd final factor force a first prime of odd multiplicity. Lean checks that implication without a discriminant sign condition. The written applications include selected squarefree indices at $Q=16q$ for odd $q$ and, for example, every $2\cdot 3^a r^b$ for $Q=3$, even $P$ coprime to 3, $r$ prime congruent to 11 modulo 12 and $a,b\ge1$. Neither application supplies a consecutive cutoff.
+
+![Two norm factors and the prime of the index](sieve/twin-norm.svg)
+
 **Lucas sequences · Both signs of Q and a second splitting** · [Theorems and proof](sieve/signed-cutoffs.md) · [Lean statements](sieve/CheckSigned.lean) · [Sampling and limitations](sieve/high-digit.md) · [Rebuild](sieve/verify_signed.sh) · [Transcript](sieve/signed-lean.txt)
 
 For coprime integers $P,Q$ with $P^2>4Q$ and $v_2(Q)=2$ or $3$, **either sign of $Q$ now works**. From a calculable cutoff onward, every term has a prime outside the discriminant that appears for the first time to odd order. Lean also proves this for **all positive squares** with $v_2(Q)=4$ or $6$. The smaller cutoffs depend on the odd squarefree part of the quantity in the diagram. [See how to compute it](sieve/signed-cutoffs.md).
