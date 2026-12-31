@@ -64,4 +64,4 @@ A witness has odd multiplicity in a product containing $|U_n|$ once and any earl
 | [SquareRelations](SquareRelations.lean) | Failure if and only if there is a square product on divisors, with the last term included once |
 | [Lattice comparison](lattice-digit.md) | A separate approach to excluding those squares in certain families |
 
-Run [verify_lattice.sh](verify_lattice.sh) to reproduce the Lean checks. The reduction does not imply eventual absence of squares. The proof of the consecutive cutoffs still needs the arithmetic bridge described in the lattice note. We make no claim of priority. Ian Doxsee used Astra 6.3 extensively for the research, exposition and formalization.
+Run [verify_lattice.sh](verify_lattice.sh) to reproduce the Lean checks. The reduction does not imply eventual absence of squares. The [full lattice construction](four-families.md) now proves consecutive cutoffs for positive $Q$ with $v_2(Q)=2$ or $3$. We make no claim of priority. Ian Doxsee used Astra 6.3 extensively for the research, exposition and formalization.

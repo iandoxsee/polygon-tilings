@@ -1,30 +1,18 @@
 # From Lucas terms to consecutive cutoffs
 
-**Later update.** [The exact square criterion](square-criterion.md) now proves the full return-prime reduction in Lean, including exclusion of both previously retained orders, for $4\mid Q$ and $n>3$ under the real-root and coprimality assumptions. [The lattice argument](lattice-digit.md) gives a second route to the trace test. The [combined build](verify_lattice.sh) includes both. The construction of the cyclotomic lattices and coordinates remains open in Lean.
+**Formalization update.** [The end-to-end proof](four-families.md) covers positive $Q$ with $v_2(Q)=2$ or $3$, including the four small cutoffs and a stronger general bound. It uses [integral pairings](lattice-digit.md) to bypass the local symbol assumptions in this earlier approach. The negative $Q$ extension and the additional small cutoffs in the table below retain their separate status.
 
-**Research draft. The Lean proof is incomplete.** The [paper argument](split-four.md) starts with coprime nonzero integers $P,Q$, positive discriminant $\Delta=P^2-4Q$, and $v_2(Q)=2$ or $3$. At index $n$ a witness is a prime outside $\Delta$ that divides $U_n$ to odd order and divides no earlier positive term. Here $U_0=0$, $U_1=1$, $U_{j+2}=PU_{j+1}-QU_j$.
+The [paper argument](split-four.md) starts with coprime nonzero integers $P,Q$, positive discriminant $\Delta=P^2-4Q$, and $v_2(Q)=2$ or $3$. At index $n$ a witness is a prime outside $\Delta$ that divides $U_n$ to odd order and divides no earlier positive term. Here $U_0=0$, $U_1=1$, $U_{j+2}=PU_{j+1}-QU_j$.
 
-![The missing implication is from even valuations outside the index to the trace equations.](cutoff-lean.svg)
+## Earlier proof components
 
-## What is actually proved in Lean?
-
-Start with [SplitFamilies.conditional](SplitFamilies.lean). It uses the actual integer recurrence and quantifies over all indices. It takes a hypothesis named **Transfer**. No theorem here supplies it from the coefficient conditions. Proving it would finish the four positive families in that file. In particular the axiom reports do not discharge this hypothesis. The two solid parts can be checked independently.
+[SplitFamilies.conditional](SplitFamilies.lean) takes a hypothesis named **Transfer**. The new [unconditional theorem](CheckFamilies.lean) instead constructs the necessary data directly.
 
 * **At the start**, [SplitLucas.outside](SplitLucas.lean) proves from a failed witness that the signed final factor is odd and has even valuations away from $n$. The proof includes negative $P$. The witness formulation asks that the prime divide $U_j$ exactly at multiples of $n$.
 * **At the end**, [SplitFamilies.incompatible](SplitFamilies.lean) proves that the individual trace equations cannot hold above the stated thresholds. It takes neither a Lucas hypothesis nor a reciprocity law. For odd part $N>1$ the input is the common value of the explicit sums from (5) after coefficient extraction. For $N=1$ it is the alternate equation (9). The theorem handles arbitrary powers of two.
-* **For general $D_0$**, [SplitLucas.excludes](SplitLucas.lean) proves incompatibility of the collected odd trace and the power-of-two test beyond the explicit bound below. [SplitCutoff](SplitCutoff.lean) combines the estimates. The transfer for arbitrary $D_0$ is also open in Lean.
+* **For general $D_0$**, [SplitLucas.excludes](SplitLucas.lean) proves incompatibility of the collected odd trace and the power-of-two test beyond the explicit bound below. [SplitCutoff](SplitCutoff.lean) combines the estimates.
 
-### What remains inside Transfer
-
-[GlobalSplit](GlobalSplit.lean) proves evenness of valuations of the ratios under the indicated local alternatives. It proves the global sum comparison from explicit reciprocity and projection laws in a quadratic extension. [LocalSplit](LocalSplit.lean) proves the Steinberg calculation, descent of monomials, and the middle-coefficient formula under explicit local symbol laws. These lemmas have **not** been instantiated and linked into the final declaration.
-
-To close the implication one must still provide the following.
-
-1. Realize the cyclotomic fields and the two halves in §2. Prove the valuation profiles from the Lucas factor, including the return argument of §1 and the ramified index primes of orders one and two.
-2. Construct the pairings and their compatibility for these fields, or replace them with a proved reciprocity comparison. The assumptions include the global product formula, compatibility with norms, and the local unramified bit.
-3. Identify the actual reductions of the coefficients in the dyadic tower, extract the two geometric fractions, and prove that summing their residue traces enumerates the primitive roots exactly once. Include the alternate test for pure powers of two. This must produce the stated equations in a common characteristic-two field, for example an algebraic closure of the binary field.
-
-These are substantial number-theoretic obligations. An independent review of the manuscript addresses a different question from filling them in Lean.
+The earlier [global](GlobalSplit.lean) and [local](LocalSplit.lean) calculations use explicit reciprocity hypotheses. The end-to-end proof does not require these hypotheses.
 
 ## Why the size bound improved
 
@@ -58,7 +46,7 @@ For $D_0=1,3$ the odd part is bounded by 64 and 1024 respectively. [OddPowerSum]
 
 Let $q_* = Q/4$ when $Q>0$ and $q_* = Q\Delta/4$ when $Q<0$. Since $\Delta\equiv1\bmod4$, this replacement in the negative case preserves the dyadic test for $q=Q/4$. It also gives exactly the odd squarefree part of $c^2$ in §2. Multiplication by an odd square leaves every test unchanged. Thus a single computation handles each column below with **arbitrary odd $u$**. Both signs in the final column have identical two-monomial tests.
 
-The table gives the first index of an uninterrupted tail **certified by the paper argument and finite calculation**, with no claim of optimality. The first two rows have the Lean trace verification above. The remaining rows rely on computation for the final finite exclusions.
+The table gives the first index of an uninterrupted tail **certified by the paper argument and finite calculation**, with no claim of optimality. The positive $Q$ cases in the first two rows have end-to-end Lean proofs. The remaining rows rely on computation for the final finite exclusions.
 
 | $D_0$ | $q_*=D_0u^2$ | $q_*=-D_0u^2$ | $q_*=\pm2D_0u^2$ |
 |---:|---:|---:|---:|

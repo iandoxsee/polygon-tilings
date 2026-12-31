@@ -1,9 +1,6 @@
 # An eventual Lucas witness when the exponent of two in Q is two or three
 
-**Later update.** [The exact square criterion](square-criterion.md) now proves the full return-prime reduction in Lean, including exclusion of both previously retained orders, for $4\mid Q$ and $n>3$ under the real-root and coprimality assumptions. [The lattice argument](lattice-digit.md) gives a second route to the trace test. The [combined build](verify_lattice.sh) includes both. The construction of the cyclotomic lattices and coordinates remains open in Lean.
-
-**Update.** The [Lean proof map and extended table](cutoff-lean.md) give a 48-fold improvement to the explicit threshold, more coefficient families and the precise remaining formalization gap. The original bounds below remain valid.
-
+**Formalization update.** The [end-to-end Lean proof](four-families.md) covers the positive $Q$ part via integral lattices. It also improves the general size estimate. This earlier paper argument includes negative $Q$ and uses a different reciprocity argument. See [additional families](cutoff-lean.md) for the finite calculations.
 
 **Proof draft for independent review.** For coprime nonzero integers $P,Q$ write
 $$
