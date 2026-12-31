@@ -1,6 +1,6 @@
 # From Lucas terms to consecutive cutoffs
 
-**Formalization update.** [The end-to-end proof](four-families.md) covers positive $Q$ with $v_2(Q)=2$ or $3$, including the four small cutoffs and a stronger general bound. It uses [integral pairings](lattice-digit.md) to bypass the local symbol assumptions in this earlier approach. The negative $Q$ extension and the additional small cutoffs in the table below retain their separate status.
+**Formalization update.** The [positive proof](four-families.md) and the [signed proof](signed-cutoffs.md) now cover both signs of $Q$ with $v_2(Q)=2$ or $3$ via integral lattices. The general bound and the small cutoffs for $D_0=1,3$ are proved end to end. The finer numerical cutoffs for other $D_0$ in the [extended table](cutoff-lean.md) still rely on separate calculations.
 
 The [paper argument](split-four.md) starts with coprime nonzero integers $P,Q$, positive discriminant $\Delta=P^2-4Q$, and $v_2(Q)=2$ or $3$. At index $n$ a witness is a prime outside $\Delta$ that divides $U_n$ to odd order and divides no earlier positive term. Here $U_0=0$, $U_1=1$, $U_{j+2}=PU_{j+1}-QU_j$.
 
@@ -46,7 +46,7 @@ For $D_0=1,3$ the odd part is bounded by 64 and 1024 respectively. [OddPowerSum]
 
 Let $q_* = Q/4$ when $Q>0$ and $q_* = Q\Delta/4$ when $Q<0$. Since $\Delta\equiv1\bmod4$, this replacement in the negative case preserves the dyadic test for $q=Q/4$. It also gives exactly the odd squarefree part of $c^2$ in §2. Multiplication by an odd square leaves every test unchanged. Thus a single computation handles each column below with **arbitrary odd $u$**. Both signs in the final column have identical two-monomial tests.
 
-The table gives the first index of an uninterrupted tail **certified by the paper argument and finite calculation**, with no claim of optimality. The positive $Q$ cases in the first two rows have end-to-end Lean proofs. The remaining rows rely on computation for the final finite exclusions.
+The table gives the first index of an uninterrupted tail **certified by the paper argument and finite calculation**, with no claim of optimality. The cases of either sign in the first two rows have end-to-end Lean proofs. The remaining rows rely on computation for the final finite exclusions.
 
 | $D_0$ | $q_*=D_0u^2$ | $q_*=-D_0u^2$ | $q_*=\pm2D_0u^2$ |
 |---:|---:|---:|---:|

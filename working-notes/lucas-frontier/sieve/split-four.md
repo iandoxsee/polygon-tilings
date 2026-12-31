@@ -1,6 +1,6 @@
 # An eventual Lucas witness when the exponent of two in Q is two or three
 
-**Formalization update.** The [end-to-end Lean proof](four-families.md) covers the positive $Q$ part via integral lattices. It also improves the general size estimate. This earlier paper argument includes negative $Q$ and uses a different reciprocity argument. See [additional families](cutoff-lean.md) for the finite calculations.
+**Formalization update.** The [positive proof](four-families.md) and the [signed proof](signed-cutoffs.md) now cover both signs of $Q$ with $v_2(Q)=2$ or $3$ via integral lattices. The general bound and the small cutoffs for $D_0=1,3$ are proved end to end. The finer numerical cutoffs for other $D_0$ in the [extended table](cutoff-lean.md) still rely on separate calculations.
 
 **Proof draft for independent review.** For coprime nonzero integers $P,Q$ write
 $$

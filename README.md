@@ -24,6 +24,22 @@ At every Fibonacci index from 13 onward, some prime appears for the first time w
 
 ![Two example indices lead to one parity contradiction](working-notes/fibonacci/unrestricted.svg)
 
+**Lucas sequences · Both signs of Q and a second splitting** · [Theorems and proof](working-notes/lucas-frontier/sieve/signed-cutoffs.md) · [Lean statements](working-notes/lucas-frontier/sieve/CheckSigned.lean) · [Sampling and limitations](working-notes/lucas-frontier/sieve/high-digit.md) · [Rebuild](working-notes/lucas-frontier/sieve/verify_signed.sh) · [Transcript](working-notes/lucas-frontier/sieve/signed-lean.txt)
+
+For coprime integers $P,Q$ with $P^2>4Q$ and $v_2(Q)=2$ or $3$, **either sign of $Q$ now works**. From a calculable cutoff onward, every term has a prime outside the discriminant that appears for the first time to odd order. Lean also proves this for **all positive squares** with $v_2(Q)=4$ or $6$. The smaller cutoffs depend on the odd squarefree part of the quantity in the diagram. [See how to compute it](working-notes/lucas-frontier/sieve/signed-cutoffs.md).
+
+![For the same Q, different P can change the small cutoff. The green rays start at 13 and 7.](working-notes/lucas-frontier/sieve/signed-cutoffs.svg)
+
+Taking every $d$th term and dividing by $U_d$ transfers the theorem to matching coefficient pairs with arbitrarily high powers of two in $Q$. For every fixed base in the two signed valuation classes, all sufficiently large strides give a witness at **every index from 2**. The [limits on recovering the original binary test](working-notes/lucas-frontier/sieve/high-digit.md) explain why this still leaves general multiples of 16 open. Ian Doxsee used Astra 6.3 extensively. Independent review is pending.
+
+![At stride seven, indices 14 and 21 give witnesses at sample indices 2 and 3.](working-notes/lucas-frontier/sieve/high-digit.svg)
+
+**Lucas sequences · Recovering information modulo eight** · [Proof and index rule](working-notes/lucas-frontier/sieve/norm-sixteen.md) · [Lean statement](working-notes/lucas-frontier/sieve/CheckNorm.lean) · [Rebuild](working-notes/lucas-frontier/sieve/verify_norm.sh)
+
+At exactly four factors of two in $Q$, a norm calculation covers infinitely many indices for **every** coprime real-root pair, including nonsquare $Q$ of either sign. For example, take any odd squarefree multiple $m>3$ of three. At $P=47$, the theorem gives a witness at $2m$ when $Q=48$ and at $m$ when $Q=-48$. This result does not guarantee a consecutive tail for general nonsquares.
+
+![The norm is 3 or 5 modulo eight, which rules out a square of either sign.](working-notes/lucas-frontier/sieve/norm-sixteen.svg)
+
 **Lucas sequences · Exact square criterion** · [Proof and example](working-notes/lucas-frontier/sieve/square-criterion.md) · [Lean equivalence](working-notes/lucas-frontier/sieve/SquareRelations.lean) · [Lattice argument](working-notes/lucas-frontier/sieve/lattice-digit.md) · [Rebuild 38 modules](working-notes/lucas-frontier/sieve/verify_lattice.sh)
 
 For coprime coefficients with $P^2>4Q$ and $4\mid Q$, Lean proves that a witness is missing at any given $n>3$ exactly when $|U_n|$ can be multiplied by a set of distinct earlier absolute terms at proper divisors of $n$ to make a square. This test covers every index factorization. The new lattice construction below turns this criterion into a proof of consecutive cutoffs for positive $Q$ with $v_2(Q)=2$ or $3$.
