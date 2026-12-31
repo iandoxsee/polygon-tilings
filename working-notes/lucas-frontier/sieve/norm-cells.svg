@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 314" role="img" aria-labelledby="title desc">
+<title id="title">How two signs survive at index 105</title>
+<desc id="desc">With P equal to 4 and Q equal to 121 the labels at 1 and 11 flip different signs. The next position 13 falls beyond the cutoff. The witnesses are 631 and 419.</desc>
+<rect width="900" height="314" fill="#f5f8fc" rx="16"/>
+<g font-family="system-ui,sans-serif" fill="#142d42">
+<text x="36" y="42" font-size="24" font-weight="700">Two sign changes at index 105</text>
+<text x="36" y="73" font-size="18">P = 4, Q = 121. Keep odd numbers coprime to 105.</text>
+<path stroke="#8098ab" stroke-width="2" d="M50 146H851"/>
+<g text-anchor="middle" font-size="18">
+<text x="100" y="119" fill="#05645c">flip first</text><text x="600" y="119" fill="#774195">flip second</text>
+<circle cx="100" cy="146" r="9" fill="#09796e"/><circle cx="600" cy="146" r="9" fill="#79429a"/>
+<path stroke="#93aaba" stroke-width="3" d="M200 139v14M300 139v14M400 139v14M500 139v14"/>
+<circle cx="700" cy="146" r="8" fill="#f5f8fc" stroke="#6d8295" stroke-width="3"/>
+<path d="M661 110v80" stroke="#b44812" stroke-width="3" stroke-dasharray="6 4"/>
+<text x="748" y="110" fill="#a73b10">cutoff ≈ 12.22</text>
+<text x="100" y="179">1</text><text x="200" y="179" fill="#607787">3</text><text x="300" y="179" fill="#607787">5</text><text x="400" y="179" fill="#607787">7</text><text x="500" y="179" fill="#607787">9</text><text x="600" y="179">11</text><text x="700" y="179">13</text>
+</g>
+<rect x="34" y="209" width="832" height="81" rx="12" fill="#dfefee"/>
+<text x="55" y="241" font-size="20" font-weight="600">Both absolute factors are 7 modulo 8. Their product is 1 modulo 8.</text>
+<text x="55" y="271" font-size="18">Keeping them separate reveals two new primes, 631 and 419.</text>
+</g></svg>

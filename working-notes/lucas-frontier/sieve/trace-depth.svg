@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 220" role="img" aria-labelledby="title">
+<title id="title">For Q equal to 35 a third prime makes the trace divisible by four</title>
+<rect width="900" height="220" rx="16" fill="#f5f8fc"/>
+<g font-family="system-ui,sans-serif" fill="#142d42">
+<text x="32" y="39" font-size="23" font-weight="700">P = 2, Q = 35</text><text x="32" y="70" font-size="18">Increasing the powers of 5 and 7 preserves the test. A new prime changes it.</text>
+<g font-size="19" text-anchor="middle">
+<rect x="32" y="91" width="360" height="102" rx="10" fill="#d9efec"/>
+<text x="212" y="129" font-weight="600">n = 70, 350, 490, …</text><text x="212" y="166" fill="#06584e">Trace is 2 modulo 4</text>
+<text x="450" y="151" font-weight="700">× 11 →</text>
+<rect x="508" y="91" width="360" height="102" rx="10" fill="#f9e7d9"/>
+<text x="688" y="129" font-weight="600">n = 770, 3850, 5390, …</text><text x="688" y="166" fill="#8e3613">Trace is 0 modulo 4</text>
+</g></g></svg>

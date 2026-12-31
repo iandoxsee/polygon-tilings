@@ -6,6 +6,22 @@ In the Lucas sequence $U_0=0$, $U_1=1$, $U_{n+2}=PU_{n+1}-QU_n$, ask whether a p
 
 An old prime can occur again. A new prime with an odd exponent cannot be cancelled by multiplying by earlier terms. This explains the link to square products. The original [Lean theorem](../lean/proof.md) gives a witness at **every** $n\ge13$ when both coefficients are odd and $P^2>4Q$. Here we investigate what survives when we leave that setting.
 
+**Even first coefficients · Real and nonreal roots** · [Real-root progression](twisted-quarter.md) · [Two witnesses for nonreal roots](sieve/norm-cells.md) · [Trace calculation for both](sieve/trace-depth.md) · [Lean implications](sieve/TwinReturn.lean)
+
+For $P\equiv2\pmod4$ and negative $Q\equiv1\pmod4$, a change of sign in the root of unity gives a progression with step $8D$. Here $D$ is the odd squarefree part of $(-Q)(P^2/4-Q)$. The step may depend on the sequence. The argument permits arbitrary extra prime factors and exponents.
+
+![The two stages of the proof at P equal to 2 and Q equal to minus 3.](twisted-quarter.svg)
+
+For even $P$ and odd $Q$ with nonreal roots, keeping two signs separate can give **two distinct witnesses** at the same index. For $(P,Q)=(2,3)$ the test in the draft selects one fifteenth of primes $q$ asymptotically at $30q$. It can also handle any prescribed finite run of exponents under the conditions in the proof.
+
+![The sign test at index 105.](sieve/norm-cells.svg)
+
+An exact calculation explains why the old unsigned test in part B stops at two odd index primes. It also gives every $2\cdot5^a7^b$ for $Q=35$, $P\equiv2\pmod4$ coprime to 35, $a,b\ge1$, on both sides of the real-root boundary.
+
+![Raising exponents and adding a new prime have different effects.](sieve/trace-depth.svg)
+
+These are research drafts developed with extensive use of Astra 6.3. Lean checks the final factor-to-witness implications. The sign counts, trace formulas and real-root progression await independent review. [Direct recurrence checks](audit_twisted.py) · [Character checks](check_eight_signs.py) · [Norm checks](sieve/audit_norm_cells.py)
+
 **Two coprime norms for both signs of the discriminant** · [Proof draft](sieve/twin-norm.md) · [Lean implication](sieve/TwinNorm.lean) · [Tests](sieve/audit_twin_norm.py)
 
 Two coprime nonsquare factors of an odd final factor force a first prime of odd multiplicity. Lean checks that implication without a discriminant sign condition. The written applications include selected squarefree indices at $Q=16q$ for odd $q$ and, for example, every $2\cdot 3^a r^b$ for $Q=3$, even $P$ coprime to 3, $r$ prime congruent to 11 modulo 12 and $a,b\ge1$. Neither application supplies a consecutive cutoff.
