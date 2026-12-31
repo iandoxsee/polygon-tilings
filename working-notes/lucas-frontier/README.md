@@ -6,6 +6,12 @@ In the Lucas sequence $U_0=0$, $U_1=1$, $U_{n+2}=PU_{n+1}-QU_n$, ask whether a p
 
 An old prime can occur again. A new prime with an odd exponent cannot be cancelled by multiplying by earlier terms. This explains the link to square products. The original [Lean theorem](../lean/proof.md) gives a witness at **every** $n\ge13$ when both coefficients are odd and $P^2>4Q$. Here we investigate what survives when we leave that setting.
 
+**When several tests fail together** · [Bounds and worked example](sieve/peeling.md) · [Repeated primes](sieve/mixed-digit.md) · [Sign ranks](sieve/all-levels.md) · [Another real coefficient class](sieve/critical-quarter.md) · [Lean output](sieve/half-signature-lean.txt)
+
+With $Q=3$ and even $P$ coprime to 3 satisfying $P^2>12$, the new draft gives a witness at every index from 13 with all prime factors at most 10,000. The index itself and its exponents are unbounded. For broader real families, [one outside prime](sieve/peeling.md#4-a-single-prime-has-to-account-for-every-repetition) must satisfy simultaneous order constraints if the sign test fails. The arithmetic needs independent review. Lean checks selected steps. Ian Doxsee used Astra 6.3 extensively in this research.
+
+![How the prime deletion test reduces the calculation](sieve/peeling.svg)
+
 **One quarter test across all powers of two** · [Proof draft](sieve/common-quarter.md) · [When the test cancels](sieve/dyadic-budget.md) · [Lean checks](sieve/quarter-turns-lean.txt) · [Coefficient census](census/)
 
 For example, at $(P,Q)=(2,-7)$ the proposed progression changes from multiples of 56 to every multiple of 7 from 14 onward. An iterated quarter turn reduces the sign calculation at every higher power of two to a single odd level. A second argument can compensate for missing primes when a sufficiently high power of two divides the index. Both drafts require independent review. The Lean files verify parts of the argument. The counts of entire tails in the census are unchanged. Ian Doxsee used Astra 6.3 extensively in this work.
