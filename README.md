@@ -24,6 +24,14 @@ At every Fibonacci index from 13 onward, some prime appears for the first time w
 
 ![Two example indices lead to one parity contradiction](working-notes/fibonacci/unrestricted.svg)
 
+**Lucas sequences · One prime tests infinitely many indices** · [Proof draft](working-notes/lucas-frontier/sieve/rank-independence.md) · [Residue calculation](working-notes/lucas-frontier/sieve/audit_rank_independence.py) · [Lean descent](working-notes/lucas-frontier/sieve/KummerDescent.lean)
+
+Let $H$ be the first index where $q$ divides a term. Among primes with $2107\mid H$, our proposed test certifies a new prime of odd exponent outside the discriminant at **every** $Hq^a$, $a\ge1$, for about 99.979% of those primes. This conditional percentage also works across any fixed finite list with $2107$ dividing each first rank. Real and complex roots are both allowed. The general conjecture remains open.
+
+![A single residue calculation testing every return in the example](working-notes/lucas-frontier/sieve/rank-independence.svg)
+
+[How the four readings work](working-notes/lucas-frontier/sieve/one-sided-dyadic.md) · [The correction for opposite signs](working-notes/lucas-frontier/sieve/oriented-trace.md) · [How far a sign cutoff must be from either end](working-notes/lucas-frontier/sieve/end-budget.md) · [Lean grid lemma](working-notes/lucas-frontier/sieve/GridEvaluation.lean)
+
 **Lucas sequences · How one failure constrains every other sequence** · [Comparison proof](working-notes/lucas-frontier/sieve/common-failure.md) · [Lean algebra](working-notes/lucas-frontier/sieve/DyadicComparison.lean)
 
 Take any fixed finite list of distinct normalized nonreal Lucas sequences with $Q\equiv2\pmod4$. Look at every sequence at both $N$ and $2N$. Our draft says that for every sufficiently large odd $N$, **at most one** of all those terms can lack a new prime outside the discriminant to odd order. Even a growing list is possible. A single isolated failure remains possible.

@@ -1,0 +1,7 @@
+Lean (version 4.24.0, x86_64-unknown-linux-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+'FirstPrimes.KummerDescent.power_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.KummerDescent.undo_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.KummerDescent.ratio_action' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.KummerDescent.correction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.KummerDescent.descend_central' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.KummerDescent.descend_prime_power' depends on axioms: [propext, Classical.choice, Quot.sound]
