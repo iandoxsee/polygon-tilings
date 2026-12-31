@@ -6,6 +6,24 @@ In the Lucas sequence $U_0=0$, $U_1=1$, $U_{n+2}=PU_{n+1}-QU_n$, ask whether a p
 
 An old prime can occur again. A new prime with an odd exponent cannot be cancelled by multiplying by earlier terms. This explains the link to square products. The original [Lean theorem](../lean/proof.md) gives a witness at **every** $n\ge13$ when both coefficients are odd and $P^2>4Q$. Here we investigate what survives when we leave that setting.
 
+**Lucas sequences · All large squares for a coefficient family** · [Proof draft](sieve/three-weight.md)
+
+If $Q$ is a power of three from 9 onward, our draft gives a first prime divisor outside the discriminant with odd exponent at **every sufficiently large squareful index**. This includes all large perfect squares. The result assumes fixed coprime nonzero integer coefficients and a nontorsion root ratio. It also covers some mixed values of $Q$. The proof still needs independent review.
+
+![Which primes first appear at index 100?](sieve/three-weight.svg)
+
+**Lucas sequences · Which missing signs could explain a failure?** · [Projected rank](sieve/projected-rank.md) · [Removing shorter periods](sieve/primitive-gap.md)
+
+For fixed nonreal roots with $Q\not\equiv2\bmod4$, consider an index $n$ where no new prime outside the discriminant occurs to odd order. Even after discarding the characters that cannot explain such a failure, the draft still requires at least a constant times $\sqrt n$ missing independent sign patterns when the number of distinct index primes is bounded. The primes and exponents may vary. A slower growth condition gives $n^{1/2-o(1)}$.
+
+![Four samples preserve one change in a sign pattern](sieve/projected-rank.svg)
+
+For two odd index primes, a separate draft tests whether shorter periods can account for the entire pattern. Under the stated sampling and group hypotheses they cannot, even when their least common multiple is the full period. Both bounds are necessary conditions for failure. We lack general upper bounds to contradict them.
+
+![Two shorter periods combine into a pattern of full period](sieve/primitive-gap.svg)
+
+Lean checks [composite-modulus counting steps](sieve/CompositeLine.lean), [cyclic inversion](sieve/CyclicInversion.lean) and [Mersenne orders](sieve/MersenneOrders.lean). The overall proofs await independent review.
+
 **Lucas sequences · Every sufficiently large cube** · [Main proof draft](sieve/third-power.md) · [Two signs](sieve/odd-phase.md) · [Higher powers of two](sieve/four-q.md)
 
 For each fixed nondegenerate Lucas sequence with coprime nonzero integer coefficients, our draft gives a new prime outside the discriminant occurring to odd order at every sufficiently large index where **each prime occurs at least twice and the largest at least three times**. The earlier three-copy argument required a common prime with $Q$. The starting point depends on the sequence.

@@ -24,6 +24,24 @@ At every Fibonacci index from 13 onward, some prime appears for the first time w
 
 ![Two example indices lead to one parity contradiction](working-notes/fibonacci/unrestricted.svg)
 
+**Lucas sequences · All large squares for a coefficient family** · [Proof draft](working-notes/lucas-frontier/sieve/three-weight.md)
+
+If $Q$ is a power of three from 9 onward, our draft gives a first prime divisor outside the discriminant with odd exponent at **every sufficiently large squareful index**. This includes all large perfect squares. The result assumes fixed coprime nonzero integer coefficients and a nontorsion root ratio. It also covers some mixed values of $Q$. The proof still needs independent review.
+
+![Which primes first appear at index 100?](working-notes/lucas-frontier/sieve/three-weight.svg)
+
+**Lucas sequences · Which missing signs could explain a failure?** · [Projected rank](working-notes/lucas-frontier/sieve/projected-rank.md) · [Removing shorter periods](working-notes/lucas-frontier/sieve/primitive-gap.md)
+
+For fixed nonreal roots with $Q\not\equiv2\bmod4$, consider an index $n$ where no new prime outside the discriminant occurs to odd order. Even after discarding the characters that cannot explain such a failure, the draft still requires at least a constant times $\sqrt n$ missing independent sign patterns when the number of distinct index primes is bounded. The primes and exponents may vary. A slower growth condition gives $n^{1/2-o(1)}$.
+
+![Four samples preserve one change in a sign pattern](working-notes/lucas-frontier/sieve/projected-rank.svg)
+
+For two odd index primes, a separate draft tests whether shorter periods can account for the entire pattern. Under the stated sampling and group hypotheses they cannot, even when their least common multiple is the full period. Both bounds are necessary conditions for failure. We lack general upper bounds to contradict them.
+
+![Two shorter periods combine into a pattern of full period](working-notes/lucas-frontier/sieve/primitive-gap.svg)
+
+Lean checks [composite-modulus counting steps](working-notes/lucas-frontier/sieve/CompositeLine.lean), [cyclic inversion](working-notes/lucas-frontier/sieve/CyclicInversion.lean) and [Mersenne orders](working-notes/lucas-frontier/sieve/MersenneOrders.lean). The overall proofs await independent review.
+
 **Lucas sequences · Every sufficiently large cube** · [Main proof draft](working-notes/lucas-frontier/sieve/third-power.md) · [Two signs](working-notes/lucas-frontier/sieve/odd-phase.md) · [Higher powers of two](working-notes/lucas-frontier/sieve/four-q.md)
 
 For each fixed nondegenerate Lucas sequence with coprime nonzero integer coefficients, our draft gives a new prime outside the discriminant occurring to odd order at every sufficiently large index where **each prime occurs at least twice and the largest at least three times**. The earlier three-copy argument required a common prime with $Q$. The starting point depends on the sequence.

@@ -1,0 +1,7 @@
+'FirstPrimes.MersenneOrders.lcm_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.MersenneOrders.odd_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.MersenneOrders.odd_lcm_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.MersenneOrders.consecutive_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.MersenneOrders.odd_order_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.MersenneOrders.common_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.MersenneOrders.no_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]

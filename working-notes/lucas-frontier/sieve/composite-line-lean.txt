@@ -1,0 +1,8 @@
+'FirstPrimes.CompositeLine.code_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.CompositeLine.code_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.CompositeLine.diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.CompositeLine.parallel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.CompositeLine.collinear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.CompositeLine.same_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.CompositeLine.short_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.CompositeLine.box_collinear' depends on axioms: [propext, Classical.choice, Quot.sound]
