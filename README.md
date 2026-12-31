@@ -24,6 +24,14 @@ At every Fibonacci index from 13 onward, some prime appears for the first time w
 
 ![Two example indices lead to one parity contradiction](working-notes/fibonacci/unrestricted.svg)
 
+**Lucas sequences · Can earlier terms hide every new prime?** · [Integer test](working-notes/lucas-frontier/sieve/escape-filter.md) · [Lean proof of the square-class restriction](working-notes/lucas-frontier/sieve/FilteredMass.lean) · [Rebuild](working-notes/lucas-frontier/sieve/verify_filtered_mass.sh)
+
+If a term lacks a new prime of odd exponent outside the discriminant, remove the contributions from earlier terms by filtering on the small primes of the index. Our draft shows that the remaining integer must be a square times a factor of comparatively small logarithm. The missing step is to rule this out for all sufficiently large indices of one fixed sequence.
+
+![Degree of the target factor before and after filtering](working-notes/lucas-frontier/sieve/escape-filter.svg)
+
+[Earlier witnesses at divisors](working-notes/lucas-frontier/sieve/escape-forest.md) · [A conditional all-index argument](working-notes/lucas-frontier/sieve/escape-global.md) · [Independent sign constraints](working-notes/lucas-frontier/sieve/escape-complex.md) · [Exact tests](working-notes/lucas-frontier/sieve/audit_escape_filter.py)
+
 **Lucas sequences · One prime tests infinitely many indices** · [Proof draft](working-notes/lucas-frontier/sieve/rank-independence.md) · [Residue calculation](working-notes/lucas-frontier/sieve/audit_rank_independence.py) · [Lean descent](working-notes/lucas-frontier/sieve/KummerDescent.lean)
 
 Let $H$ be the first index where $q$ divides a term. Among primes with $2107\mid H$, our proposed test certifies a new prime of odd exponent outside the discriminant at **every** $Hq^a$, $a\ge1$, for about 99.979% of those primes. This conditional percentage also works across any fixed finite list with $2107$ dividing each first rank. Real and complex roots are both allowed. The general conjecture remains open.

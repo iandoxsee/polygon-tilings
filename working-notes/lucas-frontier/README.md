@@ -6,6 +6,14 @@ In the Lucas sequence $U_0=0$, $U_1=1$, $U_{n+2}=PU_{n+1}-QU_n$, ask whether a p
 
 An old prime can occur again. A new prime with an odd exponent cannot be cancelled by multiplying by earlier terms. This explains the link to square products. The original [Lean theorem](../lean/proof.md) gives a witness at **every** $n\ge13$ when both coefficients are odd and $P^2>4Q$. Here we investigate what survives when we leave that setting.
 
+**Lucas sequences · Can earlier terms hide every new prime?** · [Integer test](sieve/escape-filter.md) · [Lean proof of the square-class restriction](sieve/FilteredMass.lean) · [Rebuild](sieve/verify_filtered_mass.sh)
+
+If a term lacks a new prime of odd exponent outside the discriminant, remove the contributions from earlier terms by filtering on the small primes of the index. Our draft shows that the remaining integer must be a square times a factor of comparatively small logarithm. The missing step is to rule this out for all sufficiently large indices of one fixed sequence.
+
+![Degree of the target factor before and after filtering](sieve/escape-filter.svg)
+
+[Earlier witnesses at divisors](sieve/escape-forest.md) · [A conditional all-index argument](sieve/escape-global.md) · [Independent sign constraints](sieve/escape-complex.md) · [Exact tests](sieve/audit_escape_filter.py)
+
 **Lucas sequences · One prime tests infinitely many indices** · [Proof draft](sieve/rank-independence.md) · [Residue calculation](sieve/audit_rank_independence.py) · [Lean descent](sieve/KummerDescent.lean)
 
 Let $H$ be the first index where $q$ divides a term. Among primes with $2107\mid H$, our proposed test certifies a new prime of odd exponent outside the discriminant at **every** $Hq^a$, $a\ge1$, for about 99.979% of those primes. This conditional percentage also works across any fixed finite list with $2107$ dividing each first rank. Real and complex roots are both allowed. The general conjecture remains open.

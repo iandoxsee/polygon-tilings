@@ -1,0 +1,10 @@
+Lean (version 4.24.0, x86_64-unknown-linux-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+'FirstPrimes.EscapeMass.totient_rad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.EscapeMass.stride_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.EscapeMass.mass_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.EscapeMass.index_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.EscapeMass.failure_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.EscapeMass.failure_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.EscapeMass.mass_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.EscapeMass.failure_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FirstPrimes.EscapeMass.cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
