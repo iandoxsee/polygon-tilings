@@ -183,7 +183,7 @@ $$
  \log D&\equiv -2 e/S_0-4e'/(3S_0^2).
 \end{aligned}
 $$
-For the first formula use (1) divided by $2^{m-2}$. The second term of the last integral is $-S_0 t^2/8$, contributing $-4S_0 q^2$ just when $m=3$. Terms of degree $l\ge2$ in the inverse square root contribute valuation at least $1+l(m-2)-v_2(l+1)\ge3$. Coordinates with $j\ge1$ start at valuation at least $1+jm-v_2(j+1)\ge3$ and the same estimate with $l(m-2)$ added and denominator $j+l+1$ gives at least three.
+For the first formula use (1) divided by $2^{m-2}$. The second term of the last integral is $-S_0 t^2/8$, contributing $-4S_0 q^2$ just when $m=3$. Terms of degree $l\ge2$ in the inverse square root contribute valuation at least $2+l(m-2)-v_2(l+1)\ge3$. Indeed $4^r\binom{-1/2}{r}=(-1)^r\binom{2r}{r}$ is **even** for $r\ge1$ since $\binom{2r}{r}=2\binom{2r-1}{r-1}$. Thus the degree-$l$ coefficient before substitution has valuation at least $1-2l$. This extra bit repairs the earlier estimate at $m=l=3$, where the weaker bound gave only two. The inequality uses $v_2(l+1)\le l-1$ for $l\ge2$. Coordinates with $j\ge1$ start at valuation at least $1+jm-v_2(j+1)\ge3$ and the same estimate with $l(m-2)$ added and denominator $j+l+1$ gives at least three.
 
 For $D$ use the smooth disk in $u=v-1$ and integrate from 0 to $-2$. Put $b_0=2u+u^2$, so $t=-b_0/S_0+O(b_0^2)$ with integral coefficients. The differentials in reverse order are $-t^j du/F'(t)$. The constant term for $j=0$ is $1/S_0$ and its coefficient of $b_0$ is even. For $j=1$ the linear term is $-b_0/S_0^2$. The integral of $b_0$ is $4/3$, and all powers $b_0^i$ with $i\ge2$ integrate to multiples of eight by substituting $u=2X$ and using $2i+1-\lfloor\log_2(2i+1)\rfloor\ge3$.
 

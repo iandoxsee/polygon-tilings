@@ -1,0 +1,27 @@
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+Checking AutomaticSamples
+'Granville.AutomaticSamples.last_term' depends on axioms: [propext, Quot.sound]
+'Granville.AutomaticSamples.other_terms' depends on axioms: [propext, Quot.sound]
+'Granville.AutomaticSamples.higher_powers' depends on axioms: [propext, Quot.sound]
+'Granville.AutomaticSamples.double_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.AutomaticSamples.double_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.AutomaticSamples.formal_half' depends on axioms: [propext]
+'Granville.AutomaticSamples.no_character' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.AutomaticSamples.trace_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking SplitOrbit
+'Granville.SplitOrbit.threeScreens' depends on axioms: [propext]
+'Granville.SplitOrbit.mask' depends on axioms: [propext]
+'Granville.SplitOrbit.allDepths' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking CompositeOrbit
+'Granville.OrbitDescent.orbitValuation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.OrbitDescent.nonzeroFactors' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ClosedOrbit
+'Granville.ClosedOrbit.twice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.ClosedOrbit.noRelation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.ClosedOrbit.rootDerivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.ClosedOrbit.imageTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.ClosedOrbit.uniqueBranch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.ClosedOrbit.sampleAS' depends on axioms: [propext]
+'Granville.ClosedOrbit.pair' depends on axioms: [propext, Quot.sound]
+'Granville.ClosedOrbit.sumDigit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.ClosedOrbit.shallow' depends on axioms: [propext]
