@@ -4,6 +4,19 @@
 
 These proof drafts investigate Granville’s question for Lucas sequences. A witness is a prime away from the discriminant that first divides the sequence at the specified index and occurs there to odd order. **The general question and two index classes at the square class of 15 remain open.** The arguments use the project's written results at [a526915](https://github.com/iandoxsee/polygon-tilings/tree/a526915/working-notes/lucas-frontier). The drafts and supporting code were developed with OpenAI Codex and need independent review.
 
+## Consecutive tails and returns
+
+[Joint bound](joint-bound.md) · [Cutoffs and audit](joint-audit.md) · [Return primes](return-next.md) · [Fourth powers](deterministic-next.md) · [Runs](runs-next.md) · [Verification log](joint-checks.txt)
+
+The [earlier Lean project](https://github.com/iandoxsee/lucas-primitive-divisors/blob/0d142e6cf3626fc67875929f382d84b9d30c654e/FirstPrimes/Primitive/CheckSigned.lean) and [signed cutoffs](../sieve/signed-cutoffs.md) already give eventual consecutive coverage for real roots with $v_2(Q)=2,3$ of either sign and positive squares with $v_2(Q)=4,6$. The following extensions are **paper drafts for review**.
+
+* **Every index beyond a bound.** Combining the odd part and the power of two in the [split argument](../sieve/split-four.md) reduces the exponent in the proposed cutoff from $3+\epsilon$ to $1+\epsilon$ in the odd squarefree parameter $D_0$. Its definition changes for negative $Q$ and for squares. Two computations agree on all 492 rows through $D_0=1211$. For example the draft gives every $n>30$ when $Q=88u^2$ with $u$ odd, $\gcd(P,Q)=1$ and $P^2>4Q$, independently of the [31–606 draft](../sieve/matched.md).
+* **Most returning primes.** Extending [smooth periods](smooth-periods.md) to the prime divisors of $q\pm1$ treats both root types and every return exponent at once, except for a thin set of primes that could still be infinite.
+* **Individual returning primes.** A refinement of [quartic return](../sieve/quartic-return.md) uses the prime divisors of an earlier Lucas term. The examples certify every positive exponent for two nonreal sequences at specific split primes.
+* **Long finite runs.** The [all-supports estimate](../sieve/all-supports.md) with a revised gap argument gives density one of successful starts for lengths $o((\log X)^{1/220})$. This allows gaps arbitrarily far out.
+
+[JointBound](JointBound.lean) checks the abstract interpolation argument. [ReturnLift](ReturnLift.lean) checks lifting and the witness criterion under sampled rank hypotheses. The arithmetic connecting these lemmas to the bounds, the analytic estimates and the fourth-power argument remain outside Lean. Run `sh verify_joint.sh` with Lean 4.24.0, Python 3.10 or later and g++ with C++17 and the undefined-behavior sanitizer.
+
 ## A single possible twist and simultaneous exponent tests
 
 [Integer proof and audit](single-twist.md) · [Moving tests in arbitrary intervals](smooth-periods.md) · [Lean theorem](LucasTwist.lean) · [Infinite applications](BothSigns.lean) · [Check log](twist-checks.txt)

@@ -1,0 +1,37 @@
+Lean (version 4.24.0, x86_64-unknown-linux-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+'LayerPrimitive.complete_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LayerPrimitive.witness_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LayerPrimitive.certifyGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LayerPrimitive.boundary30' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LayerPrimitive.above31' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LayerPrimitive.above36' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LayerPrimitive.above60' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LucasLift.lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LucasDiscriminant.ramified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LucasDiscriminant.away' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LucasCube.bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LucasRank.rank_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LucasRank.off_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LucasTwist.restriction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LucasTwist.unique' depends on axioms: [propext, Quot.sound]
+'LucasTwist.dichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReturnLift.quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReturnLift.exactLift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReturnLift.returnOdd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReturnLift.returnCriterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReturnLift.sampledLaw' depends on axioms: [propext]
+'JointBound.joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JointBound.twoRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JointBound.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+(3, 5) q 8089 H 1011 s 1 coefficient and term primes [2, 3, 5] obstruction 2 fourth-power test 8088
+(1, 2) q 12049 H 6024 s 4 coefficient and term primes [2, 3, 5, 47] obstruction 47 fourth-power test 12048
+Dyadic cross-products modulo 8 verified 4
+{'exact returns': 177, 'negative factors': 49, 'unit evaluations': 56202, 'inert evaluations': 44781, 'integer comparisons': 1136, 'exponent collisions': 18734, 'distinct-r collisions': 31250, 'centered residue classes': 6218, 'derivative cases': 6954}
+type 0, last <=606: 405, last <=1212: 492
+type 1, last <=606: 405, last <=1212: 492
+type 2, last <=606: 340, last <=1212: 405
+D0 limit 1211, classes 492, candidate (D0, order) pairs above 30 3265560, largest order 165375, unresolved triples 11607
+Independent rows, candidate pairs, unresolved triples 492 3265560 11607
+type 0 last <=30,606,1212 52 405 492
+type 1 last <=30,606,1212 46 405 492
+type 2 last <=30,606,1212 7 340 405
