@@ -1,0 +1,10 @@
+67 sigs 33 primes 3 target 2 nontrivial [7]
+Center, sign/reciprocity rank, torsion rank, branch rank, deep and shallow quotient weights
+J and H seed ranks vs targets 62 64 42 44
+H projected unit-sign rank 42
+All projected prefix screens passed 67
+None 88 0 1 68 62
+1 88 0 1 64 64
+-1 88 0 1 50 68
+2 88 0 1 50 -
+-2 88 0 1 50 -

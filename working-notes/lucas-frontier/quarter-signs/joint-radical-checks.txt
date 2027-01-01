@@ -1,0 +1,29 @@
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+Checking JointRadical
+'Granville.JointRadical.edge' depends on axioms: [propext]
+'Granville.JointRadical.triangle' depends on axioms: [propext]
+'Granville.JointRadical.propagate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.JointRadical.fan' depends on axioms: [propext, Quot.sound]
+'Granville.JointRadical.eliminate' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking TerminalTrace
+'Granville.TerminalTrace.third' depends on axioms: [propext, Quot.sound]
+'Granville.TerminalTrace.spectator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.TerminalTrace.forbidden' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.TerminalTrace.orbitBlock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.TerminalTrace.isotropic' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking TraceCommutator
+'Granville.TraceCommutator.neighbours' depends on axioms: [propext]
+'Granville.TraceCommutator.constantTail' does not depend on any axioms
+Checking SharedHalves
+'Granville.SharedHalves.total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.SharedHalves.row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.SharedHalves.shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.SharedHalves.rootWeight' depends on axioms: [propext]
+Checking SharedMask
+'Granville.SharedMask.deep' does not depend on any axioms
+'Granville.SharedMask.shallow' does not depend on any axioms
+'Granville.SharedMask.screen' depends on axioms: [propext]
+Checking OrbitAmbiguity
+'Granville.OrbitDescent.ambiguousDifference' depends on axioms: [propext, Quot.sound]
+'Granville.OrbitDescent.binaryInvolution' depends on axioms: [propext]
+'Granville.OrbitDescent.ambiguityDescent' depends on axioms: [propext, Classical.choice, Quot.sound]

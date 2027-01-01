@@ -2,6 +2,18 @@
 
 [Research report](parallel.md) · [Check log](parallel-checks.txt) · [Lucas frontier](../README.md)
 
+## Shared signs and a uniform last obstruction
+
+[Joint equations](joint-radical.md) · [Terminal trace theorem](terminal-trace.md) · [Algebraic first halves](shared-halves.md) · [Three-curve audit](shared-mask.md) · [Class-group relaxation](orbit-ambiguity.md) · [Lean checks](joint-radical-checks.txt) · [Kernel replay](joint-radical-kernel.txt)
+
+Three results separate the beginning, end and remaining gap of the descent.
+
+* One generator square root controls an entire cyclic family. A binary system imposes the unit reciprocity tests on every even cycle of sums. At the first halving, different curves share the same root signs, including the torsion choices. At 307 three individual real comparisons suffice, and in one row any two are consistent.
+* At any prime $p\ge17$ with two or more places above two, the final trace test must detect some quartet when the span of root differences has dimension greater than $(p-1)/4$. Full circular digit rank implies this at all five centers. At infinity the test vectors span the entire even-weight space unconditionally. For depth three this gives a direct contradiction after alignment under the stated class hypotheses.
+* First-level comparisons alone cannot exclude the common deep branch. At greater depth we still have to keep enough quartets aligned through subsequent halvings. Nor are the starting class conditions or the alignment rank proved uniformly.
+
+A [quadratic tower argument](orbit-ambiguity.md) also permits missing unit digits and an orbit group which moves primes over the index. At conductor 201 the old projected ranks fall short by two, yet the paired comparison has rank 88 of 88 at every center. The proposed application covers $2^a3^b67^c$ with $a\ge0$ and $b,c\ge1$ for all admissible coefficients. The geometry, global arithmetic and numerical applications are paper proofs with partial Lean verification.
+
 ## One local calculation for two odd orbits
 
 [Root formula and proof](closed-orbit.md) · [Geometric audit](automatic-samples.md) · [Split primes](split-orbit.md) · [Composite theorem](composite-orbit.md) · [Lean checks](closed-checks.txt) · [Kernel replay](closed-kernel.txt)
