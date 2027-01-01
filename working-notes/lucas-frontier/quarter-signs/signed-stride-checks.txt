@@ -1,0 +1,23 @@
+Eligible signed pairs 2433528
+Stage 0 old 1499778 gain 20 total 1499798
+Stage 2 old 1507678 gain 26 total 1507704
+Stage 7 old 1992288 gain 40 total 1992328
+|P| Q a b d source_cutoff target_cutoff
+7 -144 4 3 2 13 2
+8 -9 3 1 2 13 3
+9 -400 5 4 2 25 3
+15 -16 4 1 2 13 2
+33 -784 7 4 2 31 2
+55 -576 8 3 2 25 2
+80 -81 3 1 4 13 2
+143 -144 12 1 2 13 2
+255 -256 4 1 4 13 2
+399 -400 20 1 2 25 2
+575 -576 24 1 2 25 2
+728 -729 3 1 6 13 2
+783 -784 28 1 2 31 2
+Prime/rank/valuation checks 6571
+Uniform theorem, boundary stride checks 6084
+'SignedStride.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedStride.allFromTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedStride.allFromThree' depends on axioms: [propext, Classical.choice, Quot.sound]

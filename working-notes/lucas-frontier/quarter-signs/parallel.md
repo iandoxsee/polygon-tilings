@@ -1,5 +1,7 @@
 # Granville’s question after the four parallel investigations
 
+**Follow-up.** [Signed strides](signed-stride.md) updates the finite totals in §3. [The coefficient profile](coefficient-profile.md) analyzes the same rules as the box grows.
+
 For coprime nonzero $P,Q$ with nondegenerate roots, a witness for $U_n$ is a prime outside $P^2-4Q$ that first divides the sequence at $n$ and has odd valuation there. The goal is a witness at every sufficiently large index for each fixed pair.
 
 **Status.** These are research proofs for review, with finite checks. They do not prove the general conjecture or remove the last restriction at $Q=15$. There is no claim of novelty or of a complete Lean proof. [Scaling](scaling.md) records the starting point. The Lucas applications use the repository's [written inputs at a526915](https://github.com/iandoxsee/polygon-tilings/tree/a526915/working-notes/lucas-frontier/sieve).
