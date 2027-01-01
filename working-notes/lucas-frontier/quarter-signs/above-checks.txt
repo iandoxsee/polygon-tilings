@@ -1,0 +1,107 @@
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+Checking LucasLift
+'LucasLift.lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking LucasDiscriminant
+'LucasDiscriminant.ramified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LucasDiscriminant.away' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking LucasCube
+'LucasCube.bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking LucasRank
+LucasRank.lean:47:17: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+LucasRank.lean:145:15: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+'LucasRank.rank_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LucasRank.off_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking LucasTwist
+'LucasTwist.restriction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LucasTwist.unique' depends on axioms: [propext, Quot.sound]
+'LucasTwist.dichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking SquareClass
+'LucasSquareClass.square_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LucasSquareClass.off_cuts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LucasSquareClass.failure_twist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LucasSquareClass.twist_of_factorization' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ExceptionAudit
+'ExceptionAudit.exact_tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionAudit.split_example' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionAudit.discrepancy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionAudit.near' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ExplicitSplit
+'Granville.peel_at_logs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.peel_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.effectiveTail' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking FieldBudget
+'Granville.field_budget_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.field_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.uniform_of_atScale' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking GroupedIdeals
+'Granville.groupedIdeals' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ClearIdeal
+'Granville.clearIdeal' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ResidualIntegral
+'Granville.residualIntegral' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ArchProfile
+'Granville.archProfile' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking JoinFactors
+'Granville.joinFactors' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking HeightWindow
+'Granville.fixedWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.largeCoefficients' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.room_of_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.setup_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.room_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.effectiveAtHeight' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking EffectiveGranville
+'Granville.targetConstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.effectiveGranville' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ExceptionWindow
+'Granville.exceptionWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.sharpTail' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking PowerDescent
+'Granville.powerPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.powerWitness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.powerOdd' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking MinimalIndices
+'Granville.minimal_shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.descendFailure' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking AboveThirty
+'Granville.oddTail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.aboveThirty_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay (factor)
+replaying JoinFactors
+replaying ArchProfile
+replaying HeightWindow
+replaying ResidualIntegral
+replaying ClearIdeal
+replaying GroupedIdeals
+Kernel replay (effective)
+replaying EffectiveGranville
+replaying FieldBudget
+replaying ExplicitSplit
+Kernel replay (window)
+replaying ExceptionAudit
+replaying SquareClass
+replaying LucasTwist
+replaying LucasRank
+replaying LucasCube
+replaying LucasDiscriminant
+replaying LucasLift
+replaying PowerDescent
+replaying ExceptionWindow
+Kernel replay (above)
+replaying ExplicitSplit
+replaying FieldBudget
+replaying ExceptionWindow
+replaying JoinFactors
+replaying EffectiveGranville
+replaying AboveThirty
+replaying MinimalIndices
+Fresh endpoint build and replay
+'Granville.oddTail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.aboveThirty_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.targetConstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.effectiveGranville' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.exceptionWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.sharpTail' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying AboveThirty
+replaying ExceptionWindow
+replaying EffectiveGranville

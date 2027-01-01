@@ -4,13 +4,15 @@
 
 ## Granville's eventual question
 
-**[Simultaneous transport and the last factorization problem](transport-review.md).** Lean constructs the transport, code, digits and replacement labels. The [conditional endpoint](TargetFactors.lean) gives an explicit uniform cutoff assuming a bounded factorization of the three original entries. The [weighted Minkowski lemma](WeightedIdeal.lean) supplies one step toward this. The unconditional theorem below gives an unspecified threshold.
+**[Explicit uniform cutoff and the reduction above 30](effective-granville.md).** [EffectiveGranville](EffectiveGranville.lean) proves the last factorization needed by the [transport argument](transport-review.md). [ExceptionWindow](ExceptionWindow.lean) sharpens the cutoff and bounds the coefficients of possible failures on an interval below it. [AboveThirty](AboveThirty.lean) reduces the full odd-multiplicity question to squarefree indices and 28 further indices below the cutoff. **The claim for every index above 30 remains open.** [Build and replay log](above-checks.txt)
+
+### Earlier qualitative theorem
 
 [Proof and reproduction](granville-proof.md) · [Lean endpoints](GranvilleProof.lean) · [Check log](granville-checks.txt) · [Independent audit](audit-varying-field.md)
 
 For coprime nonzero integers $P,Q$ with nontorsion root ratio, **one common threshold works for every sequence**. At each index from that threshold onward some odd prime away from $Q(P^2-4Q)$ divides the term exactly once and divides no earlier positive term. This implies the requested odd multiplicity. Over all triples $(P,Q,n)$ with $n>30$, the set of failures of the stronger rule is finite.
 
-The Lean proof uses the three-term case of [OpenAI's varying-field height theorem](https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/OAI/NumberTheory/Vojta/Unbounded/SharpHigherAbc.lean). A single root of unity suffices for existence. Two choices of base field give separate bounds on indices and coefficients. **The cutoff at 30 remains open.** The proof supplies neither numerical values of the constants nor a list of possible exceptions.
+The Lean proof uses the three-term case of [OpenAI's varying-field height theorem](https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/OAI/NumberTheory/Vojta/Unbounded/SharpHigherAbc.lean). A single root of unity suffices for existence. Two choices of base field give separate bounds on indices and coefficients. **The cutoff at 30 remains open.** This earlier proof supplies neither numerical values of the constants nor a list of possible exceptions.
 
 The [scope check](GranvilleScope.lean) addresses a subtlety in the original wording. For non-periodic sequences one must exclude zero discriminant. The sequence $U_n=n$ is non-periodic and has no primitive primes under the discriminant rule. The theorem `section_seven` gives the precise equivalence for non-periodic sequences.
 

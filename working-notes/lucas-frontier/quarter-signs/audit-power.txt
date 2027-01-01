@@ -1,0 +1,4 @@
+28 minimal nonsquarefree indices [32, 36, 40, 44, 45, 48, 49, 50, 52, 54, 56, 60, 63, 75, 81, 90, 98, 121, 125, 147, 150, 169, 242, 289, 338, 361, 529, 841]
+21100 primitive parts matched including all multiplicities
+Control without shared support, t = 2 and m = 7 29 377
+Log coefficients 76.24618986159398 1000.2103813366195

@@ -1,6 +1,6 @@
 # Simultaneous transport and the remaining Lucas factorization
 
-**Lean now constructs the simultaneous transport.** The conditional endpoint is [Granville.uniform_of_target](TargetFactors.lean). It takes one explicit arithmetic hypothesis, **TargetConstruction**. This remains an open proof obligation. The unconditional [Granville theorem](granville-proof.md) still has an unspecified cutoff.
+**Lean now constructs the simultaneous transport.** The conditional endpoint is [Granville.uniform_of_target](TargetFactors.lean). It takes one explicit arithmetic hypothesis, **TargetConstruction**. [EffectiveGranville](effective-granville.md) now proves that hypothesis. The account below documents the intermediate reduction.
 
 [Construction checks](construction-checks.txt) · [Transport replay](route-kernel.txt) · [Numerical replay](price-kernel.txt) · [Minkowski replay](ideal-kernel.txt)
 
@@ -8,7 +8,7 @@
 
 Put $s=2^{5800}$, $b=2^{2s^{300}}$, and $N=2^{2048b^{10000}}$. For every admissible pair and every $n\ge N$, **TargetConstruction** implies that an odd prime outside $Q(P^2-4Q)$ divides $U_n$ exactly once and divides no earlier positive term.
 
-The [previous reduction](effective-review.md) left both the digit data and the matrix construction in **AtScale**. The new endpoint takes no replacement labels, matrices, interpolation polynomials, packet assumptions or free cost estimates as input. The remaining hypothesis asks for bounded integral factors of the three original entries. It is a uniform existence statement over the Lucas fields and scales, hence substantial. This work does not certify a numerical cutoff unconditionally or settle all $n>30$.
+The [previous reduction](effective-review.md) left both the digit data and the matrix construction in **AtScale**. The new endpoint takes no replacement labels, matrices, interpolation polynomials, packet assumptions or free cost estimates as input. The remaining hypothesis asks for bounded integral factors of the three original entries. It is a uniform existence statement over the Lucas fields and scales, hence substantial. See the follow-up for the unconditional cutoff.
 
 ## What changed in the proof
 
@@ -29,7 +29,7 @@ The two cost issues are worth distinguishing. First, the [independent audit](aud
 
 Here $X^{1000}=H$ and **the new separation parameter is $C=\exp(b^{20})$**. The large repair box lies between $H/C^3$ and $2H/C^3$. The replacement price is $TH/C$, and the replacement coordinate log bound is $H/C^{60}$. The target uses log base $1.0001H/b$ before rounding and log coordinate bound $1.0002H/b$. These choices supersede the earlier draft. The older $\chi=2^{b^{100}}$ is retained in the already proved [field budget](FieldBudget.lean).
 
-## The exact open problem
+## The factorization required by this reduction
 
 Write $n=mk$, $h=\operatorname{ht}(\alpha/\beta)$, $H=kh$ and $a=(\alpha^k,-\zeta\beta^k,\alpha^k-\zeta\beta^k)$. There are $E=300$ exponent groups. In [LocalFactors](TargetFactors.lean) the positive integer clearing multiplier is called **D**. We denote it by $D_0$ below to distinguish it from the interpolation degree.
 
@@ -39,7 +39,7 @@ Write $n=mk$, $h=\operatorname{ht}(\alpha/\beta)$, $H=kh$ and $a=(\alpha^k,-\zet
 
 These are the remaining inputs for the checked chain. The earlier [arithmetic audit](audit-effective-height.md) also explores a six-factor variant. This endpoint uses all exponent groups.
 
-## Proposed proof of the remaining input
+## Proof plan for the factorization
 
 The following argument is on paper. The [weighted box lemma](WeightedIdeal.lean) and the numerical valuation grouping in [groupAt](ProbeSaving.lean) have been checked separately. Their application to the ideal factorizations and the passage to **LocalFactors** are outstanding.
 
@@ -88,4 +88,4 @@ export LEAN_PATH="$(cd "$build" && lake env printenv LEAN_PATH)"
 sh check-construction.sh "$out" "$lucas" "$effective"
 ~~~
 
-The [script](check-construction.sh) lists 27 modules, including two earlier auxiliary modules. The saved run compiled the new modules in working directories and replayed the 27 modules in three batches. The printed axiom reports contain only propositional extensionality, classical choice and quotient soundness. **TargetConstruction** is a theorem argument and therefore does not appear as an axiom. A proof of that argument is still required.
+The [script](check-construction.sh) lists 27 modules, including two earlier auxiliary modules. The saved run compiled the new modules in working directories and replayed the 27 modules in three batches. The printed axiom reports contain only propositional extensionality, classical choice and quotient soundness. **TargetConstruction** is a theorem argument and therefore does not appear as an axiom. The follow-up [proves the argument](EffectiveGranville.lean).

@@ -63,16 +63,12 @@ private theorem peel (hn : 0 < n) (t : ℕ) :
     refine support_dvd (List.pairwise_append.mp sa).1 fun p h => ⟨ap p h, ?_⟩
     exact (Nat.prime_def.mpr (ap p h)).dvd_primorial_iff.mpr (hl p h).le
 
-theorem peel_bounds (large : horizon (digits (2^5800)) ≤ n) :
+theorem peel_at_logs (hn : 10^12 ≤ log n) (hhn : 10^11 ≤ log (log n)) :
     3 < n ∧ ∃ m k L, Parts n m k L ∧
       log m ≤ 0.000001 * log n ∧
       0.99 * log n ≤ log ((k:ℝ)/3) ∧
       (((L.map (fun p => k/p)).sum : ℕ) : ℝ) + 6 ≤ 0.02*k ∧
       2*log (2*n:ℝ) + (L.length+3:ℝ)*log 2 ≤ (k:ℝ)/300 := by
-  have hs : 10^12 ≤ ((2^5800 : ℕ) : ℝ) := by
-    exact_mod_cast (by decide : 10^12 ≤ 2^40).trans
-      (pow_le_pow_right₀ (by decide : 1 ≤ (2:ℕ)) (by decide : 40 ≤ 5800))
-  obtain ⟨hn,hhn⟩ := log_floor hs large
   have n3 : 3 < n := by
     have : (3:ℝ) < n := by linarith only [hn, log_le_self (Nat.cast_nonneg n)]
     exact_mod_cast this
@@ -116,6 +112,20 @@ theorem peel_bounds (large : horizon (digits (2^5800)) ≤ n) :
   · rw [log_mul (by norm_num) (by exact_mod_cast (ne_of_gt (lt_trans (by decide : 0 < 3) n3)))]
     have b := log_le_self (by norm_num : (0:ℝ) ≤ 2)
     linarith only [sz, enough, hn, b, mul_le_mul_of_nonneg_left b (Nat.cast_nonneg L.length)]
+
+theorem peel_bounds (large : horizon (digits (2^5800)) ≤ n) :
+    3 < n ∧ ∃ m k L, Parts n m k L ∧
+      log m ≤ 0.000001 * log n ∧
+      0.99 * log n ≤ log ((k:ℝ)/3) ∧
+      (((L.map (fun p => k/p)).sum : ℕ) : ℝ) + 6 ≤ 0.02*k ∧
+      2*log (2*n:ℝ) + (L.length+3:ℝ)*log 2 ≤ (k:ℝ)/300 := by
+  have hs : 10^12 ≤ ((2^5800 : ℕ) : ℝ) := by
+    exact_mod_cast (by decide : 10^12 ≤ 2^40).trans
+      (pow_le_pow_right₀ (by decide : 1 ≤ (2:ℕ)) (by decide : 40 ≤ 5800))
+  obtain ⟨hn,hhn⟩ := log_floor hs large
+  exact peel_at_logs hn hhn
+
+#print axioms peel_at_logs
 
 /-- The sole open construction assumption for this Lucas endpoint.
     Its fields are concrete arithmetic labels, height bounds and transport. -/
