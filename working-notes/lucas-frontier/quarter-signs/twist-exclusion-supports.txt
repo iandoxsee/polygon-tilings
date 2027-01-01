@@ -1,0 +1,98 @@
+row 663 13 256 3 103 15913
+projection 663 13 3 192 128 128 128
+split 663 15913 0 [2, 15911, 15913]
+split 663 15913 1 [15912]
+split 663 15913 -1 [1]
+initial 0 [0, 192]
+initial 1 [128]
+initial -1 [64]
+initial 2 []
+traces [1, 256, 101, 103, 152, 205]
+twist infinity torsion 32 tangent 352 unit rank 640 deep matrix shallow AS
+twist 0 torsion 32 tangent 352 unit rank 640 deep matrix shallow inapplicable
+twist 1 torsion 32 tangent 352 unit rank 640 deep matrix shallow AS
+twist -1 torsion 32 tangent 352 unit rank 640 deep matrix shallow AS
+N 663 residue degree 24 places 8
+  order 3 digits 128 joint 128
+  prefix 0 [0, 192]
+  prefix 1 [128]
+  prefix -1 [64]
+  prefix 2 []
+  twist 4 global 640 torsion 32 tangent 352 centers 7 deep matrix shallow AS
+  twist 0 global 640 torsion 32 tangent 352 centers 7 deep matrix shallow inapplicable
+  twist 1 global 640 torsion 32 tangent 352 centers 7 deep matrix shallow AS
+  twist -1 global 640 torsion 32 tangent 352 centers 7 deep matrix shallow AS
+row 615 41 16 5 286 44281
+projection 615 41 5 160 120 128 128
+split 615 44281 0 [2, 44279, 44281]
+split 615 44281 1 [44280]
+split 615 44281 -1 [1]
+initial 0 [0, 160]
+initial 1 [106]
+initial -1 [52]
+initial 2 []
+traces [1, 16, 256, 209, 269, 286, 271, 31, 119, 59]
+twist infinity torsion 64 tangent 576 unit rank 1152 deep matrix shallow AS
+twist 0 torsion 64 tangent 576 unit rank 1152 deep matrix shallow inapplicable
+twist 1 torsion 64 tangent 576 unit rank 1152 deep matrix shallow AS
+twist -1 torsion 64 tangent 576 unit rank 1152 deep matrix shallow AS
+N 615 residue degree 20 places 8
+  order 5 digits 120 joint 128
+  prefix 0 [0, 160]
+  prefix 1 [106]
+  prefix -1 [52]
+  prefix 2 []
+  twist 4 global 1152 torsion 64 tangent 576 centers 7 deep matrix shallow AS
+  twist 0 global 1152 torsion 64 tangent 576 centers 7 deep matrix shallow inapplicable
+  twist 1 global 1152 torsion 64 tangent 576 centers 7 deep matrix shallow AS
+  twist -1 global 1152 torsion 64 tangent 576 centers 7 deep matrix shallow AS
+609 1 1 1 1 1 1 1 1 1
+609 1 1 1 1 1 1 1 1 1
+613 1 1 1 1 1 1 1 1 1
+613 1 1 1 1 1 1 1 1 1
+617 1 1 1 1 1 1 1 1 1
+617 1 1 1 1 1 1 1 1 1
+619 1 1 1 1 1 1 1 1 1
+619 1 1 1 1 1 1 1 1 1
+623 1 1 1 1 1 1 1 1 1
+623 1 1 1 1 1 1 1 1 1
+627 1 1 1 1 1 1 1 1 1
+627 1 1 1 1 1 1 1 1 1
+629 1 1 1 1 1 1 1 1 1
+629 1 1 1 1 1 1 1 1 1
+631 1 1 1 1 1 1 1 1 1
+631 1 1 1 1 1 1 1 1 1
+633 1 1 1 1 1 1 1 1 1
+633 1 1 1 1 1 1 1 1 1
+635 1 1 1 1 1 1 1 1 1
+635 1 1 1 1 1 1 1 1 1
+641 1 1 1 1 1 1 1 1 1
+641 1 1 1 1 1 1 1 1 1
+643 1 1 1 1 1 1 1 1 1
+643 1 1 1 1 1 1 1 1 1
+645 1 1 1 1 1 1 1 1 1
+645 1 1 1 1 1 1 1 1 1
+647 1 1 1 1 1 1 1 1 1
+647 1 1 1 1 1 1 1 1 1
+649 1 1 1 1 1 1 1 1 1
+649 1 1 1 1 1 1 1 1 1
+653 1 1 1 1 1 1 1 1 1
+653 1 1 1 1 1 1 1 1 1
+655 1 1 1 1 1 1 1 1 1
+655 1 1 1 1 1 1 1 1 1
+659 1 1 1 1 1 1 1 1 1
+659 1 1 1 1 1 1 1 1 1
+661 1 1 1 1 1 1 1 1 1
+661 1 1 1 1 1 1 1 1 1
+665 1 1 1 1 1 1 1 1 1
+665 1 1 1 1 1 1 1 1 1
+667 1 1 1 1 1 1 1 1 1
+667 1 1 1 1 1 1 1 1 1
+669 1 1 1 1 1 1 1 1 1
+669 1 1 1 1 1 1 1 1 1
+671 1 1 1 1 1 1 1 1 1
+671 1 1 1 1 1 1 1 1 1
+673 1 1 1 1 1 1 1 1 1
+673 1 1 1 1 1 1 1 1 1
+677 1 1 1 1 1 1 1 1 1
+677 1 1 1 1 1 1 1 1 1

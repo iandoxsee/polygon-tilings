@@ -1,0 +1,7 @@
+5005 20000 lower 82723/180 upper 637/3
+20000 4000000 lower 16582/9 upper 5327/3
+4000000 10000000 lower 2839982/9 upper 7151/3
+10000000 1000000000000000000 lower 5599982/9 upper 1060463/3
+large n, m <= 30 passed
+large n, m <= 2310 passed
+large n, final prime >= 13 passed

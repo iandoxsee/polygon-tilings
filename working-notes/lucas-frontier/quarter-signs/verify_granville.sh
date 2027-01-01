@@ -74,3 +74,8 @@ check_module GranvilleProof
 python3 "$src/check_axioms.py" "$work/GranvilleProof.log"
 check_module GranvilleConsequences
 
+for f in BalancedSplit CyclotomicBase FixedCost OneConstant
+do
+  check_module "$f"
+done
+grep -q "'Granville.uniform_box' depends on axioms: \[propext, Classical.choice, Quot.sound\]" "$work/OneConstant.log"

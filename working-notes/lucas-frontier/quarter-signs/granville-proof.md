@@ -89,6 +89,8 @@ The [local tests](audit-results.txt) cover 326,310 recurrence comparisons and in
 
 ## Verification results
 
+The following run describes [the original linked proof at 24f87ee](https://github.com/iandoxsee/polygon-tilings/tree/24f87eee07c65b5e3a046b3db5576596a8141125/working-notes/lucas-frontier/quarter-signs). A [subsequent run](one-constant.txt) builds these results and the new [single-constant bound](one-constant.md) in the same project, including four additional modules.
+
 The [run log](granville-checks.txt) records the build and axiom reports. The 884 OpenAI modules were rebuilt from source against pinned dependencies. The full script then compiled 25 local modules in a new directory, including the linked theorem and the two cutoff corollaries. Lean's module checker replayed the upstream theorem module, the linked results and the corollaries from their imports.
 
 A separate replay into an empty environment checked 109,508 declarations for the upstream theorem, growing to 111,082 with the Lucas endpoints, the exact Section 7 statement and its boundary cases. The two later corollaries in [GranvilleConsequences.lean](GranvilleConsequences.lean) have the module check and axiom reports only. The only axioms reported were `propext`, `Classical.choice` and `Quot.sound`. All replays used Lean 4.34.1's kernel. The upstream Comparator program was not run.

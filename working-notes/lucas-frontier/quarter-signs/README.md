@@ -14,6 +14,14 @@ The [scope check](GranvilleScope.lean) addresses a subtlety in the original word
 
 The earlier [product asymptotic](varying-field-abc.md) is a stronger paper argument that requires counting over all primitive roots. The [alternative height estimate](finite-bridge.md) and the approaches below remain useful for pursuing explicit bounds. These results were developed with OpenAI Codex and would benefit from independent mathematical review.
 
+## Toward the cutoff at 30
+
+[One-constant proof and verification](one-constant.md) · [Sharp paper estimates](explicit-cost.md) · [Exact exceptional-set tests](exception-audit.md) · [New descent cases](twist-exclusion.md)
+
+[Lean now bounds](OneConstant.lean) both failing indices and coefficients in terms of a single height constant fixed independently of the index. A sharper paper argument and exact checks give specific sufficient numerical targets. The upstream height theorem leaves those values unknown. The [alternative estimate](one-constant.md#allowing-a-twelfth-power-of-the-base-degree) permits even a twelfth power of the base degree.
+
+The independent square-class argument extends the proposed all-coefficient range through 678, subject to the earlier descent drafts and review of the new proof. [Four cubic fields](bridge651.md) resolve the loss of four ranks at 651. The next gap in this calculation is 679. See the [combined reduction](one-constant.md#the-remaining-supports) for the remaining inputs.
+
 ## Scope of the linear cutoff
 
 [Prime case](linear.md) · [Every squarefree odd part](squarefree-linear.md) · [Repeated primes](linear-orbits.md) · [Mixed indices](linear-mixed.md) · [Lehmer extension](lehmer-joint.md) · [Return tests](rank-divisors.md) · [Run log](linear-checks.txt)

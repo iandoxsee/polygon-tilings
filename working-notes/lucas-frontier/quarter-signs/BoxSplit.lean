@@ -5,12 +5,15 @@ distinct prime factors in m. The extra margin pays for varying coefficients. -/
 open IndexSplit LayerPrimitive
 namespace BoxSplit
 
-structure Gap (n m k : Nat) (L : List Nat) : Prop where
+structure Parts (n m k : Nat) (L : List Nat) : Prop where
   eq : n = m*k
   posM : 0 < m
   posK : 0 < k
   mem : ∀ p, p ∈ L ↔ Prime p ∧ p ∣ k ∧ ¬ p ∣ m
+
+structure Gap (n m k : Nat) (L : List Nat) : Prop extends Parts n m k L where
   short : L.length ≤ 2
+  fraction : 3*(L.map (fun p => k/p)).sum ≤ 2*k
   slack : (L.map (fun p => k/p)).sum + 11 ≤ k
 
 theorem two {n p q k : Nat} {b : List Nat} (hn : 30 < n) (hp : 3 ≤ p)
@@ -54,7 +57,7 @@ theorem make {n : Nat} (hn : 30 < n) (b L : List Nat)
     (sa : (b++L).Pairwise (· < ·)) (ha : ∀ p, p ∈ b++L ↔ Prime p ∧ p ∣ n)
     (da : prod (b++L) ∣ n) (short : L.length ≤ 2)
     (enough : ∀ k, 0 < k → n = prod b * k → prod L ∣ k →
-      (L.map (fun p => k/p)).sum + 11 ≤ k) :
+      3*(L.map (fun p => k/p)).sum ≤ 2*k ∧ (L.map (fun p => k/p)).sum + 11 ≤ k) :
     ∃ m k L, Gap n m k L := by
   rw [prod_append] at da
   obtain ⟨w,hw⟩ := da
@@ -63,7 +66,7 @@ theorem make {n : Nat} (hn : 30 < n) (b L : List Nat)
   have eq : n = prod b*k := hw
   have hk : 0 < k := Nat.pos_of_dvd_of_pos ⟨prod b,by rw [eq,Nat.mul_comm]⟩ (by omega : 0 < n)
   have dk : prod L ∣ k := Nat.dvd_mul_right _ _
-  refine ⟨prod b,k,L,eq,Nat.pos_of_dvd_of_pos ⟨_,eq⟩ (by omega),hk,?_,short,enough k hk eq dk⟩
+  refine ⟨prod b,k,L,⟨eq,Nat.pos_of_dvd_of_pos ⟨_,eq⟩ (by omega),hk,?_⟩,short,(enough k hk eq dk).1,(enough k hk eq dk).2⟩
   have ap : ∀ p ∈ b, Prime p := fun p hp => ((ha p).mp (List.mem_append.mpr (.inl hp))).1
   intro p
   constructor
@@ -121,8 +124,11 @@ theorem all {n : Nat} (hn : 30 < n) : ∃ m k L, Gap n m k L := by
     intro k hk eq dvd
     have pr : ∀ i ∈ r.reverse, Prime i := fun i hi => ((ha i).mp (by simp [hi])).1
     simp [prod] at dvd ⊢
+    constructor
+    · have t1 : k/p ≤ k/3 := Nat.div_le_div_left (by have := hp.1; omega) (by decide)
+      have t2 : k/q ≤ k/3 := Nat.div_le_div_left (by have := hp.1; omega) (by decide)
+      omega
     exact two hn (by have := hp.1; omega) hq lt sb (fun i hi => sep i hi p (by simp)) pr eq dvd hk
 
 #print axioms all
 end BoxSplit
-

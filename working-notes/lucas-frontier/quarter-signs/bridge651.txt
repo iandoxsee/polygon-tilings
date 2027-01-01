@@ -1,0 +1,53 @@
+character 1 0 conductor 7 split [13, 29, 41, 43] target 10
+1 2
+2 10
+character 0 1 conductor 31 split [2, 23, 29, 47] target 10
+1 6
+2 8
+3 10
+character 1 1 conductor 217 split [11, 19, 29, 37] target 10
+1 4
+2 6
+3 10
+character 1 2 conductor 217 split [3, 5, 17, 29] target 10
+1 6
+2 10
+row 651 31 64 5 526 5209
+projection 651 31 5 180 144 144 144
+split 651 5209 0 [2, 5207, 5209]
+split 651 5209 1 [5208]
+split 651 5209 -1 [1]
+split 651 26041 0 [2, 26039, 26041]
+split 651 26041 1 [26040]
+split 651 26041 -1 [1]
+split 651 31249 0 [2, 31247, 31249]
+split 651 31249 1 [31248]
+split 651 31249 -1 [1]
+split 651 36457 0 [2, 36455, 36457]
+split 651 36457 1 [36456]
+split 651 36457 -1 [1]
+split 651 52081 0 [2, 52079, 52081]
+split 651 52081 1 [52080]
+split 651 52081 -1 [1]
+split 651 62497 0 [2, 62495, 62497]
+split 651 62497 1 [62496]
+split 651 62497 -1 [1]
+initial 0 [0, 180]
+initial 1 [120]
+initial -1 [60]
+initial 2 []
+traces [1, 64, 190, 209, 295, 125, 188, 314, 85, 232]
+twist infinity torsion 48 tangent 672 unit rank 1296 deep matrix shallow AS
+twist 0 torsion 48 tangent 672 unit rank 1296 deep matrix shallow inapplicable
+twist 1 torsion 48 tangent 672 unit rank 1296 deep matrix shallow AS
+twist -1 torsion 48 tangent 672 unit rank 1296 deep matrix shallow AS
+N 651 residue degree 30 places 6
+  order 5 digits 144 joint 144
+  prefix 0 [0, 180]
+  prefix 1 [120]
+  prefix -1 [60]
+  prefix 2 []
+  twist 4 global 1296 torsion 48 tangent 672 centers 5 deep matrix shallow AS
+  twist 0 global 1296 torsion 48 tangent 672 centers 5 deep matrix shallow inapplicable
+  twist 1 global 1296 torsion 48 tangent 672 centers 5 deep matrix shallow AS
+  twist -1 global 1296 torsion 48 tangent 672 centers 5 deep matrix shallow AS

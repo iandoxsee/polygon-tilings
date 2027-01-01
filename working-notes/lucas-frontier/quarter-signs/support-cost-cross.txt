@@ -1,0 +1,4 @@
+Through 651 checked 277856
+Through 1302 checked 1389275
+Indices 3463  exact LCM tests 2268810
+No odd-multiplicity failures.

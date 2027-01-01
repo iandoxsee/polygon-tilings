@@ -1,0 +1,3 @@
+odd-model norm tangent rank 300
+tangent 300
+all 300 binary basis images agree

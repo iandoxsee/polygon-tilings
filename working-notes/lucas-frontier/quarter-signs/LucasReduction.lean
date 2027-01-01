@@ -45,8 +45,9 @@ lemma small_disc (t : Small P Q m K) (hm : 0 < m) (H : ℝ) (hH : 1 ≤ H)
   have h : (finrank ℚ K:ℝ) ≤ 2*m := by exact_mod_cast small_degree t
   exact add_le_add_left (log_le_log hp h) _
 
-theorem fields : Fields := by
-  intro P Q hp m hm
+theorem with_span (P Q : ℤ) (hp : Admissible P Q) (m : ℕ) (hm : 0 < m) :
+    ∃ (F : Type) (_inst : Field F) (_nf : NumberField F),
+      ∃ a : FieldData P Q m F, ⊤ ≤ Submodule.span ℚ (Set.range (products (a.a:F) a.z m)) := by
   obtain ⟨K,hK,hN,⟨t⟩⟩ := build_small P Q hm
   let a : 𝓞 K := ⟨t.a,int_root t.ha⟩
   let b : 𝓞 K := ⟨P-t.a,(isIntegral_intCast P).sub (int_root t.ha)⟩
@@ -57,9 +58,9 @@ theorem fields : Fields := by
   have nz : (a:K)*(b:K) ≠ 0 := p ▸ (show (Q:K) ≠ 0 by exact_mod_cast hp.2.1)
   have hb := right_ne_zero_of_mul nz
   obtain ⟨hs,h2⟩ := lower_height hp hb s p
-  refine ⟨K,hK,hN,⟨⟨a,b,(a:K)/b,t.z,s,p,(div_mul_cancel₀ _ hb).symm,t.prim,
+  refine ⟨K,hK,hN,⟨a,b,(a:K)/b,t.z,s,p,(div_mul_cancel₀ _ hb).symm,t.prim,
     ratio_nontorsion hp s p hb,div_ne_zero (left_ne_zero_of_mul nz) hb,hs,h2,
-    small_degree t,?_,bad_height hp hb s p⟩⟩⟩
+    small_degree t,?_,bad_height hp hb s p⟩,t.full⟩
   let v := Classical.arbitrary (InfinitePlace K)
   let M := max (v (a:K)) (v (b:K))
   have h1 : 1 ≤ M := by
@@ -69,6 +70,11 @@ theorem fields : Fields := by
   rw [root_height hp.2.2.1 hb s p v]
   exact small_disc t hm M h1 (fun w =>
     (show w (a:K) ≤ max (w (a:K)) (w (b:K)) from le_max_left _ _).trans_eq (inf_max s p w v))
+
+theorem fields : Fields := by
+  intro P Q hp m hm
+  obtain ⟨K,i,j,a,_⟩ := with_span P Q hp m hm
+  exact ⟨K,i,j,⟨a⟩⟩
 
 theorem simple_of_sharp (abc : SharpHigherAbc) :
     ∃ N : ℕ, ∀ P Q, Admissible P Q → ∀ n : ℕ, N ≤ n → LucasContact.SimpleWitness P Q n :=
@@ -82,4 +88,3 @@ theorem odd_of_sharp (abc : SharpHigherAbc) :
 #print axioms simple_of_sharp
 #print axioms odd_of_sharp
 end Granville
-

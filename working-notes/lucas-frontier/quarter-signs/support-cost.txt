@@ -1,0 +1,35 @@
+Squarefree odd support >= 651, both bases, C = 640
+651 277856 direct 325
+663 115300 direct 206
+665 26570 direct 54
+669 19062 direct 7
+681 16009 direct 6
+687 14724 direct 22
+699 12475 direct 2
+705 240995 direct 270
+741 31421 direct 23
+759 26307 direct 30
+777 33996 direct 39
+795 57272 direct 79
+861 11966 direct 14
+885 18414 direct 14
+915 13278 direct 1
+1155 22205 direct 16
+1302 279830 direct 84
+1326 116051 direct 319
+1330 26704 direct 26
+1338 19144 direct 17
+1362 16097 direct 4
+1374 14832 direct 12
+1398 12551 direct 3
+1410 242612 direct 449
+1482 31604 direct 33
+1518 26467 direct 44
+1554 34163 direct 19
+1590 57610 direct 108
+1722 12046 direct 22
+1770 18519 direct 13
+1830 13361 direct 11
+2310 22332 direct 8
+Indices 3463 largest 18690 tested triples 2268810 local exclusions 2144337 exact checks 124473
+Odd-multiplicity failures 0

@@ -1,0 +1,13 @@
+651 5209 all three twists passed
+651 26041 all three twists passed
+651 31249 all three twists passed
+651 36457 all three twists passed
+651 52081 all three twists passed
+651 62497 all three twists passed
+615 44281 all three twists passed
+663 15913 all three twists passed
+norm modulus 314929931
+conductor 7 generator 1 split [13, 29, 41, 43] span 1024
+conductor 31 generator 1 split [2, 23, 29, 47] span 1024
+conductor 217 generator 3 split [3, 5, 17, 29] span 1024
+conductor 217 generator 10 split [11, 19, 29, 37] span 1024

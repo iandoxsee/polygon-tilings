@@ -109,7 +109,7 @@ lemma extra_total (hm : 0 < m) (k : ℕ) (f : ℕ → ℕ) (T : Finset (FinitePl
       List.length_cons,Nat.cast_one] at ih ⊢
     linarith
 
-lemma good_at (s : Gap n m k L) (fail : ¬SimpleWitness P Q n)
+lemma good_at (s : Parts n m k L) (fail : ¬SimpleWitness P Q n)
     (f : ℕ → ℕ) (inv : ∀ p ∈ L, ∃ t, p*f p = 1+m*t) (v : SpecF F)
     (unit : av v (badNumber P Q n:F) = 1) :
     2 * part (a.g^k/a.z) (av v) ≤ localMass (1-a.g^k/a.z) (av v) + a.extra k f (av v) L := by
@@ -157,8 +157,9 @@ lemma good_at (s : Gap n m k L) (fail : ¬SimpleWitness P Q n)
   exact le_add_of_le_of_nonneg ((mul_le_mul_of_nonneg_right h2 (W_nonneg v)).trans hm)
     (a.extra_pos ..)
 
-lemma box_rad (hp : Admissible P Q) (s : Gap n m k L) (fail : ¬SimpleWitness P Q n) :
-    2 * rad (a.g^k/a.z) ≤ (2*k-5:ℝ)*ht a.g + 2*log (2*n:ℝ) + 5*log 2 := by
+lemma raw_rad (hp : Admissible P Q) (s : Parts n m k L) (fail : ¬SimpleWitness P Q n) :
+    2 * rad (a.g^k/a.z) ≤ ((k:ℝ)+((L.map (fun p => k/p)).sum : ℕ)+6)*ht a.g +
+      2*log (2*n:ℝ) + (L.length+3:ℝ)*log 2 := by
   classical
   have hn : 0 < n := s.eq.symm ▸ Nat.mul_pos s.posM s.posK
   have invs (p : ℕ) : ∃ i : ℕ, p ∈ L → ∃ t, p*i = 1+m*t := by
@@ -190,12 +191,16 @@ lemma box_rad (hp : Admissible P Q) (s : Gap n m k L) (fail : ¬SimpleWitness P 
   have h2 := a.extra_total s.posM k f T L
   have h3 := (selected (omitQ Q n : F) T).trans (a.omit_height hp hn)
   have h4 := (selected (1-a.g) T).trans (ht_sub _)
+  linarith only [pt,h1,h2,h3,h4]
+
+lemma box_rad (hp : Admissible P Q) (s : Gap n m k L) (fail : ¬SimpleWitness P Q n) :
+    2 * rad (a.g^k/a.z) ≤ (2*k-5:ℝ)*ht a.g + 2*log (2*n:ℝ) + 5*log 2 := by
+  have raw := a.raw_rad hp s.toParts fail
   have slack : (((L.map (fun p => k/p)).sum:ℕ):ℝ)+11 ≤ k := by exact_mod_cast s.slack
   have len : (L.length:ℝ) ≤ 2 := by exact_mod_cast s.short
   have he : 0 ≤ ht a.g := by linarith [a.hsmall]
-  linarith only [pt,h1,h2,h3,h4,mul_le_mul_of_nonneg_right slack he,
+  linarith only [raw,mul_le_mul_of_nonneg_right slack he,
     mul_le_mul_of_nonneg_right len (log_nonneg (by norm_num : (1:ℝ) ≤ 2))]
 #print axioms box_rad
 end FieldData
 end Granville
-

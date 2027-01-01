@@ -1,0 +1,13 @@
+row 611 47 14 23 469 0
+projection 611 47 23 276 264 264 264
+initial 0 [0, 276]
+initial 1 [184]
+initial -1 [92]
+initial 2 []
+odd model agrees on all 264 basis images
+twist 0 False rank 264 deep 140 shallow -
+twist 0 True rank 264 deep 148 shallow 152
+odd model agrees on all 264 basis images
+twist 1 False rank 264 deep 136 shallow 144
+odd model agrees on all 264 basis images
+twist -1 False rank 264 deep 144 shallow 148

@@ -1,0 +1,9 @@
+Peeling checks passed, C = 8
+n 36 P <= 131 |Q| <= 4260 pairs 682930
+n 42 P <= 183 |Q| <= 8423 pairs 1880984
+n 60 P <= 69 |Q| <= 1199 pairs 101430
+Indices checked 109 largest 420
+Positive-P triples checked 2680480
+Odd-multiplicity failures 0
+Layer check 36 682930 pairs, no square after removing index primes
+Layer check 42 1880984 pairs, no square after removing index primes

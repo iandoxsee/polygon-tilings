@@ -1,0 +1,19 @@
+Lean (version 4.24.0, x86_64-unknown-linux-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+'ExceptionAudit.exact_tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionAudit.split_example' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionAudit.discrepancy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExceptionAudit.near' depends on axioms: [propext, Classical.choice, Quot.sound]
+Recurrence scan with 1 <= P <= 42 and 1 <= |Q| <= 66
+Admissible pairs only, indices 13 through 112
+above 30 witnessed                     277,816
+checked                                338,800
+failures from 13 to 30                      12
+negative signed layers                  22,121
+pairs                                    3,388
+return below largest prime               3,351
+returns                                 27,774
+simple below fifth power                   903
+simple below third power                   148
+(29,221,18)  last=5735339  primitive=5735339  old=1
+(1,-1,48)  last=2206  primitive=1103  old=2
+(1,2,30)  last=5  primitive=1  old=5

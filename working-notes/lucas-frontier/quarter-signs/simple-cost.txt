@@ -1,0 +1,5 @@
+36 338069
+42 940006
+60 50516
+{'triples': 1335540, 'fifth-power certificate': 457980, 'small prime once': 877560, 'indices': 109, 'removed repeated prime': 4465}
+No multiplicity-one failures in these height regions.

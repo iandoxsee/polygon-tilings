@@ -1,0 +1,4 @@
+Through 630 795356
+Through 660 982768
+Through 840 1210516
+Direct recurrence checks 1277811 no odd failures

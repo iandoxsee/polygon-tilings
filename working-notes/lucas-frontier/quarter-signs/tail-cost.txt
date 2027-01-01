@@ -1,0 +1,13 @@
+612 12793 direct 42
+624 13168 direct 2
+630 755583 direct 900
+660 162127 direct 297
+672 14832 direct 8
+690 47270 direct 45
+714 17140 direct 35
+720 16723 direct 21
+750 11274 direct 5
+780 20347 direct 16
+840 23568 direct 7
+Indices 2545 largest 8190 tested triples 1277811 local exclusions 1213502 exact checks 64309
+Odd-multiplicity failures 0

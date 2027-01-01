@@ -1,0 +1,119 @@
+CACHED=1 sh verify_granville.sh <pinned checkout> <build> full
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+a2bbc6fd79ca59f967fa6599169d1e688ca75185: 884 OpenAI modules, 193129 newlines, 473 direct Mathlib imports. 889 blobs matched.
+All 9 local package revisions match the upstream manifest
+Build completed successfully (4136 jobs).
+Local products in <fresh local build>
+Checking LayerPrimitive
+'LayerPrimitive.complete_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LayerPrimitive.witness_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LayerPrimitive.certifyGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LayerPrimitive.boundary30' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LayerPrimitive.above31' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LayerPrimitive.above36' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LayerPrimitive.above60' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking CyclotomicOrderSieve
+'CyclotomicOrderSieve.oldOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CyclotomicOrderSieve.simpleMass' depends on axioms: [propext, Quot.sound]
+'CyclotomicOrderSieve.budget' depends on axioms: [propext, Quot.sound]
+Checking IndexSplit
+'IndexSplit.splitIndex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IndexSplit.tail' depends on axioms: [propext, Quot.sound]
+'IndexSplit.budget' depends on axioms: [propext, Quot.sound]
+Checking LucasContact
+'LucasContact.Contact.order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LucasContact.Contact.simple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LucasContact.Contact.witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking LocalInput
+'LucasContact.fromContact' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ContactSieve
+'LucasContact.invPrime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LucasContact.Data.prescribed' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ContactBudget
+'LucasContact.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LucasContact.atIndex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LucasContact.eventual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LucasContact.uniformSimple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LucasContact.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Granville
+'Granville.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.ht_twist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.ht_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ChallengeMatch
+'agrees' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking FieldBounds
+'Granville.bound_logs' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking RealContact
+'Granville.selected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.no_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.simple_eventually' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.granville' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking PlaceContact
+'Granville.lucasPlace' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Construction
+'Granville.from_fields' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking RootHeight
+'Granville.lower_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.bad_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.ratio_nontorsion' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking FieldDiscriminant
+'Granville.discr_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking SmallField
+'Granville.build_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking LucasReduction
+'Granville.fields' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.simple_of_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.odd_of_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking LucasEndpoint
+'Granville.new_of_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.of_roots' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking BoxSplit
+'BoxSplit.all' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ChargeBound
+'Granville.charge_le_disc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.charge_rat' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Discard
+'Granville.FieldData.box_rad' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking FiniteFailures
+'Granville.bounded_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.finite_of_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking GranvilleScope
+'Granville.literal_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.repeated_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.seven_of_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (5543 jobs).
+Checking GranvilleProof
+'Granville.finite_exceptions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAI.NumberTheory.Vojta.Unbounded.sharp_higher_abc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'checked_input' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.section_seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.repeated_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.literal_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.eventual_simple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.eventual_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.eventual_roots' depends on axioms: [propext, Classical.choice, Quot.sound]
+All nine reports are present and use only permitted axioms.
+Checking GranvilleConsequences
+'Granville.finite_bad_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.least_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking BalancedSplit
+'Granville.balanced' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking CyclotomicBase
+'Granville.cyclo_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking FixedCost
+'Granville.fixed_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.cost_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking OneConstant
+'Granville.single_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.uniform_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Lean 4.34.1 leanchecker -v OneConstant FixedCost BalancedSplit CyclotomicBase BoxSplit Discard ChargeBound LucasReduction
+replaying LucasReduction
+replaying ChargeBound
+replaying Discard
+replaying BoxSplit
+replaying CyclotomicBase
+replaying BalancedSplit
+replaying FixedCost
+replaying OneConstant
+Leanchecker replay from imports passed
