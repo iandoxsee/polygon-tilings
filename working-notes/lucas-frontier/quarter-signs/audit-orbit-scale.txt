@@ -1,0 +1,9 @@
+p 65537 representatives [1] 8 h A 8
+p 1021 representatives [11, 25, 36] 8 h A 864
+p 12289 representatives [63, 65, 128] 8 h A 3072
+p 786433 representatives [511, 513, 1024] 8 h A 24576
+p 3221225473 representatives [32767, 32769, 65536] 8 h A 1572864
+stride checks 858
+cyclotomic scaling checks 198
+Laurent branch checks 54
+direct Lucas witnesses 16

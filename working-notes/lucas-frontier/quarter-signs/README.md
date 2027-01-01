@@ -2,6 +2,27 @@
 
 [Research report](parallel.md) · [Check log](parallel-checks.txt) · [Lucas frontier](../README.md)
 
+## Closing the five gaps in the prime families through 499
+
+[Two-orbit proof draft](orbit-descent.md) · [Cubic witnesses](cubic-witness.md) · [Independent arithmetic replay](orbit-arithmetic.md) · [Lean checks](orbit-checks.txt) · [Kernel replay](orbit-kernel.txt)
+
+The [earlier four-conjugate descent](../sieve/half.md) stopped at five primes with even ordinary class number. The proposed replacement uses two odd orbits of branch points. Taking pairwise ratios removes the square classes fixed by the subgroup, so we can recover the necessary signs even when the full test fails.
+
+| Scope | Earlier | This round |
+|---|---:|---:|
+| Prime bases covered from 17 through 499, including all $2^a p^b$ with $a\ge0,b\ge1$ | 84 of 89 | **89 of 89** |
+| Bases unresolved by these arguments | 163, 277, 349, 397, 491 | **None in this interval** |
+
+The new five rows cover all admissible coefficients with no height bound. Two implementations agree on all 25 curve calculations. These are computer-assisted paper arguments with partial Lean verification. The geometric and class field inputs need further review. The interval describes the prime bases of the families, not consecutive coverage of every index.
+
+Three further approaches address growth of the index and height.
+
+* [Composite conductors](composite-lift.md) removes the equal-parity assumption at index primes in the dyadic criterion, using relative Fourier inversion when there is a correction.
+* [A common denominator](shared-denominator.md) raises the necessary rank at a failure for odd $Q$ from $p^{0.08}$ to $p^{0.11}$ in the same large-index window.
+* [Short multiplicative cosets](orbit-scale.md) replace a rank bound by a condition on the largest exponent in one coset. For instance if $p=3\cdot4^j+1$ is prime with $j\ge8$, the proof covers all the above powers for admissible $P^2\le|Q|$ and $Q=\pm2^c$, $c\ge3$.
+
+The universal assertion for all indices above 30 remains open.
+
 ## Testing a single prime without auxiliary primes
 
 [Rank bound and census](minus-rank.md) · [Dyadic proof](dyadic-lift.md) · [Improved height bounds](sparse-welch.md) · [Remaining parity](trace-screen.md) · [Alternative local check](absolute-block.md) · [Lean reports](minus-checks.txt) · [Kernel replay](minus-kernel.txt)

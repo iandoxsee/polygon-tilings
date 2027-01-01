@@ -1,0 +1,16 @@
+p=277, g=5, det mod 32=16
+  trace=91, pair sum=1283, norm=13^2, square mod 4 checked
+  ell=1109, z=16, periods=[135, 206, 767]
+  conjugates=[598, 314, 288], characters=[1, -1, -1]
+  v=None, survivors=[None, 2, 1107] (None means infinity)
+  v=1, survivors=[1] (None means infinity)
+  v=-1, survivors=[1108] (None means infinity)
+  split primes=[2, 13, 19, 37, 41, 59, 61], signed generators=24, rank=22
+p=349, g=2, det mod 32=16
+  trace=26, pair sum=109, norm=11^2, square mod 4 checked
+  ell=3491, z=1024, periods=[759, 2414, 317]
+  conjugates=[768, 2423, 326], characters=[1, -1, -1]
+  v=None, survivors=[None, 2, 3489] (None means infinity)
+  v=1, survivors=[1] (None means infinity)
+  v=-1, survivors=[3490] (None means infinity)
+  split primes=[11, 17, 31, 37, 41, 47, 53, 61, 67], signed generators=30, rank=28

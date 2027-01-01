@@ -1,0 +1,3 @@
+Polynomial denominator and numerator checks 32
+Size checks 774
+Split odd-place branch checks 184

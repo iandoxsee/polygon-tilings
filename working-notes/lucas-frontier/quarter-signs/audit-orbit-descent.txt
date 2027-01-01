@@ -1,0 +1,30 @@
+163 trace prefixes excluded 82
+163 None S support full rank 54 deep 42 shallow [44, 44]
+163 1 S support full rank 54 deep 34 shallow [44, 44]
+163 -1 S support full rank 54 deep 50 shallow [36, 36]
+163 2 S support full rank 54 deep 40 shallow -
+163 -2 S support full rank 54 deep 40 shallow -
+491 trace prefixes excluded 246
+491 None S support full rank 196 deep 122 shallow [126, 126]
+491 1 S support full rank 196 deep 106 shallow [120, 120]
+491 -1 S support full rank 196 deep 104 shallow [110, 110]
+491 2 S support full rank 196 deep 126 shallow -
+491 -2 S support full rank 196 deep 126 shallow -
+277 trace prefixes excluded 139
+277 None S support partial rank 132 deep 88 shallow [64, 64, 64, 64, 80, 80, 80, 80]
+277 1 S support zero rank 132 deep 64 shallow [64, 64, 64, 64, 76, 76, 84, 84]
+277 -1 S support zero rank 132 deep 64 shallow [64, 64, 68, 68, 72, 72, 84, 84]
+277 2 S support full rank 132 deep ('second', 64) shallow -
+277 -2 S support full rank 132 deep ('second', 64) shallow -
+349 trace prefixes excluded 175
+349 None S support full rank 168 deep 76 shallow [72, 72]
+349 1 S support zero rank 168 deep 88 shallow [88, 88]
+349 -1 S support zero rank 168 deep 88 shallow [88, 88]
+349 2 S support full rank 168 deep ('second', 68) shallow -
+349 -2 S support full rank 168 deep ('second', 68) shallow -
+397 trace prefixes excluded 199
+397 None S support partial rank 180 deep 100 shallow AS
+397 1 S support partial rank 180 deep 106 shallow AS
+397 -1 S support partial rank 180 deep 90 shallow AS
+397 2 S support partial rank 180 deep 90 shallow -
+397 -2 S support partial rank 180 deep 90 shallow -

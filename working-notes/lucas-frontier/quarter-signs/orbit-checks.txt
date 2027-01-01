@@ -1,0 +1,23 @@
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+Checking OrbitDescent
+'Granville.OrbitDescent.relativePair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.OrbitDescent.normHalf' depends on axioms: [propext]
+'Granville.OrbitDescent.allDepths' depends on axioms: [propext]
+'Granville.OrbitDescent.tangentDigit' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking FiveStops
+'Granville.OrbitDescent.fiveScreens' depends on axioms: [propext]
+'Granville.OrbitDescent.liftAll' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking OrbitScale
+'Granville.OrbitScale.strideBudget' depends on axioms: [propext, Quot.sound]
+'Granville.OrbitScale.scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.OrbitScale.negativeUniformizer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.OrbitScale.positiveTrace' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking SharedDenominator
+'Granville.SharedDenominator.enough_copies' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.SharedDenominator.parameters' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.SharedDenominator.odd_branch' does not depend on any axioms
+Checking CompositeLift
+'Granville.restrictionLoss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.twistedDisjoint' depends on axioms: [propext, Quot.sound]
+'Granville.compositeMinusRank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.relativePrimeLarge' depends on axioms: [propext, Quot.sound]
