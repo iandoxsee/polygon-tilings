@@ -1,0 +1,29 @@
+Lean (version 4.24.0, x86_64-unknown-linux-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+'LayerPrimitive.complete_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LayerPrimitive.witness_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LayerPrimitive.certifyGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LayerPrimitive.boundary30' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LayerPrimitive.above31' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LayerPrimitive.above36' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LayerPrimitive.above60' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LucasDiscriminant.ramified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LucasDiscriminant.away' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LucasLift.lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LucasSquareClass.square_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LucasSquareClass.off_cuts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LucasSquareClass.failure_twist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LucasSquareClass.twist_of_factorization' depends on axioms: [propext, Classical.choice, Quot.sound]
+contacts                          26,680
+inert primes                         552
+m=1                               10,238
+new                                4,970
+nonprimitive reductions           72,198
+nonreal root cases                   262
+old                               21,710
+overlapping m,k                    4,130
+prescribed old roots              30,502
+rational root cases                  240
+recurrence comparisons           326,310
+repeated                           1,082
+simple                            25,598
+split primes                         622

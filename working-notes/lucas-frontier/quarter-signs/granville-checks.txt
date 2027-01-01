@@ -1,0 +1,146 @@
+OpenAI source build in a dedicated Lake project with pinned Mathlib cache
+lake build +OAI.NumberTheory.Vojta.Unbounded.HigherAbc.HeightInequality:olean
+Build completed successfully (4034 jobs).
+lake build +OAI.NumberTheory.Vojta.Unbounded.SharpHigherAbc:olean
+✔ [5542/5543] Built OAI.NumberTheory.Vojta.Unbounded.RelativeJacobian (4.8s)
+✔ [5543/5543] Built OAI.NumberTheory.Vojta.Unbounded.SharpHigherAbc (5.4s)
+Build completed successfully (5543 jobs).
+Distinct OpenAI modules built across these two calls: 884
+
+Full reproduction with the same upstream products and a new local build
+CACHED=1 sh verify_granville.sh <openai-math> <build> full
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+a2bbc6fd79ca59f967fa6599169d1e688ca75185: 884 OpenAI modules, 193129 newlines, 473 direct Mathlib imports. 889 blobs matched.
+All 9 local package revisions match the upstream manifest
+Build completed successfully (4136 jobs).
+Local products in <temporary directory>
+Checking LayerPrimitive
+'LayerPrimitive.complete_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LayerPrimitive.witness_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LayerPrimitive.certifyGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LayerPrimitive.boundary30' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LayerPrimitive.above31' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LayerPrimitive.above36' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LayerPrimitive.above60' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking CyclotomicOrderSieve
+'CyclotomicOrderSieve.oldOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CyclotomicOrderSieve.simpleMass' depends on axioms: [propext, Quot.sound]
+'CyclotomicOrderSieve.budget' depends on axioms: [propext, Quot.sound]
+Checking IndexSplit
+'IndexSplit.splitIndex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IndexSplit.tail' depends on axioms: [propext, Quot.sound]
+'IndexSplit.budget' depends on axioms: [propext, Quot.sound]
+Checking LucasContact
+'LucasContact.Contact.order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LucasContact.Contact.simple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LucasContact.Contact.witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking LocalInput
+'LucasContact.fromContact' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ContactSieve
+'LucasContact.invPrime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LucasContact.Data.prescribed' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ContactBudget
+'LucasContact.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LucasContact.atIndex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LucasContact.eventual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LucasContact.uniformSimple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LucasContact.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Granville
+'Granville.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.ht_twist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.ht_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ChallengeMatch
+'agrees' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking FieldBounds
+'Granville.bound_logs' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking RealContact
+'Granville.selected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.no_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.simple_eventually' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.granville' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking PlaceContact
+'Granville.lucasPlace' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Construction
+'Granville.from_fields' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking RootHeight
+'Granville.lower_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.bad_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.ratio_nontorsion' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking FieldDiscriminant
+'Granville.discr_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking SmallField
+'Granville.build_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking LucasReduction
+'Granville.fields' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.simple_of_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.odd_of_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking LucasEndpoint
+'Granville.new_of_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.of_roots' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking BoxSplit
+'BoxSplit.all' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ChargeBound
+'Granville.charge_rat' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Discard
+'Granville.FieldData.box_rad' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking FiniteFailures
+'Granville.bounded_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.finite_of_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking GranvilleScope
+'Granville.literal_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.repeated_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.seven_of_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (5543 jobs).
+Checking GranvilleProof
+'Granville.finite_exceptions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAI.NumberTheory.Vojta.Unbounded.sharp_higher_abc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'checked_input' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.section_seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.repeated_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.literal_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.eventual_simple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.eventual_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.eventual_roots' depends on axioms: [propext, Classical.choice, Quot.sound]
+All nine reports are present and use only permitted axioms.
+Checking GranvilleConsequences
+'Granville.finite_bad_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.least_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Lean 4.34.1 leanchecker, module replays from imports
+replaying GranvilleProof
+replaying OAI.NumberTheory.Vojta.Unbounded.SharpHigherAbc
+Leanchecker replay from imports passed
+replaying GranvilleConsequences
+Leanchecker replay of corollaries from imports passed
+
+Replay.lean, initial reduction from the height theorem as a hypothesis
+axiom propext
+axiom Quot.sound
+axiom Classical.choice
+closure through Granville.new_of_sharp: 64073 declarations
+closure through Granville.odd_of_sharp: 64077 declarations
+closure through Granville.of_roots: 64078 declarations
+replayed Granville.new_of_sharp
+replayed Granville.odd_of_sharp
+replayed Granville.of_roots
+
+Replay.lean, linked proof and transitive dependencies in an empty Lean kernel environment
+axiom propext
+axiom Quot.sound
+axiom Classical.choice
+closure through OAI.NumberTheory.Vojta.Unbounded.sharp_higher_abc: 109508 declarations
+closure through Granville.eventual_simple: 110814 declarations
+closure through Granville.eventual_odd: 110819 declarations
+closure through Granville.eventual_roots: 110821 declarations
+closure through Granville.finite_exceptions: 111023 declarations
+closure through Granville.section_seven: 111053 declarations
+closure through Granville.repeated_pair: 111056 declarations
+closure through Granville.literal_counterexample: 111082 declarations
+replayed OAI.NumberTheory.Vojta.Unbounded.sharp_higher_abc
+replayed Granville.eventual_simple
+replayed Granville.eventual_odd
+replayed Granville.eventual_roots
+replayed Granville.finite_exceptions
+replayed Granville.section_seven
+replayed Granville.repeated_pair
+replayed Granville.literal_counterexample

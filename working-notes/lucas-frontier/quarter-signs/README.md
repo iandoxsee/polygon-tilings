@@ -2,19 +2,17 @@
 
 [Research report](parallel.md) · [Check log](parallel-checks.txt) · [Lucas frontier](../README.md)
 
-These proof drafts investigate Granville’s question for Lucas sequences. A witness is a prime away from the discriminant that first divides the sequence at the specified index and occurs there to odd order. **The new general argument depends on a separate varying-field theorem. The explicit cutoff at 30 remains open.** The arguments use the project's written results at [a526915](https://github.com/iandoxsee/polygon-tilings/tree/a526915/working-notes/lucas-frontier). The drafts and supporting code were developed with OpenAI Codex and need independent review.
+## Granville's eventual question
 
-## A possible route to the full eventual statement
+[Proof and reproduction](granville-proof.md) · [Lean endpoints](GranvilleProof.lean) · [Check log](granville-checks.txt) · [Independent audit](audit-varying-field.md)
 
-[Varying-field abc argument](varying-field-abc.md) · [Local Lean reductions](CyclotomicOrderSieve.lean) · [Reproduction log](cyclotomic-checks.txt)
+For coprime nonzero integers $P,Q$ with nontorsion root ratio, **one common threshold works for every sequence**. At each index from that threshold onward some odd prime away from $Q(P^2-4Q)$ divides the term exactly once and divides no earlier positive term. This implies the requested odd multiplicity. Over all triples $(P,Q,n)$ with $n>30$, the set of failures of the stronger rule is finite.
 
-**Conditional on the external inequality in §1, pending independent review.** Let $S_n$ be the product of first primes away from the discriminant that occur exactly once. The draft deduces
-$
-       \log S_n=(1+o(1))\varphi(n)\log\max(|\alpha|,|\beta|)
-$
-uniformly over all coprime nonzero integer pairs with nontorsion root ratio, for real and complex roots. The input is OpenAI's [varying-field theorem](https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/OAI/NumberTheory/Vojta/Unbounded/SharpHigherAbc.lean) in the three-term case. The key step is to adjoin roots of unity for the product of **small** index primes and apply the inequality separately for each primitive root. This keeps the field cost small and leaves only large primes at which a contact can have a smaller order.
+The Lean proof uses the three-term case of [OpenAI's varying-field height theorem](https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/OAI/NumberTheory/Vojta/Unbounded/SharpHigherAbc.lean). A single root of unity suffices for existence. Two choices of base field give separate bounds on indices and coefficients. **The cutoff at 30 remains open.** The proof supplies neither numerical values of the constants nor a list of possible exceptions.
 
-This would give a common consecutive tail for all admissible pairs. Together with Faltings it would leave finitely many possible odd-multiplicity failures above 30, without showing there are none. The external Lean library was not rebuilt here. The local formal checks cover elementary reductions only. The earlier direct approaches below remain relevant for explicit cutoffs and independent proofs.
+The [scope check](GranvilleScope.lean) addresses a subtlety in the original wording. For non-periodic sequences one must exclude zero discriminant. The sequence $U_n=n$ is non-periodic and has no primitive primes under the discriminant rule. The theorem `section_seven` gives the precise equivalence for non-periodic sequences.
+
+The earlier [product asymptotic](varying-field-abc.md) is a stronger paper argument that requires counting over all primitive roots. The [alternative height estimate](finite-bridge.md) and the approaches below remain useful for pursuing explicit bounds. These results were developed with OpenAI Codex and would benefit from independent mathematical review.
 
 ## Scope of the linear cutoff
 

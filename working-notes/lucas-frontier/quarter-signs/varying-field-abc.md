@@ -2,7 +2,7 @@
 
 [Earlier rational radical estimate](../sieve/radical-budget.md) · [Order and counting lemmas](CyclotomicOrderSieve.lean) · [Finite checks](check_cyclotomic_sieve.py) · [Log](cyclotomic-checks.txt)
 
-**Research draft for independent review.** The implication below uses the three-term case of OpenAI's varying-field height inequality, with the precise input stated in §1. The source is the public [OpenAI mathematics collection](https://github.com/openai/math/tree/a2bbc6fd79ca59f967fa6599169d1e688ca75185) at revision a2bbc6fd. I have inspected the statement, source declaration and definitions. This note does not certify the imported theorem or claim an end-to-end formalization. No claim of priority is made.
+**Research draft for independent review.** The implication below uses the three-term case of OpenAI's varying-field height inequality, with the precise input stated in §1. The source is the public [OpenAI mathematics collection](https://github.com/openai/math/tree/a2bbc6fd79ca59f967fa6599169d1e688ca75185) at revision a2bbc6fd. The [Lean proof](granville-proof.md) addresses existence and finite exceptions. The stronger asymptotic in this note remains a paper argument. No claim of priority is made.
 
 Take coprime nonzero integers $P,Q$, put $\Delta=P^2-4Q$, and let $\alpha,\beta$ be the roots of $X^2-PX+Q$. Require that $g=\alpha/\beta$ is not a root of unity. Write
 $$
@@ -154,4 +154,4 @@ The [family 385 repunit manuscript](https://github.com/openai/math/blob/a2bbc6fd
 
 Run `sh verify_cyclotomic.sh` in this directory with Lean 4.24.0 and Python 3.10 or later. The local Lean file checks the proper-order deduction from the order law, the multiplicity inequality for lists of nonnegative integer weights, and a scaled budget implication. The inequality for real weights follows directly term by term as in §4. The Python audit compares the order rule with exact recurrence data using Möbius inversion on sampled terms. It does not test (A).
 
-OpenAI's independent library at the cited revision uses Lean 4.34.1. I have not rebuilt it, run its comparator or formally connected it to this proof. The field and height estimates, local-to-rational passage, limits and finiteness deduction are mathematical arguments on paper. Both the external result and this application should receive independent review before relying on the conclusion.
+See [verification and reproduction](granville-proof.md#reproduction) for the separate Lean 4.34.1 proof using one root. This draft also needs the summation, reverse descent and uniform limiting arguments. Those steps remain open for formal verification.
