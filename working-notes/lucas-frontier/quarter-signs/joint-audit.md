@@ -42,7 +42,7 @@ There are 492 odd squarefree $D_0\le1211$. The entries below count parameter row
 * **Without** the universal-range draft the first column suffices for $b=n$ and the second for $b=2n$ to obtain the complete tail $n>30$.
 * **With** the [31–606 draft](../sieve/matched.md#3-extending-the-universal-positions) the third column suffices for $b=n$ and the fourth for $b=2n$. In particular for $b=n$ it covers all types at every $D_0\le305$, and both odd types through $D_0=605$. For $b=2n$ all three types work through $D_0=605$. These conclusions inherit the assumptions of the older universal-range work.
 
-An empirical pattern in the table is $L\le D_0+1$ for types 0 and 1 and $L\le2(D_0+1)$ for type 2 when $30<D_0\le1211$. It is **not** proved beyond this table. At $D_0=607$ the entries are 608, 608, 1216. A prime $D_0$ congruent to $1$ or $-1$ modulo a large part of the order deserves particular attention.
+An empirical pattern in the table is $L\le D_0+1$ for types 0 and 1 and $L\le2(D_0+1)$ for type 2 when $30<D_0\le1211$. The [new linear drafts](README.md#scope-of-the-linear-cutoff) prove parts of this pattern beyond the table and also use stronger tests in some cases. At $D_0=607$ the entries are 608, 608, 1216. A prime $D_0$ congruent to $1$ or $-1$ modulo a large part of the order deserves particular attention.
 
 ## Why the enumeration ends
 

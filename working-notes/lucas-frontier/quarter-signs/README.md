@@ -4,6 +4,27 @@
 
 These proof drafts investigate Granville’s question for Lucas sequences. A witness is a prime away from the discriminant that first divides the sequence at the specified index and occurs there to odd order. **The general question and two index classes at the square class of 15 remain open.** The arguments use the project's written results at [a526915](https://github.com/iandoxsee/polygon-tilings/tree/a526915/working-notes/lucas-frontier). The drafts and supporting code were developed with OpenAI Codex and need independent review.
 
+## Scope of the linear cutoff
+
+[Prime case](linear.md) · [Every squarefree odd part](squarefree-linear.md) · [Repeated primes](linear-orbits.md) · [Mixed indices](linear-mixed.md) · [Lehmer extension](lehmer-joint.md) · [Return tests](rank-divisors.md) · [Run log](linear-checks.txt)
+
+**Research drafts for review.** For the real-root families in [the joint bound](joint-bound.md), keep its order $b=2^aN$, parameter $D_0$, and $D=D_0/\gcd(D_0,N)$. Write $c_*=1$ for the two odd-coefficient types in the trace calculation and $c_*=2$ for type 2. For $b>30$ and $D_0>30$ the proposed necessary bound at failure is $b\le c_*(D_0+1)$. At $N>1$ we can replace $D_0$ on the right by $D$ in the covered cases.
+
+| Scope | Conclusion and source |
+|---|---|
+| $D_0$ prime, every order | [Sharp for the original tests](linear.md), including the endpoint. A test surviving at the endpoint does not imply a failed Lucas witness. |
+| $D$ prime or $N=1$ | [Same proof](linear.md), allowing composite $D_0$. The older $D=1$ exclusion applies for $N>1$. |
+| $N$ squarefree, every $D$ | [Additional units](squarefree-linear.md) give the linear bound for actual failures. |
+| $N=q^a$, $a\ge2$ | [Three and five](linear-three.md) and [the orbit argument](linear-orbits.md) cover $q=3,5$ and $q\equiv3\bmod4$ with $(q-1)/2$ a prime power. |
+| $N=q^a m$ with $m$ squarefree and $q\nmid m$ | For those same $q$, [a divisor restriction](linear-mixed.md) holds, giving the sharp bound with extra conditions on $m$. |
+| Other mixed orders | The [almost-linear bound](joint-bound.md) and [finite table](joint-audit.md) remain available. A general sharp proof is missing. |
+
+For example, for every prime $p>30$, odd $u$, coprime coefficients and $P^2>4Q$, the drafts give every $n>p+1$ at $Q=4pu^2$, and every $n>2(p+1)$ at $Q=8pu^2$. These deductions use no universal-range draft. The [Lehmer argument](lehmer-joint.md) extends the joint calculation to arbitrary positive $A,A-4t$ with $(A,t)=1$ and $v_2(t)=2,3$. It gives **two different witnesses at every sufficiently large odd index** of a real Lucas sequence with $Q=v^2$, $v_2(v)=2,3$.
+
+For real roots with even $P$ and odd $Q$, [a common reciprocal expression](quarter-pairing.md) explains the local test and the vanishing multiplier for some coefficients. General nonvanishing remains open. For nonreal roots, the [new rank-divisor test](rank-divisors.md) uses both split and inert primes, with a stronger fourth-power obstruction in the split case. It leaves exceptional returns and untwisted squares open.
+
+[LinearGap](LinearGap.lean) verifies the last contradiction given the Fourier and Ramanujan inputs. [QuarterPairing](QuarterPairing.lean) verifies the algebra behind the reciprocal expression. The global number theory and group-algebra arguments are paper proofs. The [orbit checks](check_orbits.py), [mixed tests](check_mixed_linear.py), [exact Lehmer terms](audit_lehmer_tails.py) and [integer return audit](audit_rank_divisors.py) exercise different parts of the reductions. Rebuild with `sh verify_linear.sh` in this directory using Lean 4.24.0 and Python 3.10 or newer.
+
 ## Consecutive tails and returns
 
 [Joint bound](joint-bound.md) · [Cutoffs and audit](joint-audit.md) · [Return primes](return-next.md) · [Fourth powers](deterministic-next.md) · [Runs](runs-next.md) · [Verification log](joint-checks.txt)
