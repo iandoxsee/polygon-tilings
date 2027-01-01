@@ -1,0 +1,20 @@
+'_private.MovingLabels.0.OAI.NumberTheory.ABC.Effective.Rational.movingCertificates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.MovingLabels.0.LucasTail.repair' depends on axioms: [propext, Quot.sound]
+'_private.MovingLabels.0.LucasTail.saving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.CommonShift.0.OAI.NumberTheory.Vojta.Unbounded.LinearForms.HorizontalPacket.packetsAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.CommonShift.0.OAI.NumberTheory.Vojta.Unbounded.LinearForms.AlgebraicTransport.Hermite.commonShift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.VariableRepair.0.OAI.NumberTheory.ABC.Effective.Fold.variableRepair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.VariableRepair.0.OAI.NumberTheory.ABC.Effective.Fold.foldedInsertion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+replaying VariableRepair
+replaying CommonShift
+replaying MovingLabels

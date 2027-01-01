@@ -4,6 +4,8 @@
 
 The target is a new prime of odd multiplicity at every index above 30, for coprime nonzero integer coefficients with nontorsion root ratio. The stronger target asks for multiplicity exactly one. **Both remain open.** The previous [finite-exceptions theorem](granville-proof.md) covers both. This follow-up bounds both the index and the coefficients in terms of one fixed height inequality, finds explicit numerical targets and extends the independent square-class calculation.
 
+A [subsequent proof draft](effective-tail.md) pursues an explicit uniform tail by constructing the weaker height inequality needed here directly. Its complete verification remains open.
+
 ## What has to be made effective
 
 Let $g=\alpha/\beta$, $h=h(g)$, $n=mk$, $B=\mathbb Q(\zeta_m)$, $K=B(\alpha)$, and $x=g^k/\zeta_m$. Use the [normalizations](granville-proof.md#why-one-root-is-enough) of the original argument. We seek upper bounds on the constant in

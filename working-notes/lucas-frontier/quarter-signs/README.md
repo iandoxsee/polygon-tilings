@@ -4,6 +4,8 @@
 
 ## Granville's eventual question
 
+**New proof draft for review.** The [effective height argument](effective-tail.md) proposes a numerical threshold uniform in both coefficients, using a [simultaneous transport construction](effective-transport.md). The [local Lean checks](tail-lean.txt) and [price check](algebraic-price.txt) cover parts of the argument. The previously verified theorem below still gives an unspecified threshold.
+
 [Proof and reproduction](granville-proof.md) · [Lean endpoints](GranvilleProof.lean) · [Check log](granville-checks.txt) · [Independent audit](audit-varying-field.md)
 
 For coprime nonzero integers $P,Q$ with nontorsion root ratio, **one common threshold works for every sequence**. At each index from that threshold onward some odd prime away from $Q(P^2-4Q)$ divides the term exactly once and divides no earlier positive term. This implies the requested odd multiplicity. Over all triples $(P,Q,n)$ with $n>30$, the set of failures of the stronger rule is finite.

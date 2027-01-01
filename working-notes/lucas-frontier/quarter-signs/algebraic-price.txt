@@ -1,0 +1,21 @@
+Modules 19
+OAI.NumberTheory.ABC.Effective.Controlled
+OAI.NumberTheory.ABC.Cost.Data
+OAI.NumberTheory.ABC.Effective.Price.Obstruction
+OAI.NumberTheory.ABC.Cost.Stack
+OAI.NumberTheory.ABC.Cost.DataBasic
+OAI.NumberTheory.ABC.Cost.MarkedSpec
+OAI.NumberTheory.ABC.Cost.StackBoundInterface
+OAI.NumberTheory.ABC.Cost.TailSpec
+OAI.NumberTheory.ABC.Cost.FinalSelect
+OAI.NumberTheory.ABC.Cost.FinalNumbers
+OAI.NumberTheory.ABC.Cost.MarkedResult
+OAI.NumberTheory.ABC.Cost.RestoreSpec
+OAI.NumberTheory.ABC.Cost.StackBoundApply
+OAI.NumberTheory.ABC.Cost.TailResult
+OAI.NumberTheory.ABC.Effective.Price.Budget
+OAI.NumberTheory.ABC.Cost.FinalAssembly
+OAI.NumberTheory.ABC.Cost.RestoreResult
+OAI.NumberTheory.ABC.Cost.Main
+OAI.NumberTheory.ABC.Effective.Price.RepeatedTarget
+'OAI.NumberTheory.ABC.Effective.Price.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
