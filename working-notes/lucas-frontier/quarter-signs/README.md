@@ -4,7 +4,7 @@
 
 ## Granville's eventual question
 
-**New proof draft for review.** The [effective height argument](effective-tail.md) proposes a numerical threshold uniform in both coefficients, using a [simultaneous transport construction](effective-transport.md). The [local Lean checks](tail-lean.txt) and [price check](algebraic-price.txt) cover parts of the argument. The previously verified theorem below still gives an unspecified threshold.
+**[Effective bound and audit](effective-review.md).** Lean now proves a uniform numerical cutoff conditional on an explicit [arithmetic and transport construction](FieldBudget.lean). The [height criterion](HeightCriterion.lean), choice of scale, field budget, index split and implication for the Lucas sequence are checked. The construction remains open. The unconditional result below gives an unspecified threshold.
 
 [Proof and reproduction](granville-proof.md) · [Lean endpoints](GranvilleProof.lean) · [Check log](granville-checks.txt) · [Independent audit](audit-varying-field.md)
 

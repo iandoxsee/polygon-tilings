@@ -1,0 +1,11 @@
+'LucasTail.Reduced.conjugate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LucasTail.Reduced.deficits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LucasTail.Reduced.squarePart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LucasTail.Reduced.lengths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LucasTail.Reduced.floorLoss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LucasTail.Reduced.quotaLB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LucasTail.Reduced.lucasQuota' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LucasTail.Reduced.generalQuota' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LucasTail.Reduced.generalSaving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LucasTail.Reduced.lucasSaving' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying ReducedTail

@@ -1,5 +1,7 @@
 # Simultaneous transport for one algebraic target
 
+> **Original draft.** See the [combined review](effective-review.md) for the checked conditional result, revised parameters and remaining hypotheses. Use the [two boxes and localized masks](audit-transport.md) in place of the original single pad and use the revised digit lengths in the review.
+
 [Statement and application](effective-tail.md) · [Modified Lean price proof](algebraic-price.py) · [Check log](algebraic-price.txt)
 
 **Proof draft.** The new step in the proposed effective Lucas bound is to use the integral folding construction with the horizontal packets of the varying-field proof. In particular the far box is folded **before** moving its integer nodes into the number field. This avoids applying the integer repair result to nonintegral masks. This note gives the argument and quantitative checks. The [Lean checks](#formal-checks) cover the price modification and several intermediate implications. The whole construction still needs review.

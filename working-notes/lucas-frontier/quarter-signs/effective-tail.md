@@ -1,5 +1,7 @@
 # A proposed effective tail for all Lucas pairs
 
+> **Original draft.** See the [combined review](effective-review.md) for the checked conditional result, revised parameters and remaining hypotheses. Use the [two boxes and localized masks](audit-transport.md) in place of the original single pad and use the revised digit lengths in the review.
+
 **Proof draft for independent review.** This is a proposed explicit bound, with a new argument extending the one-target construction to algebraic inputs. The [earlier Lean theorem](one-constant.md) gives an unspecified bound. The argument here relies on additional mathematics, especially the [simultaneous transport in §4](effective-transport.md). The full argument has not been verified in Lean. The large constants are chosen to isolate the quantifiers.
 
 ## 1. Statement and reduction

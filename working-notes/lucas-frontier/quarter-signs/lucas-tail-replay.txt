@@ -1,0 +1,12 @@
+Checking EffectiveLucas
+'Granville.FieldData.effectiveLucas' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ExplicitSplit
+'Granville.peel_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.effectiveTail' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking FieldBudget
+'Granville.field_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.uniform_of_atScale' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FieldBudget
+replaying ExplicitSplit
+replaying EffectiveLucas
+All three Lucas modules passed.

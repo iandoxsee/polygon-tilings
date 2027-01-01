@@ -1,0 +1,4 @@
+'OAI.NumberTheory.Vojta.Unbounded.LinearForms.Central.commonTurn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+replaying CommonTurn

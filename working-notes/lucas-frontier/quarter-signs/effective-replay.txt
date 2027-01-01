@@ -1,0 +1,43 @@
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+Checking EffectiveAssembly
+'OAI.NumberTheory.Lucas.impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking IntegralCertificates
+'OAI.NumberTheory.Lucas.certificates' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ProbeSaving
+'LucasTail.Probe.groupAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LucasTail.Probe.saves' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ProbeDigits
+'LucasTail.Probe.digitArch' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking HeightCriterion
+'OAI.NumberTheory.Lucas.heightCriterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ExplicitScale
+'OAI.NumberTheory.Lucas.parameters' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAI.NumberTheory.Lucas.explicitHeight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAI.NumberTheory.Lucas.noLowRadical' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking NestedPads
+'OAI.NumberTheory.ABC.Effective.Fold.nestedPads' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking CommonTurn
+'OAI.NumberTheory.Vojta.Unbounded.LinearForms.Central.commonTurn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking ReducedTail
+'LucasTail.Reduced.conjugate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LucasTail.Reduced.deficits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LucasTail.Reduced.squarePart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LucasTail.Reduced.lengths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LucasTail.Reduced.floorLoss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LucasTail.Reduced.quotaLB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LucasTail.Reduced.lucasQuota' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LucasTail.Reduced.generalQuota' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LucasTail.Reduced.generalSaving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LucasTail.Reduced.lucasSaving' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying ReducedTail
+replaying CommonTurn
+replaying NestedPads
+replaying ExplicitScale
+replaying HeightCriterion
+replaying ProbeDigits
+replaying ProbeSaving
+replaying IntegralCertificates
+replaying EffectiveAssembly
+All nine modules passed.
