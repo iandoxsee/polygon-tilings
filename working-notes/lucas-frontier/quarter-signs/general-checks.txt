@@ -1,0 +1,12 @@
+check_moving.py
+a, N, lengths: 0 27 9 12 words: 100011010100110001010111011 000010110110101010110110011 100011101
+a, N, lengths: 1 27 9 12 words: 110001010110100001000101011 000011001110100101110111100 110001111
+a, N, lengths: 2 9 3 5 words: 010010000 110111001 101
+a, N, lengths: 3 3 2 3 words: 000 110
+All assertions passed
+check_unified.py
+Exact comparisons 16548 returns 20 with m>1 13
+Reflected scores 4366
+check_line_doubling.py
+Ratio counts 42108 branches ['cubic exception', 'even', 'even exception', 'odd', 'rotation']
+Small-degree exclusions 45 minimum observed fraction 0.23794

@@ -1,0 +1,15 @@
+Mersenne exponent 127 generator 21 argument 2 terms 2048 negative cosines 1043
+rank 9 prime 953 word 001
+rank 9 prime 31439897 word 001
+rank 18 prime 19 word 011
+rank 18 prime 3331 word 010
+rank 18 prime 473419 word 001
+rank 3 prime 3121 word multiplicative sign
+rank 4 prime 1553 word multiplicative sign
+rank 6 prime 11 word multiplicative sign
+rank 6 prime 281 word multiplicative sign
+rank 8 prime 17 word multiplicative sign
+rank 12 prime 9646561 word multiplicative sign
+rank 24 prime 3150529 word multiplicative sign
+patterns ['00110', '11011', '11101']
+homogeneous comparisons 91

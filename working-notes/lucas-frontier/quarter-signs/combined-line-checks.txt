@@ -1,0 +1,3 @@
+Recurrence comparisons 2574 old primes observed 13
+Reflections 54659 across 769 affine residue classes
+Centered twist tests [17, 29] separated frequencies 1040
