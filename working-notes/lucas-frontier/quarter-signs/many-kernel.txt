@@ -1,0 +1,3 @@
+replaying PatternNorm
+replaying ColourRigidity
+replaying ManyNorm

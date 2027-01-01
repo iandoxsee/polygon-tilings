@@ -2,6 +2,14 @@
 
 [Research report](parallel.md) · [Check log](parallel-checks.txt) · [Lucas frontier](../README.md)
 
+## Many places and composite supports
+
+[Operator and graph argument](many-norm.md) · [Arithmetic criteria and applications](relative-norm.md) · [Direct audit](audit-orbit-norm.txt) · [Independent check](audit-relative-norm.txt) · [Lean checks](many-checks.txt) · [Kernel replay](many-kernel.txt)
+
+The synchronization argument now works for a variable number of places above two under explicit rank conditions. Two tests on edge colours can replace searching through individual quartets at sufficiently large conductors. At composite conductor a real sign argument handles the surviving totally negative class, and a relative trace calculation treats the even centers.
+
+A separate direct calculation gives a proposed result for all admissible coefficients at $2^a3^b q^c$ with $q=353,641$, $a,b\ge0$ and $c\ge1$. Two implementations check the composite examples. There is no general rank theorem yet. In some fields the entire norm operator vanishes. The global argument remains a paper proof with partial Lean verification.
+
 ## Synchronization through arbitrary depth
 
 [One-orbit theorem](recursive-norm.md) · [Two-place norm argument](two-place-norm.md) · [Limit of the shared radicals](radical-recursion.md) · [Independent torsion audit](quartet-torsion.md) · [Lean checks](recursive-checks.txt) · [Kernel replay](recursive-kernel.txt)

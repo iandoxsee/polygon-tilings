@@ -1,0 +1,7 @@
+N center exponents Hcolumn terminal augmented-rank
+1059 None [0, 1, 2, 5] 0xa 0xa0 7
+1059 1 [0, 1, 2, 5] 0xa 0x99 7
+1059 2 [0, 1, 2, 5] 0xa 0x88 7
+1923 None [0, 1, 2, 15] 0x146 0xdaa10 19
+1923 1 [0, 1, 3, 16] 0x146 0xdd96c 19
+1923 2 [0, 1, 2, 15] 0x146 0xcddb5 19

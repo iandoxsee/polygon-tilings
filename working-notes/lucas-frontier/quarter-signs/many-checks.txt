@@ -1,0 +1,17 @@
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+Checking ManyNorm
+'Granville.ManyNorm.globalBit' depends on axioms: [propext]
+'Granville.ManyNorm.discrepancy' depends on axioms: [propext]
+'Granville.ManyNorm.synchronize' depends on axioms: [propext]
+'Granville.ManyNorm.terminal' depends on axioms: [propext]
+'Granville.ManyNorm.allOnes' depends on axioms: [propext]
+Checking ColourRigidity
+'Granville.ColourRigidity.compare' depends on axioms: [propext]
+'Granville.ColourRigidity.split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.ColourRigidity.matched' depends on axioms: [propext]
+Checking PatternNorm
+'Granville.PatternNorm.clone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.PatternNorm.isolate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.PatternNorm.vanish' depends on axioms: [propext, Quot.sound]
+'Granville.PatternNorm.relative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.PatternNorm.antipode' depends on axioms: [propext, Quot.sound]
