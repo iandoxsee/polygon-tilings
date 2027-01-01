@@ -4,6 +4,16 @@
 
 These proof drafts investigate Granville’s question for Lucas sequences. A witness is a prime away from the discriminant that first divides the sequence at the specified index and occurs there to odd order. **The general question and two index classes at the square class of 15 remain open.** The arguments use the project's written results at [a526915](https://github.com/iandoxsee/polygon-tilings/tree/a526915/working-notes/lucas-frontier). The drafts and supporting code were developed with OpenAI Codex and need independent review.
 
+## Unbounded proofs and the obstruction at fixed orders
+
+[End-to-end pair proof](mersenne-pair.md) · [Exact difference order](difference-order.md) · [Mixed moduli](mixed-orders.md) · [Reproduction log](deterministic-checks.txt)
+
+* **Granville.** The main gap is still unrestricted mixed indices for a fixed sequence. At orders $2^h3^b$ we identify exactly which products of prime shifts vanish. A single exceptional prime can now be retained even when both separate folded tests miss it. The paper supplies rows for typical pairs, and two explicit progressions use just 23 auxiliary primes. A prime equal to 1 modulo every order in a finite collection defeats that collection.
+* **The cutoff at 30.** The [general Lean criterion](layer-primitive.md) reduces the witness question to the nonsquareness of one integer for arbitrary coefficients. It proves the failure at 30 for $(1,2)$ and verifies three indices above it. [MersennePair.tower](MersennePair.lean) gives a direct proof with arbitrarily large coefficients, index primes and exponents. Uniform nonsquareness above 30 is still open.
+* **Earlier steps now checked.** See the [diagonal and twist argument](pair-diagonal-lean.md), [rank bounds and sparse rows](reachable-lean.md), and the half-turn lemma in [DifferenceOrder](DifferenceOrder.lean). The arithmetic supply theorem and the project's Return draft remain paper arguments.
+
+Run `sh verify_deterministic.sh` here with Lean 4.24.0 and Python 3.10 or newer. This builds eight Lean files with Std and runs both new Python checkers.
+
 ## Deterministic tests for fixed sequences
 
 [Research report and correction on prime squares](detection.md) · [One infinite set for all sequences](universal-set.md) · [Arbitrary numbers of prime factors](antipodal.md) · [Adding a prime](add-prime.md) · [Pairs](pair-detect.md) · [Optimal rows](reachable.md) · [Prime-power signatures](square-sign.md)
@@ -72,7 +82,7 @@ python3 coefficient_profile.py
 python3 check_signed_stride.py  # uses ../census/census.py
 ~~~
 
-The [15 guide](q15.md#reproduction-and-limits) gives the separate C++17 and GMP instructions for prime deletion. The [earlier check log](checks.txt) includes additional numerical checks. The four Lean files verify selected implications only, with their hypotheses explicit. Run them using Lean 4.24.0 and Std.
+The [15 guide](q15.md#reproduction-and-limits) gives the separate C++17 and GMP instructions for prime deletion. The [earlier check log](checks.txt) includes additional numerical checks. The four earlier Lean files verify selected implications only, with their hypotheses explicit. Run them using Lean 4.24.0 and Std.
 
 ~~~sh
 lean -DwarningAsError=true QuarterThree.lean

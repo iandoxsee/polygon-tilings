@@ -1,0 +1,80 @@
+Lean (version 4.24.0, x86_64-unknown-linux-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+'LayerPrimitive.complete_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LayerPrimitive.witness_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LayerPrimitive.certifyGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LayerPrimitive.boundary30' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LayerPrimitive.above31' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LayerPrimitive.above36' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LayerPrimitive.above60' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MersennePair.no_return' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MersennePair.tower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MersennePair.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairDiagonal.oddRank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairDiagonal.evenRank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairDiagonal.allPowers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairDiagonal.noTwist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairDiagonal.eightFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairDiagonal.odd_no_return' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DifferenceOrder.detect_batch' depends on axioms: [propext, Quot.sound]
+'DifferenceOrder.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DifferenceOrder.half_turn' depends on axioms: [propext, Quot.sound]
+'DifferenceOrder.pascal_correct' depends on axioms: [propext, Quot.sound]
+'DifferenceOrder.mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MixedSupport.exact_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reachable.two_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reachable.two_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reachable.two_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reachable.one_impossible' depends on axioms: [propext, Quot.sound]
+'Reachable.label_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reachable.powers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reachable.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reachable.top_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReachableSupport.sparse_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+n, U_n, weight, iterations, residual: 30 -24475 34265 2 1
+n, U_n, weight, iterations, residual: 31 -7193 7 0 7193
+n, U_n, weight, iterations, residual: 36 -84915 26775 2 37
+n, U_n, weight, iterations, residual: 60 -246928275 4833934875 1 59
+Individual checks: 30674
+Fiber sign identity checked for h=3..7, b=2..5
+(56, 15) 193 6 [15, 15, 7, 3]
+(56, 15) 257 7 [30, 30, 14, 6, 2]
+(6, 5) 17 4 [3, 3]
+(6, 5) 641 6 [15, 15, 7, 3]
+(6, 5) 769 7 [31, 31, 15, 7, 3]
+(6, 5) 257 8 [62, 62, 30, 14, 6, 2]
+(4, 3) 17 4 [3, 3]
+(4, 3) 257 8 [62, 62, 30, 14, 6, 2]
+(5, 4) 641 5 [7, 7, 3]
+(2, -1) 257 6 [14, 14, 6, 2]
+(3, 2) 257 4 [2, 2]
+(3, 2) 641 6 [15, 15, 7, 3]
+(3, 2) 6700417 6 [15, 15, 7, 3]
+(1, 58482) 257 4 [2, 2]
+Combined degree 8 for c=0,1
+ell, g, P mod ell 577 48 302
+ell, g, P mod ell 1153 911 732
+ell, g, P mod ell 2017 1013 463
+ell, g, P mod ell 2593 1332 904
+ell, g, P mod ell 3169 1586 1120
+ell, g, P mod ell 3457 3257 1076
+ell, g, P mod ell 6337 150 5760
+ell, g, P mod ell 7489 3558 6765
+ell, g, P mod ell 8353 904 6685
+ell, g, P mod ell 8641 1074 2396
+ell, g, P mod ell 8929 363 2778
+ell, g, P mod ell 10369 7013 7326
+ell, g, P mod ell 10657 2910 7697
+ell, g, P mod ell 12097 8024 9653
+ell, g, P mod ell 13249 6588 732
+ell, g, P mod ell 13537 5884 11516
+ell, g, P mod ell 14401 12240 10804
+ell, g, P mod ell 16417 7099 13114
+ell, g, P mod ell 16993 8347 4233
+ell, g, P mod ell 17569 13401 10053
+ell, g, P mod ell 18433 12659 17789
+ell, g, P mod ell 19009 5730 656
+ell, g, P mod ell 20161 16115 15831
+Reachable products including zero 6847
+Mixed certificate dimension 23
+Q=1, P = 127634419238944765111718887935703651734388913375056511534529768392454248941211768021020386 mod 139372780232431460029809041004544361011007771473672792651552298381698401611201270168917057
+P=1, Q=2Z^2, Z = 105219619066597999932590529793950070986939913535622197842828859951244704534665334228923980 mod 139372780232431460029809041004544361011007771473672792651552298381698401611201270168917057
