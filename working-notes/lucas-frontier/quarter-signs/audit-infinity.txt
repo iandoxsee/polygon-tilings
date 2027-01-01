@@ -1,0 +1,17 @@
+19 deep (1, 2, 3, 5)
+19 shallow (1, 2, 3, 6)
+23 deep (1, 2, 3, 5)
+23 shallow (1, 2, 3, 4)
+37 deep (1, 2, 3, 5)
+37 shallow (1, 2, 3, 8)
+47 deep (1, 2, 3, 5)
+47 shallow (1, 2, 3, 5)
+53 deep (1, 2, 3, 4)
+53 shallow (1, 2, 3, 4)
+59 deep (1, 2, 3, 4)
+59 shallow (1, 2, 3, 4)
+61 deep (1, 2, 3, 5)
+61 shallow (1, 2, 3, 4)
+Qualified primes through 499: 42
+Four deep rows checked: 35
+Shallow quartet checked: 41

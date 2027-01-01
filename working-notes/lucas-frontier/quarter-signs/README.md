@@ -2,6 +2,14 @@
 
 [Research report](parallel.md) · [Check log](parallel-checks.txt) · [Lucas frontier](../README.md)
 
+## Ordinary squares in surviving progressions
+
+[Main argument](moving-window.md) · [Criterion in Lean](MovingFace.lean) · [Finite test obstruction](FiniteBlind.lean) · [Audit](audit-window.txt) · [Lean reports](window-checks.txt) · [Kernel replay](window-kernel.txt)
+
+At indices $mq$ with a varying prime $q$, any fixed list of local tests of the ordinary square leaves a whole progression untouched. The [paper proof](moving-window.md#1-statement) shows that new tests certify a proportion tending to one of the prime inputs in **every fixed reduced progression**, simultaneously for slowly growing multipliers and coefficient pairs. The estimates still allow individual exceptions. **The universal claim above 30 remains open.**
+
+In parallel, [returning primes](cross-return.md) gives a Lean proof for all powers under a broadened residue test. [Four conjugates](quartet-infinity.md) treats $4\mid Q$ under explicit hypotheses on the odd prime, and [coefficient gaps](centered-gap.md) treats $P^2$ near $Q,2Q,3Q,4Q$. The last two are paper arguments with independent computational checks.
+
 ## Two tests for all powers of a moving prime
 
 [Combined theorem](neighbor-axis.md) · [Lean](FivePowers.lean) · [Return density](return-density.md) · [Exact rank](exact-route.md) · [Conjugate descent](conjugate-route.md) · [Height gap](height-gap.md)

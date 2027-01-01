@@ -1,0 +1,24 @@
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+Checking MovingFace
+'Granville.movingNecessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.movingWitness' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking TorusWord
+'Granville.changeWord' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking TorusZero
+'Granville.simpleTop' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking MovingMoment
+'Granville.simultaneousMoment' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WindowWitness
+'Granville.windowBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking FiniteBlind
+'Granville.finiteBlind' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking CrossReturn
+'Granville.crossedPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.crossSquare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.crossReturn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.crossWitness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.crossPowers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.crossEleven' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking QuartetInfinity
+'QuartetInfinity.deep' depends on axioms: [propext, Quot.sound]
+'QuartetInfinity.shallow' depends on axioms: [propext, Quot.sound]

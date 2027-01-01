@@ -1,0 +1,8 @@
+replaying QuartetInfinity
+replaying CrossReturn
+replaying FiniteBlind
+replaying WindowWitness
+replaying MovingMoment
+replaying TorusZero
+replaying TorusWord
+replaying MovingFace

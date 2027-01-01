@@ -1,0 +1,12 @@
+Certified prime 3144909240330064627053821785435832955001169167029443407262503485408518401
+H=7, Y mod l, q mod l, l: 124 217 241
+All four signs excluded: 1024 cases. Largest auxiliary: 2693
+Split and nonsplit substitution and period checks: {1: 25500, -1: 17220}
+Deep identities passed
+Shallow identities passed with both correction terms
+{('q', 'minus'): 4704, ('q', 'plus'): 3024, ('plus', 'q'): 5184, ('minus', 'q'): 4104, ('minus', 'plus'): 840} 17856
+P Q rank q 1 288 29 521
+P Q rank q 1 1224 19 571
+{(1, 'corrected'): 16, (1, 'ordinary'): 96, (2, 'ordinary'): 80, (3, 'corrected'): 10, (3, 'ordinary'): 70, (4, 'corrected'): 40, (4, 'ordinary'): 72}
+Total checks 384
+Large prime power checks 19
