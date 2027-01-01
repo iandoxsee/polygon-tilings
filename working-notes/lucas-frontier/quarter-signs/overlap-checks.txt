@@ -1,0 +1,20 @@
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+Checking BranchBox
+'Granville.branchBox' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.shortBranch' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking BranchHouse
+'Granville.branchHouse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.jetRoom' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking BranchOverlap
+'Granville.branchOverlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.branchUniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.branchLog' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking SupplyMass
+'Granville.suppliedMass' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking WelchGap
+'Granville.signCorrelation' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ProjectedCollapse
+'Granville.Projected.exactOrders' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Projected.blockSigns' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking DirectOverlap
+'Granville.directOverlap' depends on axioms: [propext, Classical.choice, Quot.sound]

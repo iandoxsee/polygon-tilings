@@ -2,6 +2,14 @@
 
 [Research report](parallel.md) · [Check log](parallel-checks.txt) · [Lucas frontier](../README.md)
 
+## Uniform overlap as the index and coefficients grow
+
+[Main proof draft](uniform-overlap.md) · [Prime supply](large-divisor-supply.md) · [Sign correlation](welch-gap.md) · [Missing signatures](projected-collapse.md) · [Lean reports](overlap-checks.txt) · [Kernel replay](overlap-kernel.txt)
+
+For prime and twice-prime indices with bounded narrow class group 2-rank, the new sufficient log-product is $7\log |Q|+O((\log p)^{19})$ under the stated size and parity hypotheses. It covers all admissible $P$, including both correction cases. The argument uses only short lists of conjugates. The [supply estimate](uniform-overlap.md#6-what-can-be-proved-about-the-supply-of-tests) does not settle whether the same primes have small rank. This is a criterion for individual inputs. The claim for every index above 30 remains open.
+
+The alternative [four-factor argument](welch-gap.md) removes the earlier correction exception in the four numerical examples. The [projection test](projected-collapse.md) still works in some fields where the circular units do not realize all sign patterns. The global arithmetic and analytic estimates remain outside Lean.
+
 ## From local tests to individual contradictions
 
 [Main proof draft and bounds](individual-collapse.md) · [Square-class dimension](local-dimension.md) · [Numerical checks](audit-collapse.txt) · [Lean reports](individual-checks.txt) · [Kernel replay](individual-kernel.txt)

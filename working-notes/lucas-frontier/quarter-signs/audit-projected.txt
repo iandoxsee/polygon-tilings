@@ -1,0 +1,6 @@
+p 337 generator 15 defect 6 bad [21] codimension 72 block size 3
+limit 500000 tested 247 accepted 247 first 673 product bits 4298 Q exponent 19
+p 1009 generator 11 defect 8 bad [3, 63] codimension 200 block size 9
+limit 3000000 tested 415 accepted 415 first 2017 product bits 8273 Q exponent 7
+p 1021 generator 31 defect 8 bad [255] codimension 254 block size 3
+limit 3000000 tested 418 accepted 418 first 8167 product bits 8340 Q exponent 7

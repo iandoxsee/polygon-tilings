@@ -1,0 +1,5 @@
+73 d 36 a 21 H 26 E 6088 Q exponent 672
+89 d 44 a 26 H 24 E 5214 Q exponent 621
+127 d 63 a 36 H 20 E 3568 Q exponent 290
+257 d 128 a 70 H 13 E 1706 Q exponent 31
+Exact Hankel minor checks on integer slope models 56

@@ -1,0 +1,7 @@
+Synthetic labels, integer Laurent rows and specialized finite-field checks
+t=4 E=8 R=1 rows<=520 cols=1320 maxL1=53211392 norm_degree=48..48 norm_order=8..8 first_seen_order=8..8
+t=5 E=16 R=2 rows<=2020 cols=4896 maxL1=20387097792 norm_degree=112..112 norm_order=20..20 first_seen_order=10..10
+t=6 E=32 R=3 rows<=5220 cols=16352 maxL1=7193195872864 norm_degree=288..288 norm_order=36..36 first_seen_order=12..12
+t=6 E=32 R=4 rows<=6960 cols=16352 maxL1=7193195872864 norm_degree=288..288 norm_order=48..48 first_seen_order=12..12
+t=6 E=8 R=1 rows<=1740 cols=4088 maxL1=2107873847744 norm_degree=64..64 norm_order=12..12 first_seen_order=12..12
+Passed 10 integer Laurent systems and 30 specialized systems over F_1009

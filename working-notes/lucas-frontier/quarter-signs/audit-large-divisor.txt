@@ -1,0 +1,3 @@
+Checked floor weights, logarithmic margins, overlap exponents
+Checked the truncated Vaughan identity at 1200 inputs
+Checked exact sieve weights, main term and remainder at 20 inputs
