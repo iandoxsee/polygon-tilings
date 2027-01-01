@@ -1,0 +1,44 @@
+audit_q5.py
+Conductor checks: 12 levels, 1360 lifts including 536 nonunits
+Support checks: 10116
+Order-p words: 161
+Recurrence checks at 7..12: 44424
+check_q5.py
+Small witnesses in the proof checked: 31
+Full sign comparisons: 486
+Levels checked: 60 affine inputs: 29100
+Recurrence checks: 7056
+check_q15_arithmetic.py
+Character, conductor folds, low critical, zero-stratum checks: [1251, 1251, 96, 520]
+check_q15_odd.py
+Cyclotomic factorization checked
+Level 7 centered identities and projection passed
+Level 11 centered identities and projection passed
+Level 13 centered identities and projection passed
+Level 17 centered identities and projection passed
+Level 77 centered identities and projection passed
+Missing {3, 5} initial 165
+20 3 2 0 0 []
+check_q15_eight.py
+First certificate verified. D vanishes.
+Second certificate verified. Two f terms and four E terms.
+Change of variables and complementary choices verified.
+check_affine5.py
+22 relations give 18 affine terms and 58 support terms.
+16 binary gcds by packed coefficients (low bit constant): {'0x1': 12, '0x6db': 1, '0x11111': 1, '0x108421': 1, '0x54977495': 1}
+Peeling through 4801 [645, 48, 4, 3, 1, 1] [3]
+'QuarterFive.sameChange' does not depend on any axioms
+'QuarterFive.symmetry' does not depend on any axioms
+'QuarterFive.removeCorrection' does not depend on any axioms
+B 10000, excluding 2 3 5, start 1226
+remaining 59
+remaining 14
+remaining 3
+remaining 2
+remaining 0
+B 100000, excluding 2 3 5, start 9589
+remaining 264
+remaining 22
+remaining 3
+remaining 2
+remaining 0

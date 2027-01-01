@@ -6,6 +6,10 @@ In the Lucas sequence $U_0=0$, $U_1=1$, $U_{n+2}=PU_{n+1}-QU_n$, ask whether a p
 
 An old prime can occur again. A new prime with an odd exponent cannot be cancelled by multiplying by earlier terms. This explains the link to square products. The original [Lean theorem](../lean/proof.md) gives a witness at **every** $n\ge13$ when both coefficients are odd and $P^2>4Q$. Here we investigate what survives when we leave that setting.
 
+**Quarter signs and primitive divisors** · [Research guide](quarter-signs/README.md) · [Five ratios](quarter-signs/five-ratios.md) · [Simultaneous signs](quarter-signs/simultaneous-density.md) · [Arithmetic transfers](quarter-signs/low-turns.md)
+
+The drafts give a common identity for several missing primes, a density-one argument for the sign tests and new index families. The [report](quarter-signs/parallel.md) separates the proposed proofs from finite checks and records the remaining cases at $Q=15$. Granville’s general question remains open.
+
 **Two ways to use many index primes together** · [Two infinite sets](sieve/block-reflection.md) · [A graph and a rank bound](sieve/tree_extension.md) · [The boundary case](sieve/reflection-boundary.md) · [Lean output](sieve/graph-lean.txt)
 
 Take $Q=3$ and even $P$ with $3\nmid P$ and $P^2>12$. Pick 17 and any nonempty collection of primes congruent to 3 modulo 4. At every index made from those primes with arbitrary positive exponents and any power of two, the draft gives a witness. A second proof uses the pattern of squares among the index primes. Both allow arbitrarily large primes. The graph proof excludes the required rank loss on a quotient under explicit conditions. The general half-rank question and Granville’s unrestricted conjecture remain open. Lean checks selected implications. These written arguments need independent review. Ian Doxsee used Astra 6.3 extensively in the work.

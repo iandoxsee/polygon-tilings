@@ -1,0 +1,8 @@
+P 8 Q 15 n 200006 primitive remainder bits 232197
+P 8 Q 15 n 300009 primitive remainder bits 464394
+P 8 Q 15 n 400012 primitive remainder bits 464395
+P 14 Q 15 n 100003 primitive remainder bits 368164
+P 14 Q 15 n 200006 primitive remainder bits 368163
+P 14 Q 15 n 800024 primitive remainder bits 1472652
+P 8 Q 15 n 100003 primitive remainder bits 232199
+P 14 Q 15 n 400012 primitive remainder bits 736326
