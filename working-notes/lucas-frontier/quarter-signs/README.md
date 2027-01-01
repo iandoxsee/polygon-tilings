@@ -2,6 +2,12 @@
 
 [Research report](parallel.md) · [Check log](parallel-checks.txt) · [Lucas frontier](../README.md)
 
+## Two tests for all powers of a moving prime
+
+[Combined theorem](neighbor-axis.md) · [Lean](FivePowers.lean) · [Return density](return-density.md) · [Exact rank](exact-route.md) · [Conjugate descent](conjugate-route.md) · [Height gap](height-gap.md)
+
+Take a prime $r$ of first index $H$, with some prime at least five dividing $H$. For any prime $q\equiv1\bmod 2\operatorname{rad}(H)$ that is a nonsquare modulo both 5 and $r$, Lean proves a witness at **every $Hq^a$ for $a\ge1$**. This applies to both signs of the discriminant and all coefficient parities. The [research note](neighbor-axis.md#scope-and-next-priorities) distinguishes this result from the paper arguments and lists the remaining gaps.
+
 ## Squarefree indices
 
 **[One signed square test and two infinite families](squarefree-frontier.md).** [Lean](OneSquare.lean) proves the exact test for every squarefree index above 12 and every admissible coefficient pair. [TripleTower](TripleTower.lean) proves the odd-multiplicity rule at $3p^e$ and $6p^e$ for odd $P$, $Q\equiv5,7\pmod8$ and primes $p\equiv5,7\pmod{12}$. [ManyPrimes](ManyPrimes.lean) handles full and odd primorials for even $Q$ not divisible by eight. The [previous results by coefficient class](squarefree-frontier.md#which-squarefree-results-were-already-in-the-repository) include a proof draft for every squarefree index above 30 when $Q\equiv2\pmod4$ and the discriminant is negative. The unrestricted question remains open.

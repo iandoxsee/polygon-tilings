@@ -1,0 +1,4 @@
+Nonsquare after removal of old factors: 92 returns: 7
+Rank and cover checked: (11, 1104, 91, 547, 5) index: 49777
+Rank and cover checked: (334473, 32587558472, 2263, 1357801, 17) index: 3072703663
+Full residue pairs: 40912 Q=0: 964 equal roots: 964 separate factors: 40752

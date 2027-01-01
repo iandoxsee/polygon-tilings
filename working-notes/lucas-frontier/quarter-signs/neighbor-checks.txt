@@ -1,0 +1,28 @@
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+Checking NeighborAxis
+'Granville.axisUnit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.oddScale' depends on axioms: [propext, Quot.sound]
+Checking PairLeaves
+'Granville.lockedPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking NeighborCover
+'Granville.coveredSquare' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking NeighborReturn
+'Granville.coveredReturn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.neighborWitness' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking NeighborPowers
+'Granville.neighborPowers' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ExactRoute
+'Granville.rankNonresidue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.largestRankWitness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.exactTransport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.exactRankWitness' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ConjugateRoute
+'ConjugateRoute.finiteCenter' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking TraceSix
+'ConjugateRoute.traceSix' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking BothCases
+'Granville.bothCases' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking BothPowers
+'Granville.bothPowers' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking FivePowers
+'Granville.fivePowers' depends on axioms: [propext, Classical.choice, Quot.sound]

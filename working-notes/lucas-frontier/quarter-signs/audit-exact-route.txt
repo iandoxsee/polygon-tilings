@@ -1,0 +1,2 @@
+{'transport': 19772, 'signed reductions': 8436, 'singular checks': 1254, 'nonzero shifts': 13172, 'witness confirmations': 6334, 'positive and 1 mod 24': 3574}
+At 1001, rank 77 prime 15557396009 face residue 3007497826 Euler residue 15557396008

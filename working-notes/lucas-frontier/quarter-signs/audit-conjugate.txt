@@ -1,0 +1,6 @@
+Primes 19..3000 with odd d and inert 2: 160
+Passing rank, even P: 138
+Also covered by odd-P theorem: 138
+Safe with 2 primitive modulo d: 18
+Of these, in the additional d = 15 mod 24 class: 13
+Largest prime and maximum first successful k: 2999 21
