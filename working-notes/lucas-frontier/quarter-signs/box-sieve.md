@@ -4,6 +4,8 @@
 
 **Research draft for review.** The starting index here is 31. The exceptional set is a set of coefficients, and a single failed index puts a pair into that set. The proof works for both signs of the discriminant and places no parity condition on the coefficients. It uses no quarter-sign theorem. The unlimited-exponent conclusions use the project's written height bound.
 
+**Update.** [Unlimited exponents](support-box.md) removes the exponent restrictions in the first two rows below on coordinate lines. The [local tests](local-words.md) also treat infinite sets of primes.
+
 ## 1. Statement
 
 Use integer Lucas sequences $U_0=0,U_1=1,U_{j+2}=PU_{j+1}-QU_j$, with $P,Q$ nonzero coprime and the characteristic root ratio nontorsion. A witness at $n$ is a prime outside $P^2-4Q$ first occurring at $n$ to odd multiplicity. Put $R=\operatorname{rad}(n)$.

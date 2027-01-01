@@ -1,0 +1,23 @@
+cosine differences 3 [(2, 1), (3, 1), (4, 1)]
+cosine differences 5 [(2, 11), (3, 1), (4, 6)]
+cosine differences 7 [(2, 29), (3, 1), (4, 15)]
+cosine differences 11 [(2, 1), (3, 12), (4, 1)]
+cosine differences 13 [(2, 27), (3, 1), (4, 1)]
+cosine differences 17 [(2, 35), (3, 35), (4, 18)]
+cosine differences 19 [(2, 1), (3, 1), (4, 96)]
+cosine differences 23 [(2, 1), (3, 24), (4, 24)]
+cosine differences 29 [(2, 59), (3, 1), (4, 1)]
+cosine differences 31 [(2, 1), (3, 63), (4, 1)]
+reachable nonzero states 7 6
+reachable nonzero states 9 6
+reachable nonzero states 27 135
+16536 4133 tester 15193 root ratio 8094 bits [0, 1, 1]
+16536 4133 tester 2852677 root ratio 779202 bits [0, 0, 1]
+dyadic check modulo 41 [(12, 18), (14, 10), (26, 37), (28, 16)]
+U at 1,2,4,8 mod 1033 [1, 8, 496, 780]
+direct witness checks through 320 on allowed primes 139 plus index 1033
+232 15 tester 109 root ratio 16 bits [0, 1, 0]
+232 15 tester 67141 root ratio 61978 bits [0, 0, 1]
+dyadic check modulo 3 [(1, 0)]
+U at 1,2,4,8 mod 1033 [1, 232, 535, 929]
+direct witness checks through 320 on allowed primes 139 plus index 1033
