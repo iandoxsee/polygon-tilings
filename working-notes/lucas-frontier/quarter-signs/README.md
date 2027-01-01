@@ -4,6 +4,12 @@
 
 These proof drafts investigate Granville’s question for Lucas sequences. A witness is a prime away from the discriminant that first divides the sequence at the specified index and occurs there to odd order. **The general question and two index classes at the square class of 15 remain open.** The arguments use the project's written results at [a526915](https://github.com/iandoxsee/polygon-tilings/tree/a526915/working-notes/lucas-frontier). The drafts and supporting code were developed with OpenAI Codex and need independent review.
 
+## Two ways to go beyond one large factor
+
+[Composite orders](rough-order.md) gives a sign test at almost every prime level for lists drawn from a large set of smaller primes. The assertion for any **prescribed** list at almost every prime level assumes GRH. [Checks](rough-checks.txt).
+
+[The coefficient sieve](box-sieve.md) fixes either coefficient and varies the other. Outside a set of density zero it treats **every index from 31 through a growing bound**, for either sign of the discriminant. It also treats unrestricted exponents on growing sets of primes using the project's height estimate. The proof applies even where the quarter-sign test misses. [Checks](box-checks.txt).
+
 ## Arbitrary prime lists
 
 [One common order](common-order.md) proves a single sign criterion for lists of any length. For a positive proportion of possible largest primes $p$, all smaller index primes and every missing prime up to $p^{1/3}$ are allowed. [The counting argument](common-order-count.md) gives simultaneous results for growing coefficient boxes at almost every starting index and explains why the universal cutoff at 30 requires a complementary argument. [Check log](common-order-checks.txt).
@@ -27,7 +33,7 @@ These proof drafts investigate Granville’s question for Lucas sequences. A wit
 
 ## Reproduction
 
-Run from this directory with Python 3.10 or newer, with assertions enabled. The twelve scripts below use the standard library. The first two projection tests count different ranges of primes. The direct floor checks include every residual two-prime case in the recurrence table.
+Run from this directory with Python 3.10 or newer, with assertions enabled. The fourteen scripts below use the standard library. The first two projection tests count different ranges of primes. The direct floor checks include every residual two-prime case in the recurrence table.
 
 ~~~sh
 python3 check_simultaneous_density.py
@@ -40,6 +46,8 @@ python3 check_jacobi_dyadic.py
 python3 reach_census.py
 python3 audit_parallel.py
 python3 check_common_order.py
+python3 check_rough.py
+python3 check_box_sieve.py
 python3 coefficient_profile.py
 python3 check_signed_stride.py  # uses ../census/census.py
 ~~~

@@ -1,0 +1,3 @@
+Index part checked by direct removal 10452 including misses 94
+Finite-field character and zero bounds 702 coefficient identities 5508
+Trace polynomials on linear families 3360
