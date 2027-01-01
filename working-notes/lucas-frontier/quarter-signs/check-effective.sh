@@ -38,3 +38,5 @@ if [ "$#" -gt 1 ]; then
     leanchecker -v EffectiveLucas ExplicitSplit FieldBudget
     echo "All three Lucas modules passed."
 fi
+
+echo "Effective products in $out"

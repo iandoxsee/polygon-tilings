@@ -1,5 +1,7 @@
 # Effective height inequality and the Lucas cutoff
 
+> See the [combined transport review](transport-review.md) for the current proof boundary, revised degree and scale choices. The checked endpoint now takes only the target factorization as an input.
+
 **Status.** Lean proves [uniform_of_atScale](FieldBudget.lean) conditional on **AtScale**. This assumption calls for integral coordinates with local estimates and a family of compatible transport matrices. It is still open. The unconditional [Granville theorem](granville-proof.md) continues to give an unspecified cutoff. Nothing here settles all indices above 30.
 
 [Height criterion](HeightCriterion.lean) · [Transport audit](audit-transport.md) · [Arithmetic audit](audit-effective-height.md) · [Height checks](effective-replay.txt) · [Lucas checks](lucas-tail-replay.txt)

@@ -1,0 +1,20 @@
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+Checking IntegralReplacement
+'OAI.NumberTheory.Lucas.integralReplacement' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking LucasRounding
+'Granville.FieldData.integral_twist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.FieldData.residues' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.FieldData.replacements' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking LucasEncoding
+'Granville.FieldData.encode' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking FactorInputs
+'Granville.FieldData.of_factors' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking FactorLengths
+'Granville.FieldData.factorCode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.FieldData.of_weights' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FactorLengths
+replaying FactorInputs
+replaying LucasEncoding
+replaying LucasRounding
+replaying IntegralReplacement
+Arithmetic kernel checks passed.

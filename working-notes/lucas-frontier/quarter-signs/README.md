@@ -4,7 +4,7 @@
 
 ## Granville's eventual question
 
-**[Effective bound and audit](effective-review.md).** Lean now proves a uniform numerical cutoff conditional on an explicit [arithmetic and transport construction](FieldBudget.lean). The [height criterion](HeightCriterion.lean), choice of scale, field budget, index split and implication for the Lucas sequence are checked. The construction remains open. The unconditional result below gives an unspecified threshold.
+**[Simultaneous transport and the last factorization problem](transport-review.md).** Lean constructs the transport, code, digits and replacement labels. The [conditional endpoint](TargetFactors.lean) gives an explicit uniform cutoff assuming a bounded factorization of the three original entries. The [weighted Minkowski lemma](WeightedIdeal.lean) supplies one step toward this. The unconditional theorem below gives an unspecified threshold.
 
 [Proof and reproduction](granville-proof.md) · [Lean endpoints](GranvilleProof.lean) · [Check log](granville-checks.txt) · [Independent audit](audit-varying-field.md)
 

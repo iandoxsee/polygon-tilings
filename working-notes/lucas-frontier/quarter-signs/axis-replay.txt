@@ -1,0 +1,19 @@
+Checking AxisInterpolation
+'OAI.NumberTheory.Vojta.Unbounded.LinearForms.Central.simultaneousJets' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking AxisBounds
+'OAI.NumberTheory.Vojta.Unbounded.LinearForms.Central.boundedJets' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking AxisScale
+'OAI.NumberTheory.Vojta.Unbounded.LinearForms.Central.scaledJets' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Checking AxisLucas
+'Granville.lucasJets' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying AxisLucas
+replaying AxisScale
+replaying AxisBounds
+replaying AxisInterpolation
+All four axis modules passed.

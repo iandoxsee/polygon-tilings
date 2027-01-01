@@ -1,0 +1,27 @@
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+'OAI.NumberTheory.Vojta.Unbounded.LinearForms.Central.singleJetIndex' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OAI.NumberTheory.Vojta.Unbounded.LinearForms.Central.palette_div_of_additive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OAI.NumberTheory.Vojta.Unbounded.LinearForms.Central.nested_palette' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OAI.NumberTheory.Vojta.Unbounded.LinearForms.Central.nested_small' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OAI.NumberTheory.Vojta.Unbounded.LinearForms.Central.JetIndex.palette_univariate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OAI.NumberTheory.Vojta.Unbounded.LinearForms.Central.repeated_boundary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OAI.NumberTheory.Vojta.Unbounded.LinearForms.Central.JetIndex.palette_additive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OAI.NumberTheory.Vojta.Unbounded.LinearForms.Central.JetIndex.palette_congr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+replaying PaletteAudit
+Palette kernel replay passed.
