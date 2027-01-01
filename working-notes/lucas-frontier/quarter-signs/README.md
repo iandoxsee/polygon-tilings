@@ -4,6 +4,12 @@
 
 These proof drafts investigate Granville’s question for Lucas sequences. A witness is a prime away from the discriminant that first divides the sequence at the specified index and occurs there to odd order. **The general question and two index classes at the square class of 15 remain open.** The arguments use the project's written results at [a526915](https://github.com/iandoxsee/polygon-tilings/tree/a526915/working-notes/lucas-frontier). The drafts and supporting code were developed with OpenAI Codex and need independent review.
 
+## Deterministic tests for fixed sequences
+
+[Research report and correction on prime squares](detection.md) · [One infinite set for all sequences](universal-set.md) · [Arbitrary numbers of prime factors](antipodal.md) · [Adding a prime](add-prime.md) · [Pairs](pair-detect.md) · [Optimal rows](reachable.md) · [Prime-power signatures](square-sign.md)
+
+Earlier drafts already give every sufficiently large prime square for each fixed sequence. The new work treats mixed indices, constructs congruence classes with unrestricted exponents, and explains which conclusions need the earlier counting theorem.
+
 ## Four approaches to the general case
 
 [Results and reduction checks](general-audit.md) · [Two moving primes and a multiplier](unified.md) · [Rational slopes](combined-lines.md) · [Moving the conductor](moving.md) · [Targeted tests](targeted.md) · [Both coefficients varying](line-doubling.md)

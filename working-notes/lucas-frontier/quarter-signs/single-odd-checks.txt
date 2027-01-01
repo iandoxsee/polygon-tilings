@@ -1,0 +1,1 @@
+Nonempty finite windows for |P|,Q: 3316 Q limit 256 indices tested 1943580 returns 41578

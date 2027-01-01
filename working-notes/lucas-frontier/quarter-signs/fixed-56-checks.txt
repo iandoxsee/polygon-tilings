@@ -1,0 +1,5 @@
+k, prime, exact rank, odd target: 3 151 8 2
+k, prime, exact rank, odd target: 5 25087 32 8
+k, prime, exact rank, odd target: 6 127 64 16
+k, prime, exact rank, odd target: 9 350719 512 128
+Shift and inversion checks 1832

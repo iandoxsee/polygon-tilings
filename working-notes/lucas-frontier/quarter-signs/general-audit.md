@@ -27,8 +27,6 @@ The key is that the large-prime reflection preserves the product $pq$, while the
 
 The five checkers were rerun with assertions. They exercise the finite identities, periods, multiplicative signs and counts. They do not certify the asymptotic inputs, which include the repository height and auxiliary-prime estimates, Weil bounds, the large sieve, Chebotarev and Linnik's theorem. The arguments have not been formally verified or externally refereed.
 
-## Next priority
+## Updated priorities
 
-The main unresolved step is deterministic detection for **one prescribed index** of a fixed sequence. For example, an exceptional prime square could escape every finite batch by taking its prime $1$ modulo all the tested orders. For the split tests of [Local words](local-words.md), the factor $1+[p]$ then vanishes. At the opposite extreme, requiring detection of all formal vectors at a growing prime-power order meets the dimension obstruction.
-
-A more specific test case is the translated two-entry vector for $p^2$ and the four-entry vector for $pq$. For a given index, vary the order, retain only those two shapes, and test for a nonzero pairing with the words actually supplied by the sequence. A sufficient statement must control the twist too. A jump from a positive proportion of good orders for varying coefficients to an order for this fixed pair would require a new argument. For the cutoff problem the analogous gap is to exclude isolated parameter values along the lines, even when the count is already sublinear.
+[Deterministic tests](detection.md) corrects the former priority here. The existing real and nonreal arguments together already give every sufficiently large prime square for each fixed pair. The finite-test limitation still matters for the method. For example a prime equal to one modulo every order in a fixed split batch kills the factor $1+[p]$ in the binary index vector. The unresolved target is a test or equivalent argument for unrestricted mixed indices, starting with two distinct odd primes.
