@@ -1,0 +1,8 @@
+p=73 d=36 k=2 m=630 a=21 H=35 E=6059 productBits=9812 b=719
+p=89 d=44 k=2 m=946 a=26 H=32 E=5186 productBits=8449 b=663
+p=127 d=63 k=2 m=1953 a=36 H=27 E=3543 productBits=5646 b=326
+p=257 d=128 k=2 m=8128 a=70 H=18 E=1691 productBits=2597 b=57
+p=337 d=168 k=2 m=588 a=90 H=22 E=2812 productBits=4298 b=74
+p=1009 d=504 k=2 m=1764 a=262 H=33 E=5468 productBits=8273 b=52
+p=1021 d=510 k=3 m=85853 a=267 H=34 E=5489 productBits=8340 b=10
+Nonzero signed minor systems 1906 including 1888 reduced rank systems

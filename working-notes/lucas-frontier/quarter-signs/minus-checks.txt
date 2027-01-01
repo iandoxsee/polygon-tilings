@@ -1,0 +1,20 @@
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+Checking MinusRank
+'Granville.minusDvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.minusRank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.minusLocal' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking DyadicLift
+'Granville.DyadicLift.forcedBranch' depends on axioms: [propext]
+'Granville.DyadicLift.sameBranch' depends on axioms: [propext, Quot.sound]
+'Granville.DyadicLift.coeffZero' depends on axioms: [propext, Quot.sound]
+Checking DyadicWindow
+'Granville.windowDigits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.dyadicWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking SparseWelch
+'Granville.sparseCorrelation' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking AbsoluteBlock
+'Granville.Projected.splitCenter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Projected.oddBlock' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking TraceScreen
+'Granville.TraceScreen.sound' depends on axioms: [propext, Quot.sound]
+'Granville.TraceScreen.seven' depends on axioms: [propext]

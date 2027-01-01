@@ -1,0 +1,3 @@
+337 bits 4298 split tests 18 last 62683 survivors 361 threshold bits 1399
+1009 bits 8273 split tests 6 last 64577 survivors 6 threshold bits 2653
+1021 bits 8340 split tests 4 last 30631 survivors 6 threshold bits 2685

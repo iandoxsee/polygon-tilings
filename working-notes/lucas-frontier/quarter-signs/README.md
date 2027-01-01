@@ -2,6 +2,21 @@
 
 [Research report](parallel.md) · [Check log](parallel-checks.txt) · [Lucas frontier](../README.md)
 
+## Testing a single prime without auxiliary primes
+
+[Rank bound and census](minus-rank.md) · [Dyadic proof](dyadic-lift.md) · [Improved height bounds](sparse-welch.md) · [Remaining parity](trace-screen.md) · [Alternative local check](absolute-block.md) · [Lean reports](minus-checks.txt) · [Kernel replay](minus-kernel.txt)
+
+The [direct test](dyadic-lift.md#7-sharper-tests-for-growing-rank) uses the product of a square root with its Frobenius translate. The rank needed for the test is bounded by the valuation of an explicit resultant depending only on $p$. For example, if $4\mid Q$, put $t=v(p)+2$. Then $p-1>12t\lfloor\log_2(2(P^2+4|Q|)^t)\rfloor$ suffices at **both $p$ and $2p$**. There is also a criterion for odd $Q$. A uniform bound on the growth of the required rank is still missing.
+
+The separate [moment proof](sparse-welch.md) uses the same prime products as before. With the [single-unit calculation](trace-screen.md), its new ranges cover every admissible $P$ with $0<|Q|\le2^b$ at both indices, including either correction and all parities. Here is the change in the exponent $b$. The previous exponents were subject to the earlier row restrictions.
+
+| Prime | 73 | 89 | 127 | 257 | 337 | 1009 | 1021 |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Previous |672|621|290|31|19|7|7|
+| New |719|663|326|57|74|52|10|
+
+These are paper results with partial Lean verification. The universal claim at every index above 30 remains open.
+
 ## Uniform overlap as the index and coefficients grow
 
 [Main proof draft](uniform-overlap.md) · [Prime supply](large-divisor-supply.md) · [Sign correlation](welch-gap.md) · [Missing signatures](projected-collapse.md) · [Lean reports](overlap-checks.txt) · [Kernel replay](overlap-kernel.txt)

@@ -1,0 +1,17 @@
+Counts by v: [(0, 1055), (2, 41), (3, 39), (4, 39), (5, 9), (6, 27), (7, 1), (8, 6), (9, 1), (10, 2), (13, 2), (15, 1)]
+Largest v: (15, 3067)
+matrix and polynomial 73 0
+matrix and polynomial 89 0
+matrix and polynomial 127 0
+matrix and polynomial 257 0
+matrix and polynomial 337 6
+matrix and polynomial 1009 8
+matrix and polynomial 1021 8
+first lift checks 1223 direct determinants 179
+above first bound, p k v [(239, 3, 6), (397, 4, 6), (607, 2, 4), (1399, 2, 4), (3067, 12, 15), (3823, 3, 6), (3851, 3, 6), (5167, 3, 6), (6163, 2, 6), (6247, 2, 6), (7639, 2, 4), (7687, 11, 13), (8191, 11, 13), (9421, 4, 6)]
+H0 17 basic 225 sharper 1139 including v>0 121
+H0 33 basic 115 sharper 1121 including v>0 111
+H0 1024 basic 0 sharper 1057 including v>0 78
+H0 4294967296 basic 0 sharper 872 including v>0 18
+H0 18446744073709551616 basic 0 sharper 682 including v>0 0
+H0 1267650600228229401496703205376 basic 0 sharper 504 including v>0 0

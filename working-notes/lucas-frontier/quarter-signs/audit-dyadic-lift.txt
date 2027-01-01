@@ -1,0 +1,2 @@
+Frobenius branch and product checks 96
+All four denominator shapes and 1584 size checks passed
