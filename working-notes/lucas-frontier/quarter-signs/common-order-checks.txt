@@ -1,0 +1,9 @@
+Primes 7..10000, finite rank test {'large factor': 383, 'small inputs pass': 380, 'all smaller primes allowed': 379, 'need retention': 158}
+Switched from 1031 to 619 in the sole conflict, 380 largest primes covered
+p r h 29 7 4 {'project': 7, 'retain': 1}
+p r h 31 5 6 {'project': 8, 'retain': 1}
+p r h 41 5 8 {'retain': 1, 'project': 10}
+p r h 43 7 6 {'project': 10, 'retain': 2}
+p r h 71 7 10 {'project': 16, 'retain': 2}
+Direct successful floor tests 60 intentional misses with actual witnesses 7
+Lucas recurrence checks by row {'B': 182, 'C': 141, 'A': 270, 'D': 150}
