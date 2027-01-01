@@ -1,0 +1,16 @@
+Boundary failure -2 -1 30 1
+Boundary failure -1 2 30 5
+Boundary failure -1 8 30 1
+Boundary failure 1 2 30 5
+Boundary failure 1 8 30 1
+Boundary failure 2 -1 30 1
+pairs 180
+cleaned products 42300
+squarefree comparisons 32760
+exact returns 686
+negative products 7718
+ramified 66
+actual failures 10
+tower checks 1968
+Boundary control and modulus-24 limitation confirmed
+All checks passed

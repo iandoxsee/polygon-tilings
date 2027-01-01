@@ -2,6 +2,10 @@
 
 [Research report](parallel.md) · [Check log](parallel-checks.txt) · [Lucas frontier](../README.md)
 
+## Squarefree indices
+
+**[One signed square test and two infinite families](squarefree-frontier.md).** [Lean](OneSquare.lean) proves the exact test for every squarefree index above 12 and every admissible coefficient pair. [TripleTower](TripleTower.lean) proves the odd-multiplicity rule at $3p^e$ and $6p^e$ for odd $P$, $Q\equiv5,7\pmod8$ and primes $p\equiv5,7\pmod{12}$. [ManyPrimes](ManyPrimes.lean) handles full and odd primorials for even $Q$ not divisible by eight. The [previous results by coefficient class](squarefree-frontier.md#which-squarefree-results-were-already-in-the-repository) include a proof draft for every squarefree index above 30 when $Q\equiv2\pmod4$ and the discriminant is negative. The unrestricted question remains open.
+
 ## Granville's eventual question
 
 **[Explicit uniform cutoff and the reduction above 30](effective-granville.md).** [EffectiveGranville](EffectiveGranville.lean) proves the last factorization needed by the [transport argument](transport-review.md). [ExceptionWindow](ExceptionWindow.lean) sharpens the cutoff and bounds the coefficients of possible failures on an interval below it. [AboveThirty](AboveThirty.lean) reduces the full odd-multiplicity question to squarefree indices and 28 further indices below the cutoff. **The claim for every index above 30 remains open.** [Build and replay log](above-checks.txt)

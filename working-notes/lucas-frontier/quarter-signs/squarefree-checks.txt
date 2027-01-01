@@ -1,0 +1,61 @@
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+Checking SquarefreeRank
+'Granville.rankNeighbor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.squarefreeReturn' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking CleanFace
+'Granville.faceSquare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.faceRestriction' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Local24
+'Granville.local8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.local3' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking FaceThree
+'Granville.face3' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking FaceEight
+'Granville.twoFaceEven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.twoFace3' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking FaceTest
+'Granville.test24' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking SquarefreeScreen
+'Granville.squarefreeScreen' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking TripleTable
+'Granville.both_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking TriplePrime
+'Granville.triplePrime' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking TripleTower
+'Granville.tripleTower' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ReturnSquare
+'Granville.returnOnce' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.returnNotSquare' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking SignedScreen
+'Granville.uniqueCorrection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.signedScreen' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking RamifiedOnce
+'Granville.ramifiedOnce' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.indexNotSquare' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking OneSquare
+'Granville.axisExists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.uniqueAdjust' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.oneSquare' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking SquarefreeFrontier
+'Granville.balancedSquarefree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.survivor_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.aboveThirtyFrontier' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ManyPrimes
+'Granville.primorialWitnesses' depends on axioms: [propext, Classical.choice, Quot.sound]
+Joint kernel replay
+replaying ManyPrimes
+replaying SquarefreeFrontier
+replaying OneSquare
+replaying RamifiedOnce
+replaying SignedScreen
+replaying ReturnSquare
+replaying TripleTower
+replaying TriplePrime
+replaying TripleTable
+replaying SquarefreeScreen
+replaying FaceTest
+replaying FaceEight
+replaying FaceThree
+replaying Local24
+replaying CleanFace
+replaying SquarefreeRank

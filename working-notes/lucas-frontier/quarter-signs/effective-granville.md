@@ -23,6 +23,8 @@ For every $n\ge N$ there is an odd prime $p$ outside $Q(P^2-4Q)$ dividing $U_n$ 
 
 These are base cases, not counterexamples. For $M\le n<N$ only a bounded set of coefficients needs testing, specified below. **For $31\le n<M$ this reduction still quantifies over all admissible pairs.** The [earlier finiteness theorem](granville-proof.md) bounds the set of exceptions qualitatively. The present work does not give a complete finite search for them or prove the full claim above 30.
 
+The [earlier reduction](../sieve/index-reduction.md) already identified these 28 bases. The [later drafts](../sieve/through-thirty.md) reduce their number subject to additional arithmetic inputs. The new [signed criterion](squarefree-frontier.md) gives an exact test for the squarefree part and covers two infinite families.
+
 ## Why repeated prime factors can be removed
 
 Let $V_0=2,V_1=P$ with the same recurrence as $U$. If $n=tm$, $m>1$ and every prime dividing $t$ also divides $m$, replace $(P,Q)$ by $(V_t,Q^t)$. [PowerDescent](PowerDescent.lean) proves the new pair is admissible and
