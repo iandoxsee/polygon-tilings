@@ -1,0 +1,8 @@
+Endpoint identity and precision tests 420
+labels rank2 rank3 rank4
+4 2 2 2
+5 5 10 10
+6 9 25 30
+7 14 49 70
+8 20 84 140
+9 27 132 252

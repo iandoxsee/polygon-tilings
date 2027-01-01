@@ -1,0 +1,21 @@
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+Checking TwoPlaceNorm
+'Granville.TwoPlaceNorm.extensionChoices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.TwoPlaceNorm.symmetricAffine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.TwoPlaceNorm.invertible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.TwoPlaceNorm.diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking RecursiveNorm
+'Granville.RecursiveNorm.descend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.RecursiveNorm.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.RecursiveNorm.recoverBits' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking RadicalRecursion
+'Granville.RadicalRecursion.faces' depends on axioms: [propext]
+'Granville.RadicalRecursion.precision' depends on axioms: [propext]
+'Granville.RadicalRecursion.ordinate' depends on axioms: [propext]
+'Granville.RadicalRecursion.abscissa' depends on axioms: [propext]
+'Granville.RadicalRecursion.isolate' depends on axioms: [propext, Quot.sound]
+Checking OrbitParity
+'Granville.OrbitParity.nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.OrbitParity.lags' depends on axioms: [propext, Quot.sound]
+'Granville.OrbitParity.cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.OrbitParity.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]

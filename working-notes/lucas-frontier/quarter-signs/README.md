@@ -2,6 +2,14 @@
 
 [Research report](parallel.md) · [Check log](parallel-checks.txt) · [Lucas frontier](../README.md)
 
+## Synchronization through arbitrary depth
+
+[One-orbit theorem](recursive-norm.md) · [Two-place norm argument](two-place-norm.md) · [Limit of the shared radicals](radical-recursion.md) · [Independent torsion audit](quartet-torsion.md) · [Lean checks](recursive-checks.txt) · [Kernel replay](recursive-kernel.txt)
+
+For primes $p>2^{43}$ congruent to $65\bmod96$ with doubling order $(p-1)/4$ up to sign and full circular digit rank, the new paper argument gives a witness for every admissible pair at every $2^a p^b$ with $a\ge0,b\ge1$. A smaller-prime criterion replaces the character sum and orbit parity argument by one explicit quartet per center. Infinitude of qualifying primes is open.
+
+On one doubling orbit a common square root aligns the first halves. At later steps the local norm equations force agreement up to a common torsion correction on selected quartets. At the last step even unequal corrections cannot absorb the trace for every such quartet. The connected geometric tower alone allows independent choices starting at the fourth division. Lean checks the abstract iteration and several algebraic reductions. The full arithmetic proof remains on paper.
+
 ## Shared signs and a uniform last obstruction
 
 [Joint equations](joint-radical.md) · [Terminal trace theorem](terminal-trace.md) · [Algebraic first halves](shared-halves.md) · [Three-curve audit](shared-mask.md) · [Class-group relaxation](orbit-ambiguity.md) · [Lean checks](joint-radical-checks.txt) · [Kernel replay](joint-radical-kernel.txt)
