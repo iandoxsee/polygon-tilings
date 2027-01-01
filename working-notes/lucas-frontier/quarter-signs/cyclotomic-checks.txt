@@ -1,0 +1,6 @@
+Lean (version 4.24.0, x86_64-unknown-linux-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+'CyclotomicOrderSieve.oldOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CyclotomicOrderSieve.simpleMass' depends on axioms: [propext, Quot.sound]
+'CyclotomicOrderSieve.budget' depends on axioms: [propext, Quot.sound]
+Order tests, old orders, overlapping m and k 52689 37172 10270
+{'pairs': 77, 'complex pairs': 15, 'sampled blocks': 5422, 'old contacts': 3051, 'multiple contacts': 217, 'simple new contacts': 6798}
