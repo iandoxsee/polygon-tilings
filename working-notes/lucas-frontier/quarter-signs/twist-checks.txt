@@ -1,0 +1,35 @@
+Lean (version 4.24.0, x86_64-unknown-linux-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+'LayerPrimitive.complete_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LayerPrimitive.witness_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LayerPrimitive.certifyGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LayerPrimitive.boundary30' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LayerPrimitive.above31' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LayerPrimitive.above36' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LayerPrimitive.above60' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MersennePair.no_return' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MersennePair.tower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MersennePair.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DifferenceOrder.detect_batch' depends on axioms: [propext, Quot.sound]
+'DifferenceOrder.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DifferenceOrder.half_turn' depends on axioms: [propext, Quot.sound]
+'DifferenceOrder.pascal_correct' depends on axioms: [propext, Quot.sound]
+'DifferenceOrder.mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LucasLift.lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LucasDiscriminant.ramified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LucasDiscriminant.away' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LucasCube.bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LucasRank.rank_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LucasRank.off_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LucasTwist.restriction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LucasTwist.unique' depends on axioms: [propext, Quot.sound]
+'LucasTwist.dichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BothSigns.ray' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BothSigns.criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExponentMenu.both' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExponentMenu.reduce' depends on axioms: [propext, Quot.sound]
+Eligible cases above 30, all witnessed 16720
+Divisor-product cases (witness, square, twist) [18290, 322, 108] total 18720
+d, minimum count of either sign, total pairs 5 4 16
+d, minimum count of either sign, total pairs 13 60 144
+d, minimum count of either sign, total pairs 17 88 256
+Three-coordinate comparisons 2000

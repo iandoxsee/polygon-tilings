@@ -4,6 +4,16 @@
 
 These proof drafts investigate Granville’s question for Lucas sequences. A witness is a prime away from the discriminant that first divides the sequence at the specified index and occurs there to odd order. **The general question and two index classes at the square class of 15 remain open.** The arguments use the project's written results at [a526915](https://github.com/iandoxsee/polygon-tilings/tree/a526915/working-notes/lucas-frontier). The drafts and supporting code were developed with OpenAI Codex and need independent review.
 
+## A single possible twist and simultaneous exponent tests
+
+[Integer proof and audit](single-twist.md) · [Moving tests in arbitrary intervals](smooth-periods.md) · [Lean theorem](LucasTwist.lean) · [Infinite applications](BothSigns.lean) · [Check log](twist-checks.txt)
+
+**Kernel checked.** For every coprime pair and $n>12$ the product of $|U_{n/d}|$ over squarefree divisors $d$ of $n$ gives an exact criterion. A failure occurs precisely when the product is square or becomes square after multiplying by one possible index prime. The possible prime is determined by $n$ alone. The proof includes the lifting, repeated-root and rank arguments. For instance $(3,2+771k)$ has a witness at every $3^a11^b$ for all $k\ge0$ and $a,b\ge1$.
+
+**Paper result for review.** For a fixed nonreal sequence, fixed power of two and a fixed number of at least two moving odd primes, one finite batch can certify arbitrarily close to full prime-tuple density for **every exponent vector simultaneously**. The draft also gives a power saving for exceptional tuples in intervals whose positions are unrestricted, and some real cases. The local comparison is kernel checked. The analytic estimates are paper arguments. Both general problems remain open.
+
+Run `sh verify_twist.sh` here with Lean 4.24.0 and Python 3.10 or newer.
+
 ## Unbounded proofs and the obstruction at fixed orders
 
 [End-to-end pair proof](mersenne-pair.md) · [Exact difference order](difference-order.md) · [Mixed moduli](mixed-orders.md) · [Reproduction log](deterministic-checks.txt)
