@@ -1,0 +1,7 @@
+90 real intervals checked, including 6 requiring cancellation
+Directed edges and Artin-Schreier certificate checked
+Excluded modulo 252: [13, 31, 37, 55, 67, 73, 79, 85, 97, 103, 109, 115, 127, 145, 151, 169, 187, 247]
+7 modulo 144: 18 -> 6 remaining modulo 5040
+43 modulo 144: 24 -> 8 remaining modulo 5040
+55 modulo 144: 18 -> 12 remaining modulo 5040
+91 modulo 144: 24 -> 16 remaining modulo 5040

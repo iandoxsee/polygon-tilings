@@ -1,0 +1,2 @@
+n 105 P bits 27319 Q bits 54637 A bits 1311281 positive nonsquare, all moduli through 100 pass
+Padé and local root checks 110

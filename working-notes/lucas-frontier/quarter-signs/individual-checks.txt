@@ -1,0 +1,18 @@
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+Checking BranchOrder
+'Granville.branchOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking LocalDimension
+'Granville.localDimension' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking CollapseHeight
+'Granville.collapseSigns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.collapseProduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.collapseHeight' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking EvenCenters
+'ConjugateRoute.parityPeriod' depends on axioms: [propext, Quot.sound]
+'ConjugateRoute.evenBits' depends on axioms: [propext, Quot.sound]
+'ConjugateRoute.traceTwelve' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking TwoTriangles
+'TwoTriangles.cancel' depends on axioms: [propext]
+Checking CollapseTower
+'Granville.collapseFactors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.collapseTower' depends on axioms: [propext, Classical.choice, Quot.sound]

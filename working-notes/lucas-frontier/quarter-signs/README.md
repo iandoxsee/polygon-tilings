@@ -2,6 +2,14 @@
 
 [Research report](parallel.md) · [Check log](parallel-checks.txt) · [Lucas frontier](../README.md)
 
+## From local tests to individual contradictions
+
+[Main proof draft and bounds](individual-collapse.md) · [Square-class dimension](local-dimension.md) · [Numerical checks](audit-collapse.txt) · [Lean reports](individual-checks.txt) · [Kernel replay](individual-kernel.txt)
+
+A missing witness forces a product of auxiliary primes to divide a specific nonzero integer in $P,Q$. This combines with the integer gap to exclude ordinary-square failures uniformly in $P$ for explicit ranges of $Q$. A separate transfer needs just one auxiliary prime for all powers. For instance at $(P,Q)=(1,8)$ it gives every $2^a127^b$ for $a\ge0,b\ge1$. The [hypotheses and limits](individual-collapse.md#1-two-concrete-conclusions) matter. The global number-field argument remains on paper and the general claim above 30 is open.
+
+Three complementary drafts give a [necessary factorization at six coefficient choices](pade-split.md), an [extension to even degree](even-centers.md) and a [joint sign test at two triangles](two-triangles.md).
+
 ## Ordinary squares in surviving progressions
 
 [Main argument](moving-window.md) · [Criterion in Lean](MovingFace.lean) · [Finite test obstruction](FiniteBlind.lean) · [Audit](audit-window.txt) · [Lean reports](window-checks.txt) · [Kernel replay](window-kernel.txt)

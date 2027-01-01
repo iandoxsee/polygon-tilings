@@ -1,0 +1,8 @@
+p 73 dyadic places 4 tested 600 accepted 600 product bits 9812 Q exponent 319
+p 89 dyadic places 4 tested 515 accepted 515 product bits 8449 Q exponent 224
+p 127 dyadic places 9 tested 346 accepted 346 product bits 5646 Q exponent 44
+p 257 dyadic places 16 tested 158 accepted 158 product bits 2597 Q exponent 12
+tower 73 293 3 8 294
+tower 89 179 1 8 20
+tower 127 509 1 8 510
+tower 257 1543 1 8 193

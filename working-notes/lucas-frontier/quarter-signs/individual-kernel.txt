@@ -1,0 +1,6 @@
+replaying CollapseTower
+replaying TwoTriangles
+replaying EvenCenters
+replaying CollapseHeight
+replaying LocalDimension
+replaying BranchOrder
