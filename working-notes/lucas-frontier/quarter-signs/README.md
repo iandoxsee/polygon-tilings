@@ -2,6 +2,12 @@
 
 [Research report](parallel.md) · [Check log](parallel-checks.txt) · [Lucas frontier](../README.md)
 
+## A smaller uniform cutoff
+
+[Proof and estimates](scale37.md) · [Lean endpoint](Scale37.lean) · [Integer comparisons](Tower37.lean) · [Checks](scale37-checks.txt)
+
+Write $T(x)=\lceil\exp(\exp(\exp x))\rceil$. Every admissible Lucas pair has a new odd prime of multiplicity one at every index $n\ge T(68805)$. The previous uniform cutoff was at least $T(1200009)$. The largest gain comes from a sharper auxiliary polynomial count for the three coordinate systems. The full claim for all $n>30$ remains open here.
+
 ## Ordinary prime-index squares when three divides the coefficient
 
 [Benchmark](benchmark36.md) · [Descent and logarithm proof](proof36.md) · [Independent verifier](audit36.py) · [Lean recurrence](Benchmark36.lean) · [Lean direction tests](Directions36.lean) · [Checks](benchmark36-checks.txt)

@@ -1,0 +1,111 @@
+Lean 4.34.1, OpenAI math a2bbc6fd79ca59f967fa6599169d1e688ca75185
+Build in isolated Cut37 tree, grouped kernel replay from imports
+Verified 72 generated Lean sources.
+72 modules
+ok Height27 28.8
+Checked 72 failed set() blocked 0
+Additional modules: Tower37, Scale37
+'Granville.Tower37.oldLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Tower37.newUpper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Scale37.newLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Scale37.heightFloor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Scale37.exactTail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Scale37.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Height27.oddTail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.PriceReview.setup_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAI.NumberTheory.ABC.Count.auxBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Height27.primeTail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Height27.logTail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Height27.oddTail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Height27.gainBase' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+replaying Tower37
+replaying Cut37.LucasPrice.Effective.Controlled
+replaying Cut37.LucasPrice.Effective.Price.RepeatedTarget
+replaying Cut37.LucasPrice.Effective.Price.Obstruction
+replaying Cut37.LucasPrice.Effective.Price.Budget
+replaying Cut37.OAI.NumberTheory.ABC.Effective.Fold.IntegralWord
+replaying Cut37.OAI.NumberTheory.ABC.Effective.Fold.BoxExpansion
+replaying Cut37.OAI.NumberTheory.ABC.Effective.Fold.BoxScales
+replaying Cut37.OAI.NumberTheory.ABC.Effective.Fold.CongruenceBridge
+replaying Cut37.OAI.NumberTheory.ABC.Effective.Fold.PaddedPath
+replaying Cut37.OAI.NumberTheory.ABC.Effective.Fold.ExpansionBounds
+replaying Cut37.OAI.NumberTheory.ABC.Effective.Fold.Padding
+replaying Cut37.OAI.NumberTheory.ABC.Effective.Fold.Encoding
+replaying Cut37.OAI.NumberTheory.ABC.Effective.Fold.ElementaryMove
+replaying Cut37.OAI.NumberTheory.ABC.Effective.Fold.SmallMasks
+replaying Cut37.OAI.NumberTheory.ABC.Effective.Bounds
+replaying Cut37.OAI.NumberTheory.ABC.Effective.Rational.Certificates
+replaying Cut37.OAI.NumberTheory.ABC.Effective.Rational.Replacement
+replaying Cut37.OAI.NumberTheory.ABC.Effective.Primes
+replaying Cut37.OAI.NumberTheory.ABC.Effective.Line.Nonvanishing
+replaying Cut37.OAI.NumberTheory.ABC.Effective.Line.Specialization
+replaying Cut37.OAI.NumberTheory.ABC.Effective.Line.Statement
+replaying Cut37.OAI.NumberTheory.ABC.Effective.Params
+replaying Cut37.OAI.NumberTheory.ABC.Rational.BaseBounds
+replaying Cut37.OAI.NumberTheory.ABC.Rational.ProbesRecord
+replaying Cut37.OAI.NumberTheory.ABC.Rational.Base
+replaying Cut37.OAI.NumberTheory.ABC.Rational.ProbesDimensions
+replaying Cut37.OAI.NumberTheory.ABC.Rational.Probe
+replaying Cut37.OAI.NumberTheory.ABC.Rational.ProbesCodes
+replaying Cut37.OAI.NumberTheory.ABC.Count.Recipe
+replaying Cut37.OAI.NumberTheory.ABC.Count.Encoding
+replaying Cut37.OAI.NumberTheory.ABC.Count.Main
+replaying Cut37.OAI.NumberTheory.ABC.Count.Concentration
+replaying Cut37.WideGrid
+replaying Cut37.VariableRepair
+replaying Cut37.TransportBudget
+replaying Cut37.RouteEstimates
+replaying Cut37.PanelSize
+replaying Cut37.PanelLeak
+replaying Cut37.PaletteAudit
+replaying Cut37.NestedPads
+replaying Cut37.LucasRounding
+replaying Cut37.LucasEncoding
+replaying Cut37.IntegralReplacement
+replaying Cut37.IntegralNetwork
+replaying Cut37.IntegralCertificates
+replaying Cut37.HeightCriterion
+replaying Cut37.FoldedTurn
+replaying Cut37.FieldBudget
+replaying Cut37.FamilySweep
+replaying Cut37.ExplicitSplit
+replaying Cut37.ExplicitScale
+replaying Cut37.EffectiveLucas
+replaying Cut37.EffectiveAssembly
+replaying Cut37.BuildRoute
+replaying Cut37.AxisLucas
+replaying Cut37.FactorInputs
+replaying Cut37.FactorLengths
+replaying Cut37.PriceReduction
+replaying Cut37.PriceBounds
+replaying Cut37.CloseTransport
+replaying Cut37.TargetFactors
+replaying Cut37.WeightedIdeal
+replaying Cut37.ArchProfile
+replaying Cut37.ClearIdeal
+replaying Cut37.ResidualIntegral
+replaying Cut37.JoinFactors
+replaying Cut37.HeightWindow
+replaying Cut37.EffectiveGranville
+replaying Cut37.ExceptionWindow
+replaying Cut37.AboveThirty
+replaying Cut37.PriceReview
+replaying Cut37.Height27
+replaying Scale37
+Passed kernel replay for all 74 modules.
+
+Separate elaboration check with the hypotheses and conclusion expanded:
+import Scale37
+
+open Real LayerPrimitive
+example (P Q : ℤ) (n : ℕ) (hp : P ≠ 0) (hq : Q ≠ 0)
+    (hc : IsCoprime P Q) (hd : P^2 - 4 * Q ≠ 0)
+    (hnz : ∀ j : ℕ, 0 < j → U P Q j ≠ 0)
+    (hn : ⌈exp (exp (exp 68805))⌉₊ ≤ n) :
+    ∃ p : ℕ, Nat.Prime p ∧ Odd p ∧ ¬(p:ℤ) ∣ Q ∧ ¬(p:ℤ) ∣ P^2-4*Q ∧
+    (∀ j, 0 < j → j < n → ¬(p:ℤ) ∣ U P Q j) ∧
+    (p:ℤ) ∣ U P Q n ∧ ¬(p:ℤ)^2 ∣ U P Q n :=
+  Granville.Scale37.uniform ⟨hp,hq,hc,hd,hnz⟩ hn
+
+PASSED
