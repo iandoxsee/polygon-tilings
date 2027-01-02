@@ -8,7 +8,7 @@ helpers=run_path(str(Path(__file__).with_name("orbit-descent.py")))
 add,elim,solve,insert=[helpers[f] for f in ("add","elim","solve","insert")]
 
 
-def run(p,h,k,c):
+def run(p,h,k,c,*,generator=None):
     fac=factorint(p)
     assert p%2 and p>15 and max(fac.values())==1
     assert gcd(k,p)==1
@@ -51,7 +51,10 @@ def run(p,h,k,c):
             a^=t
         return norm(v)
     order=next(j for j in range(1,d+1) if fold(pow(2,j,p))==1)
-    if order%h:
+    if generator is not None:
+        assert gcd(p,generator)==1 and fold(pow(generator,h,p))==1
+        G=[fold(pow(generator,j,p)) for j in range(h)]
+    elif order%h:
         assert len(fac)==1
         G=[j for j in units if pow(j,2*h,p)==1]
     else:G=[fold(pow(2,j*order//h,p)) for j in range(h)]
@@ -75,6 +78,13 @@ def run(p,h,k,c):
     for j in units:
         insert(piv,sigma(digit,j),shift(sig,j))
     assert len(piv)==d-d//jorder,(p,len(piv))
+    if generator is not None and c is None:
+        # Also check the parity row when requested by the composite driver.
+        y=solve(piv,project(sq(eta(1))))
+        w=0
+        for j in [0]+units:
+            if j:w^=1<<j
+            assert y!=w^add(shift(w,g) for g in G)
     def artin(invariant):
         system={};ker={}
         for i in units:
@@ -122,7 +132,7 @@ def run(p,h,k,c):
         C=[sigma(z,g) for z in (x,y) for g in G]
         def Z(i):
             return project(C[i]^add(mul(l,sq(C[i]^t)) for l,t in zip(rows[i],C)))
-        sigs=[shift(solve(piv,Z(i)),g) for i in (0,h) for g in G]
+        sigs=[shift(z,g) for z in (solve(piv,Z(i)) for i in (0,h)) for g in G]
         return sum((((sigs[u]^sigs[v])>>j)&1)<<l for l,(j,u,v) in enumerate(pairs))
     torsion={}
     for w in bits:

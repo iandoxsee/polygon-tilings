@@ -4,6 +4,8 @@
 
 **Research draft.** There are two results of different scope. Section 2 gives a necessary condition on a rational Jacobian for every squarefree index above 30 with at least two odd prime factors, in one coefficient and correction case. Sections 3–4 apply the same calculation on smaller curves over number fields to finish the two prime gaps in the earlier census. Those applications depend on several earlier paper arguments. Neither result proves the general conjecture.
 
+The [subsequent test at 42](plane-test.md) shows that the plane in §2 can already be present without a Lucas exception. The subtraction at the even centers has a precedent in the [calculation at 607](twist-exclusion.md).
+
 ## 1. Why 30, and what changes?
 
 Write $G_n(X)=\prod_i(X-\zeta_n^i-\zeta_n^{-i})$, one primitive label per inverse pair. Its degree is $d=\varphi(n)/2$. The curve

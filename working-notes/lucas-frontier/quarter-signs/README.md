@@ -2,6 +2,12 @@
 
 [Research report](parallel.md) · [Check log](parallel-checks.txt) · [Lucas frontier](../README.md)
 
+## What the genus test misses and how to compare more orbits
+
+[The known points at 42](plane-test.md) · [Descent through the 2-part](inertia-reduction.md) · [Lean](InertiaReduction.lean) · [Local audit](audit-inertia.txt) · [Updated census](index-census.md)
+
+At 42 the proposed plane is present unconditionally. A second arithmetic argument reduces missing comparisons to smaller fields. Together with new choices in the older two-orbit test, the draft recovers 17 composite supports. The only gaps through 1,000 are 679 and 903. Both fail every odd subgroup choice under the full projected rank hypothesis.
+
 ## A second differential and the last two prime gaps through 1,000
 
 [Geometric argument](genus-anchor.md) · [Degree-five and degree-seven comparison](period-bridge.md) · [Lean](Anchor.lean) · [Updated census](index-census.md)
@@ -44,7 +50,7 @@ For odd squarefree conductor with a growing number of prime factors, almost all 
 
 With two fixed anchors, an accepted quartet on $c,4c$ now controls the middle label $2c$ as well. For even doubling order at least ten, a prescribed schedule with one test per two spectators suffices if the arithmetic and sign hypotheses hold and the paired rank is positive. Universal success of the sign tests remains open.
 
-The [census](index-census.csv) counts 951 of 970 indices from 31 through 1,000 using the all-coefficient paper arguments. The [cubic norm](cubic-transfer.md) and [projected orbit calculation](index-census.md#the-extra-calculation-at-937) recover three stops in the ordinary quartet test. The [new comparison](genus-anchor.md) recovers two more. The first gap remains 679.
+The [census](index-census.csv) counts 968 of 970 indices from 31 through 1,000 using the all-coefficient paper arguments. The [cubic norm](cubic-transfer.md) and [projected orbit calculation](index-census.md#the-extra-calculation-at-937) recover three stops in the ordinary quartet test. The [new comparison](genus-anchor.md) recovers two more, and the [composite results](inertia-reduction.md) recover 17. The first gap remains 679.
 
 ## Joining sign tests to force a terminal obstruction
 

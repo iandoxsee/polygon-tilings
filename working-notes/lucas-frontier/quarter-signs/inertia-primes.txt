@@ -1,0 +1,4 @@
+689 L 13 6 bound 9 rank 12 target 12 aux [4133, 8269, 12401, 13781, 26183]
+745 L 5 2 bound 1 rank 4 target 4 aux [1489, 7451, 8941]
+901 L 53 2 bound 3 rank 4 target 4 aux [1801, 5407, 7207]
+831 L 277 3 bound 61 rank 7 target 7 aux [1663, 3323, 4987, 8311]

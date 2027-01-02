@@ -1,16 +1,16 @@
 679..1000 tested 129 double passes 105 stalls [679, 689, 703, 709, 741, 745, 763, 777, 793, 813, 815, 827, 831, 853, 897, 901, 903, 905, 915, 921, 937, 941, 949, 995]
-unresolved through 1000 19 [679, 689, 703, 741, 745, 763, 777, 793, 813, 815, 831, 897, 901, 903, 905, 915, 921, 949, 995]
+unresolved through 1000 2 [679, 903]
 all-coefficient draft coverage by type
 even 485 of 485
 odd prime 158 of 158
-odd composite 308 of 327
+odd composite 325 of 327
 initial gap-free even stretch starts at 32 and runs through 1356
 31.. 678 648 of 648
-31.. 750 715 of 720
-31.. 1000 951 of 970
-31.. 2000 1532 of 1970
-31.. 10000 3485 of 9970
-31.. 1000000 17598 of 999970
-31.. 1000000000 83930 of 999999970
-distinct supports 395
-by source {'sieve/twelve + small bases': 204, 'sieve/matched': 41, 'twist-exclusion': 30, 'two quartet tests': 105, 'cubic-transfer': 2, 'orbit-937': 1, 'genus-anchor': 2, 'recursive-norm': 3, 'relative-norm': 2, 'sign-graph': 3, 'composite-pairs': 2}
+31.. 750 719 of 720
+31.. 1000 968 of 970
+31.. 2000 1566 of 1970
+31.. 10000 3592 of 9970
+31.. 1000000 18414 of 999970
+31.. 1000000000 88810 of 999999970
+distinct supports 412
+by source {'sieve/twelve + small bases': 204, 'sieve/matched': 41, 'twist-exclusion': 30, 'two quartet tests': 105, 'cubic-transfer': 2, 'orbit-937': 1, 'genus-anchor': 2, 'inertia-reduction': 17, 'recursive-norm': 3, 'relative-norm': 2, 'sign-graph': 3, 'composite-pairs': 2}

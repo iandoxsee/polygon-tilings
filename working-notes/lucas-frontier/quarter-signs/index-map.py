@@ -67,7 +67,7 @@ for(let i=31;i<=1000;i++){
  if(hit.source)total++;
  let cell=document.createElement('button');
  cell.textContent=String(i);cell.title=hit.msg;
- cell.className=hit.source?([709,827,853,937,941].includes(i)?'r':'y'):'n';
+ cell.className=hit.source?(([709,827,853,937,941].includes(i)||hit.source==='inertia-reduction')?'r':'y'):'n';
  cell.setAttribute('aria-label',i+' '+hit.msg);
  if(!hit.source){let copy=cell.cloneNode(true);copy.onclick=()=>choose(String(i));get('left').append(copy);}
  cell.id='c'+i;cell.onclick=()=>choose(String(i));get('grid').append(cell);

@@ -45,6 +45,9 @@ def inventory():
     for n in (827,941):
         assert n in stalls
         sources[n]='genus-anchor'
+    for n in (689,703,741,745,763,777,793,813,815,831,897,901,905,915,921,949,995):
+        assert n in stalls
+        sources[n]='inertia-reduction'
     for n in (929,977,1361,1409,1697):
         sources.setdefault(n,'recursive-norm')
     for n in (353,641,3*353,3*641):

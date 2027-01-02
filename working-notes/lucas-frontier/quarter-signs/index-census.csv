@@ -657,7 +657,7 @@ index,odd_squarefree_support,prime_factors,paper_source_or_gap
 686,7,2 7,sieve/twelve + small bases
 687,687,3 229,two quartet tests
 688,43,2 43,sieve/twelve + small bases
-689,689,13 53,unresolved here
+689,689,13 53,inertia-reduction
 690,345,2 3 5 23,sieve/twelve + small bases
 691,691,691,two quartet tests
 692,173,2 173,sieve/twelve + small bases
@@ -671,7 +671,7 @@ index,odd_squarefree_support,prime_factors,paper_source_or_gap
 700,35,2 5 7,sieve/twelve + small bases
 701,701,701,two quartet tests
 702,39,2 3 13,sieve/twelve + small bases
-703,703,19 37,unresolved here
+703,703,19 37,inertia-reduction
 704,11,2 11,sieve/twelve + small bases
 705,705,3 5 47,two quartet tests
 706,353,2 353,sieve/twelve + small bases
@@ -709,11 +709,11 @@ index,odd_squarefree_support,prime_factors,paper_source_or_gap
 738,123,2 3 41,sieve/twelve + small bases
 739,739,739,two quartet tests
 740,185,2 5 37,sieve/twelve + small bases
-741,741,3 13 19,unresolved here
+741,741,3 13 19,inertia-reduction
 742,371,2 7 53,sieve/twelve + small bases
 743,743,743,two quartet tests
 744,93,2 3 31,sieve/twelve + small bases
-745,745,5 149,unresolved here
+745,745,5 149,inertia-reduction
 746,373,2 373,sieve/twelve + small bases
 747,249,3 83,sieve/twelve + small bases
 748,187,2 11 17,sieve/twelve + small bases
@@ -731,7 +731,7 @@ index,odd_squarefree_support,prime_factors,paper_source_or_gap
 760,95,2 5 19,sieve/twelve + small bases
 761,761,761,two quartet tests
 762,381,2 3 127,sieve/twelve + small bases
-763,763,7 109,unresolved here
+763,763,7 109,inertia-reduction
 764,191,2 191,sieve/twelve + small bases
 765,255,3 5 17,sieve/twelve + small bases
 766,383,2 383,sieve/twelve + small bases
@@ -745,7 +745,7 @@ index,odd_squarefree_support,prime_factors,paper_source_or_gap
 774,129,2 3 43,sieve/twelve + small bases
 775,155,5 31,sieve/twelve + small bases
 776,97,2 97,sieve/twelve + small bases
-777,777,3 7 37,unresolved here
+777,777,3 7 37,inertia-reduction
 778,389,2 389,sieve/twelve + small bases
 779,779,19 41,two quartet tests
 780,195,2 3 5 13,sieve/twelve + small bases
@@ -761,7 +761,7 @@ index,odd_squarefree_support,prime_factors,paper_source_or_gap
 790,395,2 5 79,sieve/twelve + small bases
 791,791,7 113,two quartet tests
 792,33,2 3 11,sieve/twelve + small bases
-793,793,13 61,unresolved here
+793,793,13 61,inertia-reduction
 794,397,2 397,sieve/twelve + small bases
 795,795,3 5 53,two quartet tests
 796,199,2 199,sieve/twelve + small bases
@@ -781,9 +781,9 @@ index,odd_squarefree_support,prime_factors,paper_source_or_gap
 810,15,2 3 5,sieve/twelve + small bases
 811,811,811,two quartet tests
 812,203,2 7 29,sieve/twelve + small bases
-813,813,3 271,unresolved here
+813,813,3 271,inertia-reduction
 814,407,2 11 37,sieve/twelve + small bases
-815,815,5 163,unresolved here
+815,815,5 163,inertia-reduction
 816,51,2 3 17,sieve/twelve + small bases
 817,817,19 43,two quartet tests
 818,409,2 409,sieve/twelve + small bases
@@ -799,7 +799,7 @@ index,odd_squarefree_support,prime_factors,paper_source_or_gap
 828,69,2 3 23,sieve/twelve + small bases
 829,829,829,two quartet tests
 830,415,2 5 83,sieve/twelve + small bases
-831,831,3 277,unresolved here
+831,831,3 277,inertia-reduction
 832,13,2 13,sieve/twelve + small bases
 833,119,7 17,sieve/twelve + small bases
 834,417,2 3 139,sieve/twelve + small bases
@@ -865,15 +865,15 @@ index,odd_squarefree_support,prime_factors,paper_source_or_gap
 894,447,2 3 149,sieve/twelve + small bases
 895,895,5 179,two quartet tests
 896,7,2 7,sieve/twelve + small bases
-897,897,3 13 23,unresolved here
+897,897,3 13 23,inertia-reduction
 898,449,2 449,sieve/twelve + small bases
 899,899,29 31,two quartet tests
 900,15,2 3 5,sieve/twelve + small bases
-901,901,17 53,unresolved here
+901,901,17 53,inertia-reduction
 902,451,2 11 41,sieve/twelve + small bases
 903,903,3 7 43,unresolved here
 904,113,2 113,sieve/twelve + small bases
-905,905,5 181,unresolved here
+905,905,5 181,inertia-reduction
 906,453,2 3 151,sieve/twelve + small bases
 907,907,907,two quartet tests
 908,227,2 227,sieve/twelve + small bases
@@ -883,13 +883,13 @@ index,odd_squarefree_support,prime_factors,paper_source_or_gap
 912,57,2 3 19,sieve/twelve + small bases
 913,913,11 83,two quartet tests
 914,457,2 457,sieve/twelve + small bases
-915,915,3 5 61,unresolved here
+915,915,3 5 61,inertia-reduction
 916,229,2 229,sieve/twelve + small bases
 917,917,7 131,two quartet tests
 918,51,2 3 17,sieve/twelve + small bases
 919,919,919,two quartet tests
 920,115,2 5 23,sieve/twelve + small bases
-921,921,3 307,unresolved here
+921,921,3 307,inertia-reduction
 922,461,2 461,sieve/twelve + small bases
 923,923,13 71,two quartet tests
 924,231,2 3 7 11,sieve/twelve + small bases
@@ -917,7 +917,7 @@ index,odd_squarefree_support,prime_factors,paper_source_or_gap
 946,473,2 11 43,sieve/twelve + small bases
 947,947,947,two quartet tests
 948,237,2 3 79,sieve/twelve + small bases
-949,949,13 73,unresolved here
+949,949,13 73,inertia-reduction
 950,95,2 5 19,sieve/twelve + small bases
 951,951,3 317,two quartet tests
 952,119,2 7 17,sieve/twelve + small bases
@@ -963,7 +963,7 @@ index,odd_squarefree_support,prime_factors,paper_source_or_gap
 992,31,2 31,sieve/twelve + small bases
 993,993,3 331,two quartet tests
 994,497,2 7 71,sieve/twelve + small bases
-995,995,5 199,unresolved here
+995,995,5 199,inertia-reduction
 996,249,2 3 83,sieve/twelve + small bases
 997,997,997,two quartet tests
 998,499,2 499,sieve/twelve + small bases

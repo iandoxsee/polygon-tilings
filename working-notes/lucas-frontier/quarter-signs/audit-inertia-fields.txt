@@ -1,0 +1,15 @@
+689 cyclic inertia 4
+745 cyclic inertia 4
+831 cyclic inertia 4
+901 cyclic inertia 16
+703 odd degree 27 moved above []
+915 odd degree 3 moved above [3]
+921 odd degree 9 moved above [3]
+949 odd degree 9 moved above []
+689 15 screens
+745 9 screens
+901 9 screens
+831 12 screens
+703 18 screens
+949 18 screens
+915 6 screens

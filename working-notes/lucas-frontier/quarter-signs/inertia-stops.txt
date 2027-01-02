@@ -1,0 +1,9 @@
+679 order 3 generator 62 rank 188 target 192
+679 order 3 generator 96 rank 186 target 192
+679 order 3 generator 158 rank 186 target 192
+679 order 3 generator 326 rank 190 target 192
+903 order 3 generator 79 rank 164 target 168
+903 order 3 generator 130 rank 158 target 168
+903 order 3 generator 209 rank 162 target 168
+903 order 3 generator 436 rank 158 target 168
+903 order 7 generator 64 rank 204 target 216
