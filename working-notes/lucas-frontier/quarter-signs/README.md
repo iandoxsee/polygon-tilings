@@ -2,6 +2,12 @@
 
 [Research report](parallel.md) · [Check log](parallel-checks.txt) · [Lucas frontier](../README.md)
 
+## What the positive margin proves without an ABC cutoff
+
+[Main proof](pressure.md) · [Threshold-free inequality](Pressure28.lean) · [Exact divisibility](height28.md) · [Spacing between failures](audit28.md) · [Independent audit](margin-audit28.md) · [Replay](pressure-checks.txt)
+
+The new bound on inherited factors has an error of order $\sqrt n$ in the logarithm. Every failure above 30 must satisfy a quantitative inequality at its actual height. Lean certificates also show exactly where numerical tests lose information. The earlier finite box now covers even failures of multiplicity **exactly one**. Emptiness for the odd-multiplicity rule remains open.
+
 ## A finite reduction for every index above 30
 
 [Theorem and proof](finite-box.md) · [All indices in Lean](AllIndices.lean) · [Independent audit](audit27.md) · [Sharper tail](height27.md) · [Rank criteria](geometry27.md)

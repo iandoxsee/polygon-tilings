@@ -1,0 +1,45 @@
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+Selected theorem axiom reports from compilation
+'Granville.Audit28.exact_piece' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Audit28.defect_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Audit28.defect_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Audit28.defect_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Audit28.unique_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Audit28.odd_shell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Audit28.other_lifts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Audit28.square_spacing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Audit28.spacing_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.RationalTriple.heightFloor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.RationalTriple.bridge28' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.RationalTriple.exactU' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.RationalTriple.exactABC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.RationalTriple.exactTriple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.RationalTriple.coefficients28' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.MarginAudit.strictMargin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.MarginAudit.bothMargins' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.FiniteLucas.simple_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.FiniteLucas.simple_all_indices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Envelope.margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Envelope.pressure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.PressureAudit.inconclusive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Envelope.compress' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.RationalTriple.sharpBridge28' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.RationalTriple.normalizedLog' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Envelope.sixth' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replays (three batches)
+replaying Stretch28
+replaying Envelope28
+replaying Slope28
+replaying Strong28
+replaying Exact28
+replaying Normal28
+replaying Height28
+replaying Lift28
+replaying Audit28
+replaying MarginAudit28
+replaying FiniteSimple28
+replaying Pressure28
+replaying Margin28
+replaying Quality28
+replaying Product28
+replaying PressureAudit28
