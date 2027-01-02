@@ -1,0 +1,16 @@
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+'Granville.CompositeDensity.companion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.CompositeDensity.three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.CompositeDensity.boxes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.CompositeDensity.joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.CompositeDensity.twoWindows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.CompositeDensity.ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.CompositeDensity.combine' depends on axioms: [propext]
+'Granville.CompositeDensity.clusterBound' depends on axioms: [propext, Quot.sound]
+'Granville.UniformProjection.affine' does not depend on any axioms
+'Granville.UniformProjection.fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.QuadraticLift.ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.QuadraticLift.descend' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying QuadraticLift
+replaying UniformProjection
+replaying CompositeDensity

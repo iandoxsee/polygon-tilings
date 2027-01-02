@@ -2,6 +2,14 @@
 
 [Research report](parallel.md) · [Check log](parallel-checks.txt) · [Lucas frontier](../README.md)
 
+## Uniform bounds for the height and for composite quartets
+
+[Effective cutoff in Lean](price-review.md) · [Density theorem](composite-density.md) · [Descent over an unknown quadratic extension](uniform-projection.md) · [Limits of local square tests](direct-review.md) · [OpenAI and Anthropic sources](uniform-sources.md)
+
+The strong tail now uses the smallest internal scale allowed by our current height setup. The cutoff is still astronomical. The [new Lean proof](PriceReview.lean) gives the updated coefficient window and reduction above 30.
+
+For odd squarefree conductor with a growing number of prime factors, almost all labels in a fixed quartet family avoid collisions and have a nonzero first terminal vector at infinity. Under a bound on the subgroup index they simultaneously supply both real observations for global division. The paper argument still needs starting arithmetic and the stronger sign test for synchronization. The new [Lean checks](composite-density-checks.txt) cover selected counting, fixed-field and mask steps.
+
 ## Using both terminal coordinates
 
 [Two-step theorem](two-step.md) · [Index census](index-census.md) · [Offline map](index-map.html) · [Projected classes](projected-star.md) · [Composite rank](composite-graph.md) · [Lean checks](two-step-checks.txt) · [Kernel replay](two-step-kernel.txt)

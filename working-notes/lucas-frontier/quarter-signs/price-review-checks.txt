@@ -1,0 +1,8 @@
+'Granville.PriceReview.unavoidable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.PriceReview.saving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.PriceReview.setup_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.PriceReview.exceptionWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.PriceReview.sharpTail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.PriceReview.oddTail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.PriceReview.aboveThirty_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying PriceReview

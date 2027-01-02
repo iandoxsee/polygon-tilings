@@ -1,0 +1,4 @@
+L,B 42 67 index count 12 bit lengths P,Q 21219 42438
+corrections [(33, 11), (39, 13)]
+L,B 51 53 index count 21 bit lengths P,Q 20295 40589
+corrections [(33, 11), (39, 13), (48, 2), (51, 17)]
