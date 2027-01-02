@@ -2,6 +2,14 @@
 
 [Research report](parallel.md) · [Check log](parallel-checks.txt) · [Lucas frontier](../README.md)
 
+## Two fixed sign tests and a separate density theorem
+
+[Uniform synchronization](two-probes.md) · [Lean certificates](TwoProbes.lean) · [All five terminal tests](finite-density.md) · [One conic per twist basis element](twist-rank.md) · [Height amplification limit](height-bypass.md)
+
+For prime $p=24n+17>30$ with doubling order $(p-1)/4$ up to sign, the same two unit pairs distinguish all discrepancies on the quartet $1,2,7,11$ at infinity and the even centers, through any number of halvings. This includes the zero norm operator. The paper gives separate explicit conditions for the final obstruction and for the Lucas application. The two odd centers are still missing from this construction.
+
+In a different range, where the doubling order $f$ is small and $N\ge 2^{(1/2+\delta)f}$, almost every doubling orbit supplies nonzero first terminal vectors at all five centers on all but at most three gaps. Proving the required arithmetic and synchronization for even one suitable edge per center remains open. These two results cannot simply be combined since the order hypotheses differ.
+
 ## Uniform bounds for the height and for composite quartets
 
 [Effective cutoff in Lean](price-review.md) · [Density theorem](composite-density.md) · [Descent over an unknown quadratic extension](uniform-projection.md) · [Limits of local square tests](direct-review.md) · [OpenAI and Anthropic sources](uniform-sources.md)

@@ -1,0 +1,9 @@
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+'Granville.TwistRank.symmetric' does not depend on any axioms
+'Granville.TwistRank.cancel' does not depend on any axioms
+'Granville.TwistRank.sheets' does not depend on any axioms
+'Granville.TwistRank.transport' does not depend on any axioms
+'Granville.TwistRank.lift_independent' does not depend on any axioms
+'Granville.TwistRank.span' does not depend on any axioms
+'Granville.TwistRank.row_span' depends on axioms: [propext]
+replaying TwistRank

@@ -1,0 +1,4 @@
+H 3 twist dimension 4 500 transports checked, omitting sheet corrections failed 280
+H 5 twist dimension 8 500 transports checked, omitting sheet corrections failed 386
+H 7 twist dimension 12 500 transports checked, omitting sheet corrections failed 409
+H 11 twist dimension 16 500 transports checked, omitting sheet corrections failed 401

@@ -1,0 +1,11 @@
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+'Granville.TwoProbes.mask' does not depend on any axioms
+'Granville.TwoProbes.evenCount' does not depend on any axioms
+'Granville.TwoProbes.realSigns' does not depend on any axioms
+'Granville.TwoProbes.firstFirst' depends on axioms: [propext]
+'Granville.TwoProbes.firstSecond' depends on axioms: [propext]
+'Granville.TwoProbes.secondFirst' depends on axioms: [propext]
+'Granville.TwoProbes.secondSecond' depends on axioms: [propext]
+'Granville.TwoProbes.interval' depends on axioms: [propext, Quot.sound]
+'Granville.TwoProbes.synchronize' does not depend on any axioms
+replaying TwoProbes

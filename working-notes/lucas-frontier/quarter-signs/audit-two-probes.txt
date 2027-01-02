@@ -1,0 +1,5 @@
+real intervals checked (refined grid) 51
+even sufficient test, unit classes 1 mod 8: 84 / 120
+p < 3000, mod 48: matrix checked, also aligned and infinity nonzero, also even sufficient
+{17: [13, 4, 2], 41: [12, 3, 3]}
+No circular rank or odd-center check.
