@@ -1,0 +1,100 @@
+Mixed orders: margin > 119274 /10^6; fixed spectral cost < 1.4
+Single embedding: normalized cost < 5452384 /10^6
+Nonreal 10 [1155, 1190, 1330, 1365, 1785, 1995, 2310, 2730, 3570, 3990]
+Real 20 [1110, 1155, 1190, 1230, 1290, 1330, 1365, 1410, 1430, 1610, 1785, 1995, 2145, 2310, 2415, 2730, 3570, 3990, 4290, 4830]
+Union 20 [1110, 1155, 1190, 1230, 1290, 1330, 1365, 1410, 1430, 1610, 1785, 1995, 2145, 2310, 2415, 2730, 3570, 3990, 4290, 4830]
+Beyond twice the previous census [1155, 1365, 1785, 1995, 2145, 2415]
+Quadrature margin 0.11927402946215514
+679..1000 tested 129 double passes 105 stalls [679, 689, 703, 709, 741, 745, 763, 777, 793, 813, 815, 827, 831, 853, 897, 901, 903, 905, 915, 921, 937, 941, 949, 995]
+Counter({'profiles': 820, 'pairs': 12, 'earlier': 8}) odd supports requiring new arithmetic [1155, 1365, 1785, 1995, 2145, 2415]
+840 indices, 202184 coefficient pairs, 169834560 checks, largest local test prime 457
+Commutator constraints [(1, 1, 0), (0, 0, 1), (1, 1, 0), (0, 0, 1)]
+Signs, norm and two residue tests passed at 42841
+1785 3 screens
+Both split-prime tests passed
+1155 joint moving rank 224 of 224
+Projected prefixes passed 241
+1155 3 164 16 None 320 0 3 nonzero nonzero
+1155 3 164 16 2 320 0 3 nonzero -
+1155 3 164 16 -2 320 0 3 nonzero -
+1155 3 164 16 1 320 0 3 nonzero nonzero
+1155 3 164 16 -1 320 0 3 nonzero nonzero
+1155 combined rank 224
+1155 None pair and valuation rank 160 joint rank 163 deep nonzero shallow nonzero
+1155 2 pair and valuation rank 160 joint rank 163 deep nonzero shallow -
+1155 -2 pair and valuation rank 160 joint rank 163 deep nonzero shallow -
+1155 1 pair and valuation rank 160 joint rank 163 deep nonzero shallow nonzero
+1155 -1 pair and valuation rank 160 joint rank 163 deep nonzero shallow nonzero
+1365 joint moving rank 256 of 256
+Projected prefixes passed 289
+1365 3 211 16 None 384 32 39 trace trace
+1365 3 211 16 2 384 32 39 trace -
+1365 3 211 16 -2 384 32 39 trace -
+1365 3 211 16 1 384 32 39 trace trace
+1365 3 211 16 -1 384 32 39 trace trace
+1365 combined rank 256
+1365 None pair and valuation rank 192 joint rank 231 deep trace shallow trace
+1365 2 pair and valuation rank 192 joint rank 231 deep trace shallow -
+1365 -2 pair and valuation rank 192 joint rank 231 deep trace shallow -
+1365 1 pair and valuation rank 192 joint rank 231 deep trace shallow trace
+1365 -1 pair and valuation rank 192 joint rank 231 deep trace shallow trace
+1785 joint moving rank 256 of 256
+Projected prefixes passed 385
+1785 3 256 2 None 512 0 15 nonzero nonzero
+1785 3 256 2 2 512 0 15 nonzero -
+1785 3 256 2 -2 512 0 15 nonzero -
+1785 3 256 2 1 512 0 15 nonzero nonzero
+1785 3 256 2 -1 512 0 15 nonzero nonzero
+1785 combined rank 256
+1785 None pair and valuation rank 256 joint rank 271 deep nonzero shallow nonzero
+1785 2 pair and valuation rank 256 joint rank 271 deep nonzero shallow -
+1785 -2 pair and valuation rank 256 joint rank 271 deep nonzero shallow -
+1785 1 pair and valuation rank 256 joint rank 271 deep nonzero shallow nonzero
+1785 -1 pair and valuation rank 256 joint rank 271 deep nonzero shallow nonzero
+1995 joint moving rank 416 of 416
+Projected prefixes passed 433
+1995 3 106 16 None 576 0 11 nonzero nonzero
+1995 3 106 16 2 576 0 11 nonzero -
+1995 3 106 16 -2 576 0 11 nonzero -
+1995 3 106 16 1 576 0 11 nonzero nonzero
+1995 3 106 16 -1 576 0 11 nonzero nonzero
+1995 combined rank 416
+1995 None pair and valuation rank 288 joint rank 299 deep nonzero shallow nonzero
+1995 2 pair and valuation rank 288 joint rank 299 deep nonzero shallow -
+1995 -2 pair and valuation rank 288 joint rank 299 deep nonzero shallow -
+1995 1 pair and valuation rank 288 joint rank 299 deep nonzero shallow nonzero
+1995 -1 pair and valuation rank 288 joint rank 299 deep nonzero shallow nonzero
+2145 joint moving rank 448 of 448
+Projected prefixes passed 481
+2145 5 194 16 None 768 0 7 nonzero nonzero
+2145 5 194 16 2 768 0 7 nonzero -
+2145 5 194 16 -2 768 0 7 nonzero -
+2145 5 194 16 1 768 0 7 nonzero nonzero
+2145 5 194 16 -1 768 0 7 nonzero nonzero
+2145 combined rank 448
+2145 None pair and valuation rank 384 joint rank 391 deep nonzero shallow nonzero
+2145 2 pair and valuation rank 384 joint rank 391 deep nonzero shallow -
+2145 -2 pair and valuation rank 384 joint rank 391 deep nonzero shallow -
+2145 1 pair and valuation rank 384 joint rank 391 deep nonzero shallow nonzero
+2145 -1 pair and valuation rank 384 joint rank 391 deep nonzero shallow nonzero
+2415 joint moving rank 512 of 512
+Projected prefixes passed 529
+2415 3 689 16 None 704 0 3 nonzero nonzero
+2415 3 689 16 2 704 0 3 nonzero -
+2415 3 689 16 -2 704 0 3 nonzero -
+2415 3 689 16 1 704 0 3 nonzero nonzero
+2415 3 689 16 -1 704 0 3 nonzero nonzero
+2415 combined rank 512
+2415 None pair and valuation rank 352 joint rank 355 deep nonzero shallow nonzero
+2415 2 pair and valuation rank 352 joint rank 355 deep nonzero shallow -
+2415 -2 pair and valuation rank 352 joint rank 355 deep nonzero shallow -
+2415 1 pair and valuation rank 352 joint rank 355 deep nonzero shallow nonzero
+2415 -1 pair and valuation rank 352 joint rank 355 deep nonzero shallow nonzero
+'Granville.Profile41.clipped' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Profile41.nonreal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Profile41.realRoots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Profile41.alternating' does not depend on any axioms
+'Granville.Profile41.norm85' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Profile41.finish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Profile41.assemble' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Profile41
