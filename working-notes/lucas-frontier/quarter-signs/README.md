@@ -2,6 +2,12 @@
 
 [Research report](parallel.md) · [Check log](parallel-checks.txt) · [Lucas frontier](../README.md)
 
+## Ordinary prime-index squares when three divides the coefficient
+
+[Benchmark](benchmark36.md) · [Descent and logarithm proof](proof36.md) · [Independent verifier](audit36.py) · [Lean recurrence](Benchmark36.lean) · [Lean direction tests](Directions36.lean) · [Checks](benchmark36-checks.txt)
+
+For the question $U_p(P,Q)=m^2$ with $3\mid Q$ we obtained a general rank criterion. At 31 it excludes an entire punctured residue disc by a computer-assisted argument. At 41 the known directions give a hyperplane of dimension eight, and the rank ceiling is nine. All local tests of the indicated type at two are exhausted. This separates a successful application from the precise missing global input. **The uniform benchmark remains open.**
+
 ## Which tests can exclude a single exception?
 
 [Research audit](reset35.md) · [Six simultaneous balances](balance35.md) · [Global test at three](disk35.md) · [Checks](reset35-checks.txt) · [Replay](check-reset35.sh)

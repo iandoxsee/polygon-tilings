@@ -1,0 +1,21 @@
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+Checking Benchmark36
+'Granville.Benchmark36.normalize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Benchmark36.exactChart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Benchmark36.away' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Benchmark36.residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Benchmark36.sheet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Benchmark36.reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Directions36
+'Granville.Directions36.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Directions36.reject31' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Directions36.reject41' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Directions36.iff41' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Directions36.benchmark' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Directions36
+replaying Benchmark36
+p 31 dyadic tests 7 rank ceiling 5 known independent directions 5 augmented rank 6
+p 41 dyadic tests 9 rank ceiling 9 known independent directions 8 augmented rank 9
+Verified p 31 genus 7 first rank 5 after division 5 with target 6 rank bound 5
+Verified p 41 genus 9 first rank 7 after division 8 with target 9 rank bound 9
+Checked both modules and both certificate implementations
