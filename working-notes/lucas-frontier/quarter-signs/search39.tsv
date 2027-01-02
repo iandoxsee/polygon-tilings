@@ -1,0 +1,66 @@
+id	title rows or HTTP error	query URL
+ss	77	https://api.semanticscholar.org/graph/v1/paper/search/bulk?query=Lucas%20primitive%20divisors&fields=title,year
+zb	100	https://api.zbmath.org/v1/document/_search?search_string=lucas%20primitive%20divisors
+cr	20	https://api.crossref.org/works?query.bibliographic=Lucas%20sequences%20primitive%20prime%20factors&rows=20
+ar	96	https://export.arxiv.org/api/query?search_query=all:lucas%20AND%20all:primitive&max_results=100
+a0	21	https://export.arxiv.org/api/query?search_query=all%3ALucas%20AND%20all%3Aprimitive%20AND%20all%3Adivisors&max_results=250&sortBy=submittedDate&sortOrder=descending
+a1	1	https://export.arxiv.org/api/query?search_query=all%3ALucas%20AND%20all%3Aprimitive%20AND%20all%3Aprime%20AND%20all%3Afactors%20AND%20all%3AGranville&max_results=250&sortBy=submittedDate&sortOrder=descending
+a2	7	https://export.arxiv.org/api/query?search_query=all%3ALucas%20AND%20all%3Adivisors%20AND%20all%3Amultiplicity&max_results=250&sortBy=submittedDate&sortOrder=descending
+a3	250	https://export.arxiv.org/api/query?search_query=all%3ALucas%20AND%20all%3Apowerful&max_results=250&sortBy=submittedDate&sortOrder=descending
+a4	8	https://export.arxiv.org/api/query?search_query=all%3AWieferich%20AND%20all%3ALucas&max_results=250&sortBy=submittedDate&sortOrder=descending
+a5	119	https://export.arxiv.org/api/query?search_query=all%3Asimple%20AND%20all%3Aprime%20AND%20all%3Adivisors&max_results=250&sortBy=submittedDate&sortOrder=descending
+a6	0	https://export.arxiv.org/api/query?search_query=all%3AGranville%20AND%20all%3Aconjecture%20AND%20all%3ALucas&max_results=250&sortBy=submittedDate&sortOrder=descending
+a7	4	https://export.arxiv.org/api/query?search_query=all%3Aprimitive%20AND%20all%3Adivisors%20AND%20all%3Aabc%20AND%20all%3Aconjecture&max_results=250&sortBy=submittedDate&sortOrder=descending
+a8	7	https://export.arxiv.org/api/query?search_query=all%3Aprimitive%20AND%20all%3Adivisors%20AND%20all%3Asquarefree&max_results=250&sortBy=submittedDate&sortOrder=descending
+a9	8	https://export.arxiv.org/api/query?search_query=all%3Acyclotomic%20AND%20all%3AWieferich&max_results=250&sortBy=submittedDate&sortOrder=descending
+a10	5	https://export.arxiv.org/api/query?search_query=all%3Aprimitive%20AND%20all%3Aprime%20AND%20all%3Afactors%20AND%20all%3Aodd%20AND%20all%3Apower&max_results=250&sortBy=submittedDate&sortOrder=descending
+a11	7	https://export.arxiv.org/api/query?search_query=all%3ALucas%20AND%20all%3Aspectral%20AND%20all%3Aheight&max_results=250&sortBy=submittedDate&sortOrder=descending
+a12	250	https://export.arxiv.org/api/query?search_query=all%3Apowerful%20AND%20all%3AFibonacci&max_results=250&sortBy=submittedDate&sortOrder=descending
+a13	3	https://export.arxiv.org/api/query?search_query=all%3Auniform%20AND%20all%3AZsigmondy&max_results=250&sortBy=submittedDate&sortOrder=descending
+a14	4	https://export.arxiv.org/api/query?search_query=all%3ALucas%20AND%20all%3Anon-Wieferich&max_results=250&sortBy=submittedDate&sortOrder=descending
+a15	250	https://export.arxiv.org/api/query?search_query=all%3Apowerful%20AND%20all%3Acyclotomic&max_results=250&sortBy=submittedDate&sortOrder=descending
+s0	HTTP 429	https://api.semanticscholar.org/graph/v1/paper/search/bulk?query=Lucas%20primitive%20divisors&fields=title,year,externalIds,authors,abstract
+s1	0	https://api.semanticscholar.org/graph/v1/paper/search/bulk?query=Lucas%20primitive%20prime%20factors%20Granville&fields=title,year,externalIds,authors,abstract
+s2	HTTP 429	https://api.semanticscholar.org/graph/v1/paper/search/bulk?query=Lucas%20divisors%20multiplicity&fields=title,year,externalIds,authors,abstract
+s3	HTTP 429	https://api.semanticscholar.org/graph/v1/paper/search/bulk?query=Lucas%20powerful&fields=title,year,externalIds,authors,abstract
+s4	HTTP 429	https://api.semanticscholar.org/graph/v1/paper/search/bulk?query=Wieferich%20Lucas&fields=title,year,externalIds,authors,abstract
+s5	694	https://api.semanticscholar.org/graph/v1/paper/search/bulk?query=simple%20prime%20divisors&fields=title,year,externalIds,authors,abstract
+s6	2	https://api.semanticscholar.org/graph/v1/paper/search/bulk?query=Granville%20conjecture%20Lucas&fields=title,year,externalIds,authors,abstract
+s7	HTTP 429	https://api.semanticscholar.org/graph/v1/paper/search/bulk?query=primitive%20divisors%20abc%20conjecture&fields=title,year,externalIds,authors,abstract
+s8	25	https://api.semanticscholar.org/graph/v1/paper/search/bulk?query=primitive%20divisors%20squarefree&fields=title,year,externalIds,authors,abstract
+s9	HTTP 429	https://api.semanticscholar.org/graph/v1/paper/search/bulk?query=cyclotomic%20Wieferich&fields=title,year,externalIds,authors,abstract
+s10	HTTP 429	https://api.semanticscholar.org/graph/v1/paper/search/bulk?query=primitive%20prime%20factors%20odd%20power&fields=title,year,externalIds,authors,abstract
+s11	10	https://api.semanticscholar.org/graph/v1/paper/search/bulk?query=Lucas%20spectral%20height&fields=title,year,externalIds,authors,abstract
+s12	HTTP 429	https://api.semanticscholar.org/graph/v1/paper/search/bulk?query=powerful%20Fibonacci&fields=title,year,externalIds,authors,abstract
+s13	12	https://api.semanticscholar.org/graph/v1/paper/search/bulk?query=uniform%20Zsigmondy&fields=title,year,externalIds,authors,abstract
+s14	HTTP 429	https://api.semanticscholar.org/graph/v1/paper/search/bulk?query=Lucas%20non-Wieferich&fields=title,year,externalIds,authors,abstract
+s15	39	https://api.semanticscholar.org/graph/v1/paper/search/bulk?query=powerful%20cyclotomic&fields=title,year,externalIds,authors,abstract
+c0	60	https://api.crossref.org/works?query.bibliographic=Lucas%20primitive%20divisors&rows=60&select=title,DOI,author,published
+c1	60	https://api.crossref.org/works?query.bibliographic=Lucas%20primitive%20prime%20factors%20Granville&rows=60&select=title,DOI,author,published
+c2	60	https://api.crossref.org/works?query.bibliographic=Lucas%20divisors%20multiplicity&rows=60&select=title,DOI,author,published
+c3	60	https://api.crossref.org/works?query.bibliographic=Lucas%20powerful&rows=60&select=title,DOI,author,published
+c4	60	https://api.crossref.org/works?query.bibliographic=Wieferich%20Lucas&rows=60&select=title,DOI,author,published
+c5	59	https://api.crossref.org/works?query.bibliographic=simple%20prime%20divisors&rows=60&select=title,DOI,author,published
+c6	60	https://api.crossref.org/works?query.bibliographic=Granville%20conjecture%20Lucas&rows=60&select=title,DOI,author,published
+c7	60	https://api.crossref.org/works?query.bibliographic=primitive%20divisors%20abc%20conjecture&rows=60&select=title,DOI,author,published
+c8	60	https://api.crossref.org/works?query.bibliographic=primitive%20divisors%20squarefree&rows=60&select=title,DOI,author,published
+c9	60	https://api.crossref.org/works?query.bibliographic=cyclotomic%20Wieferich&rows=60&select=title,DOI,author,published
+z0	144	https://api.zbmath.org/v1/document/_search?search_string=Lucas%20primitive%20divisors&results_per_page=200
+z1	2	https://api.zbmath.org/v1/document/_search?search_string=Lucas%20primitive%20prime%20factors%20Granville&results_per_page=200
+z2	HTTP 503	https://api.zbmath.org/v1/document/_search?search_string=Lucas%20divisors%20multiplicity&results_per_page=200
+z3	109	https://api.zbmath.org/v1/document/_search?search_string=Lucas%20powerful&results_per_page=200
+z4	28	https://api.zbmath.org/v1/document/_search?search_string=Wieferich%20Lucas&results_per_page=200
+z5	200	https://api.zbmath.org/v1/document/_search?search_string=simple%20prime%20divisors&results_per_page=200
+z6	4	https://api.zbmath.org/v1/document/_search?search_string=Granville%20conjecture%20Lucas&results_per_page=200
+z7	HTTP 503	https://api.zbmath.org/v1/document/_search?search_string=primitive%20divisors%20abc%20conjecture&results_per_page=200
+z8	24	https://api.zbmath.org/v1/document/_search?search_string=primitive%20divisors%20squarefree&results_per_page=200
+z9	30	https://api.zbmath.org/v1/document/_search?search_string=cyclotomic%20Wieferich&results_per_page=200
+d0	95	https://api.datacite.org/dois?query=%22primitive%22%20AND%20%22Lucas%22%20AND%20%22divisors%22&page%5Bsize%5D=100&sort=-created
+d1	2	https://api.datacite.org/dois?query=%22simple%20primitive%22%20AND%20%22Lucas%22&page%5Bsize%5D=100&sort=-created
+d2	100	https://api.datacite.org/dois?query=%22Granville%22%20AND%20%22Lucas%22&page%5Bsize%5D=100&sort=-created
+d3	100	https://api.datacite.org/dois?query=%22spectral%20height%22&page%5Bsize%5D=100&sort=-created
+d4	100	https://api.datacite.org/dois?query=%22non-Wieferich%22&page%5Bsize%5D=100&sort=-created
+d6	2	https://api.datacite.org/dois?query=%22primitive%20primes%22%20AND%20Lucas&page%5Bsize%5D=100
+d7	43	https://api.datacite.org/dois?query=%22Lucas%22%20AND%20%22multiplicity%20one%22&page%5Bsize%5D=100
+d8	2	https://api.datacite.org/dois?query=%22Lucas%22%20AND%20%22primitive%20divisor%22%20AND%20%22Lean%22&page%5Bsize%5D=100
+cg	3	https://api.semanticscholar.org/graph/v1/paper/arXiv:1212.6306/citations?fields=title,year,externalIds,abstract&limit=500
