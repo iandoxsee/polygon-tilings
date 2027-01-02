@@ -19,7 +19,7 @@ Use [OpenAI, Absolute spectral height inequalities](https://github.com/openai/ma
 
 Let $F$ be a coefficient field of degree $f$ inside a totally imaginary Galois field $E$. Select the identity embedding of $F$ alone. Use a single mark $P_*$ with order profile $b(x)$ taking values 0,1,2, and finite flags defined over $F$. Write $R(I)=\int_I dx/x^2$, $R(b)=\int b(x)dx/x^2$. The stability test assigns $n_v w_v$ to each flag and spreads $R(b)/f$ over the $F$-conjugates of the mark. Here $n_v$ is local degree divided by global degree. Multiply (10.14) by $f$. The flag costs are then $f w_v h(\text{flag})$. The right side is bounded by
 $$
- R(b)h(P_*)+\tfrac12 C_{P_*}(b)+\epsilon D_+(b)
+ R(b)h(P_*)+\tfrac12 C_{P_*}(b)+\tfrac12\epsilon D_+(b)
  +\tfrac14 D_F R(b^2)+\tfrac12\sum_v n_v C_v^F,\qquad
  D_F=\log|\operatorname{disc}F|/f .                             \tag{1}
 $$

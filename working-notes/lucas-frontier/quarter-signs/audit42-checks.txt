@@ -1,0 +1,35 @@
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+replaying Tree42
+'Granville.Tree42.alternatives' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Tree42.assemble42' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Route42
+'Granville.Tree42.large_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Tree42.d6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Tree42.c30' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Tree42.split_many' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Tree42.grow_d6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Tree42.grow_c30' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Bounds42
+'Granville.Tree42.no_debt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Tree42.conditional42' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Link42
+1 228 terminal lists
+2 754 terminal lists
+3 1042 terminal lists
+4 734 terminal lists
+5 264 terminal lists
+6 40 terminal lists
+7 2 terminal lists
+8 0 terminal lists
+9 0 terminal lists
+remaining [1050, 1050, 1110, 1155, 1190, 1230, 1290, 1330, 1365, 1410, 1430, 1610, 1785, 1995, 2145, 2310, 2415, 2730, 3570, 3990, 4290, 4830]
+box counts [(3, 780), (8, 131), (21, 31), (55, 6)]
+948 indices, 202184 coefficient pairs, 1661300 checks, largest local test prime 349
+948 indices, 1661300 doubling checks, maximum prime 173
+D6 slope, triangle loss, base, total 0.11927402944575616 9.95882796780684 1.3868178637303046 7.396351934146227
+C30 net, R/net, R/(15 net), total 0.9473684210526295 10.140740740740762 0.6760493827160509 5.452383880383937
+183, sign and character bit masks [43, 15, 37, 7, 5, 59]
+589 squarefree in [31,1000], 447 profile successes, 142 remaining
+178 index obligations by method Counter({'quartet': 152, 'small': 16, 'two-orbit': 10})
+75 direct quartet conductors [11, 13, 17, 19, 21, 23, 29, 31, 33, 35, 37, 39, 41, 43, 47, 51, 53, 55, 57, 59, 61, 65, 67, 69, 71, 73, 77, 79, 83, 85, 87, 91, 93, 95, 105, 111, 115, 119, 123, 129, 133, 141, 143, 155, 159, 161, 165, 177, 185, 195, 201, 213, 215, 219, 231, 235, 237, 255, 273, 285, 345, 357, 385, 399, 429, 455, 465, 483, 555, 595, 645, 665, 705, 715, 805]
+447 indices, 202184 coefficient pairs, 90376248 checks, largest local test prime 401

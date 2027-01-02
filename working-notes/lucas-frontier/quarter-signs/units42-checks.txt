@@ -1,0 +1,40 @@
+1785 t nonsquare values at 42841 [26520, 16340]
+1785 lambda coefficient 0 survivors [None, 2, 42839]
+1785 lambda coefficient 1 survivors [42840]
+1785 lambda coefficient -1 survivors [1]
+1155 J rank 224 H rank 160 H digit rank 144 H digit kernel 16 K and fixed dyadic places 4 4
+1155 None kernel pair rank 32 torsion 0 with branches 3 deep nonzero shallow nonzero
+1155 2 kernel pair rank 32 torsion 0 with branches 3 deep nonzero shallow -
+1155 -2 kernel pair rank 32 torsion 0 with branches 3 deep nonzero shallow -
+1155 1 kernel pair rank 32 torsion 0 with branches 3 deep nonzero shallow nonzero
+1155 -1 kernel pair rank 32 torsion 0 with branches 3 deep nonzero shallow nonzero
+1365 J rank 256 H rank 192 H digit rank 172 H digit kernel 20 K and fixed dyadic places 24 8
+1365 None kernel pair rank 40 torsion 32 with branches 39 deep trace shallow trace
+1365 2 kernel pair rank 40 torsion 32 with branches 39 deep trace shallow -
+1365 -2 kernel pair rank 40 torsion 32 with branches 39 deep trace shallow -
+1365 1 kernel pair rank 40 torsion 32 with branches 39 deep trace shallow trace
+1365 -1 kernel pair rank 40 torsion 32 with branches 39 deep trace shallow trace
+1785 J rank 256 H rank 256 H digit rank 256 H digit kernel 0 K and fixed dyadic places 16 16
+1785 None kernel pair rank 0 torsion 0 with branches 15 deep nonzero shallow nonzero
+1785 2 kernel pair rank 0 torsion 0 with branches 15 deep nonzero shallow -
+1785 -2 kernel pair rank 0 torsion 0 with branches 15 deep nonzero shallow -
+1785 1 kernel pair rank 0 torsion 0 with branches 15 deep nonzero shallow nonzero
+1785 -1 kernel pair rank 0 torsion 0 with branches 15 deep nonzero shallow nonzero
+1995 J rank 416 H rank 288 H digit rank 288 H digit kernel 0 K and fixed dyadic places 12 12
+1995 None kernel pair rank 0 torsion 0 with branches 11 deep nonzero shallow nonzero
+1995 2 kernel pair rank 0 torsion 0 with branches 11 deep nonzero shallow -
+1995 -2 kernel pair rank 0 torsion 0 with branches 11 deep nonzero shallow -
+1995 1 kernel pair rank 0 torsion 0 with branches 11 deep nonzero shallow nonzero
+1995 -1 kernel pair rank 0 torsion 0 with branches 11 deep nonzero shallow nonzero
+2145 J rank 448 H rank 384 H digit rank 384 H digit kernel 0 K and fixed dyadic places 8 8
+2145 None kernel pair rank 0 torsion 0 with branches 7 deep nonzero shallow nonzero
+2145 2 kernel pair rank 0 torsion 0 with branches 7 deep nonzero shallow -
+2145 -2 kernel pair rank 0 torsion 0 with branches 7 deep nonzero shallow -
+2145 1 kernel pair rank 0 torsion 0 with branches 7 deep nonzero shallow nonzero
+2145 -1 kernel pair rank 0 torsion 0 with branches 7 deep nonzero shallow nonzero
+2415 J rank 512 H rank 352 H digit rank 352 H digit kernel 0 K and fixed dyadic places 4 4
+2415 None kernel pair rank 0 torsion 0 with branches 3 deep nonzero shallow nonzero
+2415 2 kernel pair rank 0 torsion 0 with branches 3 deep nonzero shallow -
+2415 -2 kernel pair rank 0 torsion 0 with branches 3 deep nonzero shallow -
+2415 1 kernel pair rank 0 torsion 0 with branches 3 deep nonzero shallow nonzero
+2415 -1 kernel pair rank 0 torsion 0 with branches 3 deep nonzero shallow nonzero
