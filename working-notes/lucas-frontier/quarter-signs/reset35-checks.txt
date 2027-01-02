@@ -1,0 +1,38 @@
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+Compiled Balance35
+'Granville.Balance35.six' depends on axioms: [propext, Quot.sound]
+'Granville.Balance35.four' depends on axioms: [propext, Quot.sound]
+'Granville.Balance35.away' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Balance35.determinant' depends on axioms: [propext, Quot.sound]
+'Granville.Balance35.critical' depends on axioms: [propext, Quot.sound]
+'Granville.Balance35.separated' depends on axioms: [propext, Quot.sound]
+'Granville.Balance35.imitate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Balance35.exactRoot' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiled Disk35
+'Granville.Disk35.evenModel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Disk35.oddModel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Disk35.secant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Disk35.transverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Disk35.exclude' depends on axioms: [propext, Quot.sound]
+replaying Disk35
+replaying Balance35
+One common input for [31, 32, 33, 34, 35, 36, 37, 38] with P bit length 8164
+31 outside prime 311 orders [7, 0, 0, 0, 0, 0] bits of layer/modulus/error saving 244914 114274 8184
+32 outside prime 193 orders [3, 0, 0, 0, 0, 0] bits of layer/modulus/error saving 130621 48975 16336
+33 both blocks pass with all four signs at order 4
+33 outside prime 199 orders [4, 0, 0, 0, 0, 0] bits of layer/modulus/error saving 163276 65300 16339
+34 outside prime 137 orders [3, 0, 0, 0, 0, 0] bits of layer/modulus/error saving 130621 48975 16336
+35 both blocks pass with all four signs at order 5
+35 outside prime 211 orders [5, 0, 0, 0, 0, 0] bits of layer/modulus/error saving 195931 81624 16342
+36 outside prime 433 orders [2, 0, 0, 0, 0, 0] bits of layer/modulus/error saving 97966 32650 16334
+37 both blocks pass with all four signs at order 8
+37 outside prime 149 orders [8, 0, 0, 0, 0, 0] bits of layer/modulus/error saving 293897 130599 16350
+38 outside prime 229 orders [4, 0, 0, 0, 0, 0] bits of layer/modulus/error saving 146948 65300 8175
+One common input for [105, 165, 210] with P bit length 6513
+105 both blocks pass with all four signs at order 11
+105 outside prime 211 orders [1, 1, 1, 1, 1, 1] bits of layer/modulus/error saving 312573 78141 78146
+165 both blocks pass with all four signs at order 19
+165 outside prime 331 orders [3, 3, 3, 3, 3, 3] bits of layer/modulus/error saving 520955 234421 26057
+210 outside prime 421 orders [1, 1, 1, 1, 1, 1] bits of layer/modulus/error saving 312573 78141 78146
+Checked F42 by the cyclotomic identity and the two independent residue vectors.
+Checked integrated divided differences through degree 100 including deep points.

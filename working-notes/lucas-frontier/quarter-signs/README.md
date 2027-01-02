@@ -2,6 +2,12 @@
 
 [Research report](parallel.md) · [Check log](parallel-checks.txt) · [Lucas frontier](../README.md)
 
+## Which tests can exclude a single exception?
+
+[Research audit](reset35.md) · [Six simultaneous balances](balance35.md) · [Global test at three](disk35.md) · [Checks](reset35-checks.txt) · [Replay](check-reset35.sh)
+
+For any finite list of indices, infinitely many common pairs pass the six balance conditions and prescribed finite local square tests while each index has a primitive prime of multiplicity one. One integer per index can also satisfy the applicable sign congruences up to the precision in the construction and approximate the true root with vanishing relative error. Improving fixed constants in the balance inequality cannot suffice. The alternative test on the exact curve needs a global bound on rational divisor classes. Known points already defeat its simplest form at 42. **The unrestricted theorem above 30 remains open.**
+
 ## Excluding a single square
 
 [Root rounding](repeat34.md) · [All corrections](support34.md) · [Six simultaneous restrictions](free34.md) · [Primitive-prime obstruction](degree34.md) · [Adaptive Jacobi test and audit](audit34.md) · [Checks](isolate34-checks.txt) · [Replay script](check-isolate34.sh)
