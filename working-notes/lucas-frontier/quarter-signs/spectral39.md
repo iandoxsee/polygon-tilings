@@ -44,7 +44,7 @@ $$ 5H/6\le M\le H. $$
 
 For each retained branch there is an automorphism over $B_0$ sending $z$ to $\omega z$ with $1\ne\omega\in\mu_{12}$. This is the reason to discard a branch. In the split coordinates of EMW Definition 15.5, the point $[(z,1)P_0]$ has distinct conjugate directions over $F$. For each embedding, group the conjugate rows by right cosets of the cyclic action (compose each embedding on the right with powers of this automorphism). In each orbit the split ratios are rotated by all powers of a fixed nontrivial root, possibly inverted because of the row swap. Their moduli are constant in the orbit. Consequently the off-diagonal entries of EMW's matrix in Lemma 15.9 vanish. The diagonal entries are both one since complex conjugation pairs a ratio with its inverse conjugate.
 
-**Check at equal moduli.** EMW §15.3 states a modulus condition $M_{\rm EMW}>1$. Here the modulus can equal one. The determinant used in Lemma 15.8 is still nonzero because the point has distinct conjugates over $F$. In the proof of Lemma 15.9 use the exact identity matrix just computed in place of the estimate by $2/M_{\rm EMW}$. In detail the integral representatives with split log norms $T+o(1)$ at infinity exist by approximating an expanding vector by the lattice of integral scalars multiplying a fixed integral representative. The limiting normalized graph matrix is the average of the split row projections times two, hence the identity. With $b_E=[E:F]$, $e=[E:\mathbb Q]$ and band logarithm $B$ this gives $j_\lambda=2T-4B/e+\log(b_E/2)+o(1)$ and $S_v=\frac12\log2+o(1)$ at active flags. The product formula gives $\sum n_v\delta_v=T-h_{\rm sp}+o(1)$. Substituting in EMW (3.6) cancels $2RT$ and leaves a term $4B(1-R)/e\le0$ for our interval. This rederives the upper bound in (15.6) at zero off-diagonal error. In particular it does not require a nonreal point.
+**Check at equal moduli.** EMW §15.3 states a modulus condition $M_{\rm EMW}>1$. Here the modulus can equal one. The determinant used in Lemma 15.8 is still nonzero because the point has distinct conjugates over $F$. In the proof of Lemma 15.9 use the exact identity matrix just computed in place of the estimate by $2/M_{\rm EMW}$. In detail the integral representatives with split log norms $T+o(1)$ at infinity exist by approximating an expanding vector by the lattice of integral scalars multiplying a fixed integral representative. The limiting normalized graph matrix is the average of the split row projections times two, hence the identity. With $b_E=[E:F]$, $e=[E:\mathbb Q]$ and band logarithm $B$ this gives $j_\lambda=2T-4B/e+\log(b_E/2)+o(1)$ and $S_v=\frac12\log2+o(1)$ at active flags. The product formula gives $\sum n_v\delta_v=T-h_{\rm sp}+o(1)$. Substituting in EMW (3.6) cancels both $2RT$ and $4RB/e$ exactly. See [the correction](audit40.md). This rederives the upper bound in (15.6) at zero off-diagonal error. In particular it does not require a nonreal point.
 
 ## 3. Control the cost at every finite place
 
@@ -65,11 +65,11 @@ Use $r\mid144$ and sum. These bounds work for each embedding inducing the place.
 Choose EMW Definition 3.6 with $b=\sqrt3$, $R=7/\sqrt3$, $Y=2-2/\sqrt3$, $B=\log8$ and $\Theta=-0.962$. Write $u=h(y)$. The split height is at most $u/12+\frac12\log2$. By the determinant bound of Lemma 15.8 each line receives weight at most $u/12+\log2$. If the stability margin is at most $R/2$, we have $C_y\le u/6+2\log2+R$. Otherwise apply Theorem 3.5 with the frame computation above. At active places the net gain after flag cost is $Yc_v$ by Lemma 15.10 with ratio $1/2$. At inactive places it is $Rd_v$. Hence
 
 $$
- Y C_y\le R(2h_{\rm sp}+\log(b_E/2)+D_0)+B+2D_F+4\Theta
+ Y C_y\le R(2h_{\rm sp}+\log(b_E/2)+D_0+B+2D_F+4\Theta)
  \le R(u/6+19+2L+4h)+6 .
 $$
 
-Here $2D_F=\log12$. Since $R<4.05$, $Y>0.845$, in either case
+Here $2D_F=\log12$ and $R(B+2D_F+4\Theta)<3$. Since $R<4.05$, $Y>0.845$, in either case
 
 $$ C_y\le0.8u+100+10L+20h. $$
 

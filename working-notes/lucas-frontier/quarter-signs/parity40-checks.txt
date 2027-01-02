@@ -1,0 +1,182 @@
+'Granville.Parity40.sameIndex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Parity40.cubeTrace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Parity40.fifthTrace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Parity40.twistedMass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Parity40.dihedral' depends on axioms: [propext, Quot.sound]
+'Granville.Parity40.quarterTurn' depends on axioms: [propext, Quot.sound]
+'Granville.Parity40.squarePullback' depends on axioms: [propext, Quot.sound]
+'Granville.Parity40.flagGain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Parity40.oddMass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Parity40.complexBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Parity40.realBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Parity40
+Degree 8 and 12 inequalities verified.
+complex 61 29 19730
+complex 67 17 3960
+complex 71 13 1764
+complex 73 12 1391
+complex 79 9 580
+complex 83 8 407
+real 83 68 127412
+complex 89 6 168
+real 89 45 36905
+complex 97 5 94
+real 97 29 9860
+complex 101 5 94
+real 101 24 5592
+complex 103 5 94
+real 103 22 4303
+complex 107 4 46
+real 107 19 2764
+complex 109 4 46
+real 109 18 2360
+complex 113 4 46
+real 113 16 1649
+complex 127 3 18
+real 127 11 528
+complex 131 3 18
+real 131 10 399
+complex 137 3 18
+real 137 9 288
+complex 139 3 18
+real 139 9 288
+complex 149 3 18
+real 149 7 133
+complex 151 3 18
+real 151 7 133
+complex 157 3 18
+real 157 7 133
+complex 163 3 18
+real 163 6 84
+complex 167 3 18
+real 167 6 84
+complex 173 3 18
+real 173 5 46
+complex 179 3 18
+real 179 5 46
+complex 181 3 18
+real 181 5 46
+complex 191 2 3
+real 191 5 46
+complex 193 2 3
+real 193 5 46
+complex 197 2 3
+real 197 4 22
+complex 199 2 3
+real 199 4 22
+complex 211 2 3
+real 211 4 22
+complex 223 2 3
+real 223 4 22
+complex 227 2 3
+real 227 4 22
+complex 229 2 3
+real 229 4 22
+complex 233 2 3
+real 233 4 22
+complex 239 2 3
+real 239 4 22
+complex 241 2 3
+real 241 3 8
+complex 251 2 3
+real 251 3 8
+complex 257 2 3
+real 257 3 8
+complex 263 2 3
+real 263 3 8
+complex 269 2 3
+real 269 3 8
+complex 271 2 3
+real 271 3 8
+complex 277 2 3
+real 277 3 8
+complex 281 2 3
+real 281 3 8
+complex 283 2 3
+real 283 3 8
+complex 293 2 3
+real 293 3 8
+complex 307 2 3
+real 307 3 8
+complex 311 2 3
+real 311 3 8
+complex 313 2 3
+real 313 3 8
+complex 317 2 3
+real 317 3 8
+complex 331 2 3
+real 331 3 8
+complex 337 2 3
+real 337 3 8
+complex 347 2 3
+real 347 3 8
+complex 349 2 3
+real 349 3 8
+real 353 3 8
+real 359 3 8
+real 367 3 8
+real 373 2 1
+real 379 2 1
+real 383 2 1
+real 389 2 1
+real 397 2 1
+real 401 2 1
+real 409 2 1
+real 419 2 1
+real 421 2 1
+real 431 2 1
+real 433 2 1
+real 439 2 1
+real 443 2 1
+real 449 2 1
+real 457 2 1
+real 461 2 1
+real 463 2 1
+real 467 2 1
+real 479 2 1
+real 487 2 1
+real 491 2 1
+real 499 2 1
+real 503 2 1
+real 509 2 1
+real 521 2 1
+real 523 2 1
+real 541 2 1
+real 547 2 1
+real 557 2 1
+real 563 2 1
+real 569 2 1
+real 571 2 1
+real 577 2 1
+real 587 2 1
+real 593 2 1
+real 599 2 1
+real 601 2 1
+real 607 2 1
+real 613 2 1
+real 617 2 1
+real 619 2 1
+real 631 2 1
+real 641 2 1
+real 643 2 1
+real 647 2 1
+real 653 2 1
+real 659 2 1
+real 661 2 1
+real 673 2 1
+real 677 2 1
+real 683 2 1
+real 691 2 1
+real 701 2 1
+real 709 2 1
+real 719 2 1
+real 727 2 1
+real 733 2 1
+real 739 2 1
+real 743 2 1
+Prime-index tests of the reduced pair: [28720, 193548] (complex, real).
+No square primitive parts in the tested boxes.
+911872 squarefree bases
+Counter({'cyclic': 775627, 'prime': 114133, 'dihedral': 20956, 'complex': 687, 'both': 469})
+3566 indices, 10784 coefficient pairs, 38455744 checks, largest local test prime 373
+Independent comparison passed Counter({'cleared': 796583, 'prime': 114133, 'complex': 687, 'both': 469})

@@ -1,0 +1,6 @@
+'Granville.Cover40.prices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Cover40.sameLabel' depends on axioms: [propext]
+'Granville.Cover40.retainedCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Cover40.evenGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Cover40
+Degree 30 rotation, band, fourth-power bonus and branch constants passed.
