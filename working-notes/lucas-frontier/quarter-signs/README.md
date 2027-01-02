@@ -2,6 +2,12 @@
 
 [Research report](parallel.md) · [Check log](parallel-checks.txt) · [Lucas frontier](../README.md)
 
+## Scalability review
+
+[Coverage, rank failures and a sufficient condition allowing isolated losses](scale-review.md) · [Support counts](audit-scale-supports.txt) · [Sign tests](audit-scale-signs.txt) · [Lean](IsolatedLoss.lean)
+
+The five-center terminal density estimate applies in a range containing only $X^{o(1)}$ supports up to $X$, even allowing all exponent lifts. Local injectivity and nonzero terminal data can coexist with insufficient real sign rank. The more restricted family $(1,2,c,4c)$ passed all 10,566 tested odd-center sign checks in a full-rank prime sample. The review explains which arithmetic hypotheses remain.
+
 ## A fourth uniform center and an exact local test at both odd centers
 
 [Odd-center sign tests](minus-one.md) · [Local criterion for every odd conductor](local-quartet.md) · [Sign audit](audit-minus-one.txt) · [Local audit](audit-local-quartet.txt) · [Lean sign certificates](MinusOne.lean) · [Lean local identities](LocalQuartet.lean)
