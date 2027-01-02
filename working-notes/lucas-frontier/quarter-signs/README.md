@@ -2,6 +2,12 @@
 
 [Research report](parallel.md) · [Check log](parallel-checks.txt) · [Lucas frontier](../README.md)
 
+## Shrinking angular intervals and splitting the primitive part
+
+[Angular proof](geometry31.md) · [Prime separation](blocks31.md) · [Independent audit and counts](audit31.md) · [Check log](blocks-checks.txt) · [Replay](check-blocks.sh)
+
+For each sufficiently large index, every potential nonreal failure lies in a computable set of angular intervals of total length at most $n^{-1/3+o(1)}$. This includes all coefficient rows and corrections. Counting close pairs gives a vanishing fraction of possible failures in boxes $|P|\le2H,\ 1\le Q\le H^2$ when $H\ge n^{2/9+\delta}$ for any fixed $\delta>0$. For every real pair the single reconstruction bound now holds from index 90, down from 10,000. Under a quadratic character condition, at least two distinct primitive primes are forced at $n\ge2048$ for real roots and $n\ge10^{17}$ for either root type. These paper estimates avoid ABC. Lean checks the algebraic and counting reductions under their stated hypotheses. The surviving intervals can still contain integer pairs and the distinct primes can still have even multiplicities. The universal rule above 30 remains open.
+
 ## A test after the square lift
 
 [Main proof](signed-lift.md) · [Both coefficients in Lean](Projective30.lean) · [Outside witnesses](External30.lean) · [Angular ranges](geometry30.md) · [Independent audit](audit30.md) · [Check log](signed-lift-checks.txt)

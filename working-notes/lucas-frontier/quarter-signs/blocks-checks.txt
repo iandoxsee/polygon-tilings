@@ -1,0 +1,56 @@
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+Compiled with the signed lift build and its dependencies.
+'Granville.Split31.extract' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Split31.actual_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Split31.eighth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Split31.two_primes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Split31.no_single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Split31.twice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Split31.root_of_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Split31.disjoint_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Split31.from_reductions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Geometry31.packing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Geometry31.pairedPacking' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Geometry31.collisions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Geometry31.occupation' depends on axioms: [propext, Classical.choice, Quot.sound]
+leanchecker -v Split31 Recovery31 Orbit31 PackingGeo31 Count31
+replaying Count31
+replaying PackingGeo31
+replaying Orbit31
+replaying Recovery31
+replaying Split31
+Exit status 0
+Block product and coprimality checks: 317
+Odd indices: 221
+Nontrivial correction: 25
+By active tests: {(True, False, False): 56, (False, True, False): 225, (True, True, True): 15, (False, False, True): 21}
+10000000000 margin / log H (rounded down) 131221485 with exceptional loss -97648449942756
+100000000000000000 margin / log H (rounded down) 1739099033073145 with exceptional loss 1576978069305070
+Real coefficient surplus at 2048, c = 3.05 : 6.1775636
+Real coefficient surplus at 2048, c = 3.90 : 120.57908
+Real reconstruction inequalities at 90 through 500: 109326
+67800 sign identities; 428 at t=2; 1959 at odd return
+679 4 of 289 cuts, relative angular length 1/97
+Intervals in units of 1/(2n) [(0, 2), (226, 228), (452, 454), (678, 679)]
+  ('positive', 1) 2 cuts
+  ('negative', 1) 2 cuts
+  ('third', 1) 1 cuts
+  ('sixth', 1) 1 cuts
+  ('dyadic', 1) 0 cuts
+  ('positive', 97) 0 cuts
+  ('negative', 97) 0 cuts
+  ('third', 97) 0 cuts
+  ('sixth', 97) 0 cuts
+  ('dyadic', 97) 0 cuts
+903 4 of 253 cuts, relative angular length 13/903
+Intervals in units of 1/(2n) [(0, 2), (298, 302), (598, 604), (902, 903)]
+  ('positive', 1) 2 cuts
+  ('negative', 1) 2 cuts
+  ('third', 1) 1 cuts
+  ('sixth', 1) 1 cuts
+  ('dyadic', 1) 0 cuts
+  ('positive', 43) 0 cuts
+  ('negative', 43) 0 cuts
+  ('third', 43) 0 cuts
+  ('sixth', 43) 0 cuts
+  ('dyadic', 43) 0 cuts
