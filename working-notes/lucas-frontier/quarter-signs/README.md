@@ -2,6 +2,12 @@
 
 [Research report](parallel.md) · [Check log](parallel-checks.txt) · [Lucas frontier](../README.md)
 
+## A test after the square lift
+
+[Main proof](signed-lift.md) · [Both coefficients in Lean](Projective30.lean) · [Outside witnesses](External30.lean) · [Angular ranges](geometry30.md) · [Independent audit](audit30.md) · [Check log](signed-lift-checks.txt)
+
+A recovered ratio can pass the lift at every marked prime and still have an odd witness elsewhere. The next digit must fit one of at most four shared square classes. An incompatible digit forces an outside witness even when all marked multiplicities are even. A separate paper argument removes the correction test for the previous angular ranges and adds coefficient cases. The universal claim above 30 remains open.
+
 ## Exact divisibility and the last surviving class
 
 [Summary and proof](local-depth.md) · [Coefficient recovery](half-depth.md) · [Exact lift](lift29.md) · [Angular exclusion](geometry29.md) · [Cofactor](margin29.md) · [Lean checks](every-prime-checks.txt)

@@ -1,0 +1,42 @@
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+Compiled with the local depth build and its dependencies.
+'Granville.Digit30.transportRaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Digit30.signed_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Digit30.magnitude' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Digit30.unitEarlier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Digit30.transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Digit30.scale_signed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Digit30.projective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Digit30.layer_distance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Digit30.rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Digit30.corrected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Digit30.power_back' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Digit30.keep_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Digit30.next_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Digit30.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Digit30.four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Digit30.outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Digit30.progression' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Digit30.at_most_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Digit30.remainder_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Digit30.exact_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Geometry30.short' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Geometry30.angular' depends on axioms: [propext, Classical.choice, Quot.sound]
+leanchecker -v, exit 0
+replaying CorrectionGeo30
+replaying Exact30
+replaying External30
+replaying Digit30
+replaying Rigid30
+replaying Projective30
+replaying Inherited30
+python3 digit30.py
+660 signed cases at every n from 31 to 250
+shared Q of 728 bits checked at 31 through 55
+shared Q of 837 bits checked at 101 through 125
+tiny representative passes the square lift and fails the next digit
+python3 geometry30.py
+split: 977640 algebra identities and Fourier coefficients, max normalized magnitude 2.00000000
+inert: 1001852 algebra identities and Fourier coefficients, max normalized magnitude 2.00000000
+python3 dyadic30.py
+48386 trace/Jacobi comparisons, 23855 negative
