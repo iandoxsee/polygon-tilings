@@ -1,0 +1,77 @@
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+Compiled using the preceding pressure build. Axiom reports for the stated endpoints follow.
+Cofactor29
+'Granville.Cofactor29.triple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Cofactor29.exactOdd' depends on axioms: [propext, Classical.choice, Quot.sound]
+Margin29
+'Granville.Cofactor29.massMargin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Cofactor29.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Cofactor29.joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+Layer29
+'Granville.Cofactor29.radicalSplit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Cofactor29.primitiveSquare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Cofactor29.cofactorSplit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Cofactor29.layerGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+Geometry29
+'Granville.Geometry29.linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Geometry29.squares' depends on axioms: [propext, Classical.choice, Quot.sound]
+GeometryPair29
+'Granville.Geometry29.adjacent' depends on axioms: [propext, Classical.choice, Quot.sound]
+Permutation29
+'Granville.Permutation29.permutation' depends on axioms: [propext, Classical.choice, Quot.sound]
+Prescribe29
+'Granville.Permutation29.prescribe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Permutation29.exact_depth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Permutation29.keep' depends on axioms: [propext, Classical.choice, Quot.sound]
+PrescribedRanks29
+'Granville.Permutation29.progression' depends on axioms: [propext, Classical.choice, Quot.sound]
+Escape29
+'Granville.Permutation29.realize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Permutation29.realize_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Permutation29.escape' depends on axioms: [propext, Classical.choice, Quot.sound]
+Rigidity29
+'Granville.Rigidity29.close_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Rigidity29.branch_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Rigidity29.legendre' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Rigidity29.coefficient_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+Newton29
+'Granville.Rigidity29.newton_equation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Rigidity29.update_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Rigidity29.update_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Rigidity29.update_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Rigidity29.inverse_update' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Rigidity29.linear_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Rigidity29.single_failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+Fork29
+'Granville.Rigidity29.fork' depends on axioms: [propext, Classical.choice, Quot.sound]
+Threshold29
+'Granville.Geometry29.thresholds' depends on axioms: [propext, Classical.choice, Quot.sound]
+Resonance29
+'Granville.Rigidity29.resonance' depends on axioms: [propext, Classical.choice, Quot.sound]
+HalfDepth29
+'Granville.Rigidity29.separated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Rigidity29.half_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel replay, exit 0 for each group. Fork29 was refactored and replayed again in group C.
+Group A
+replaying Prescribe29
+replaying Permutation29
+replaying GeometryPair29
+replaying Geometry29
+replaying Layer29
+replaying Margin29
+replaying Cofactor29
+Group B
+replaying Fork29
+replaying Newton29
+replaying Rigidity29
+replaying Escape29
+replaying PrescribedRanks29
+Group C
+replaying HalfDepth29
+replaying Fork29
+replaying Resonance29
+replaying Threshold29
+python3 geometry29.py
+106208 prefix counts checked
+38441 individual sign switches
+{(1, 1, 0): 62467, (1, 1, 1): 34583, (2, -1, 0): 3822, (2, -1, 1): 2738, (3, -1, 0): 659, (3, -1, 1): 570, (3, 1, 0): 752, (3, 1, 1): 455, (6, -1, 0): 30, (6, -1, 1): 66, (6, 1, 0): 37, (6, 1, 1): 29}

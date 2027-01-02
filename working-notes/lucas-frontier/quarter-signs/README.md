@@ -2,6 +2,12 @@
 
 [Research report](parallel.md) · [Check log](parallel-checks.txt) · [Lucas frontier](../README.md)
 
+## Exact divisibility and the last surviving class
+
+[Summary and proof](local-depth.md) · [Coefficient recovery](half-depth.md) · [Exact lift](lift29.md) · [Angular exclusion](geometry29.md) · [Cofactor](margin29.md) · [Lean checks](every-prime-checks.txt)
+
+One coefficient progression can prescribe the multiplicity of every primitive prime on an arbitrary finite list at every index above 12. A separate size argument shows that in a hypothetical failure at sufficiently large index, the square root of the primitive part already gives enough precision for unique recovery of the coefficient ratio at its height. The paper sign argument excludes an unbounded range of coefficients uniformly in the factorization of the index. The general claim above 30 is open.
+
 ## What the positive margin proves without an ABC cutoff
 
 [Main proof](pressure.md) · [Threshold-free inequality](Pressure28.lean) · [Exact divisibility](height28.md) · [Spacing between failures](audit28.md) · [Independent audit](margin-audit28.md) · [Replay](pressure-checks.txt)
