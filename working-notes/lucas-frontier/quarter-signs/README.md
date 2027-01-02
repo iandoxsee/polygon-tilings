@@ -2,11 +2,19 @@
 
 [Research report](parallel.md) · [Check log](parallel-checks.txt) · [Lucas frontier](../README.md)
 
+## A fourth uniform center and an exact local test at both odd centers
+
+[Odd-center sign tests](minus-one.md) · [Local criterion for every odd conductor](local-quartet.md) · [Sign audit](audit-minus-one.txt) · [Local audit](audit-local-quartet.txt) · [Lean sign certificates](MinusOne.lean) · [Lean local identities](LocalQuartet.lean)
+
+For primes $p=24n+17>30$ with doubling order $(p-1)/4$ up to sign, the quartet $2,3,4,6$ synchronizes at $-1$ through every halving. The final test at that center succeeds for $p\equiv65\bmod72$. At $+1$ another fixed quartet leaves a single possible nonzero correction. The paper explains the remaining global rank and alignment conditions.
+
+For any odd $N>30$ both odd centers retain every local torsion correction in the two digits on every distinct quartet $1,2,c,4c$. Across all five centers the fraction of labels that can lose a correction is at most $11/f$, where $f$ is the doubling order up to sign. This combines with the preceding terminal density theorem, leaving the real sign restriction and global arithmetic to be addressed.
+
 ## Two fixed sign tests and a separate density theorem
 
 [Uniform synchronization](two-probes.md) · [Lean certificates](TwoProbes.lean) · [All five terminal tests](finite-density.md) · [One conic per twist basis element](twist-rank.md) · [Height amplification limit](height-bypass.md)
 
-For prime $p=24n+17>30$ with doubling order $(p-1)/4$ up to sign, the same two unit pairs distinguish all discrepancies on the quartet $1,2,7,11$ at infinity and the even centers, through any number of halvings. This includes the zero norm operator. The paper gives separate explicit conditions for the final obstruction and for the Lucas application. The two odd centers are still missing from this construction.
+For prime $p=24n+17>30$ with doubling order $(p-1)/4$ up to sign, the same two unit pairs distinguish all discrepancies on the quartet $1,2,7,11$ at infinity and the even centers, through any number of halvings. This includes the zero norm operator. The paper gives separate explicit conditions for the final obstruction and for the Lucas application. The [next construction](minus-one.md) addresses the two odd centers.
 
 In a different range, where the doubling order $f$ is small and $N\ge 2^{(1/2+\delta)f}$, almost every doubling orbit supplies nonzero first terminal vectors at all five centers on all but at most three gaps. Proving the required arithmetic and synchronization for even one suitable edge per center remains open. These two results cannot simply be combined since the order hypotheses differ.
 

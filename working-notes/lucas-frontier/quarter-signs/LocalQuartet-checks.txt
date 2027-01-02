@@ -1,0 +1,7 @@
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+'Granville.LocalQuartet.noSmallFactors' depends on axioms: [propext]
+'Granville.LocalQuartet.differentOrders' depends on axioms: [propext]
+'Granville.LocalQuartet.invisible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.LocalQuartet.odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.LocalQuartet.factorizations' depends on axioms: [propext]
+replaying LocalQuartet

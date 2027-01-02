@@ -1,0 +1,15 @@
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+'Granville.MinusOne.plusPeriod' does not depend on any axioms
+'Granville.MinusOne.period' does not depend on any axioms
+'Granville.MinusOne.otherSigns' does not depend on any axioms
+'Granville.MinusOne.otherFirst' depends on axioms: [propext]
+'Granville.MinusOne.otherSecond' depends on axioms: [propext]
+'Granville.MinusOne.signs' does not depend on any axioms
+'Granville.MinusOne.aa' depends on axioms: [propext]
+'Granville.MinusOne.ab' depends on axioms: [propext]
+'Granville.MinusOne.ba' depends on axioms: [propext]
+'Granville.MinusOne.bb' depends on axioms: [propext]
+'Granville.MinusOne.cyclic' does not depend on any axioms
+'Granville.MinusOne.nonsquares' depends on axioms: [propext, Quot.sound]
+'Granville.MinusOne.triangular' depends on axioms: [propext]
+replaying MinusOne
