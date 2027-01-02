@@ -1,0 +1,8 @@
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+Checking TwoStep
+'Granville.TwoStep.simultaneous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.TwoStep.midpoint' depends on axioms: [propext]
+'Granville.TwoStep.invariant' depends on axioms: [propext]
+'Granville.TwoStep.shifted' depends on axioms: [propext]
+'Granville.TwoStep.schedule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.TwoStep.multiplicities' depends on axioms: [propext, Classical.choice, Quot.sound]

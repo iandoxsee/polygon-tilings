@@ -1,0 +1,10 @@
+709 rank 348 center None deep 164 shallow 180
+709 rank 348 center 1 deep 180 shallow 180
+709 rank 348 center -1 deep 180 shallow 180
+709 rank 348 center 2 deep second/176 shallow -
+709 rank 348 center -2 deep second/176 shallow -
+853 rank 420 center None deep 212 shallow 204
+853 rank 420 center 1 deep 220 shallow 220
+853 rank 420 center -1 deep 220 shallow 220
+853 rank 420 center 2 deep second/200 shallow -
+853 rank 420 center -2 deep second/200 shallow -

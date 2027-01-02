@@ -69,7 +69,7 @@ def run(p,h,k,c,seed=41):
         if p in (277,349):
             assert pow(k,(p-1)//3,p)==1
         else:
-            H={163:27,397:33,491:35}[p]
+            H={163:27,397:33,491:35,937:39}[p]
             J=[j for j in range(1,d+1) if pow(j,2*H,p)==1]
             assert len(J)==H and k in J and all(i in J for i in G)
             R={}

@@ -1,0 +1,971 @@
+index,odd_squarefree_support,prime_factors,paper_source_or_gap
+31,31,31,sieve/twelve + small bases
+32,1,2,sieve/twelve + small bases
+33,33,3 11,sieve/twelve + small bases
+34,17,2 17,sieve/twelve + small bases
+35,35,5 7,sieve/twelve + small bases
+36,3,2 3,sieve/twelve + small bases
+37,37,37,sieve/twelve + small bases
+38,19,2 19,sieve/twelve + small bases
+39,39,3 13,sieve/twelve + small bases
+40,5,2 5,sieve/twelve + small bases
+41,41,41,sieve/twelve + small bases
+42,21,2 3 7,sieve/twelve + small bases
+43,43,43,sieve/twelve + small bases
+44,11,2 11,sieve/twelve + small bases
+45,15,3 5,sieve/twelve + small bases
+46,23,2 23,sieve/twelve + small bases
+47,47,47,sieve/twelve + small bases
+48,3,2 3,sieve/twelve + small bases
+49,7,7,sieve/twelve + small bases
+50,5,2 5,sieve/twelve + small bases
+51,51,3 17,sieve/twelve + small bases
+52,13,2 13,sieve/twelve + small bases
+53,53,53,sieve/twelve + small bases
+54,3,2 3,sieve/twelve + small bases
+55,55,5 11,sieve/twelve + small bases
+56,7,2 7,sieve/twelve + small bases
+57,57,3 19,sieve/twelve + small bases
+58,29,2 29,sieve/twelve + small bases
+59,59,59,sieve/twelve + small bases
+60,15,2 3 5,sieve/twelve + small bases
+61,61,61,sieve/twelve + small bases
+62,31,2 31,sieve/twelve + small bases
+63,21,3 7,sieve/twelve + small bases
+64,1,2,sieve/twelve + small bases
+65,65,5 13,sieve/twelve + small bases
+66,33,2 3 11,sieve/twelve + small bases
+67,67,67,sieve/twelve + small bases
+68,17,2 17,sieve/twelve + small bases
+69,69,3 23,sieve/twelve + small bases
+70,35,2 5 7,sieve/twelve + small bases
+71,71,71,sieve/twelve + small bases
+72,3,2 3,sieve/twelve + small bases
+73,73,73,sieve/twelve + small bases
+74,37,2 37,sieve/twelve + small bases
+75,15,3 5,sieve/twelve + small bases
+76,19,2 19,sieve/twelve + small bases
+77,77,7 11,sieve/twelve + small bases
+78,39,2 3 13,sieve/twelve + small bases
+79,79,79,sieve/twelve + small bases
+80,5,2 5,sieve/twelve + small bases
+81,3,3,sieve/twelve + small bases
+82,41,2 41,sieve/twelve + small bases
+83,83,83,sieve/twelve + small bases
+84,21,2 3 7,sieve/twelve + small bases
+85,85,5 17,sieve/twelve + small bases
+86,43,2 43,sieve/twelve + small bases
+87,87,3 29,sieve/twelve + small bases
+88,11,2 11,sieve/twelve + small bases
+89,89,89,sieve/twelve + small bases
+90,15,2 3 5,sieve/twelve + small bases
+91,91,7 13,sieve/twelve + small bases
+92,23,2 23,sieve/twelve + small bases
+93,93,3 31,sieve/twelve + small bases
+94,47,2 47,sieve/twelve + small bases
+95,95,5 19,sieve/twelve + small bases
+96,3,2 3,sieve/twelve + small bases
+97,97,97,sieve/twelve + small bases
+98,7,2 7,sieve/twelve + small bases
+99,33,3 11,sieve/twelve + small bases
+100,5,2 5,sieve/twelve + small bases
+101,101,101,sieve/twelve + small bases
+102,51,2 3 17,sieve/twelve + small bases
+103,103,103,sieve/twelve + small bases
+104,13,2 13,sieve/twelve + small bases
+105,105,3 5 7,sieve/twelve + small bases
+106,53,2 53,sieve/twelve + small bases
+107,107,107,sieve/twelve + small bases
+108,3,2 3,sieve/twelve + small bases
+109,109,109,sieve/twelve + small bases
+110,55,2 5 11,sieve/twelve + small bases
+111,111,3 37,sieve/twelve + small bases
+112,7,2 7,sieve/twelve + small bases
+113,113,113,sieve/twelve + small bases
+114,57,2 3 19,sieve/twelve + small bases
+115,115,5 23,sieve/twelve + small bases
+116,29,2 29,sieve/twelve + small bases
+117,39,3 13,sieve/twelve + small bases
+118,59,2 59,sieve/twelve + small bases
+119,119,7 17,sieve/twelve + small bases
+120,15,2 3 5,sieve/twelve + small bases
+121,11,11,sieve/twelve + small bases
+122,61,2 61,sieve/twelve + small bases
+123,123,3 41,sieve/twelve + small bases
+124,31,2 31,sieve/twelve + small bases
+125,5,5,sieve/twelve + small bases
+126,21,2 3 7,sieve/twelve + small bases
+127,127,127,sieve/twelve + small bases
+128,1,2,sieve/twelve + small bases
+129,129,3 43,sieve/twelve + small bases
+130,65,2 5 13,sieve/twelve + small bases
+131,131,131,sieve/twelve + small bases
+132,33,2 3 11,sieve/twelve + small bases
+133,133,7 19,sieve/twelve + small bases
+134,67,2 67,sieve/twelve + small bases
+135,15,3 5,sieve/twelve + small bases
+136,17,2 17,sieve/twelve + small bases
+137,137,137,sieve/twelve + small bases
+138,69,2 3 23,sieve/twelve + small bases
+139,139,139,sieve/twelve + small bases
+140,35,2 5 7,sieve/twelve + small bases
+141,141,3 47,sieve/twelve + small bases
+142,71,2 71,sieve/twelve + small bases
+143,143,11 13,sieve/twelve + small bases
+144,3,2 3,sieve/twelve + small bases
+145,145,5 29,sieve/twelve + small bases
+146,73,2 73,sieve/twelve + small bases
+147,21,3 7,sieve/twelve + small bases
+148,37,2 37,sieve/twelve + small bases
+149,149,149,sieve/twelve + small bases
+150,15,2 3 5,sieve/twelve + small bases
+151,151,151,sieve/twelve + small bases
+152,19,2 19,sieve/twelve + small bases
+153,51,3 17,sieve/twelve + small bases
+154,77,2 7 11,sieve/twelve + small bases
+155,155,5 31,sieve/twelve + small bases
+156,39,2 3 13,sieve/twelve + small bases
+157,157,157,sieve/twelve + small bases
+158,79,2 79,sieve/twelve + small bases
+159,159,3 53,sieve/twelve + small bases
+160,5,2 5,sieve/twelve + small bases
+161,161,7 23,sieve/twelve + small bases
+162,3,2 3,sieve/twelve + small bases
+163,163,163,sieve/twelve + small bases
+164,41,2 41,sieve/twelve + small bases
+165,165,3 5 11,sieve/twelve + small bases
+166,83,2 83,sieve/twelve + small bases
+167,167,167,sieve/twelve + small bases
+168,21,2 3 7,sieve/twelve + small bases
+169,13,13,sieve/twelve + small bases
+170,85,2 5 17,sieve/twelve + small bases
+171,57,3 19,sieve/twelve + small bases
+172,43,2 43,sieve/twelve + small bases
+173,173,173,sieve/twelve + small bases
+174,87,2 3 29,sieve/twelve + small bases
+175,35,5 7,sieve/twelve + small bases
+176,11,2 11,sieve/twelve + small bases
+177,177,3 59,sieve/twelve + small bases
+178,89,2 89,sieve/twelve + small bases
+179,179,179,sieve/twelve + small bases
+180,15,2 3 5,sieve/twelve + small bases
+181,181,181,sieve/twelve + small bases
+182,91,2 7 13,sieve/twelve + small bases
+183,183,3 61,sieve/twelve + small bases
+184,23,2 23,sieve/twelve + small bases
+185,185,5 37,sieve/twelve + small bases
+186,93,2 3 31,sieve/twelve + small bases
+187,187,11 17,sieve/twelve + small bases
+188,47,2 47,sieve/twelve + small bases
+189,21,3 7,sieve/twelve + small bases
+190,95,2 5 19,sieve/twelve + small bases
+191,191,191,sieve/twelve + small bases
+192,3,2 3,sieve/twelve + small bases
+193,193,193,sieve/twelve + small bases
+194,97,2 97,sieve/twelve + small bases
+195,195,3 5 13,sieve/twelve + small bases
+196,7,2 7,sieve/twelve + small bases
+197,197,197,sieve/twelve + small bases
+198,33,2 3 11,sieve/twelve + small bases
+199,199,199,sieve/twelve + small bases
+200,5,2 5,sieve/twelve + small bases
+201,201,3 67,sieve/twelve + small bases
+202,101,2 101,sieve/twelve + small bases
+203,203,7 29,sieve/twelve + small bases
+204,51,2 3 17,sieve/twelve + small bases
+205,205,5 41,sieve/twelve + small bases
+206,103,2 103,sieve/twelve + small bases
+207,69,3 23,sieve/twelve + small bases
+208,13,2 13,sieve/twelve + small bases
+209,209,11 19,sieve/twelve + small bases
+210,105,2 3 5 7,sieve/twelve + small bases
+211,211,211,sieve/twelve + small bases
+212,53,2 53,sieve/twelve + small bases
+213,213,3 71,sieve/twelve + small bases
+214,107,2 107,sieve/twelve + small bases
+215,215,5 43,sieve/twelve + small bases
+216,3,2 3,sieve/twelve + small bases
+217,217,7 31,sieve/twelve + small bases
+218,109,2 109,sieve/twelve + small bases
+219,219,3 73,sieve/twelve + small bases
+220,55,2 5 11,sieve/twelve + small bases
+221,221,13 17,sieve/twelve + small bases
+222,111,2 3 37,sieve/twelve + small bases
+223,223,223,sieve/twelve + small bases
+224,7,2 7,sieve/twelve + small bases
+225,15,3 5,sieve/twelve + small bases
+226,113,2 113,sieve/twelve + small bases
+227,227,227,sieve/twelve + small bases
+228,57,2 3 19,sieve/twelve + small bases
+229,229,229,sieve/twelve + small bases
+230,115,2 5 23,sieve/twelve + small bases
+231,231,3 7 11,sieve/twelve + small bases
+232,29,2 29,sieve/twelve + small bases
+233,233,233,sieve/twelve + small bases
+234,39,2 3 13,sieve/twelve + small bases
+235,235,5 47,sieve/twelve + small bases
+236,59,2 59,sieve/twelve + small bases
+237,237,3 79,sieve/twelve + small bases
+238,119,2 7 17,sieve/twelve + small bases
+239,239,239,sieve/twelve + small bases
+240,15,2 3 5,sieve/twelve + small bases
+241,241,241,sieve/twelve + small bases
+242,11,2 11,sieve/twelve + small bases
+243,3,3,sieve/twelve + small bases
+244,61,2 61,sieve/twelve + small bases
+245,35,5 7,sieve/twelve + small bases
+246,123,2 3 41,sieve/twelve + small bases
+247,247,13 19,sieve/twelve + small bases
+248,31,2 31,sieve/twelve + small bases
+249,249,3 83,sieve/twelve + small bases
+250,5,2 5,sieve/twelve + small bases
+251,251,251,sieve/twelve + small bases
+252,21,2 3 7,sieve/twelve + small bases
+253,253,11 23,sieve/twelve + small bases
+254,127,2 127,sieve/twelve + small bases
+255,255,3 5 17,sieve/twelve + small bases
+256,1,2,sieve/twelve + small bases
+257,257,257,sieve/twelve + small bases
+258,129,2 3 43,sieve/twelve + small bases
+259,259,7 37,sieve/twelve + small bases
+260,65,2 5 13,sieve/twelve + small bases
+261,87,3 29,sieve/twelve + small bases
+262,131,2 131,sieve/twelve + small bases
+263,263,263,sieve/twelve + small bases
+264,33,2 3 11,sieve/twelve + small bases
+265,265,5 53,sieve/twelve + small bases
+266,133,2 7 19,sieve/twelve + small bases
+267,267,3 89,sieve/twelve + small bases
+268,67,2 67,sieve/twelve + small bases
+269,269,269,sieve/twelve + small bases
+270,15,2 3 5,sieve/twelve + small bases
+271,271,271,sieve/twelve + small bases
+272,17,2 17,sieve/twelve + small bases
+273,273,3 7 13,sieve/twelve + small bases
+274,137,2 137,sieve/twelve + small bases
+275,55,5 11,sieve/twelve + small bases
+276,69,2 3 23,sieve/twelve + small bases
+277,277,277,sieve/twelve + small bases
+278,139,2 139,sieve/twelve + small bases
+279,93,3 31,sieve/twelve + small bases
+280,35,2 5 7,sieve/twelve + small bases
+281,281,281,sieve/twelve + small bases
+282,141,2 3 47,sieve/twelve + small bases
+283,283,283,sieve/twelve + small bases
+284,71,2 71,sieve/twelve + small bases
+285,285,3 5 19,sieve/twelve + small bases
+286,143,2 11 13,sieve/twelve + small bases
+287,287,7 41,sieve/twelve + small bases
+288,3,2 3,sieve/twelve + small bases
+289,17,17,sieve/twelve + small bases
+290,145,2 5 29,sieve/twelve + small bases
+291,291,3 97,sieve/twelve + small bases
+292,73,2 73,sieve/twelve + small bases
+293,293,293,sieve/twelve + small bases
+294,21,2 3 7,sieve/twelve + small bases
+295,295,5 59,sieve/twelve + small bases
+296,37,2 37,sieve/twelve + small bases
+297,33,3 11,sieve/twelve + small bases
+298,149,2 149,sieve/twelve + small bases
+299,299,13 23,sieve/twelve + small bases
+300,15,2 3 5,sieve/twelve + small bases
+301,301,7 43,sieve/twelve + small bases
+302,151,2 151,sieve/twelve + small bases
+303,303,3 101,sieve/twelve + small bases
+304,19,2 19,sieve/twelve + small bases
+305,305,5 61,sieve/twelve + small bases
+306,51,2 3 17,sieve/twelve + small bases
+307,307,307,sieve/twelve + small bases
+308,77,2 7 11,sieve/twelve + small bases
+309,309,3 103,sieve/twelve + small bases
+310,155,2 5 31,sieve/twelve + small bases
+311,311,311,sieve/twelve + small bases
+312,39,2 3 13,sieve/twelve + small bases
+313,313,313,sieve/twelve + small bases
+314,157,2 157,sieve/twelve + small bases
+315,105,3 5 7,sieve/twelve + small bases
+316,79,2 79,sieve/twelve + small bases
+317,317,317,sieve/twelve + small bases
+318,159,2 3 53,sieve/twelve + small bases
+319,319,11 29,sieve/twelve + small bases
+320,5,2 5,sieve/twelve + small bases
+321,321,3 107,sieve/twelve + small bases
+322,161,2 7 23,sieve/twelve + small bases
+323,323,17 19,sieve/twelve + small bases
+324,3,2 3,sieve/twelve + small bases
+325,65,5 13,sieve/twelve + small bases
+326,163,2 163,sieve/twelve + small bases
+327,327,3 109,sieve/twelve + small bases
+328,41,2 41,sieve/twelve + small bases
+329,329,7 47,sieve/twelve + small bases
+330,165,2 3 5 11,sieve/twelve + small bases
+331,331,331,sieve/twelve + small bases
+332,83,2 83,sieve/twelve + small bases
+333,111,3 37,sieve/twelve + small bases
+334,167,2 167,sieve/twelve + small bases
+335,335,5 67,sieve/twelve + small bases
+336,21,2 3 7,sieve/twelve + small bases
+337,337,337,sieve/twelve + small bases
+338,13,2 13,sieve/twelve + small bases
+339,339,3 113,sieve/twelve + small bases
+340,85,2 5 17,sieve/twelve + small bases
+341,341,11 31,sieve/twelve + small bases
+342,57,2 3 19,sieve/twelve + small bases
+343,7,7,sieve/twelve + small bases
+344,43,2 43,sieve/twelve + small bases
+345,345,3 5 23,sieve/twelve + small bases
+346,173,2 173,sieve/twelve + small bases
+347,347,347,sieve/twelve + small bases
+348,87,2 3 29,sieve/twelve + small bases
+349,349,349,sieve/twelve + small bases
+350,35,2 5 7,sieve/twelve + small bases
+351,39,3 13,sieve/twelve + small bases
+352,11,2 11,sieve/twelve + small bases
+353,353,353,sieve/twelve + small bases
+354,177,2 3 59,sieve/twelve + small bases
+355,355,5 71,sieve/twelve + small bases
+356,89,2 89,sieve/twelve + small bases
+357,357,3 7 17,sieve/twelve + small bases
+358,179,2 179,sieve/twelve + small bases
+359,359,359,sieve/twelve + small bases
+360,15,2 3 5,sieve/twelve + small bases
+361,19,19,sieve/twelve + small bases
+362,181,2 181,sieve/twelve + small bases
+363,33,3 11,sieve/twelve + small bases
+364,91,2 7 13,sieve/twelve + small bases
+365,365,5 73,sieve/twelve + small bases
+366,183,2 3 61,sieve/twelve + small bases
+367,367,367,sieve/twelve + small bases
+368,23,2 23,sieve/twelve + small bases
+369,123,3 41,sieve/twelve + small bases
+370,185,2 5 37,sieve/twelve + small bases
+371,371,7 53,sieve/twelve + small bases
+372,93,2 3 31,sieve/twelve + small bases
+373,373,373,sieve/twelve + small bases
+374,187,2 11 17,sieve/twelve + small bases
+375,15,3 5,sieve/twelve + small bases
+376,47,2 47,sieve/twelve + small bases
+377,377,13 29,sieve/twelve + small bases
+378,21,2 3 7,sieve/twelve + small bases
+379,379,379,sieve/twelve + small bases
+380,95,2 5 19,sieve/twelve + small bases
+381,381,3 127,sieve/twelve + small bases
+382,191,2 191,sieve/twelve + small bases
+383,383,383,sieve/twelve + small bases
+384,3,2 3,sieve/twelve + small bases
+385,385,5 7 11,sieve/twelve + small bases
+386,193,2 193,sieve/twelve + small bases
+387,129,3 43,sieve/twelve + small bases
+388,97,2 97,sieve/twelve + small bases
+389,389,389,sieve/twelve + small bases
+390,195,2 3 5 13,sieve/twelve + small bases
+391,391,17 23,sieve/twelve + small bases
+392,7,2 7,sieve/twelve + small bases
+393,393,3 131,sieve/twelve + small bases
+394,197,2 197,sieve/twelve + small bases
+395,395,5 79,sieve/twelve + small bases
+396,33,2 3 11,sieve/twelve + small bases
+397,397,397,sieve/twelve + small bases
+398,199,2 199,sieve/twelve + small bases
+399,399,3 7 19,sieve/twelve + small bases
+400,5,2 5,sieve/twelve + small bases
+401,401,401,sieve/twelve + small bases
+402,201,2 3 67,sieve/twelve + small bases
+403,403,13 31,sieve/twelve + small bases
+404,101,2 101,sieve/twelve + small bases
+405,15,3 5,sieve/twelve + small bases
+406,203,2 7 29,sieve/twelve + small bases
+407,407,11 37,sieve/twelve + small bases
+408,51,2 3 17,sieve/twelve + small bases
+409,409,409,sieve/twelve + small bases
+410,205,2 5 41,sieve/twelve + small bases
+411,411,3 137,sieve/twelve + small bases
+412,103,2 103,sieve/twelve + small bases
+413,413,7 59,sieve/twelve + small bases
+414,69,2 3 23,sieve/twelve + small bases
+415,415,5 83,sieve/twelve + small bases
+416,13,2 13,sieve/twelve + small bases
+417,417,3 139,sieve/twelve + small bases
+418,209,2 11 19,sieve/twelve + small bases
+419,419,419,sieve/twelve + small bases
+420,105,2 3 5 7,sieve/twelve + small bases
+421,421,421,sieve/twelve + small bases
+422,211,2 211,sieve/twelve + small bases
+423,141,3 47,sieve/twelve + small bases
+424,53,2 53,sieve/twelve + small bases
+425,85,5 17,sieve/twelve + small bases
+426,213,2 3 71,sieve/twelve + small bases
+427,427,7 61,sieve/twelve + small bases
+428,107,2 107,sieve/twelve + small bases
+429,429,3 11 13,sieve/twelve + small bases
+430,215,2 5 43,sieve/twelve + small bases
+431,431,431,sieve/twelve + small bases
+432,3,2 3,sieve/twelve + small bases
+433,433,433,sieve/twelve + small bases
+434,217,2 7 31,sieve/twelve + small bases
+435,435,3 5 29,sieve/twelve + small bases
+436,109,2 109,sieve/twelve + small bases
+437,437,19 23,sieve/twelve + small bases
+438,219,2 3 73,sieve/twelve + small bases
+439,439,439,sieve/twelve + small bases
+440,55,2 5 11,sieve/twelve + small bases
+441,21,3 7,sieve/twelve + small bases
+442,221,2 13 17,sieve/twelve + small bases
+443,443,443,sieve/twelve + small bases
+444,111,2 3 37,sieve/twelve + small bases
+445,445,5 89,sieve/twelve + small bases
+446,223,2 223,sieve/twelve + small bases
+447,447,3 149,sieve/twelve + small bases
+448,7,2 7,sieve/twelve + small bases
+449,449,449,sieve/twelve + small bases
+450,15,2 3 5,sieve/twelve + small bases
+451,451,11 41,sieve/twelve + small bases
+452,113,2 113,sieve/twelve + small bases
+453,453,3 151,sieve/twelve + small bases
+454,227,2 227,sieve/twelve + small bases
+455,455,5 7 13,sieve/twelve + small bases
+456,57,2 3 19,sieve/twelve + small bases
+457,457,457,sieve/twelve + small bases
+458,229,2 229,sieve/twelve + small bases
+459,51,3 17,sieve/twelve + small bases
+460,115,2 5 23,sieve/twelve + small bases
+461,461,461,sieve/twelve + small bases
+462,231,2 3 7 11,sieve/twelve + small bases
+463,463,463,sieve/twelve + small bases
+464,29,2 29,sieve/twelve + small bases
+465,465,3 5 31,sieve/twelve + small bases
+466,233,2 233,sieve/twelve + small bases
+467,467,467,sieve/twelve + small bases
+468,39,2 3 13,sieve/twelve + small bases
+469,469,7 67,sieve/twelve + small bases
+470,235,2 5 47,sieve/twelve + small bases
+471,471,3 157,sieve/twelve + small bases
+472,59,2 59,sieve/twelve + small bases
+473,473,11 43,sieve/twelve + small bases
+474,237,2 3 79,sieve/twelve + small bases
+475,95,5 19,sieve/twelve + small bases
+476,119,2 7 17,sieve/twelve + small bases
+477,159,3 53,sieve/twelve + small bases
+478,239,2 239,sieve/twelve + small bases
+479,479,479,sieve/twelve + small bases
+480,15,2 3 5,sieve/twelve + small bases
+481,481,13 37,sieve/twelve + small bases
+482,241,2 241,sieve/twelve + small bases
+483,483,3 7 23,sieve/twelve + small bases
+484,11,2 11,sieve/twelve + small bases
+485,485,5 97,sieve/twelve + small bases
+486,3,2 3,sieve/twelve + small bases
+487,487,487,sieve/twelve + small bases
+488,61,2 61,sieve/twelve + small bases
+489,489,3 163,sieve/twelve + small bases
+490,35,2 5 7,sieve/twelve + small bases
+491,491,491,sieve/twelve + small bases
+492,123,2 3 41,sieve/twelve + small bases
+493,493,17 29,sieve/twelve + small bases
+494,247,2 13 19,sieve/twelve + small bases
+495,165,3 5 11,sieve/twelve + small bases
+496,31,2 31,sieve/twelve + small bases
+497,497,7 71,sieve/twelve + small bases
+498,249,2 3 83,sieve/twelve + small bases
+499,499,499,sieve/twelve + small bases
+500,5,2 5,sieve/twelve + small bases
+501,501,3 167,sieve/matched
+502,251,2 251,sieve/twelve + small bases
+503,503,503,sieve/matched
+504,21,2 3 7,sieve/twelve + small bases
+505,505,5 101,sieve/matched
+506,253,2 11 23,sieve/twelve + small bases
+507,39,3 13,sieve/twelve + small bases
+508,127,2 127,sieve/twelve + small bases
+509,509,509,sieve/matched
+510,255,2 3 5 17,sieve/twelve + small bases
+511,511,7 73,sieve/matched
+512,1,2,sieve/twelve + small bases
+513,57,3 19,sieve/twelve + small bases
+514,257,2 257,sieve/twelve + small bases
+515,515,5 103,sieve/matched
+516,129,2 3 43,sieve/twelve + small bases
+517,517,11 47,sieve/matched
+518,259,2 7 37,sieve/twelve + small bases
+519,519,3 173,sieve/matched
+520,65,2 5 13,sieve/twelve + small bases
+521,521,521,sieve/matched
+522,87,2 3 29,sieve/twelve + small bases
+523,523,523,sieve/matched
+524,131,2 131,sieve/twelve + small bases
+525,105,3 5 7,sieve/twelve + small bases
+526,263,2 263,sieve/twelve + small bases
+527,527,17 31,sieve/matched
+528,33,2 3 11,sieve/twelve + small bases
+529,23,23,sieve/twelve + small bases
+530,265,2 5 53,sieve/twelve + small bases
+531,177,3 59,sieve/twelve + small bases
+532,133,2 7 19,sieve/twelve + small bases
+533,533,13 41,sieve/matched
+534,267,2 3 89,sieve/twelve + small bases
+535,535,5 107,sieve/matched
+536,67,2 67,sieve/twelve + small bases
+537,537,3 179,sieve/matched
+538,269,2 269,sieve/twelve + small bases
+539,77,7 11,sieve/twelve + small bases
+540,15,2 3 5,sieve/twelve + small bases
+541,541,541,sieve/matched
+542,271,2 271,sieve/twelve + small bases
+543,543,3 181,sieve/matched
+544,17,2 17,sieve/twelve + small bases
+545,545,5 109,sieve/matched
+546,273,2 3 7 13,sieve/twelve + small bases
+547,547,547,sieve/matched
+548,137,2 137,sieve/twelve + small bases
+549,183,3 61,sieve/twelve + small bases
+550,55,2 5 11,sieve/twelve + small bases
+551,551,19 29,sieve/matched
+552,69,2 3 23,sieve/twelve + small bases
+553,553,7 79,sieve/matched
+554,277,2 277,sieve/twelve + small bases
+555,555,3 5 37,sieve/matched
+556,139,2 139,sieve/twelve + small bases
+557,557,557,sieve/matched
+558,93,2 3 31,sieve/twelve + small bases
+559,559,13 43,sieve/matched
+560,35,2 5 7,sieve/twelve + small bases
+561,561,3 11 17,sieve/matched
+562,281,2 281,sieve/twelve + small bases
+563,563,563,sieve/matched
+564,141,2 3 47,sieve/twelve + small bases
+565,565,5 113,sieve/matched
+566,283,2 283,sieve/twelve + small bases
+567,21,3 7,sieve/twelve + small bases
+568,71,2 71,sieve/twelve + small bases
+569,569,569,sieve/matched
+570,285,2 3 5 19,sieve/twelve + small bases
+571,571,571,sieve/matched
+572,143,2 11 13,sieve/twelve + small bases
+573,573,3 191,sieve/matched
+574,287,2 7 41,sieve/twelve + small bases
+575,115,5 23,sieve/twelve + small bases
+576,3,2 3,sieve/twelve + small bases
+577,577,577,sieve/matched
+578,17,2 17,sieve/twelve + small bases
+579,579,3 193,sieve/matched
+580,145,2 5 29,sieve/twelve + small bases
+581,581,7 83,sieve/matched
+582,291,2 3 97,sieve/twelve + small bases
+583,583,11 53,sieve/matched
+584,73,2 73,sieve/twelve + small bases
+585,195,3 5 13,sieve/twelve + small bases
+586,293,2 293,sieve/twelve + small bases
+587,587,587,sieve/matched
+588,21,2 3 7,sieve/twelve + small bases
+589,589,19 31,sieve/matched
+590,295,2 5 59,sieve/twelve + small bases
+591,591,3 197,sieve/matched
+592,37,2 37,sieve/twelve + small bases
+593,593,593,sieve/matched
+594,33,2 3 11,sieve/twelve + small bases
+595,595,5 7 17,sieve/matched
+596,149,2 149,sieve/twelve + small bases
+597,597,3 199,sieve/matched
+598,299,2 13 23,sieve/twelve + small bases
+599,599,599,sieve/matched
+600,15,2 3 5,sieve/twelve + small bases
+601,601,601,sieve/matched
+602,301,2 7 43,sieve/twelve + small bases
+603,201,3 67,sieve/twelve + small bases
+604,151,2 151,sieve/twelve + small bases
+605,55,5 11,sieve/twelve + small bases
+606,303,2 3 101,sieve/twelve + small bases
+607,607,607,twist-exclusion
+608,19,2 19,sieve/twelve + small bases
+609,609,3 7 29,twist-exclusion
+610,305,2 5 61,sieve/twelve + small bases
+611,611,13 47,twist-exclusion
+612,51,2 3 17,sieve/twelve + small bases
+613,613,613,twist-exclusion
+614,307,2 307,sieve/twelve + small bases
+615,615,3 5 41,twist-exclusion
+616,77,2 7 11,sieve/twelve + small bases
+617,617,617,twist-exclusion
+618,309,2 3 103,sieve/twelve + small bases
+619,619,619,twist-exclusion
+620,155,2 5 31,sieve/twelve + small bases
+621,69,3 23,sieve/twelve + small bases
+622,311,2 311,sieve/twelve + small bases
+623,623,7 89,twist-exclusion
+624,39,2 3 13,sieve/twelve + small bases
+625,5,5,sieve/twelve + small bases
+626,313,2 313,sieve/twelve + small bases
+627,627,3 11 19,twist-exclusion
+628,157,2 157,sieve/twelve + small bases
+629,629,17 37,twist-exclusion
+630,105,2 3 5 7,sieve/twelve + small bases
+631,631,631,twist-exclusion
+632,79,2 79,sieve/twelve + small bases
+633,633,3 211,twist-exclusion
+634,317,2 317,sieve/twelve + small bases
+635,635,5 127,twist-exclusion
+636,159,2 3 53,sieve/twelve + small bases
+637,91,7 13,sieve/twelve + small bases
+638,319,2 11 29,sieve/twelve + small bases
+639,213,3 71,sieve/twelve + small bases
+640,5,2 5,sieve/twelve + small bases
+641,641,641,twist-exclusion
+642,321,2 3 107,sieve/twelve + small bases
+643,643,643,twist-exclusion
+644,161,2 7 23,sieve/twelve + small bases
+645,645,3 5 43,twist-exclusion
+646,323,2 17 19,sieve/twelve + small bases
+647,647,647,twist-exclusion
+648,3,2 3,sieve/twelve + small bases
+649,649,11 59,twist-exclusion
+650,65,2 5 13,sieve/twelve + small bases
+651,651,3 7 31,twist-exclusion
+652,163,2 163,sieve/twelve + small bases
+653,653,653,twist-exclusion
+654,327,2 3 109,sieve/twelve + small bases
+655,655,5 131,twist-exclusion
+656,41,2 41,sieve/twelve + small bases
+657,219,3 73,sieve/twelve + small bases
+658,329,2 7 47,sieve/twelve + small bases
+659,659,659,twist-exclusion
+660,165,2 3 5 11,sieve/twelve + small bases
+661,661,661,twist-exclusion
+662,331,2 331,sieve/twelve + small bases
+663,663,3 13 17,twist-exclusion
+664,83,2 83,sieve/twelve + small bases
+665,665,5 7 19,twist-exclusion
+666,111,2 3 37,sieve/twelve + small bases
+667,667,23 29,twist-exclusion
+668,167,2 167,sieve/twelve + small bases
+669,669,3 223,twist-exclusion
+670,335,2 5 67,sieve/twelve + small bases
+671,671,11 61,twist-exclusion
+672,21,2 3 7,sieve/twelve + small bases
+673,673,673,twist-exclusion
+674,337,2 337,sieve/twelve + small bases
+675,15,3 5,sieve/twelve + small bases
+676,13,2 13,sieve/twelve + small bases
+677,677,677,twist-exclusion
+678,339,2 3 113,sieve/twelve + small bases
+679,679,7 97,unresolved here
+680,85,2 5 17,sieve/twelve + small bases
+681,681,3 227,two quartet tests
+682,341,2 11 31,sieve/twelve + small bases
+683,683,683,two quartet tests
+684,57,2 3 19,sieve/twelve + small bases
+685,685,5 137,two quartet tests
+686,7,2 7,sieve/twelve + small bases
+687,687,3 229,two quartet tests
+688,43,2 43,sieve/twelve + small bases
+689,689,13 53,unresolved here
+690,345,2 3 5 23,sieve/twelve + small bases
+691,691,691,two quartet tests
+692,173,2 173,sieve/twelve + small bases
+693,231,3 7 11,sieve/twelve + small bases
+694,347,2 347,sieve/twelve + small bases
+695,695,5 139,two quartet tests
+696,87,2 3 29,sieve/twelve + small bases
+697,697,17 41,two quartet tests
+698,349,2 349,sieve/twelve + small bases
+699,699,3 233,two quartet tests
+700,35,2 5 7,sieve/twelve + small bases
+701,701,701,two quartet tests
+702,39,2 3 13,sieve/twelve + small bases
+703,703,19 37,unresolved here
+704,11,2 11,sieve/twelve + small bases
+705,705,3 5 47,two quartet tests
+706,353,2 353,sieve/twelve + small bases
+707,707,7 101,two quartet tests
+708,177,2 3 59,sieve/twelve + small bases
+709,709,709,cubic-transfer
+710,355,2 5 71,sieve/twelve + small bases
+711,237,3 79,sieve/twelve + small bases
+712,89,2 89,sieve/twelve + small bases
+713,713,23 31,two quartet tests
+714,357,2 3 7 17,sieve/twelve + small bases
+715,715,5 11 13,two quartet tests
+716,179,2 179,sieve/twelve + small bases
+717,717,3 239,two quartet tests
+718,359,2 359,sieve/twelve + small bases
+719,719,719,two quartet tests
+720,15,2 3 5,sieve/twelve + small bases
+721,721,7 103,two quartet tests
+722,19,2 19,sieve/twelve + small bases
+723,723,3 241,two quartet tests
+724,181,2 181,sieve/twelve + small bases
+725,145,5 29,sieve/twelve + small bases
+726,33,2 3 11,sieve/twelve + small bases
+727,727,727,two quartet tests
+728,91,2 7 13,sieve/twelve + small bases
+729,3,3,sieve/twelve + small bases
+730,365,2 5 73,sieve/twelve + small bases
+731,731,17 43,two quartet tests
+732,183,2 3 61,sieve/twelve + small bases
+733,733,733,two quartet tests
+734,367,2 367,sieve/twelve + small bases
+735,105,3 5 7,sieve/twelve + small bases
+736,23,2 23,sieve/twelve + small bases
+737,737,11 67,two quartet tests
+738,123,2 3 41,sieve/twelve + small bases
+739,739,739,two quartet tests
+740,185,2 5 37,sieve/twelve + small bases
+741,741,3 13 19,unresolved here
+742,371,2 7 53,sieve/twelve + small bases
+743,743,743,two quartet tests
+744,93,2 3 31,sieve/twelve + small bases
+745,745,5 149,unresolved here
+746,373,2 373,sieve/twelve + small bases
+747,249,3 83,sieve/twelve + small bases
+748,187,2 11 17,sieve/twelve + small bases
+749,749,7 107,two quartet tests
+750,15,2 3 5,sieve/twelve + small bases
+751,751,751,two quartet tests
+752,47,2 47,sieve/twelve + small bases
+753,753,3 251,two quartet tests
+754,377,2 13 29,sieve/twelve + small bases
+755,755,5 151,two quartet tests
+756,21,2 3 7,sieve/twelve + small bases
+757,757,757,two quartet tests
+758,379,2 379,sieve/twelve + small bases
+759,759,3 11 23,two quartet tests
+760,95,2 5 19,sieve/twelve + small bases
+761,761,761,two quartet tests
+762,381,2 3 127,sieve/twelve + small bases
+763,763,7 109,unresolved here
+764,191,2 191,sieve/twelve + small bases
+765,255,3 5 17,sieve/twelve + small bases
+766,383,2 383,sieve/twelve + small bases
+767,767,13 59,two quartet tests
+768,3,2 3,sieve/twelve + small bases
+769,769,769,two quartet tests
+770,385,2 5 7 11,sieve/twelve + small bases
+771,771,3 257,two quartet tests
+772,193,2 193,sieve/twelve + small bases
+773,773,773,two quartet tests
+774,129,2 3 43,sieve/twelve + small bases
+775,155,5 31,sieve/twelve + small bases
+776,97,2 97,sieve/twelve + small bases
+777,777,3 7 37,unresolved here
+778,389,2 389,sieve/twelve + small bases
+779,779,19 41,two quartet tests
+780,195,2 3 5 13,sieve/twelve + small bases
+781,781,11 71,two quartet tests
+782,391,2 17 23,sieve/twelve + small bases
+783,87,3 29,sieve/twelve + small bases
+784,7,2 7,sieve/twelve + small bases
+785,785,5 157,two quartet tests
+786,393,2 3 131,sieve/twelve + small bases
+787,787,787,two quartet tests
+788,197,2 197,sieve/twelve + small bases
+789,789,3 263,two quartet tests
+790,395,2 5 79,sieve/twelve + small bases
+791,791,7 113,two quartet tests
+792,33,2 3 11,sieve/twelve + small bases
+793,793,13 61,unresolved here
+794,397,2 397,sieve/twelve + small bases
+795,795,3 5 53,two quartet tests
+796,199,2 199,sieve/twelve + small bases
+797,797,797,two quartet tests
+798,399,2 3 7 19,sieve/twelve + small bases
+799,799,17 47,two quartet tests
+800,5,2 5,sieve/twelve + small bases
+801,267,3 89,sieve/twelve + small bases
+802,401,2 401,sieve/twelve + small bases
+803,803,11 73,two quartet tests
+804,201,2 3 67,sieve/twelve + small bases
+805,805,5 7 23,two quartet tests
+806,403,2 13 31,sieve/twelve + small bases
+807,807,3 269,two quartet tests
+808,101,2 101,sieve/twelve + small bases
+809,809,809,two quartet tests
+810,15,2 3 5,sieve/twelve + small bases
+811,811,811,two quartet tests
+812,203,2 7 29,sieve/twelve + small bases
+813,813,3 271,unresolved here
+814,407,2 11 37,sieve/twelve + small bases
+815,815,5 163,unresolved here
+816,51,2 3 17,sieve/twelve + small bases
+817,817,19 43,two quartet tests
+818,409,2 409,sieve/twelve + small bases
+819,273,3 7 13,sieve/twelve + small bases
+820,205,2 5 41,sieve/twelve + small bases
+821,821,821,two quartet tests
+822,411,2 3 137,sieve/twelve + small bases
+823,823,823,two quartet tests
+824,103,2 103,sieve/twelve + small bases
+825,165,3 5 11,sieve/twelve + small bases
+826,413,2 7 59,sieve/twelve + small bases
+827,827,827,unresolved here
+828,69,2 3 23,sieve/twelve + small bases
+829,829,829,two quartet tests
+830,415,2 5 83,sieve/twelve + small bases
+831,831,3 277,unresolved here
+832,13,2 13,sieve/twelve + small bases
+833,119,7 17,sieve/twelve + small bases
+834,417,2 3 139,sieve/twelve + small bases
+835,835,5 167,two quartet tests
+836,209,2 11 19,sieve/twelve + small bases
+837,93,3 31,sieve/twelve + small bases
+838,419,2 419,sieve/twelve + small bases
+839,839,839,two quartet tests
+840,105,2 3 5 7,sieve/twelve + small bases
+841,29,29,sieve/twelve + small bases
+842,421,2 421,sieve/twelve + small bases
+843,843,3 281,two quartet tests
+844,211,2 211,sieve/twelve + small bases
+845,65,5 13,sieve/twelve + small bases
+846,141,2 3 47,sieve/twelve + small bases
+847,77,7 11,sieve/twelve + small bases
+848,53,2 53,sieve/twelve + small bases
+849,849,3 283,two quartet tests
+850,85,2 5 17,sieve/twelve + small bases
+851,851,23 37,two quartet tests
+852,213,2 3 71,sieve/twelve + small bases
+853,853,853,cubic-transfer
+854,427,2 7 61,sieve/twelve + small bases
+855,285,3 5 19,sieve/twelve + small bases
+856,107,2 107,sieve/twelve + small bases
+857,857,857,two quartet tests
+858,429,2 3 11 13,sieve/twelve + small bases
+859,859,859,two quartet tests
+860,215,2 5 43,sieve/twelve + small bases
+861,861,3 7 41,two quartet tests
+862,431,2 431,sieve/twelve + small bases
+863,863,863,two quartet tests
+864,3,2 3,sieve/twelve + small bases
+865,865,5 173,two quartet tests
+866,433,2 433,sieve/twelve + small bases
+867,51,3 17,sieve/twelve + small bases
+868,217,2 7 31,sieve/twelve + small bases
+869,869,11 79,two quartet tests
+870,435,2 3 5 29,sieve/twelve + small bases
+871,871,13 67,two quartet tests
+872,109,2 109,sieve/twelve + small bases
+873,291,3 97,sieve/twelve + small bases
+874,437,2 19 23,sieve/twelve + small bases
+875,35,5 7,sieve/twelve + small bases
+876,219,2 3 73,sieve/twelve + small bases
+877,877,877,two quartet tests
+878,439,2 439,sieve/twelve + small bases
+879,879,3 293,two quartet tests
+880,55,2 5 11,sieve/twelve + small bases
+881,881,881,two quartet tests
+882,21,2 3 7,sieve/twelve + small bases
+883,883,883,two quartet tests
+884,221,2 13 17,sieve/twelve + small bases
+885,885,3 5 59,two quartet tests
+886,443,2 443,sieve/twelve + small bases
+887,887,887,two quartet tests
+888,111,2 3 37,sieve/twelve + small bases
+889,889,7 127,two quartet tests
+890,445,2 5 89,sieve/twelve + small bases
+891,33,3 11,sieve/twelve + small bases
+892,223,2 223,sieve/twelve + small bases
+893,893,19 47,two quartet tests
+894,447,2 3 149,sieve/twelve + small bases
+895,895,5 179,two quartet tests
+896,7,2 7,sieve/twelve + small bases
+897,897,3 13 23,unresolved here
+898,449,2 449,sieve/twelve + small bases
+899,899,29 31,two quartet tests
+900,15,2 3 5,sieve/twelve + small bases
+901,901,17 53,unresolved here
+902,451,2 11 41,sieve/twelve + small bases
+903,903,3 7 43,unresolved here
+904,113,2 113,sieve/twelve + small bases
+905,905,5 181,unresolved here
+906,453,2 3 151,sieve/twelve + small bases
+907,907,907,two quartet tests
+908,227,2 227,sieve/twelve + small bases
+909,303,3 101,sieve/twelve + small bases
+910,455,2 5 7 13,sieve/twelve + small bases
+911,911,911,two quartet tests
+912,57,2 3 19,sieve/twelve + small bases
+913,913,11 83,two quartet tests
+914,457,2 457,sieve/twelve + small bases
+915,915,3 5 61,unresolved here
+916,229,2 229,sieve/twelve + small bases
+917,917,7 131,two quartet tests
+918,51,2 3 17,sieve/twelve + small bases
+919,919,919,two quartet tests
+920,115,2 5 23,sieve/twelve + small bases
+921,921,3 307,unresolved here
+922,461,2 461,sieve/twelve + small bases
+923,923,13 71,two quartet tests
+924,231,2 3 7 11,sieve/twelve + small bases
+925,185,5 37,sieve/twelve + small bases
+926,463,2 463,sieve/twelve + small bases
+927,309,3 103,sieve/twelve + small bases
+928,29,2 29,sieve/twelve + small bases
+929,929,929,two quartet tests
+930,465,2 3 5 31,sieve/twelve + small bases
+931,133,7 19,sieve/twelve + small bases
+932,233,2 233,sieve/twelve + small bases
+933,933,3 311,two quartet tests
+934,467,2 467,sieve/twelve + small bases
+935,935,5 11 17,two quartet tests
+936,39,2 3 13,sieve/twelve + small bases
+937,937,937,orbit-937
+938,469,2 7 67,sieve/twelve + small bases
+939,939,3 313,two quartet tests
+940,235,2 5 47,sieve/twelve + small bases
+941,941,941,unresolved here
+942,471,2 3 157,sieve/twelve + small bases
+943,943,23 41,two quartet tests
+944,59,2 59,sieve/twelve + small bases
+945,105,3 5 7,sieve/twelve + small bases
+946,473,2 11 43,sieve/twelve + small bases
+947,947,947,two quartet tests
+948,237,2 3 79,sieve/twelve + small bases
+949,949,13 73,unresolved here
+950,95,2 5 19,sieve/twelve + small bases
+951,951,3 317,two quartet tests
+952,119,2 7 17,sieve/twelve + small bases
+953,953,953,two quartet tests
+954,159,2 3 53,sieve/twelve + small bases
+955,955,5 191,two quartet tests
+956,239,2 239,sieve/twelve + small bases
+957,957,3 11 29,two quartet tests
+958,479,2 479,sieve/twelve + small bases
+959,959,7 137,two quartet tests
+960,15,2 3 5,sieve/twelve + small bases
+961,31,31,sieve/twelve + small bases
+962,481,2 13 37,sieve/twelve + small bases
+963,321,3 107,sieve/twelve + small bases
+964,241,2 241,sieve/twelve + small bases
+965,965,5 193,two quartet tests
+966,483,2 3 7 23,sieve/twelve + small bases
+967,967,967,two quartet tests
+968,11,2 11,sieve/twelve + small bases
+969,969,3 17 19,two quartet tests
+970,485,2 5 97,sieve/twelve + small bases
+971,971,971,two quartet tests
+972,3,2 3,sieve/twelve + small bases
+973,973,7 139,two quartet tests
+974,487,2 487,sieve/twelve + small bases
+975,195,3 5 13,sieve/twelve + small bases
+976,61,2 61,sieve/twelve + small bases
+977,977,977,two quartet tests
+978,489,2 3 163,sieve/twelve + small bases
+979,979,11 89,two quartet tests
+980,35,2 5 7,sieve/twelve + small bases
+981,327,3 109,sieve/twelve + small bases
+982,491,2 491,sieve/twelve + small bases
+983,983,983,two quartet tests
+984,123,2 3 41,sieve/twelve + small bases
+985,985,5 197,two quartet tests
+986,493,2 17 29,sieve/twelve + small bases
+987,987,3 7 47,two quartet tests
+988,247,2 13 19,sieve/twelve + small bases
+989,989,23 43,two quartet tests
+990,165,2 3 5 11,sieve/twelve + small bases
+991,991,991,two quartet tests
+992,31,2 31,sieve/twelve + small bases
+993,993,3 331,two quartet tests
+994,497,2 7 71,sieve/twelve + small bases
+995,995,5 199,unresolved here
+996,249,2 3 83,sieve/twelve + small bases
+997,997,997,two quartet tests
+998,499,2 499,sieve/twelve + small bases
+999,111,3 37,sieve/twelve + small bases
+1000,5,2 5,sieve/twelve + small bases

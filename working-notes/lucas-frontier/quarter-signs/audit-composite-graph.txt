@@ -1,0 +1,4 @@
+N f r blocked polynomial eta 16385 14 448 284 16427 9
+center unrestricted available None 448 448
+center unrestricted available 0 448 448
+center unrestricted available 1 448 448

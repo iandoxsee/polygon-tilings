@@ -1,0 +1,64 @@
+41 f,r 10 2 defect 0 period 1 orbit 5
+center 0 failed/total 1 16 tile misses 1 chosen 10 old/new excess 6 1
+   residue case 0 rank 1
+   residue case 2 rank 2
+center -1 failed/total 2 16 tile misses 1 chosen 11 old/new excess 5 0
+   residue case 3 rank 2
+center 1 failed/total 0 16 tile misses 0 chosen 9 old/new excess 7 0
+   residue case 3 rank 2
+113 f,r 14 4 defect 3 period 7 orbit 1
+center 0 failed/total 7 52 tile misses 4 chosen 33 old/new excess 17 1
+   residue case 0 rank 3
+   residue case 2 rank 4
+center -1 failed/total 6 52 tile misses 3 chosen 29 old/new excess 21 0
+   residue case 3 rank 4
+center 1 failed/total 3 52 tile misses 2 chosen 34 old/new excess 17 0
+   residue case 3 rank 4
+137 f,r 34 2 defect 0 period 1 orbit 17
+center 0 failed/total 0 64 tile misses 0 chosen 33 old/new excess 31 0
+   residue case 0 rank 1
+   residue case 2 rank 2
+center -1 failed/total 0 64 tile misses 0 chosen 33 old/new excess 31 0
+   residue case 3 rank 2
+center 1 failed/total 0 64 tile misses 0 chosen 33 old/new excess 31 0
+   residue case 3 rank 2
+521 f,r 130 2 defect 0 period 1 orbit 65
+center 0 failed/total 0 256 tile misses 0 chosen 129 old/new excess 127 0
+   residue case 0 rank 1
+   residue case 2 rank 2
+center -1 failed/total 0 256 tile misses 0 chosen 129 old/new excess 127 0
+   residue case 3 rank 2
+center 1 failed/total 0 256 tile misses 0 chosen 129 old/new excess 127 0
+   residue case 3 rank 2
+953 f,r 34 14 defect 3 period 1 orbit 17
+center 0 failed/total 0 472 tile misses 0 chosen 237 old/new excess 223 0
+   residue case 0 rank 13
+   residue case 2 rank 14
+center -1 failed/total 0 472 tile misses 0 chosen 237 old/new excess 223 0
+   residue case 3 rank 14
+center 1 failed/total 0 472 tile misses 0 chosen 237 old/new excess 223 0
+   residue case 3 rank 14
+1601 f,r 200 4 defect 0 period 1 orbit 50
+center 0 failed/total 0 796 tile misses 0 chosen 399 old/new excess 395 0
+   residue case 0 rank 3
+   residue case 2 rank 4
+center -1 failed/total 0 796 tile misses 0 chosen 399 old/new excess 395 0
+   residue case 3 rank 4
+center 1 failed/total 0 796 tile misses 0 chosen 399 old/new excess 395 0
+   residue case 3 rank 4
+1889 f,r 236 4 defect 0 period 1 orbit 59
+center 0 failed/total 0 940 tile misses 0 chosen 471 old/new excess 467 0
+   residue case 0 rank 3
+   residue case 2 rank 4
+center -1 failed/total 0 940 tile misses 0 chosen 471 old/new excess 467 0
+   residue case 3 rank 4
+center 1 failed/total 0 940 tile misses 0 chosen 471 old/new excess 467 0
+   residue case 3 rank 4
+2297 f,r 574 2 defect 3 period 7 orbit 41
+center 0 failed/total 0 1144 tile misses 0 chosen 573 old/new excess 571 0
+   residue case 0 rank 1
+   residue case 2 rank 2
+center -1 failed/total 0 1144 tile misses 0 chosen 573 old/new excess 571 0
+   residue case 3 rank 2
+center 1 failed/total 0 1144 tile misses 0 chosen 573 old/new excess 571 0
+   residue case 3 rank 2

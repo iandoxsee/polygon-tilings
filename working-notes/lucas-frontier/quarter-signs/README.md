@@ -2,6 +2,14 @@
 
 [Research report](parallel.md) · [Check log](parallel-checks.txt) · [Lucas frontier](../README.md)
 
+## Using both terminal coordinates
+
+[Two-step theorem](two-step.md) · [Index census](index-census.md) · [Offline map](index-map.html) · [Projected classes](projected-star.md) · [Composite rank](composite-graph.md) · [Lean checks](two-step-checks.txt) · [Kernel replay](two-step-kernel.txt)
+
+With two fixed anchors, an accepted quartet on $c,4c$ now controls the middle label $2c$ as well. For even doubling order at least ten, a prescribed schedule with one test per two spectators suffices if the arithmetic and sign hypotheses hold and the paired rank is positive. Universal success of the sign tests remains open.
+
+The [census](index-census.csv) counts 949 of 970 indices from 31 through 1,000 using the all-coefficient paper arguments. The [cubic norm](cubic-transfer.md) and [projected orbit calculation](index-census.md#the-extra-calculation-at-937) recover three stops in the ordinary quartet test. The first gap remains 679.
+
 ## Joining sign tests to force a terminal obstruction
 
 [Graph theorem](sign-graph.md) · [Deficient unit ranks](unit-defect-progress.md) · [Composite pairs](composite-pairs.md) · [Graph audit](audit-sign-graph.txt) · [Lean checks](sign-graph-checks.txt) · [Kernel replay](sign-graph-kernel.txt)
