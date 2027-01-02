@@ -2,6 +2,12 @@
 
 [Research report](parallel.md) · [Check log](parallel-checks.txt) · [Lucas frontier](../README.md)
 
+## A uniform simple-prime theorem with a smaller height bound
+
+[Theorem and proof guide](scale38.md) · [Lean endpoint](Scale38.lean) · [Exact size comparisons](DoubleLog38.lean) · [Checks](scale38-checks.txt)
+
+For every admissible integer Lucas pair, every $n$ with $\log\log n\ge 10^{1032}+77$ has an odd primitive prime divisor of multiplicity one. The digit count of the new cutoff has 1,032 decimal digits, down from 29,882. The proof combines a triangular count, a sharper radical estimate and a smaller transport construction. Whether every $n>30$ has an odd-multiplicity witness remains open.
+
 ## A smaller uniform cutoff
 
 [Proof and estimates](scale37.md) · [Lean endpoint](Scale37.lean) · [Integer comparisons](Tower37.lean) · [Checks](scale37-checks.txt)

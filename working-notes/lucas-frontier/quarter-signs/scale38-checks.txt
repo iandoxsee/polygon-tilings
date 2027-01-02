@@ -1,0 +1,157 @@
+OpenAI math a2bbc6fd79ca59f967fa6599169d1e688ca75185
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+Verified 125 generated Lean sources.
+Checked 125 failed set() blocked 0
+Also compiled DoubleLog38 and Scale38. All sources match a fresh driver preparation.
+'Granville.DoubleLog38.bracket' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.DoubleLog38.decimalBounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Scale38.budgetMinimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Scale38.recurrence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Scale38.doubleExp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Scale38.heightFloor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.PriceReview.oddTail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.PriceReview.setup_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAI.NumberTheory.ABC.Count.auxBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.PriceReview.unavoidable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.PriceReview.saving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.PriceReview.setup_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.PriceReview.exceptionWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.PriceReview.sharpTail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.PriceReview.oddTail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.PriceReview.aboveThirty_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAI.NumberTheory.Lucas.heightCriterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LucasTail.Probe.groupAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LucasTail.Probe.saves' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Signed packing, variance, radical and exponent budgets passed.
+Digits of the digit count: 29882 before, 1032 now.
+
+Grouped LeanChecker replayFromImports
+replayed Cut38.EffectiveAssembly
+replayed Cut38.FamilySweep
+replayed Cut38.LucasPrice.Cost.Data
+replayed Cut38.LucasPrice.Cost.DataBasic
+replayed Cut38.LucasPrice.Cost.FinalAssembly
+replayed Cut38.LucasPrice.Cost.FinalNumbers
+replayed Cut38.LucasPrice.Cost.FinalSelect
+replayed Cut38.LucasPrice.Cost.Main
+replayed Cut38.LucasPrice.Cost.MarkedResult
+replayed Cut38.LucasPrice.Cost.MarkedSpec
+replayed Cut38.LucasPrice.Cost.RestoreResult
+replayed Cut38.LucasPrice.Cost.RestoreSpec
+replayed Cut38.LucasPrice.Cost.Stack
+replayed Cut38.LucasPrice.Cost.StackBoundApply
+replayed Cut38.LucasPrice.Cost.StackBoundInterface
+replayed Cut38.LucasPrice.Cost.TailResult
+replayed Cut38.LucasPrice.Cost.TailSpec
+replayed Cut38.LucasPrice.Effective.Controlled
+replayed Cut38.LucasPrice.Effective.Price.Budget
+replayed Cut38.LucasPrice.Effective.Price.Obstruction
+replayed Cut38.LucasPrice.Effective.Price.RepeatedTarget
+replayed Cut38.NestedPads
+replayed Cut38.OAI.NumberTheory.ABC.Assembly.Estimates
+replayed Cut38.OAI.NumberTheory.ABC.Assembly.Plan
+replayed Cut38.OAI.NumberTheory.ABC.Assembly.Setup
+replayed Cut38.OAI.NumberTheory.ABC.Cost.Copy
+replayed Cut38.OAI.NumberTheory.ABC.Cost.Geometry
+replayed Cut38.OAI.NumberTheory.ABC.Cost.Scene
+replayed Cut38.OAI.NumberTheory.ABC.Cost.TailRectangle
+replayed Cut38.OAI.NumberTheory.ABC.Count.Concentration
+replayed Cut38.OAI.NumberTheory.ABC.Count.Encoding
+replayed Cut38.OAI.NumberTheory.ABC.Count.Pull
+replayed Cut38.OAI.NumberTheory.ABC.Count.PullBounds
+replayed Cut38.OAI.NumberTheory.ABC.Count.Statement
+replayed Cut38.OAI.NumberTheory.ABC.Effective.Bounds
+replayed Cut38.OAI.NumberTheory.ABC.Effective.Fold.BoxExpansion
+replayed Cut38.OAI.NumberTheory.ABC.Effective.Fold.BoxScales
+replayed Cut38.OAI.NumberTheory.ABC.Effective.Fold.CongruenceBridge
+replayed Cut38.OAI.NumberTheory.ABC.Effective.Fold.ElementaryMove
+replayed Cut38.OAI.NumberTheory.ABC.Effective.Fold.Encoding
+replayed Cut38.OAI.NumberTheory.ABC.Effective.Fold.ExpansionBounds
+replayed Cut38.OAI.NumberTheory.ABC.Effective.Fold.IntegralWord
+replayed Cut38.OAI.NumberTheory.ABC.Effective.Fold.PaddedPath
+replayed Cut38.OAI.NumberTheory.ABC.Effective.Fold.Padding
+replayed Cut38.OAI.NumberTheory.ABC.Effective.Fold.SmallMasks
+replayed Cut38.OAI.NumberTheory.ABC.Effective.Line.DegreeBound
+replayed Cut38.OAI.NumberTheory.ABC.Effective.Line.DegreeRestoration
+replayed Cut38.OAI.NumberTheory.ABC.Effective.Line.DirectionalLoss
+replayed Cut38.OAI.NumberTheory.ABC.Effective.Line.Statement
+replayed Cut38.OAI.NumberTheory.ABC.Effective.Params
+replayed Cut38.OAI.NumberTheory.ABC.Effective.Primes
+replayed Cut38.OAI.NumberTheory.ABC.Probes
+replayed Cut38.OAI.NumberTheory.ABC.Rational.Base
+replayed Cut38.OAI.NumberTheory.ABC.Rational.BaseBounds
+replayed Cut38.OAI.NumberTheory.ABC.Rational.Probe
+replayed Cut38.OAI.NumberTheory.ABC.Rational.ProbesCodes
+replayed Cut38.OAI.NumberTheory.ABC.Rational.ProbesDimensions
+replayed Cut38.OAI.NumberTheory.ABC.Rational.ProbesDivisor
+replayed Cut38.OAI.NumberTheory.ABC.Rational.Representatives
+replayed Cut38.OAI.NumberTheory.ABC.Rational.ResidualLemma
+replayed Cut38.OAI.NumberTheory.ABC.Residual.Budget
+replayed Cut38.OAI.NumberTheory.ABC.Residual.Extract
+replayed Cut38.OAI.NumberTheory.ABC.Scale
+replayed Cut38.OAI.NumberTheory.ABC.ScaleBounds
+replayed Cut38.OAI.NumberTheory.ABC.ScaleLogs
+replayed Cut38.OAI.NumberTheory.ABC.ScalePower
+replayed Cut38.OAI.NumberTheory.ABC.Seed
+replayed Cut38.OAI.NumberTheory.ABC.Vanishing.Bounds
+replayed Cut38.OAI.NumberTheory.ABC.Vanishing.Extract
+replayed Cut38.OAI.NumberTheory.ABC.Vanishing.Stability
+replayed Cut38.OAI.NumberTheory.ABC.Vanishing.Statement
+replayed Cut38.OAI.NumberTheory.Vojta.Unbounded.LinearForms.FiniteObstruction.ErrorBounds
+replayed Cut38.OAI.NumberTheory.Vojta.Unbounded.LinearForms.FiniteObstruction.Lists
+replayed Cut38.OAI.NumberTheory.Vojta.Unbounded.LinearForms.FiniteObstruction.MatchedScales
+replayed Cut38.OAI.NumberTheory.Vojta.Unbounded.LinearForms.FiniteObstruction.TwoStageTransport
+replayed Cut38.PaletteAudit
+replayed Cut38.ProbeSaving
+replayed Cut38.VariableRepair
+replayed Cut38.BuildRoute
+replayed Cut38.EffectiveLucas
+replayed Cut38.ExplicitScale
+replayed Cut38.ExplicitSplit
+replayed Cut38.FieldBudget
+replayed Cut38.FoldedTurn
+replayed Cut38.GroupedIdeals
+replayed Cut38.HeightCriterion
+replayed Cut38.IntegralCertificates
+replayed Cut38.IntegralNetwork
+replayed Cut38.IntegralReplacement
+replayed Cut38.OAI.NumberTheory.ABC.Count.Main
+replayed Cut38.OAI.NumberTheory.ABC.Count.Recipe
+replayed Cut38.OAI.NumberTheory.ABC.Effective.Line.Denominator
+replayed Cut38.OAI.NumberTheory.ABC.Effective.Line.Nonvanishing
+replayed Cut38.OAI.NumberTheory.ABC.Effective.Line.Specialization
+replayed Cut38.OAI.NumberTheory.ABC.Effective.Rational.Certificates
+replayed Cut38.OAI.NumberTheory.ABC.Effective.Rational.Replacement
+replayed Cut38.OAI.NumberTheory.ABC.Rational.Agreement
+replayed Cut38.OAI.NumberTheory.ABC.Rational.ProbesRecord
+replayed Cut38.OAI.NumberTheory.ABC.Rational.Residual
+replayed Cut38.OAI.NumberTheory.ABC.Rational.ResidualBounds
+replayed Cut38.PanelLeak
+replayed Cut38.ProbeDigits
+replayed Cut38.RouteEstimates
+replayed Cut38.WideGrid
+replayed Cut38.ArchProfile
+replayed Cut38.AxisLucas
+replayed Cut38.ClearIdeal
+replayed Cut38.CloseTransport
+replayed Cut38.FactorInputs
+replayed Cut38.FactorLengths
+replayed Cut38.LucasEncoding
+replayed Cut38.LucasRounding
+replayed Cut38.PanelSize
+replayed Cut38.PriceBounds
+replayed Cut38.PriceReduction
+replayed Cut38.ResidualIntegral
+replayed Cut38.TargetFactors
+replayed Cut38.TransportBudget
+replayed Cut38.WeightedIdeal
+replayed Cut38.AboveThirty
+replayed Cut38.EffectiveGranville
+replayed Cut38.ExceptionWindow
+replayed Cut38.HeightWindow
+replayed Cut38.JoinFactors
+replayed Cut38.PriceReview
+replayed DoubleLog38
+replayed Scale38
+Passed kernel replay for all 127 modules.
