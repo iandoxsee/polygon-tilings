@@ -1,0 +1,11 @@
+All 197 trace spans checked by enumeration
+197 None [(None, 'zero'), (2, 'zero'), (163, []), (195, 'zero')]
+197 -1 [(196, 'zero')]
+197 1 [(1, 'zero'), (102, [0])]
+239 None [(None, 'zero'), (2, 'zero'), (237, 'zero')]
+239 -1 [(238, 'zero')]
+239 1 [(1, 'zero'), (205, [1])]
+cut 0 [0, 3528]
+cut 1176 [1176]
+cut 2352 [2352]
+Q = 2 mod 4: no cuts

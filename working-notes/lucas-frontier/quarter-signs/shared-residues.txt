@@ -1,0 +1,19 @@
+8729 cut test 0 last multiplier 2910
+8729 cut test 1 last multiplier 795
+8729 cut test -1 last multiplier 2185
+8729 cut test 2 last multiplier 6
+unit residues 29 [1, 28, 28]
+unit residues 43 [1, 1, 42]
+29 [10, 13, 18, 155]
+43 [50, 146]
+197 None [(None, '0x0'), (2, '0x0'), (163, '0x33ccff'), (195, '0x0')]
+197 -1 [(196, '0x0')]
+197 1 [(1, '0x0'), (102, '0x3c3c')]
+prime 197 detector 0xffff stride 0xffff required shift 0
+29 [154, 170, 176, 216]
+43 [112, 126]
+239 None [(None, '0x0'), (2, '0x0'), (237, '0x0')]
+239 -1 [(238, '0x0')]
+239 1 [(1, '0x0'), (205, '0xf0f')]
+prime 239 detector 0xff00ff stride 0xffff required shift 1
+No common nonzero class

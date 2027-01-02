@@ -1,0 +1,13 @@
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+'Granville.SharedResidues.inertia_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.SharedResidues.involution' depends on axioms: [propext]
+'Granville.SharedResidues.double_stride' depends on axioms: [propext]
+'Granville.SharedResidues.paired' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.SharedResidues.synchronized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.SharedResidues.third' depends on axioms: [propext]
+'Granville.SharedResidues.attach' depends on axioms: [propext]
+'Granville.SharedResidues.propagate' depends on axioms: [propext]
+'Granville.SharedResidues.conflict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.SharedResidues.span_chain' depends on axioms: [propext]
+'Granville.SharedResidues.uniform' depends on axioms: [propext]
+replaying SharedResidues

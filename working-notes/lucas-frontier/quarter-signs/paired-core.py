@@ -7,7 +7,7 @@ helpers=run_path(str(Path(__file__).with_name("orbit-descent.py")))
 add,elim,solve,insert=[helpers[f] for f in ("add","elim","solve","insert")]
 
 
-def run(p,gen,k,c):
+def run(p,gen,k,c,*,full_odd_start=False):
     h=3
     assert (p,gen,k) in ((679,326,62),(903,209,130))
     fac=factorint(p)
@@ -58,6 +58,10 @@ def run(p,gen,k,c):
     assert len(set(tags))==6
     J=sorted({fold(g*pow(k,i,p)) for i in range(3) for g in G})
     assert len(J)==9 and fold(k**3)==1
+    if full_odd_start:
+        assert c is None
+        J=[i for i in units if fold(i**(63 if p==903 else 9))==1]
+        assert len(J)==(63 if p==903 else 9)
     q=max(fac);m=p//q
     reps=[j for j in range(1,m//2+1) if gcd(j,m)==1]
     assert q%m in (1,m-1)
@@ -118,6 +122,7 @@ def run(p,gen,k,c):
             bad=[i for i,s in enumerate(cuts) if s!=u and signs(s^u) in V]
             assert not bad,(v,bad)
         print("All projected prefix screens passed",len(cuts),flush=True)
+        if full_odd_start:return
     def artin(invariant):
         system={};ker={}
         for i in units:

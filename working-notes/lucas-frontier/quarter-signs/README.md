@@ -2,6 +2,12 @@
 
 [Research report](parallel.md) · [Check log](parallel-checks.txt) · [Lucas frontier](../README.md)
 
+## One shared class across several primes
+
+[Paired residue proof](shared-residues.md) · [Unbounded prime additions](shared-extension.md) · [679 and 903](shared-stress.md) · [Lean reductions](SharedResidues.lean)
+
+At $7\cdot29\cdot43$ a genuine cubic obstruction survives the class test. Its projected Lucas value must be zero because the two local observations require different conjugates of the same fixed class. For a specified infinite family with arbitrarily many added primes a calculation on spaces of dimension at most five controls a related norm. Separately, the full norm to any fixed old real cyclotomic field is square at hypothetical failures for a relative-density-one set of squarefree multiples. These are necessary conditions on failures. They do not extend the continuous census or settle all components.
+
 ## Adding primes and the two stress tests
 
 [Exact class obstruction](ray-criterion.md) · [Uniform collision rule](geometry25.md) · [Paper proof for 679 and 903](paired-core.md) · [All 970 indices](index-census.md) · [Lean descent](OddCore.lean)

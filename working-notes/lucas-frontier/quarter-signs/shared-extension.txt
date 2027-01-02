@@ -1,0 +1,7 @@
+29 [10, 13, 18, 155]
+43 [50, 146]
+torus 196 exponents [1, 97] traces 99 maximum dimension 1
+torus 198 exponents [1, 23, 43, 65, 67, 89] traces 100 maximum dimension 5
+norm 29 characters at 281 [280, 1, 280]
+norm -43 characters at 281 [280, 1, 280]
+example seed 29017801, other factors 28027 49391 54979
