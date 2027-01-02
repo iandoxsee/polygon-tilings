@@ -1,0 +1,11 @@
+All ratios for primes 31..749 including r=1 for identity checks
+families 14775 quartets 3512332
+p r f ratio candidates first_zero both_zero
+41 2 10 4 16 8 4
+137 2 34 4 64 32 16
+521 2 130 4 256 128 60
+953 14 34 4 472 2 0
+1601 4 200 4 796 94 12
+1889 4 236 4 940 130 18
+2297 2 574 4 1144 552 268
+65537 2048 16 4 32764 2 0
