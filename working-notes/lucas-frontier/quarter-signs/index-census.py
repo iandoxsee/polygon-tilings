@@ -42,6 +42,9 @@ def inventory():
         sources[n]='cubic-transfer'
     assert 937 in stalls
     sources[937]='orbit-937'
+    for n in (827,941):
+        assert n in stalls
+        sources[n]='genus-anchor'
     for n in (929,977,1361,1409,1697):
         sources.setdefault(n,'recursive-norm')
     for n in (353,641,3*353,3*641):

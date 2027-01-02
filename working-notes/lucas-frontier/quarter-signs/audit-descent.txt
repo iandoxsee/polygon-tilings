@@ -1,0 +1,2 @@
+941 strict descents by CRT 690 modulus bits 87
+827 strict descents by CRT 35358 modulus bits 120

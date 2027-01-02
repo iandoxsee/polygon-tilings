@@ -1,0 +1,10 @@
+827 rank 406 center None deep 192 shallow 188
+827 rank 406 center 1 deep 214 shallow 214
+827 rank 406 center -1 deep 214 shallow 214
+827 rank 406 center 2 deep second/204 shallow -
+827 rank 406 center -2 deep second/204 shallow -
+941 rank 460 center None deep 236 shallow 224
+941 rank 460 center 1 deep second/240 shallow 220
+941 rank 460 center -1 deep second/244 shallow 216
+941 rank 460 center 2 deep second/248 shallow -
+941 rank 460 center -2 deep second/248 shallow -

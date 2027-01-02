@@ -1,0 +1,2 @@
+827 direct screens 81 CRT norms 19 transpose rank 108
+941 direct screens 87 CRT norms 20 transpose rank 80

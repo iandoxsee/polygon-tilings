@@ -2,6 +2,12 @@
 
 [Research report](parallel.md) · [Check log](parallel-checks.txt) · [Lucas frontier](../README.md)
 
+## A second differential and the last two prime gaps through 1,000
+
+[Geometric argument](genus-anchor.md) · [Degree-five and degree-seven comparison](period-bridge.md) · [Lean](Anchor.lean) · [Updated census](index-census.md)
+
+For squarefree indices with two distinct odd prime factors, even first coefficient and correction one, failure forces a specified plane in the reduction of the saturated space of global logarithms. On a different curve the same second coordinate gives a missing obstruction at 827. The new computer-assisted paper arguments cover every index with odd prime support exactly 827 or exactly 941. The geometry and number-field calculations need review.
+
 ## Scalability review
 
 [Coverage, rank failures and a sufficient condition allowing isolated losses](scale-review.md) · [Support counts](audit-scale-supports.txt) · [Sign tests](audit-scale-signs.txt) · [Lean](IsolatedLoss.lean)
@@ -38,7 +44,7 @@ For odd squarefree conductor with a growing number of prime factors, almost all 
 
 With two fixed anchors, an accepted quartet on $c,4c$ now controls the middle label $2c$ as well. For even doubling order at least ten, a prescribed schedule with one test per two spectators suffices if the arithmetic and sign hypotheses hold and the paired rank is positive. Universal success of the sign tests remains open.
 
-The [census](index-census.csv) counts 949 of 970 indices from 31 through 1,000 using the all-coefficient paper arguments. The [cubic norm](cubic-transfer.md) and [projected orbit calculation](index-census.md#the-extra-calculation-at-937) recover three stops in the ordinary quartet test. The first gap remains 679.
+The [census](index-census.csv) counts 951 of 970 indices from 31 through 1,000 using the all-coefficient paper arguments. The [cubic norm](cubic-transfer.md) and [projected orbit calculation](index-census.md#the-extra-calculation-at-937) recover three stops in the ordinary quartet test. The [new comparison](genus-anchor.md) recovers two more. The first gap remains 679.
 
 ## Joining sign tests to force a terminal obstruction
 

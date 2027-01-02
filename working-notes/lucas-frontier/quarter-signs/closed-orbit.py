@@ -146,7 +146,9 @@ def run(p,h,k,c):
         return z
     deep=test(1)
     if deep!='trace' and not elim(torsion,deep)[0]:
-        assert S==1
+        # For S=0 the alternative global point needs the hypotheses
+        # of genus-anchor.md. Restrict this path to its verified inputs.
+        assert S==1 or (not S and c in (-2,2) and (p,h,k)==(827,59,2) and order==d)
         rho=sigma(E[2]^add(D),(p+1)//2)
         assert sq(rho)==E[2]^add(D)
         deep=test(rho,True)

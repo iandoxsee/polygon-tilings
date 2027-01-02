@@ -795,7 +795,7 @@ index,odd_squarefree_support,prime_factors,paper_source_or_gap
 824,103,2 103,sieve/twelve + small bases
 825,165,3 5 11,sieve/twelve + small bases
 826,413,2 7 59,sieve/twelve + small bases
-827,827,827,unresolved here
+827,827,827,genus-anchor
 828,69,2 3 23,sieve/twelve + small bases
 829,829,829,two quartet tests
 830,415,2 5 83,sieve/twelve + small bases
@@ -909,7 +909,7 @@ index,odd_squarefree_support,prime_factors,paper_source_or_gap
 938,469,2 7 67,sieve/twelve + small bases
 939,939,3 313,two quartet tests
 940,235,2 5 47,sieve/twelve + small bases
-941,941,941,unresolved here
+941,941,941,genus-anchor
 942,471,2 3 157,sieve/twelve + small bases
 943,943,23 41,two quartet tests
 944,59,2 59,sieve/twelve + small bases

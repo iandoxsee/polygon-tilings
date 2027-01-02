@@ -1,0 +1,5 @@
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+'Granville.Anchor.twoScreens' depends on axioms: [propext]
+'Granville.Anchor.nextCoordinate' depends on axioms: [propext, Quot.sound]
+'Granville.Anchor.headCoordinate' depends on axioms: [propext, Quot.sound]
+replaying Anchor
