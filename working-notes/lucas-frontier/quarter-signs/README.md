@@ -2,6 +2,19 @@
 
 [Research report](parallel.md) · [Check log](parallel-checks.txt) · [Lucas frontier](../README.md)
 
+## Using all conjugates of the exact square equation
+
+[Integer test](probe33.md) · [Degree bound](margin33.md) · [All signs](signs33.md) · [Angular recovery](angle33.md) · [Independent audit](audit33.md) · [Check log](square33-checks.txt) · [Replay script](check-square33.sh)
+
+The goal remains open for general integer Lucas pairs. The exact obstruction is that the [primitive part](audit27.md) $T$ could be a square. The results below apply across index factorizations.
+
+* **Testing an individual pair.** An auxiliary Lucas factor and a Jacobi symbol can certify an odd primitive valuation without factoring the target. The first 32 probes found a witness in all 82,280 tests and the first 13 sufficed on 89 deliberately misleading examples. Any fixed finite menu can still be defeated.
+* **Counting possible exceptions.** Each hypothetical failure gives $d=\varphi(n)/2$ simultaneous square equations in the real cyclotomic field, up to one of finitely many bounded factors. In $|P|\le2H, |Q|\le H^2$ the new effective count has height exponent $4/2^d\le1/16$ up to logarithms for every $n>30$. Its dependence on $n$ is large. The proof also gives congruences excluding individual pairs.
+* **Comparing two points.** Above an explicit height, two different ratios in the same square class require many split primes in their cross product difference. For $d\ge16$ one threshold requires $98d-1$ such primes. This does not exclude a first point in an arbitrary class.
+* **Recovering the coefficients.** The uniform sufficient index for unique reconstruction of a hypothetical square drops from $10^{17}$ to $30031$. Real roots already have recovery for every $n>30$. For nonreal roots the remaining small-modulus possibility requires $31\le n\le30030$ and $Q\ge2981$. Large square moduli remain possible in the argument.
+
+These are paper arguments with exact calculations. Lean checks selected reductions in [Margin33](Margin33.lean), [Angle33](Angle33.lean), [Signs33](Signs33.lean) and [Budget33](Budget33.lean). In particular the number-field reciprocity identity, character estimates, auxiliary polynomials, determinant method and logarithmic estimates have not been formalized.
+
 ## Real-root recovery at every index above 30
 
 [Main theorem in Lean](AllReal32.lean) · [Proof and audit](audit32.md) · [Two primitive primes](support32.md) · [Simultaneous obstruction](four32.md) · [Determinant bounds](joint32.md) · [Angular theorem](geometry32.md) · [Real parameters](lehmer32.md) · [Checks](joint32-checks.txt)

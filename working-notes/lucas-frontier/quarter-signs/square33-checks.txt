@@ -1,0 +1,43 @@
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+Compiled Margin33
+'Granville.Margin33.two_places' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Margin33.twist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Margin33.detector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Margin33.house' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiled Angle33
+'Granville.Angle33.farey' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Angle33.large' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiled Signs33
+'Granville.Signs33.byFlip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Signs33.missing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Signs33.places' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Signs33.inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Signs33.energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Signs33.force' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Signs33.coverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiled Budget33
+'Granville.Budget33.cross' depends on axioms: [propext, Quot.sound]
+'Granville.Budget33.compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Budget33.probe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Budget33.quotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Budget33.row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Budget33.count' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Budget33
+replaying Signs33
+replaying Angle33
+replaying Margin33
+
+Midrange totient surplus greater than 158
+131838 exact angular certificates; 1226 needed high precision proposals
+1748304 residual tests; 121 weak primitive parts; 0 squares
+
+All 50 unpartitioned tests passed, including the simple outside prime.
+39 simultaneous fifth-power precision tests, including both outside witnesses.
+Largest coefficient q bit count: 212
+Maximum first probe over both stress tests: 13
+
+Indices 31..200, 1<=P<=12, 1<=|Q|<=32, admissible: 82280
+Certified by first j tests: [(1, 39926), (2, 60763), (4, 76678), (8, 81863), (16, 82279), (32, 82280)]
+Minimum number certified per index: 484 of 484
+Unresolved by this menu: 0
+70 manufactured witnesses with local scalar squares at all probe primes
