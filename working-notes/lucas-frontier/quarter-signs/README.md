@@ -2,6 +2,14 @@
 
 [Research report](parallel.md) · [Check log](parallel-checks.txt) · [Lucas frontier](../README.md)
 
+## Synchronization when the norm operator is zero
+
+[Real signs and paired traces](zero-window.md) · [Direct audit](audit-zero-signs.txt) · [Independent computation](audit-window-dual.txt) · [Lean checks](zero-checks.txt) · [Kernel replay](zero-kernel.txt)
+
+A real sign test on one Kummer coordinate can force agreement through arbitrarily many halvings even when the norm operator vanishes. At 1601 and 1889 it works at all five centers on the labels $1,2,4,8$. The paper argument gives the odd-multiplicity rule for all admissible coefficients at $2^a p^b$ for these primes, $a\ge0$, $b\ge1$.
+
+Under full circular digit rank and local degree at least nine, the paired quartets carry at least $r-1$ independent terminal vectors for $r$ places above two. It remains to prove that a quartet with nonzero vector passes the sign test in general. The induction, selected algebraic steps and finite tables have Lean checks. The number field and elliptic curve arguments remain on paper.
+
 ## Many places and composite supports
 
 [Operator and graph argument](many-norm.md) · [Arithmetic criteria and applications](relative-norm.md) · [Direct audit](audit-orbit-norm.txt) · [Independent check](audit-relative-norm.txt) · [Lean checks](many-checks.txt) · [Kernel replay](many-kernel.txt)

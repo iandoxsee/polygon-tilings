@@ -1,0 +1,29 @@
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+Checking PairedTrace
+'Granville.PairedTrace.failures' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.PairedTrace.noFixed' depends on axioms: [propext, Quot.sound]
+'Granville.PairedTrace.oddDifference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.PairedTrace.capacity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.PairedTrace.small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.PairedTrace.paired' depends on axioms: [propext]
+'Granville.PairedTrace.twoChoices' depends on axioms: [propext]
+Checking ZeroSign
+'Granville.ZeroSign.noLift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.ZeroSign.recover' depends on axioms: [propext]
+'Granville.ZeroSign.first' depends on axioms: [propext]
+'Granville.ZeroSign.lag' depends on axioms: [propext]
+Granville.sharpTail (P Q : ℤ) (hp : Admissible P Q) (n : ℕ)
+  (high : upperIndex (OAI.NumberTheory.Lucas.digits (2 ^ 5800)) ≤ n) : NewPrime P Q n
+'Granville.sharpTail' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking ZeroWindow
+'Granville.ZeroWindow.sizes' does not depend on any axioms
+'Granville.ZeroWindow.inverses' depends on axioms: [propext]
+'Granville.ZeroWindow.separates' depends on axioms: [propext, Quot.sound]
+'Granville.ZeroWindow.tA' depends on axioms: [propext]
+'Granville.ZeroWindow.tB' depends on axioms: [propext]
+'Granville.ZeroWindow.a0' depends on axioms: [propext]
+'Granville.ZeroWindow.a1' depends on axioms: [propext]
+'Granville.ZeroWindow.a2' depends on axioms: [propext]
+'Granville.ZeroWindow.b0' depends on axioms: [propext]
+'Granville.ZeroWindow.b1' depends on axioms: [propext]
+'Granville.ZeroWindow.b2' depends on axioms: [propext]
