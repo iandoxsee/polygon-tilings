@@ -1,0 +1,51 @@
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+Compiled in the block build with dependencies on LEAN_PATH.
+Compiled Real32
+'Granville.Real32.real_layer' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiled RealTail32
+'Granville.Real32.tiny' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiled Small32
+'Granville.Real32.degreeTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiled Cases32
+Compiled AllReal32
+AllReal32.lean:92:6: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+AllReal32.lean:94:6: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+'Granville.Real32.recoverEveryReal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Real32.everyReal' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiled Four32
+'Granville.Four32.branches' depends on axioms: [propext, Quot.sound]
+'Granville.Four32.balance' depends on axioms: [propext]
+'Granville.Four32.incompatible' depends on axioms: [propext, Quot.sound]
+Compiled Lehmer32
+'Granville.Lehmer32.transport' depends on axioms: [propext, Quot.sound]
+Compiled Geo32
+'Granville.Geometry32.splitParity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Geometry32.conflict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Geometry32.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiled GeoPhase32
+'Granville.Geometry32.oneCrossing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Geometry32.companion' depends on axioms: [propext, Quot.sound]
+'Granville.Geometry32.supply_of_brackets' depends on axioms: [propext, Classical.choice, Quot.sound]
+LEAN_NUM_THREADS=1 leanchecker -v Real32 RealTail32 Four32 Lehmer32 Geo32 GeoPhase32
+replaying GeoPhase32
+replaying Geo32
+replaying Lehmer32
+replaying Four32
+replaying RealTail32
+replaying Real32
+Exit status 0
+LEAN_NUM_THREADS=1 leanchecker -v Small32 Cases32 AllReal32
+replaying AllReal32
+replaying Cases32
+replaying Small32
+Exit status 0
+207 normalized cases requiring the exact quotient
+Exceptions to T > 64 B^4, all nonsquare: [(1, -9, 42, 275773), (1, -2, 42, 337), (5, 6, 42, 92233)]
+3313 pairs and indices needing class products
+uncertified blocks: []
+141179 small phase checks; 600 exact bracketing constructions; 2 scaled shifts
+174240 Lehmer sign checks, 143264 nonsquare, 27104 twice odd
+degree 10 order 160 prime ruling out the exceptional list (0 if inconclusive) 13 sign checks 16
+degree 12 order 192 prime ruling out the exceptional list (0 if inconclusive) 23 sign checks 16
+degree 12 order 192 prime ruling out the exceptional list (0 if inconclusive) 11 sign checks 16
+degree 12 order 192 prime ruling out the exceptional list (0 if inconclusive) 13 sign checks 16

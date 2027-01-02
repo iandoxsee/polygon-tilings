@@ -2,6 +2,16 @@
 
 [Research report](parallel.md) · [Check log](parallel-checks.txt) · [Lucas frontier](../README.md)
 
+## Real-root recovery at every index above 30
+
+[Main theorem in Lean](AllReal32.lean) · [Proof and audit](audit32.md) · [Two primitive primes](support32.md) · [Simultaneous obstruction](four32.md) · [Determinant bounds](joint32.md) · [Angular theorem](geometry32.md) · [Real parameters](lehmer32.md) · [Checks](joint32-checks.txt)
+
+For every admissible integer pair with real roots and every $n>30$, a square primitive part would already determine the coefficient ratio uniquely from its square root and the corresponding residue within the candidate's height. Lean checks this implication end to end, including the finite cases. Under the quadratic splitting condition at least two distinct primitive primes must occur throughout this range, by the paper argument and exact product checks.
+
+Simultaneous squareness can be ruled out in new coefficient ranges. For example, at even $d=\varphi(n)/2$ with $Q=q^2$, odd $n$, $P>2q>0$ and correction one, it forces $q\ge P^{13/18}/K$ outside an explicit finite list of ratios, with an absolute but large $K$. This uses four sign choices for two square roots. A separate determinant argument bounds the number of pairs satisfying the simultaneous square conditions. Neither excludes every individual pair.
+
+For nonreal roots the angular length still allowed by the sign test is at most $n^{-1/2+o(1)}$, improving $n^{-1/3+o(1)}$. The argument also extends to real parameters with rational $P^2/Q$ using normalized integer Lehmer numbers. The general odd-multiplicity rule remains open.
+
 ## Shrinking angular intervals and splitting the primitive part
 
 [Angular proof](geometry31.md) · [Prime separation](blocks31.md) · [Independent audit and counts](audit31.md) · [Check log](blocks-checks.txt) · [Replay](check-blocks.sh)
