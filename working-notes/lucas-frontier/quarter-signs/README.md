@@ -2,6 +2,19 @@
 
 [Research report](parallel.md) · [Check log](parallel-checks.txt) · [Lucas frontier](../README.md)
 
+## Excluding a single square
+
+[Root rounding](repeat34.md) · [All corrections](support34.md) · [Six simultaneous restrictions](free34.md) · [Primitive-prime obstruction](degree34.md) · [Adaptive Jacobi test and audit](audit34.md) · [Checks](isolate34-checks.txt) · [Replay script](check-isolate34.sh)
+
+For an admissible integer Lucas pair let $F_n=\Phi_n(\alpha,\beta)$ be the signed last layer and $g=\gcd(n,F_n)$. At $n>30$ a counterexample is precisely a square $|F_n|/g$. We obtained new individual exclusions. **The unrestricted theorem above 30 is still open.**
+
+* For $n=tr$ with every prime of $r$ dividing $t\ge3$, set $D=\max(6,\varphi(t)/2)$. If $r\ge1024D(32|Q|^2+1)^2$, the positive ordinary equation $F_n=m^2$ is impossible for **every** $P$. The proof splits $|Q|$ into two coprime integers, proves they equal the two root magnitudes, then uses that forced assignment to exclude the integer roots. For all signs and corrections a separate application of Bérczes–Evertse–Győry gives a much larger bound depending only on $t$ and the prime support of $Q$.
+* At indices with at least three odd prime divisors and correction one, a single square forces **six** expressions in the coefficients to contain many distinct primes at sufficiently large height. This uses no second point in the same square class. The bound is exponential in the number of odd index primes at the larger threshold.
+* A primitive prime in a suitable positive-density set forces an odd witness even if the prime itself appears twice. The set can be chosen using the real sign pattern at every index, or independently of that pattern for all sufficiently large indices. We have no proof that the prime divisors of every actual term must meet the set.
+* A finite menu of polynomial Jacobi tests positive on the whole real ray can be defeated. Allowing a sign change gives a new test and an explicit two-coefficient progression for each index. The modulus can be large.
+
+These results are paper proofs. Four Lean modules verify selected reductions, including the conversion of sign masses to integer root sizes and the last divisibility contradiction. The auxiliary polynomials, analytic estimates, number-field arguments and quoted height theorem remain outside Lean. The repeated-factor results do not cover general squarefree indices. See the [minimal-index reduction](effective-granville.md) for why this matters.
+
 ## Using all conjugates of the exact square equation
 
 [Integer test](probe33.md) · [Degree bound](margin33.md) · [All signs](signs33.md) · [Angular recovery](angle33.md) · [Independent audit](audit33.md) · [Check log](square33-checks.txt) · [Replay script](check-square33.sh)

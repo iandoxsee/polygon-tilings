@@ -1,0 +1,44 @@
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+Compiled Degree34
+'Granville.Degree34.mirror' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Degree34.avoid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Degree34.place' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiled Free34
+'Granville.Free34.normClass' depends on axioms: [propext]
+'Granville.Free34.freeze' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Free34.conditionalBias' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Free34.spread' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Free34.allPlaces' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiled Repeat34
+'Granville.Repeat34.row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Repeat34.precision' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Repeat34.round' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Repeat34.complementary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Repeat34.roots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Repeat34.tail' depends on axioms: [propext, Quot.sound]
+Compiled Isolate34
+'Granville.Isolate34.pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Isolate34.nonreal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Isolate34.height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Isolate34.integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Isolate34
+replaying Repeat34
+replaying Free34
+replaying Degree34
+
+5744 reduced step reciprocity checks passed
+30 adaptive sign-change constructions passed
+
+Two-sign certificate for every cut, indices: 220
+One vector simultaneously excludes every cut: 220
+Union estimate below one: 208
+Minimum rank across indices and cuts: 2
+No vector found: []
+
+11346 signed substitutions including 1639 negative and 652 corrected
+490 integral tail identities and strict inequalities
+60 two-coefficient sign crossings
+base 7 rad(Q) 1 all branches for r >= 2^101144
+base 7 rad(Q) 2 all branches for r >= 2^201639
+base 15 rad(Q) 6 all branches for r >= 2^1114610
+base 21 rad(Q) 1 all branches for r >= 2^2447117
