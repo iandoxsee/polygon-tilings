@@ -67,11 +67,12 @@ for(let i=31;i<=1000;i++){
  if(hit.source)total++;
  let cell=document.createElement('button');
  cell.textContent=String(i);cell.title=hit.msg;
- cell.className=hit.source?(([709,827,853,937,941].includes(i)||hit.source==='inertia-reduction')?'r':'y'):'n';
+ cell.className=hit.source?(([709,827,853,937,941].includes(i)||['inertia-reduction','paired-core'].includes(hit.source))?'r':'y'):'n';
  cell.setAttribute('aria-label',i+' '+hit.msg);
  if(!hit.source){let copy=cell.cloneNode(true);copy.onclick=()=>choose(String(i));get('left').append(copy);}
  cell.id='c'+i;cell.onclick=()=>choose(String(i));get('grid').append(cell);
 }
+if(total===970)get('left').textContent='No gaps in this range under the cited paper arguments.';
 get('headline').textContent=total+' of 970 indices covered';
 get('form').onsubmit=e=>{e.preventDefault();choose(get('q').value.trim())};
 choose('679');

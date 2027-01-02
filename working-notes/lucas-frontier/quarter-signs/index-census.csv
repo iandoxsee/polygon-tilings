@@ -647,7 +647,7 @@ index,odd_squarefree_support,prime_factors,paper_source_or_gap
 676,13,2 13,sieve/twelve + small bases
 677,677,677,twist-exclusion
 678,339,2 3 113,sieve/twelve + small bases
-679,679,7 97,unresolved here
+679,679,7 97,paired-core
 680,85,2 5 17,sieve/twelve + small bases
 681,681,3 227,two quartet tests
 682,341,2 11 31,sieve/twelve + small bases
@@ -871,7 +871,7 @@ index,odd_squarefree_support,prime_factors,paper_source_or_gap
 900,15,2 3 5,sieve/twelve + small bases
 901,901,17 53,inertia-reduction
 902,451,2 11 41,sieve/twelve + small bases
-903,903,3 7 43,unresolved here
+903,903,3 7 43,paired-core
 904,113,2 113,sieve/twelve + small bases
 905,905,5 181,inertia-reduction
 906,453,2 3 151,sieve/twelve + small bases

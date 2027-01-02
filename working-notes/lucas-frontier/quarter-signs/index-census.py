@@ -48,6 +48,9 @@ def inventory():
     for n in (689,703,741,745,763,777,793,813,815,831,897,901,905,915,921,949,995):
         assert n in stalls
         sources[n]='inertia-reduction'
+    for n in (679,903):
+        assert n in stalls
+        sources[n]='paired-core'
     for n in (929,977,1361,1409,1697):
         sources.setdefault(n,'recursive-norm')
     for n in (353,641,3*353,3*641):
@@ -89,7 +92,8 @@ def main():
     for kind in ['even','odd prime','odd composite']:
         S=[n for n in range(31,1001) if category(n)==kind]
         print(kind,len(set(S)-set(gaps)),'of',len(S))
-    print('initial gap-free even stretch starts at 32 and runs through',2*gaps[0]-2)
+    first=next(n for n in range(31,10002) if odd(n) not in sources)
+    print('initial stretch ends at',first-1,'and the even stretch at',2*first-2)
     pts=[n for m in sources for n in indices(m,10**9)]
     assert len(pts)==len(set(pts))
     assert sorted(n for n in pts if n<=10000)==[n for n in range(31,10001) if odd(n) in sources]

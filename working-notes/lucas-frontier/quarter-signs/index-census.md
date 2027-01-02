@@ -8,15 +8,12 @@
 |---|---:|---:|
 | Even | 485 | 485 |
 | Odd prime | 158 | 158 |
-| Odd composite | 325 | 327 |
-| **All** | **968** | **970** |
+| Odd composite | 327 | 327 |
+| **All** | **970** | **970** |
 
-The initial continuous stretch is **31 through 678**. The first even stretch runs from **32 through 1,356** in steps of two. All the gaps through 1,000 are odd and squarefree.
+The initial continuous stretch is **31 through 1,000**. The first even stretch runs from **32 through 2,000** in steps of two. The first index outside this inventory is $1001=7\cdot11\cdot13$. This inventory does not establish a counterexample there.
 
-* The [second differential and period comparison](genus-anchor.md) recover **827 and 941**. There are no prime gaps in this range.
-* The two composite gaps are **679 and 903**. The [latest descent](inertia-reduction.md) recovers the other 17.
-
-Both stop at a unit rank test in the quartet implementations. Neither gives a counterexample. The [subgroup exhaustion](inertia-stops.txt) also rules out a full projected digit test on any nontrivial odd subgroup at these two conductors.
+The [paired calculation](paired-core.md) recovers **679 and 903**, the last two gaps in this range. Both still fail the older [subgroup test](inertia-stops.txt). See [what changes when adding a prime](ray-criterion.md) for the general arithmetic result and limitations.
 
 ## What was counted
 
@@ -26,7 +23,8 @@ Let $m$ be the product of the distinct odd primes dividing $n$. The [sampling st
 2. From 679 through 1,000 there are 129 odd squarefree supports. Exactly 105 pass all nine checks in both implementations of the [prime](../sieve/half.md) or [composite](../sieve/composite-halves.md) argument. See the [earlier scan](quartet-scan.txt) and [new scan](quartet-1000.txt).
 3. Of the 24 stops, the [cubic norm argument](cubic-transfer.md) recovers 709 and 853. The projected calculation below recovers 937. The [degree-five and degree-seven comparison](period-bridge.md) with the [second differential](genus-anchor.md) recovers 827 and 941. These five recoveries require arithmetic beyond the [two-step sign theorem](two-step.md).
 4. For nine further stops, new choices of odd subgroups work in the [existing two-orbit proof](composite-orbit.md). For eight more, [descent through the 2-part](inertia-reduction.md) supplies the missing starting comparisons. The [primary](inertia-orbits.txt) and [independent](audit-inertia.txt) local computations cover all 17.
-5. Beyond 1,000 the inventory includes selected further supports from [recursive norms](recursive-norm.md), [relative norms](relative-norm.md), [sign graphs](sign-graph.md) and [composite pairs](composite-pairs.md). The resulting 412 supports give at least 3,592 indices through 10,000 and 88,810 through a billion. This is a lower bound on draft coverage, with no extrapolation to the density of all valid indices. The [separate effective tail](effective-granville.md) is outside the census.
+5. For 679 and 903, [real pairs and shared valuations](paired-core.md) replace the separate full rank tests. See [primary](paired-core.txt) and [independent](audit-paired-core.txt) local calculations.
+6. Beyond 1,000 the inventory includes selected further supports from [recursive norms](recursive-norm.md), [relative norms](relative-norm.md), [sign graphs](sign-graph.md) and [composite pairs](composite-pairs.md). The resulting 414 supports give at least 3,606 indices through 10,000 and 89,666 through a billion. This is a lower bound on draft coverage, with no extrapolation to the density of all valid indices. The [separate effective tail](effective-granville.md) is outside the census.
 
 ## The extra calculation at 937
 
@@ -54,7 +52,7 @@ At 937 the order-three subgroup is inside the order-39 group. At 827 and 941 the
 
 ## Reproduction and limitations
 
-Run from this directory with the sibling sieve directory, Python 3.10 or later, the dependencies of the cited scripts, and assertions enabled. To regenerate the input logs use [quartet-scan.py](quartet-scan.py), [quartet-1000.py](quartet-1000.py), the [cubic checks](cubic-transfer.md) [orbit-937.py](orbit-937.py) the [prime certificate checks](period-bridge.md#reproduction) and the [composite checks](inertia-reduction.md#reproduction). To rebuild the census from the stored logs run
+Run from this directory with the sibling sieve directory, Python 3.10 or later, the dependencies of the cited scripts, and assertions enabled. To regenerate the input logs use [quartet-scan.py](quartet-scan.py), [quartet-1000.py](quartet-1000.py), the [cubic checks](cubic-transfer.md) [orbit-937.py](orbit-937.py) the [prime certificate checks](period-bridge.md#reproduction) the [composite checks](inertia-reduction.md#reproduction) and the [paired checks](paired-core.md#3-verification-and-limits). To rebuild the census from the stored logs run
 
 ~~~sh
 python3 index-census.py

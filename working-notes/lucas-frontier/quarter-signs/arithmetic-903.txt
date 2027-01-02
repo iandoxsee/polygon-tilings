@@ -1,0 +1,15 @@
+places in degree 63 above 3 3
+places in degree 63 above 7 7
+places in degree 63 above 43 3
+7 3 [1] multiplier 3 primitive signature rank 2
+43 3 [1] multiplier 3 primitive signature rank 2
+301 3 [1, 1] multiplier 9 primitive signature rank 2
+301 3 [1, 2] multiplier 5 primitive signature rank 2
+43 7 [1] multiplier 3 primitive signature rank 6
+43 21 [1] multiplier 3 primitive signature rank 12
+301 21 [7, 1] multiplier 61 primitive signature rank 12
+301 21 [14, 1] multiplier 25 primitive signature rank 12
+301 21 [7, 3] multiplier 39 primitive signature rank 12
+3 residue characteristic, field 301 3 [1, 2] multiplier 5 moving rank 2 of 2
+43 residue characteristic, field 7 3 [1] multiplier 3 moving rank 2 of 2
+7 residue characteristic, field 43 7 [1] multiplier 3 moving rank 3 of 6

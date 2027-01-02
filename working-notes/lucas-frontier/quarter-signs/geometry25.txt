@@ -1,0 +1,24 @@
+N 679 H generator 326 k 62
+ p 7 places 1 fiber 1 match 326 bits 0 -> 0
+ p 97 places 3 fiber 1 match 1 bits 4 -> 2
+ total 4 -> 2
+N 903 H generator 64 k 2
+ p 3 places 6 fiber 1 match - bits 0 -> 0
+ p 7 places 7 fiber 1 match 127 bits 12 -> 6
+ p 43 places 6 fiber 7 match - bits 0 -> 0
+ total 12 -> 6
+N 903 H generator 64 k 209
+ p 3 places 6 fiber 1 match - bits 0 -> 0
+ p 7 places 7 fiber 1 match - bits 12 -> 0
+ p 43 places 6 fiber 7 match 1 bits 0 -> 0
+ total 12 -> 0
+N 903 H generator 79 k 130
+ p 3 places 6 fiber 1 match - bits 0 -> 0
+ p 7 places 7 fiber 1 match 1 bits 0 -> 0
+ p 43 places 6 fiber 1 match 80 bits 8 -> 4
+ total 8 -> 4
+N 903 H generator 209 k 130
+ p 3 places 6 fiber 1 match - bits 8 -> 0
+ p 7 places 7 fiber 1 match 1 bits 0 -> 0
+ p 43 places 6 fiber 3 match - bits 0 -> 0
+ total 8 -> 0

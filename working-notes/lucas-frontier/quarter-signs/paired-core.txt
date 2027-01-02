@@ -1,0 +1,17 @@
+679 signature rank 190 of 192 initial valuation patterns 4
+All projected prefix screens passed 289
+679 326 62 None 386 0 5 nonzero AS
+679 326 62 2 386 0 5 nonzero -
+679 326 62 -2 386 0 5 nonzero -
+679 326 62 1 386 0 5 nonzero nonzero
+679 326 62 -1 386 0 5 nonzero nonzero
+903 signature rank 164 of 168 initial valuation patterns 16
+All projected prefix screens passed 253
+903 209 130 None 336 8 9 trace trace
+903 209 130 2 336 8 9 trace -
+903 209 130 -2 336 8 9 trace -
+903 209 130 1 336 8 9 trace trace
+903 209 130 -1 336 8 9 trace trace
+679 auxiliary prime 6791
+679 auxiliary prime 14939
+679 auxiliary prime 19013

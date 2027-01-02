@@ -1,0 +1,11 @@
+679 None pair and valuation rank 194 joint rank 199 deep nonzero shallow AS
+679 2 pair and valuation rank 194 joint rank 199 deep nonzero shallow -
+679 -2 pair and valuation rank 194 joint rank 199 deep nonzero shallow -
+679 1 pair and valuation rank 194 joint rank 199 deep nonzero shallow nonzero
+679 -1 pair and valuation rank 194 joint rank 199 deep nonzero shallow nonzero
+903 None pair and valuation rank 168 joint rank 177 deep trace shallow trace
+903 2 pair and valuation rank 168 joint rank 177 deep trace shallow -
+903 -2 pair and valuation rank 168 joint rank 177 deep trace shallow -
+903 1 pair and valuation rank 168 joint rank 177 deep trace shallow trace
+903 -1 pair and valuation rank 168 joint rank 177 deep trace shallow trace
+679 9 screens

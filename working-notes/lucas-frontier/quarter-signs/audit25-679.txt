@@ -1,0 +1,6 @@
+signs 7 3 [1] 2
+signs 97 3 [1] 2
+679 at 97 multiplier 3 bits [1, 0, 1]
+cubic 679 1 150 9 [2, 5] rank 6
+679 1 split [2, 5, 11, 17, 37, 61, 101, 127, 139] inverted [2, 5] unramified ordinary dimension 2
+679 2 split [3, 23, 31, 53, 59, 73, 103, 107, 127, 137, 139] inverted [3] unramified ordinary dimension 0
