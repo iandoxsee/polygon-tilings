@@ -2,6 +2,12 @@
 
 [Research report](parallel.md) · [Check log](parallel-checks.txt) · [Lucas frontier](../README.md)
 
+## A finite reduction for every index above 30
+
+[Theorem and proof](finite-box.md) · [All indices in Lean](AllIndices.lean) · [Independent audit](audit27.md) · [Sharper tail](height27.md) · [Rank criteria](geometry27.md)
+
+Every possible counterexample now lies in an explicitly bounded range of **all three variables** $n,P,Q$. Outside one coefficient rectangle, every admissible pair satisfies the rule simultaneously at every $n>30$. Inside it, the universal claim reduces to an exact finite calculation using one gcd and square test on the last layer. The calculation is too large to run. Emptiness remains open.
+
 ## One shared class across several primes
 
 [Paired residue proof](shared-residues.md) · [Unbounded prime additions](shared-extension.md) · [679 and 903](shared-stress.md) · [Lean reductions](SharedResidues.lean)

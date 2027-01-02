@@ -1,0 +1,105 @@
+Compilation and leanchecker results, grouped by module.
+OpenAI math a2bbc6fd79ca59f967fa6599169d1e688ca75185
+Checked the source blob IDs under lean/OAI/NumberTheory/ABC against the pinned tree (333 matches).
+Existing Lucas dependency builds include the version of BoxSplit with Parts.
+The local modules were compiled in stages. LucasArch27 and its dependents were rebuilt after linter cleanup.
+The final replay ran separately to stay within the memory limit.
+This checks the reduction. It does not run the finite enumeration.
+
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+Checking OAI.NumberTheory.ABC.Cost.Data
+Checking OAI.NumberTheory.ABC.Effective.Controlled
+Checking OAI.NumberTheory.ABC.Effective.Price.Obstruction
+Checking OAI.NumberTheory.ABC.Cost.Stack
+Checking OAI.NumberTheory.ABC.Cost.DataBasic
+Checking OAI.NumberTheory.ABC.Effective.Criterion
+Checking OAI.NumberTheory.ABC.Cost.MarkedSpec
+Checking OAI.NumberTheory.ABC.Effective.Assembly
+Checking OAI.NumberTheory.ABC.Cost.StackBoundInterface
+Checking OAI.NumberTheory.ABC.Effective.Rational.Deduction
+Checking OAI.NumberTheory.ABC.Cost.TailSpec
+Checking OAI.NumberTheory.ABC.Cost.FinalSelect
+Checking OAI.NumberTheory.ABC.Cost.FinalNumbers
+Checking OAI.NumberTheory.ABC.Cost.StackBoundApply
+Checking OAI.NumberTheory.ABC.Cost.MarkedResult
+Checking OAI.NumberTheory.ABC.Cost.RestoreSpec
+Checking OAI.NumberTheory.ABC.Cost.TailResult
+Checking OAI.NumberTheory.ABC.Effective.Price.Budget
+Checking OAI.NumberTheory.ABC.Cost.FinalAssembly
+Checking OAI.NumberTheory.ABC.Cost.RestoreResult
+Checking OAI.NumberTheory.ABC.Cost.Main
+Checking OAI.NumberTheory.ABC.Effective.Price.RepeatedTarget
+Checking OAI.NumberTheory.ABC.Effective.OneTarget
+Checked 23 modules
+Checking Height27
+'Granville.Height27.primeTail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Height27.logTail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Height27.oddTail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Height27.gainBase' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Audit27
+'Granville.Audit27.simple_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.Audit27.clean_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Admissible27
+'Granville.admissible_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking OldBound
+'Granville.old_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking PhiTwelve
+'Granville.phiTwelve' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking RationalTriple
+'Granville.RationalTriple.bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.RationalTriple.rationalABC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.RationalTriple.prepare' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking RationalBudget
+'Granville.RationalTriple.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.RationalTriple.cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking LucasArch27
+'Granville.RationalTriple.arch' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking CoefficientBox
+'Granville.RationalTriple.coefficients' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking FiniteLucas
+'Granville.FiniteLucas.failed_inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.FiniteLucas.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.FiniteLucas.finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.FiniteLucas.correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking AllIndices
+'Granville.FiniteLucas.complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.FiniteLucas.exceptional_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.FiniteLucas.all_indices' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Kernel replay of the dependency modules
+replaying RationalBudget
+replaying RationalTriple
+replaying PhiTwelve
+replaying OldBound
+replaying Admissible27
+replaying Audit27
+replaying Height27
+replaying Rational27.Effective.Criterion
+replaying Rational27.Effective.Assembly
+replaying Rational27.Effective.Rational.Deduction
+replaying Rational27.Effective.Controlled
+replaying Rational27.Effective.Price.RepeatedTarget
+replaying Rational27.Effective.Price.Obstruction
+replaying Rational27.Effective.Price.Budget
+replaying Rational27.Effective.OneTarget
+replaying Rational27.Cost.FinalSelect
+replaying Rational27.Cost.MarkedResult
+replaying Rational27.Cost.RestoreSpec
+replaying Rational27.Cost.Stack
+replaying Rational27.Cost.FinalAssembly
+replaying Rational27.Cost.FinalNumbers
+replaying Rational27.Cost.StackBoundInterface
+replaying Rational27.Cost.TailSpec
+replaying Rational27.Cost.RestoreResult
+replaying Rational27.Cost.MarkedSpec
+replaying Rational27.Cost.StackBoundApply
+replaying Rational27.Cost.TailResult
+replaying Rational27.Cost.Main
+replaying Rational27.Cost.DataBasic
+replaying Rational27.Cost.Data
+
+Final kernel replay
+replaying AllIndices
+replaying FiniteLucas
+replaying CoefficientBox
+replaying LucasArch27
