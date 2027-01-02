@@ -1,0 +1,6 @@
+113 signature, digit and joint ranks [53, 53, 56] of 56
+113 f,r,first successful j per center 14 4 [3, 3, 3, 3, 3]
+953 signature, digit and joint ranks [473, 473, 476] of 476
+953 f,r,first successful j per center 34 14 [3, 3, 3, 3, 3]
+2297 signature, digit and joint ranks [1145, 1145, 1148] of 1148
+2297 f,r,first successful j per center 574 2 [4, 3, 3, 3, 3]

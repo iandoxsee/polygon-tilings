@@ -1,0 +1,68 @@
+113 f,r 14 4 defect 3 period 7 orbit 1
+center 0 tests 55 forest 50 excess components 0
+   113 paired rank 3
+   residue case 0 rank 3 simultaneous edges 45 first (4, 16)
+   113 paired rank 4
+   residue case 2 rank 4 simultaneous edges 48 first (4, 16)
+center -1 tests 123 forest 49 excess components 1
+   113 paired rank 4
+   residue case 3 rank 4 simultaneous edges 46 first (4, 16)
+center 1 tests 53 forest 50 excess components 0
+   113 paired rank 4
+   residue case 3 rank 4 simultaneous edges 46 first (4, 16)
+953 f,r 34 14 defect 3 period 1 orbit 17
+center 0 tests 460 forest 460 excess components 0
+   residue case 0 rank 13 simultaneous edges 457 first (4, 16)
+   residue case 2 rank 14 simultaneous edges 459 first (4, 16)
+center -1 tests 460 forest 460 excess components 0
+   residue case 3 rank 14 simultaneous edges 458 first (4, 16)
+center 1 tests 460 forest 460 excess components 0
+   residue case 3 rank 14 simultaneous edges 458 first (4, 16)
+2297 f,r 574 2 defect 3 period 7 orbit 41
+center 0 tests 1144 forest 1144 excess components 0
+   residue case 0 rank 1 simultaneous edges 585 first (4, 16)
+   residue case 2 rank 2 simultaneous edges 911 first (4, 16)
+center -1 tests 1144 forest 1144 excess components 0
+   residue case 3 rank 2 simultaneous edges 829 first (4, 16)
+center 1 tests 1144 forest 1144 excess components 0
+   residue case 3 rank 2 simultaneous edges 829 first (4, 16)
+41 f,r 10 2 defect 0 period 1 orbit 5
+center 0 tests 16 forest 16 excess components 0
+   residue case 0 rank 1 simultaneous edges 7 first (4, 16)
+   residue case 2 rank 2 simultaneous edges 12 first (4, 16)
+center -1 tests 19 forest 16 excess components 0
+   residue case 3 rank 2 simultaneous edges 9 first (4, 18)
+center 1 tests 16 forest 16 excess components 0
+   residue case 3 rank 2 simultaneous edges 10 first (4, 9)
+137 f,r 34 2 defect 0 period 1 orbit 17
+center 0 tests 64 forest 64 excess components 0
+   residue case 0 rank 1 simultaneous edges 34 first (4, 16)
+   residue case 2 rank 2 simultaneous edges 53 first (4, 16)
+center -1 tests 64 forest 64 excess components 0
+   residue case 3 rank 2 simultaneous edges 47 first (4, 16)
+center 1 tests 64 forest 64 excess components 0
+   residue case 3 rank 2 simultaneous edges 47 first (4, 16)
+521 f,r 130 2 defect 0 period 1 orbit 65
+center 0 tests 256 forest 256 excess components 0
+   residue case 0 rank 1 simultaneous edges 135 first (4, 16)
+   residue case 2 rank 2 simultaneous edges 215 first (4, 16)
+center -1 tests 256 forest 256 excess components 0
+   residue case 3 rank 2 simultaneous edges 175 first (4, 64)
+center 1 tests 256 forest 256 excess components 0
+   residue case 3 rank 2 simultaneous edges 175 first (4, 64)
+1601 f,r 200 4 defect 0 period 1 orbit 50
+center 0 tests 794 forest 794 excess components 0
+   residue case 0 rank 3 simultaneous edges 683 first (4, 16)
+   residue case 2 rank 4 simultaneous edges 751 first (4, 16)
+center -1 tests 794 forest 794 excess components 0
+   residue case 3 rank 4 simultaneous edges 755 first (4, 16)
+center 1 tests 794 forest 794 excess components 0
+   residue case 3 rank 4 simultaneous edges 755 first (4, 16)
+1889 f,r 236 4 defect 0 period 1 orbit 59
+center 0 tests 938 forest 938 excess components 0
+   residue case 0 rank 3 simultaneous edges 788 first (4, 16)
+   residue case 2 rank 4 simultaneous edges 885 first (4, 16)
+center -1 tests 938 forest 938 excess components 0
+   residue case 3 rank 4 simultaneous edges 873 first (4, 16)
+center 1 tests 938 forest 938 excess components 0
+   residue case 3 rank 4 simultaneous edges 873 first (4, 16)

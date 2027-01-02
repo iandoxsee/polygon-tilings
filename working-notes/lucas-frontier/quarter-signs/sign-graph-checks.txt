@@ -1,0 +1,12 @@
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+Checking DefectArcs
+'Granville.DefectArcs.allSmall' does not depend on any axioms
+Checking SignGraph
+'Granville.SignGraph.periodFour' depends on axioms: [propext, Quot.sound]
+'Granville.SignGraph.orbitBound' depends on axioms: [propext, Quot.sound]
+'Granville.SignGraph.half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.SignGraph.first' does not depend on any axioms
+'Granville.SignGraph.second' depends on axioms: [propext]
+'Granville.SignGraph.joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Granville.SignGraph.split' depends on axioms: [propext]
+'Granville.SignGraph.path' depends on axioms: [propext, Classical.choice, Quot.sound]

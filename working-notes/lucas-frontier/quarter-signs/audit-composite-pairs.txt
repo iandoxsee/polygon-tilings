@@ -1,0 +1,12 @@
+q f r signature rank 1601 200 4 1599
+center j target observations rank None 4 9 84 6
+center j target observations rank 1 4 5 86 6
+center j target observations rank -1 4 5 29 6
+center j target observations rank 2 4 6 84 6
+center j target observations rank -2 4 6 84 6
+q f r signature rank 1889 236 4 1887
+center j target observations rank None 4 3 99 6
+center j target observations rank 1 4 9 101 6
+center j target observations rank -1 4 9 34 6
+center j target observations rank 2 4 15 99 6
+center j target observations rank -2 4 15 99 6

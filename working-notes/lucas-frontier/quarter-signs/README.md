@@ -2,6 +2,14 @@
 
 [Research report](parallel.md) · [Check log](parallel-checks.txt) · [Lucas frontier](../README.md)
 
+## Joining sign tests to force a terminal obstruction
+
+[Graph theorem](sign-graph.md) · [Deficient unit ranks](unit-defect-progress.md) · [Composite pairs](composite-pairs.md) · [Graph audit](audit-sign-graph.txt) · [Lean checks](sign-graph-checks.txt) · [Kernel replay](sign-graph-kernel.txt)
+
+Fix two labels and join two others when their quartet passes the synchronization test. If the paired terminal rank is $s$ and the graph has $b$ components beyond one per orbit, the accepted quartets carry at least $s-b$ independent terminal obstructions. The graph can omit every original doubling pair. A period bound preserves the rank estimate even with missing unit digits.
+
+The paper applications include prime cases with three missing digits and the indices $2^a3^b q^c$ for $q=1601,1889$, $a,b\ge0$, $c\ge1$. The two new Lean modules verify selected implications. The full Lucas argument is on paper. A uniform bound on the graph components remains open.
+
 ## Synchronization when the norm operator is zero
 
 [Real signs and paired traces](zero-window.md) · [Direct audit](audit-zero-signs.txt) · [Independent computation](audit-window-dual.txt) · [Lean checks](zero-checks.txt) · [Kernel replay](zero-kernel.txt)
